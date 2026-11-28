@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-11-28T22:23:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Prospeção de ouro chumbada em Ferreira do Zêzere",
+   "url": "https://observador.pt/2026/11/28/a-agua-e-o-ouro-do-seculo-xxi-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-devido-a-riscos-ambientais/"
+  },
+  {
+   "date": "2026-11-28T22:12:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal e Espanha reúnem-se a cada três meses por causa da banca",
+   "url": "https://www.publico.pt/2026/11/28/economia/noticia/portugal-espanha-reunemse-tres-meses-causa-banca-2196559"
+  },
+  {
+   "date": "2026-11-28T22:11:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Défice comercial com Espanha duplicou em dez anos",
+   "url": "https://www.publico.pt/2026/11/28/economia/noticia/defice-comercial-espanha-duplicou-dez-anos-2196593"
+  },
+  {
+   "date": "2026-11-28T22:10:51Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "MB Way bate recorde de transações na Black Friday, mas multibanco ainda domina",
+   "url": "https://expresso.pt/economia/2026-11-28-mb-way-bate-recorde-de-transacoes-na-black-friday-mas-multibanco-ainda-domina-b07cd9b9"
+  },
+  {
    "date": "2026-11-28T21:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -113,14 +145,6 @@
    "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/"
   },
   {
-   "date": "2026-11-28T12:14:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mariana Leitão critica Governo por falta de liderança",
-   "url": "https://observador.pt/2026/11/28/mariana-leitao-critica-governo-por-falta-de-lideranca-do-pais/"
-  },
-  {
    "date": "2026-11-28T11:00:24Z",
    "source": "ECO",
    "kind": "press",
@@ -193,28 +217,12 @@
    "url": "https://eco.sapo.pt/2026/11/27/betclic-contribuiu-com-48-milhoes-para-o-desporto-em-portugal/"
   },
   {
-   "date": "2026-11-27T13:06:06Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Idade da reforma sobe para 67 anos em 2028, o nível mais alto de sempre",
-   "url": "https://www.publico.pt/2026/11/27/economia/noticia/idade-reforma-sobe-67-anos-2028-nivel-alto-2196546"
-  },
-  {
    "date": "2026-11-27T13:00:40Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Aguiar-Branco desvaloriza “divergência” entre Governo e Parlamento",
    "url": "https://eco.sapo.pt/2026/11/27/aguiar-branco-desvaloriza-divergencia-entre-governo-e-parlamento/"
-  },
-  {
-   "date": "2026-11-27T12:14:16Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "SAP planeia dispensar 10 mil trabalhadores por causa da inteligência artificial",
-   "url": "https://www.publico.pt/2026/11/27/economia/noticia/sap-planeia-dispensar-10-mil-trabalhadores-causa-inteligencia-artificial-2196528"
   },
   {
    "date": "2026-11-27T10:12:02Z",
