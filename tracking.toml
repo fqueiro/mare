@@ -31,9 +31,18 @@
 #   say       how a sentence names the series, with its article in Portuguese
 #             ("a inflação" / "inflation"); used by the sentences written from
 #             the numbers
+#   refs      fixed reference values drawn as lines on the chart, each with a
+#             label: the ECB's 2% target, the 60% debt and −3% deficit references
+#   explain   two or three plain sentences per language on what the series
+#             measures and how to read it, shown on its card
 #   fetch     where the data comes from (source, code and filters); runner =
 #             "local" for a source that refuses GitHub's servers, which the
-#             owner's machine then fetches in the daily briefing task
+#             owner's machine then fetches in the daily briefing task; source =
+#             "derived" computes a series from others (mare/sources/derived.py)
+#
+# Each [[event]] marks a period on every chart that spans it: a shaded band
+# from `from` to `to` (months, YYYY-MM), or a single line at `from` when it has
+# no end. Its label is in Portuguese and English.
 
 [countries]
 # Comparators, drawn faintly behind Portugal and coloured by group.
@@ -380,6 +389,20 @@ say = { pt = "a remuneração média", en = "average earnings" }
 fetch = { source = "ine", code = "0011130", geo = "PT", where = { dim_3 = "T", dim_4 = "T", dim_5 = "TOT" } }
 
 [[series]]
+id = "real_earnings"
+section = "labour"
+headline = false
+name = { pt = "Remuneração média real", en = "Real average earnings" }
+note = { pt = "Variação homóloga da remuneração média descontada a inflação (IPC) dos mesmos três meses, %; cálculo da Maré", en = "Change on a year earlier in average earnings deflated by inflation (CPI) over the same three months, %; Maré's calculation" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 118
+topics = ["salários reais", "poder de compra", "inflação", "salários", "real wages", "purchasing power"]
+say = { pt = "a remuneração média real", en = "real average earnings" }
+fetch = { source = "derived", op = "real", of = ["earnings", "cpi"], kinds = ["level", "rate"], mean = [1, 3] }
+
+[[series]]
 id = "vacancy_rate"
 section = "labour"
 headline = false
@@ -423,6 +446,7 @@ freq = "M"
 lag = 21
 topics = ["inflação", "preços", "custo de vida", "IPC", "inflation", "prices", "cost of living"]
 say = { pt = "a inflação", en = "inflation" }
+refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -452,6 +476,7 @@ lag = 20
 compare = true
 topics = ["inflação", "preços", "inflation", "prices", "BCE", "ECB"]
 say = { pt = "a inflação harmonizada", en = "harmonised inflation" }
+refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
 fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOTAL" } }
 
 [[series]]
@@ -672,6 +697,20 @@ lag = 91
 topics = ["habitação usada", "casas", "imobiliário", "existing homes", "house prices", "real estate"]
 say = { pt = "o crescimento dos preços da habitação existente", en = "existing dwelling price growth" }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H12" } }
+
+[[series]]
+id = "hpi_vs_earnings"
+section = "housing"
+headline = false
+name = { pt = "Preços da habitação face aos salários", en = "House prices relative to earnings" }
+note = { pt = "Crescimento homólogo dos preços da habitação descontado o da remuneração média, %; positivo: as casas encarecem face aos salários; cálculo da Maré", en = "Year-on-year house price growth net of average earnings growth, %; positive: homes are getting dearer relative to wages; Maré's calculation" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 118
+topics = ["habitação", "acessibilidade", "salários", "preços das casas", "housing affordability", "house prices", "wages"]
+say = { pt = "o crescimento dos preços da habitação face aos salários", en = "house price growth relative to earnings" }
+fetch = { source = "derived", op = "real", of = ["hpi", "earnings"], kinds = ["rate", "level"] }
 
 [[series]]
 id = "appraisal"
@@ -944,6 +983,7 @@ lag = 92
 topics = ["défice", "excedente", "contas públicas", "orçamento", "deficit", "surplus", "public finances"]
 say = { pt = "o saldo orçamental", en = "the budget balance" }
 # INE's data repeat 2000-Q1 with two values, so the series starts in 2001 (approved by the owner).
+refs = [{ value = -3, label = { pt = "Referência do défice (−3%)", en = "Deficit reference (−3%)" } }]
 fetch = { source = "ine", code = "0009797", geo = "PT", since = "2001" }
 
 [[series]]
@@ -974,6 +1014,7 @@ lag = 40
 topics = ["dívida pública", "contas públicas", "défice", "Maastricht", "public debt", "fiscal"]
 say = { pt = "o rácio da dívida pública", en = "the government debt ratio" }
 peers = "gov_debt"
+refs = [{ value = 60, label = { pt = "Referência de Maastricht (60%)", en = "Maastricht reference (60%)" } }]
 fetch = { source = "bpstat", series = 12561507 }
 
 [[series]]
@@ -1118,6 +1159,21 @@ topics = ["produtividade", "salários", "competitividade", "convergência", "pro
 say = { pt = "a produtividade por hora trabalhada", en = "labour productivity per hour worked" }
 fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
 
+# ---------------------------------------------------------------- events
+
+# Portugal's EU-IMF adjustment programme: memorandum signed in May 2011, exit in May 2014.
+[[event]]
+id = "troika"
+from = "2011-05"
+to = "2014-05"
+label = { pt = "Troika", en = "Troika" }
+
+# The first state of emergency, 18 March 2020.
+[[event]]
+id = "covid"
+from = "2020-03"
+label = { pt = "Covid-19", en = "Covid-19" }
+
 # ---------------------------------------------------------------- questions
 #
 # The framing questions, each answered on the page with the latest figures of
@@ -1140,7 +1196,7 @@ note = { pt = "O objectivo do BCE é uma inflação de 2% no médio prazo, medid
 [[question]]
 id = "housing"
 ask = { pt = "A habitação está a ficar menos acessível?", en = "Is housing getting less affordable?" }
-series = ["hpi", "earnings", "mortgage_rate"]
+series = ["hpi", "hpi_vs_earnings", "mortgage_rate"]
 note = { pt = "Quando os preços das casas sobem mais depressa do que os salários, e o crédito encarece, comprar casa fica mais difícil. Os preços e a remuneração média mensal são do INE; a taxa é a dos novos empréstimos à habitação.", en = "When house prices rise faster than wages, and borrowing costs more, buying a home gets harder. Prices and average monthly earnings are INE's; the rate is that on new mortgage loans." }
 
 [[question]]

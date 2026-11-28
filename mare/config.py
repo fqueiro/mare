@@ -4,6 +4,8 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from . import periods
+
 ROOT = Path(__file__).resolve().parent.parent
 TRACKING = ROOT / "tracking.toml"
 
@@ -13,7 +15,7 @@ UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "tho
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
-OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers")
+OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain")
 
 
 @dataclass(frozen=True)
@@ -33,6 +35,8 @@ class Series:
     say: dict = field(default_factory=dict)
     hide: bool = False
     peers: str = ""
+    refs: list = field(default_factory=list)
+    explain: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -74,15 +78,26 @@ def _series(raw: dict) -> Series:
             raise ValueError(f"series {sid}: {key} needs exactly pt and en")
     if "source" not in raw["fetch"]:
         raise ValueError(f"series {sid}: fetch has no source")
+    for r in raw.get("refs", []):
+        if set(r) != {"value", "label"} or set(r["label"]) != {"pt", "en"} or not isinstance(r["value"], (int, float)):
+            raise ValueError(f"series {sid}: each ref needs a numeric value and a label in pt and en")
+    if "explain" in raw and set(raw["explain"]) != {"pt", "en"}:
+        raise ValueError(f"series {sid}: explain needs exactly pt and en")
     return Series(**raw)
 
 
 def load(path: Path = TRACKING) -> Tracking:
     with open(path, "rb") as f:
         raw = tomllib.load(f)
-    unknown = set(raw) - {"series", "countries", "question"}
+    unknown = set(raw) - {"series", "countries", "question", "event"}
     if unknown:
         raise ValueError(f"{path.name}: unknown top-level keys {sorted(unknown)}")
+    for ev in raw.get("event", []):
+        if not {"id", "from", "label"} <= set(ev) <= {"id", "from", "to", "label"} or set(ev["label"]) != {"pt", "en"}:
+            raise ValueError(f"event {ev.get('id', '?')}: needs id, from, label (pt, en) and optionally to")
+        for k in ("from", "to"):
+            if k in ev:
+                periods.check(ev[k], "M")
     series = [_series(s) for s in raw["series"]]
     ids = [s.id for s in series]
     dupes = {i for i in ids if ids.count(i) > 1}
