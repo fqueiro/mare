@@ -128,6 +128,21 @@ export function comparators(s: Series, d: Data): [string, Obs[]][] {
   return Object.entries(src.values).filter(([g]) => g !== "PT");
 }
 
+/**
+ * What a reader is told about a series' state. A failed fetch matters to them
+ * only once the value is late: until the next value's due date, a series whose
+ * last fetch failed still shows its current value as current (the failure is
+ * in the repository's "Data problems" issue). Without any data it is missing.
+ */
+export function shownState(s: Series, now: Date): "ok" | "overdue" | "missing" {
+  const st = s.status.state;
+  if (!(s.values.PT ?? []).length || st === "missing") return "missing";
+  if (st === "ok") return "ok";
+  if (st === "overdue") return "overdue";
+  const today = now.toISOString().slice(0, 10);
+  return s.status.due && s.status.due >= today ? "ok" : "overdue";
+}
+
 /** The series that get a card of their own. */
 export function shown(d: Data): Series[] {
   return d.series.filter((s) => !s.hide);

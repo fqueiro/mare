@@ -3,7 +3,7 @@
 // comparator countries (faint, coloured by group), and its source and status.
 import { figure } from "../lib/calc";
 import { chartModel } from "../lib/chart";
-import type { Data, Lang, Series } from "../lib/data";
+import { shownState, type Data, type Lang, type Series } from "../lib/data";
 import { ago, num, period, unitHead, unitTail, withUnit } from "../lib/format";
 import { COUNTRY, T } from "../lib/i18n";
 import { partText, story } from "../lib/sentences";
@@ -35,17 +35,16 @@ const hover = m
     })
   : "";
 const st = s.status;
+const state = shownState(s, built);
 const stateText =
-  st.state === "overdue"
+  state === "overdue"
     ? `${tr.overdue}${st.due ? (lang === "pt" ? ` (esperado até ${period(st.due, "D", lang, "short")})` : ` (due by ${period(st.due, "D", lang, "short")})`) : ""}`
-    : st.state === "error"
-      ? tr.error
-      : st.state === "missing"
-        ? tr.missing
-        : null;
+    : state === "missing"
+      ? tr.missing
+      : null;
 ---
 
-<article class="card" id={`s-${s.id}`} data-state={st.state} data-chart={s.id}>
+<article class="card" id={`s-${s.id}`} data-state={state} data-chart={s.id}>
   <header class="card-head">
     <h3 class="card-title display" data-split="title">{s.name[lang]}</h3>
     <p class="card-note">{s.note[lang]}</p>
@@ -401,9 +400,7 @@ const stateText =
     color: var(--ink-3);
   }
   .card[data-state="overdue"] .big,
-  .card[data-state="error"] .big,
-  .card[data-state="overdue"] .tail,
-  .card[data-state="error"] .tail {
+  .card[data-state="overdue"] .tail {
     color: var(--ink-3);
   }
 </style>

@@ -2,7 +2,7 @@
 // The front-page story. Its headline is the rule-written sentence on the most
 // recent release among the headline series; the daily briefing, when there is
 // one, will take its place. The ridgeline below is Europe's inflation.
-import type { Briefing, Data, Lang, Series } from "../lib/data";
+import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { T } from "../lib/i18n";
 import { figureRuns, partText, story } from "../lib/sentences";
 import Releases from "./Releases.astro";
@@ -21,7 +21,7 @@ const tr = T[lang];
 const order = (s: Series) => data.series.indexOf(s);
 // The front page leads with the headline series released most recently.
 const candidates = data.series.filter(
-  (s) => s.headline && s.status.state === "ok" && (s.values.PT ?? []).length > 1,
+  (s) => s.headline && shownState(s, built) === "ok" && (s.values.PT ?? []).length > 1,
 );
 const pick = [...candidates].sort((a, b) => {
   const ca = a.status.changed_at ?? "";

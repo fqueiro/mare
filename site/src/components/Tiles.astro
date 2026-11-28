@@ -4,7 +4,7 @@
 // saw on their last visit when that is known.
 import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
-import type { Data, Lang } from "../lib/data";
+import { shownState, type Data, type Lang } from "../lib/data";
 import { ago, num, period, unitHead, unitTail, withUnit } from "../lib/format";
 import { T } from "../lib/i18n";
 
@@ -36,13 +36,13 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
         const rate = ["pct", "pct_gdp", "pp"].includes(f!.unit);
         const dunit = rate ? (daily && s.section === "markets" ? "bp" : "pp") : f!.unit === "index" ? "pts" : f!.unit;
         const head = unitHead(f!.unit, lang);
+        const state = shownState(s, built);
         return (
-          <a class="tile" href={`#s-${s.id}`} data-state={s.status.state} data-reveal="tile" data-tile={s.id}>
+          <a class="tile" href={`#s-${s.id}`} data-state={state} data-reveal="tile" data-tile={s.id}>
             <div class="tile-top">
               <h3 class="tile-name">{s.name[lang]}</h3>
-              {s.status.state === "ok" && fresh(s.status.changed_at) && <span class="new">{tr.newRelease}</span>}
-              {s.status.state === "overdue" && <span class="late">{tr.overdue}</span>}
-              {s.status.state === "error" && <span class="late">{tr.error}</span>}
+              {state === "ok" && fresh(s.status.changed_at) && <span class="new">{tr.newRelease}</span>}
+              {state === "overdue" && <span class="late">{tr.overdue}</span>}
             </div>
             <p class="tile-fig">
               {head && <span class="u">{head}</span>}
@@ -233,8 +233,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     text-align: right;
     min-width: 0;
   }
-  .tile[data-state="overdue"] .v,
-  .tile[data-state="error"] .v {
+  .tile[data-state="overdue"] .v {
     color: var(--ink-3);
   }
 </style>
