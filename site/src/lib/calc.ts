@@ -93,7 +93,7 @@ export function figure(s: Series): Figure | null {
     const [p, v] = ys[ys.length - 1];
     const deltas: Delta[] = [];
     if (ys.length > 1) deltas.push({ value: v - ys[ys.length - 2][1], unit: "pp", basis: "prev" });
-    return { value: v, unit: "pct", digits: 1, period: p, deltas, spark: sparkOf(pt, s.freq) };
+    return { value: v, unit: "pct", digits: 1, period: p, deltas, spark: sparkOf(ys, s.freq) };
   }
   const [p, v] = pt[last];
   const digits = digitsFor(s);

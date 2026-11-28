@@ -15,8 +15,7 @@ interface Props {
 }
 const { lang, data, briefing } = Astro.props;
 const byId = new Map(data.series.map((s) => [s.id, s]));
-const d = new Date(briefing.date + "T12:00:00Z");
-const dateText = new Intl.DateTimeFormat(lang === "pt" ? "pt-PT" : "en-GB", { day: "numeric", month: "long", timeZone: "UTC" }).format(d);
+const dateText = period(briefing.date, "D", lang);
 const T = {
   pt: {
     h: "Em foco",

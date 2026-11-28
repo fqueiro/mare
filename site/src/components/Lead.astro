@@ -43,7 +43,7 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
           <span class="pulse" aria-hidden="true" />
           {tr.inFocus}
         </p>
-        <h2 class="lead-title display" data-split="lead">
+        <h2 class:list={["lead-title display", { long: bl.head.length > 48 }]} data-split="lead">
           {figureRuns(bl.head).map((r) =>
             "t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>,
           )}
@@ -152,6 +152,10 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
     letter-spacing: -0.035em;
     font-variation-settings: "SOFT" var(--soft), "WONK" 1, "opsz" 144;
     text-wrap: balance;
+  }
+  .lead-title.long {
+    font-size: var(--step-4);
+    max-width: 18ch;
   }
   .fig {
     font-family: var(--f-display);

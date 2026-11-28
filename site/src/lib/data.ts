@@ -145,9 +145,34 @@ export function readJSON<T>(rel: string): T | null {
  * Headlines for a page: the press as it is (Portuguese only), and official
  * sources in the page's language where the source publishes in both.
  */
+// Press headlines are kept when they touch the economy: a word from any series'
+// topics in tracking.toml, or one of these.
+const ECONOMY = [
+  "economia", "económic", "PIB", "inflação", "preços", "juros", "BCE", "Banco de Portugal", "orçament", "OE",
+  "impost", "IRS", "IVA", "IRC", "salári", "emprego", "desemprego", "exportaç", "importaç", "turismo",
+  "habitação", "casas", "rendas", "crédito", "banco", "dívida", "défice", "excedente", "rating", "Euribor",
+  "energia", "electricidade", "eletricidade", "combustíve", "gasóleo", "gasolina", "bolsa", "PSI", "empresas",
+  "investimento", "PRR", "Finanças", "Eurostat", "INE", "consumo", "greve", "pensões", "fundos europeus",
+  "rendimento", "reforma", "despesa", "vendas", "transaç", "transacç", "trabalhador", "lucro", "receita",
+  "mercado", "indústria", "comércio", "custo",
+];
+
+function economic(title: string, words: string[]): boolean {
+  const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const t = ` ${fold(title)} `;
+  return words.some((w) => {
+    const f = fold(w);
+    // Short words (PIB, BCE, OE, IVA) must stand alone; longer ones may be stems.
+    return f.length <= 4 ? new RegExp(`[^a-z0-9]${f}[^a-z0-9]`).test(t) : t.includes(f);
+  });
+}
+
 export function newsFor(lang: Lang): NewsItem[] {
   const raw = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
-  const items = Array.isArray(raw) ? raw : (raw?.items ?? []);
+  const words = [...ECONOMY, ...load().series.flatMap((s) => s.topics)];
+  const items = (Array.isArray(raw) ? raw : (raw?.items ?? [])).filter(
+    (n) => n.kind === "official" || economic(n.title, words),
+  );
   const bilingual = new Set(
     items.filter((n) => n.kind === "official" && n.lang !== "pt").map((n) => n.source).filter((src) =>
       items.some((m) => m.source === src && m.lang === "pt"),
