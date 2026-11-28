@@ -92,6 +92,9 @@ const tr = TR[lang];
                   <small>
                     {f.published ? period(iso(f.published), "D", lang, "short") : ""}
                     {QUOTED[f.id] ? ` · ${QUOTED[f.id][lang]}` : ""}
+                    {(f as any).inflation_measure && !String((f as any).inflation_measure).startsWith("HICP")
+                      ? lang === "pt" ? " · inflação medida pelo IPC" : " · inflation measured by the CPI"
+                      : ""}
                   </small>
                 </th>
                 {VARS.map((v) =>
