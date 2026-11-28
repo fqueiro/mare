@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-28T21:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo \"perde liberdade\" no desconto do ISP após alterações ao OE",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-perde-liberdade-no-desconto-do-isp-apos-alteracoes-ao-oe"
+  },
+  {
    "date": "2026-11-28T19:29:34Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -63,14 +71,6 @@
    "lang": "pt",
    "title": "15h. PS acusa Primeiro-Ministro de afrontar os portugueses",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2530/"
-  },
-  {
-   "date": "2026-11-28T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que vai acontecer aos impostos sobre as rendas?",
-   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/o-que-vai-acontecer-aos-impostos-sobre-as-rendas"
   },
   {
    "date": "2026-11-28T14:34:21Z",
