@@ -22,8 +22,7 @@ of each other, and one site being down should not hide the news from the rest.
 
 Not covered, because no feed could be read (checked 28 Nov 2026): Banco de
 Portugal's own site, so its press releases other than the statistical ones
-(bportugal.pt answers every request with a Cloudflare challenge), Expresso (a
-DataDome captcha), the Government and the Finance Ministry
+(bportugal.pt answers every request with a Cloudflare challenge), the Government and the Finance Ministry
 (portugal.gov.pt offers e-mail and WhatsApp alerts, no feed), the Conselho das
 Finanças Públicas (cfp.pt has no feed) and Dinheiro Vivo (its feed now
 redirects to the whole of Diário de Notícias).
@@ -87,6 +86,10 @@ FEEDS = [
     Feed("Público", "press", "pt", "https://feeds.feedburner.com/PublicoEconomia", "publico.pt"),
     # Observador's section feeds return the whole site, so filter its main feed.
     Feed("Observador", "press", "pt", "https://observador.pt/feed/", "observador.pt", category="Economia"),
+    # Expresso's site sits behind a DataDome captcha, but its feed is served from
+    # Impresa's RSS host; about 7 of its latest 100 articles are in Economia.
+    Feed("Expresso", "press", "pt", "https://rss.impresa.pt/feed/latest/expresso.rss?type=ARTICLE&limit=100",
+         "expresso.pt", category="Economia"),
 ]
 
 ATOM = "{http://www.w3.org/2005/Atom}"
