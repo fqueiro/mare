@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-28T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O que vai acontecer aos impostos sobre as rendas?",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/o-que-vai-acontecer-aos-impostos-sobre-as-rendas"
+  },
+  {
    "date": "2026-11-28T14:34:21Z",
    "source": "ECO",
    "kind": "press",
@@ -119,14 +127,6 @@
    "lang": "pt",
    "title": "Portugueses gastam em média 16,3% do rendimento com despesas da casa",
    "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/portugueses-gastam-em-media-16-3-do-rendimento-com-despesas-da-casa"
-  },
-  {
-   "date": "2026-11-28T09:58:42Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tribunal Supremo da China condena multinacional sueca Tetra Pak a indemnização recorde",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/tribunal-supremo-da-china-condena-multinacional-sueca-tetra-pak-a-indemnizacao-recorde"
   },
   {
    "date": "2026-11-28T06:08:00Z",

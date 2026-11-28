@@ -3,7 +3,9 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T15:09:27Z"
  },
  "bond10y_m": {
   "last_period": "2026-10",
@@ -98,9 +100,7 @@
  "dei": {
   "last_period": "2026-11-19",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "RuntimeError: HTTP 403 from https://www.bportugal.pt/sites/default/files/documents/2026-10/dei_e.xlsx",
-  "since": "2026-11-28T14:48:01Z"
+  "state": "ok"
  },
  "diesel": {
   "changed_at": "2026-11-28T14:34:30Z",
@@ -378,6 +378,7 @@
   "due": "2026-09-24",
   "state": "overdue",
   "message": "next value was due by 2026-09-24, latest is 2026-Q1",
-  "since": "2026-11-28T14:33:56Z"
+  "since": "2026-11-28T14:33:56Z",
+  "notified": true
  }
 }
