@@ -16,6 +16,10 @@
    ~/.local/share/mare/review and stops. With --publish, commits it to the data
    branch as briefings/<date>.json, pushes, and starts the site's workflow.
 
+With --publish it first fetches the series marked runner = "local" in
+tracking.toml (sources that refuse GitHub's servers, such as Banco de Portugal's
+DEI workbook) and pushes their files; a failure there is reported at the end.
+
 Exits non-zero when no valid briefing results, so the scheduled task reports it.
 """
 
@@ -31,7 +35,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import config
+from . import config, fetch
 
 ROOT = Path(__file__).resolve().parent.parent
 PROMPT = ROOT / "briefing" / "prompt.md"
@@ -263,6 +267,12 @@ def check(b: dict, tracking, cands: list[float]) -> list[str]:
             for w in re.findall(r"[A-Za-zÀ-ÿ]+", text):
                 if w.lower() in AO90:
                     problems.append(f"{where}: Portuguese '{w}' uses the 1990 spelling; write '{AO90[w.lower()]}'")
+        # Decimal separators follow the language: 6.89 in English, 6,89 in Portuguese.
+        # (One or two digits after the mark is a decimal; three would be thousands.)
+        wrong = r"(?<![\d.,])\d+,\d{1,2}(?![\d])" if lang == "en" else r"(?<![\d.,])\d+\.\d{1,2}(?![\d])"
+        for m in re.finditer(wrong, text):
+            fix = m.group(0).replace(",", ".") if lang == "en" else m.group(0).replace(".", ",")
+            problems.append(f"{where} ({lang}): write '{fix}', not '{m.group(0)}', in {'English' if lang == 'en' else 'Portuguese'}")
     # Figures: from the data at the precision written, or verbatim in a cited page.
     pages: dict = {}
     srcs = {t["id"]: [s["url"] for s in t["sources"]] for t in b["topics"]}
@@ -334,6 +344,18 @@ def main() -> None:
         sys.exit(f"{a.data} is not a git checkout of the data branch")
     git(a.data, "pull", "-q", "--rebase")
     tracking = config.load()
+    local_errors = []
+    if a.publish:
+        # Series whose source refuses GitHub's servers are fetched here (runner = "local").
+        local_ids = {s.id for s in tracking.series if s.fetch.get("runner") == "local"}
+        st = fetch.run(a.data, None, runner="local")
+        local_errors = [f"{k}: {st[k].get('message', '')}" for k in local_ids if st.get(k, {}).get("state") == "error"]
+        if git(a.data, "status", "--porcelain", "--", "series").strip():
+            git(a.data, "add", "series")
+            git(a.data, "commit", "-q", "-m", f"Local series {datetime.now(LISBON).date()}")
+            git(a.data, "pull", "-q", "--rebase")
+            git(a.data, "push", "-q")
+            print(f"pushed local series: {sorted(local_ids)}")
     status = json.loads((a.data / "status.json").read_text(encoding="utf-8"))
     now = datetime.now(LISBON)
     date = now.date().isoformat()
@@ -380,6 +402,8 @@ def main() -> None:
     if r.returncode:
         sys.exit(f"FATAL: pushed, but could not start the site workflow: {r.stderr.strip()}")
     print(f"published briefings/{date}.json and started the site workflow")
+    if local_errors:
+        sys.exit("FATAL: local series failed:\n" + "\n".join(local_errors))
 
 
 if __name__ == "__main__":
