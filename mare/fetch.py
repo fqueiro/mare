@@ -53,7 +53,30 @@ def validate(sid: str, values: dict, old: dict | None) -> None:
             raise ValueError(f"{sid}: history shrank from {len(old['values']['PT'])} to {len(pt)} points")
 
 
-def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING) -> dict:
+def _from_file(s, path: Path, prev: dict, today: date) -> dict:
+    """Status of a series fetched elsewhere (runner = "local"), from its file alone."""
+    entry = {k: prev[k] for k in ("changed_at", "last_period", "due") if k in prev}
+    if not path.exists():
+        return entry | {"state": "error", "message": "fetched on the owner's machine (runner = local); no data file yet"}
+    last = json.loads(path.read_text(encoding="utf-8"))["values"]["PT"][-1][0]
+    if last != prev.get("last_period"):
+        entry["changed_at"] = now()
+    due = periods.due(last, s.freq, s.lag)
+    entry |= {"last_period": last, "due": due.isoformat()}
+    if today > due:
+        return entry | {"state": "overdue", "message": f"next value was due by {due}, latest is {last}"}
+    return entry | {"state": "ok"}
+
+
+def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING, runner: str = "all") -> dict:
+    """Fetch the tracked series into `data`.
+
+    runner: "all" fetches everything; "ci" (GitHub Actions) skips series whose
+    fetch has runner = "local", whose source refuses GitHub's servers, and reads
+    their status from the files the owner's machine pushed; "local" fetches only
+    those series and writes their files but not status.json, so the two never
+    edit the same file.
+    """
     tracking = config.load(tracking_path)
     (data / "series").mkdir(parents=True, exist_ok=True)
     sources.DATA = data
@@ -65,9 +88,21 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
     for s in ordered:
         if only and s.id not in only:
             continue
+        is_local = s.fetch.get("runner") == "local"
+        if runner == "local" and not is_local:
+            continue
         path = data / "series" / f"{s.id}.json"
         old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
         prev = status.get(s.id, {})
+        if runner == "ci" and is_local:
+            entry = _from_file(s, path, prev, today)
+            if entry["state"] != "ok":
+                same = prev.get("state") == entry["state"]
+                entry["since"] = prev.get("since") if same else now()
+                if same and prev.get("notified"):
+                    entry["notified"] = True
+            status[s.id] = entry
+            continue
         entry = {k: prev[k] for k in ("changed_at", "last_period", "due") if k in prev}
         try:
             src = module(s.fetch["source"])
@@ -95,10 +130,15 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
         except Exception as e:  # recorded per series; mare.check fails the run on it
             entry |= {"state": "error", "message": f"{type(e).__name__}: {e}"}
         if entry["state"] != "ok":
-            entry["since"] = prev.get("since") if prev.get("state") == entry["state"] else now()
+            same = prev.get("state") == entry["state"]
+            entry["since"] = prev.get("since") if same else now()
+            if same and prev.get("notified"):
+                entry["notified"] = True
         status[s.id] = entry
     ids = {s.id for s in tracking.series}
     status = {k: status[k] for k in sorted(status) if k in ids}
+    if runner == "local":
+        return status
     # A series dropped from tracking.toml loses its file too (only on a full run).
     if not only:
         for f in (data / "series").glob("*.json"):
@@ -116,11 +156,15 @@ def main() -> None:
     ap.add_argument("--data", required=True, type=Path, help="the data folder (a checkout of the data branch)")
     ap.add_argument("--only", help="comma-separated series ids")
     ap.add_argument("--tracking", type=Path, default=config.TRACKING, help="another tracking file, for testing entries")
+    ap.add_argument("--runner", choices=("all", "ci", "local"), default="all",
+                    help="ci skips runner = local series; local fetches only those (see run)")
     a = ap.parse_args()
     if not a.data.is_dir():
         sys.exit(f"data folder {a.data} does not exist")
-    status = run(a.data, set(a.only.split(",")) if a.only else None, a.tracking)
+    status = run(a.data, set(a.only.split(",")) if a.only else None, a.tracking, a.runner)
     for sid, e in status.items():
+        if a.runner == "local" and sid not in {s.id for s in config.load(a.tracking).series if s.fetch.get("runner") == "local"}:
+            continue
         print(f"{e['state']:8} {sid:16} {e.get('last_period', '-'):12} {e.get('message', '')}")
 
 

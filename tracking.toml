@@ -31,7 +31,9 @@
 #   say       how a sentence names the series, with its article in Portuguese
 #             ("a inflação" / "inflation"); used by the sentences written from
 #             the numbers
-#   fetch     where the data comes from (source, code and filters)
+#   fetch     where the data comes from (source, code and filters); runner =
+#             "local" for a source that refuses GitHub's servers, which the
+#             owner's machine then fetches in the daily briefing task
 
 [countries]
 # Comparators, drawn faintly behind Portugal and coloured by group.
@@ -129,7 +131,9 @@ freq = "D"
 lag = 20
 topics = ["actividade económica", "economia", "conjuntura", "PIB", "economic activity", "economy", "GDP"]
 say = { pt = "o indicador diário de actividade económica", en = "the daily economic activity indicator" }
-fetch = { source = "dei", file = "documents/2026-10/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)" }
+# bportugal.pt refuses GitHub's servers (Cloudflare), so the owner's machine fetches this
+# one, in the daily briefing task.
+fetch = { source = "dei", file = "documents/2026-10/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)", runner = "local" }
 
 [[series]]
 id = "climate"

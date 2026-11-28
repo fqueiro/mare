@@ -7,8 +7,10 @@
 # briefing uses after it pushes a briefing to the data branch).
 #
 # A source that fails or goes stale keeps its last good data on the page, marked
-# overdue; the run fails once, when the problem first appears, and an issue
-# titled "Data problems" lists what is open until it is fixed.
+# overdue; the run fails once, when the problem has lasted into a second run (so
+# a passing outage does not email), and an issue titled "Data problems" lists
+# what is open until it is fixed. Series marked runner = "local" in
+# tracking.toml come from the owner's machine; this workflow only checks them.
 name: Update
 
 on:
@@ -57,12 +59,32 @@ jobs:
       - name: Fetch the series
         run: |
           echo "RUN_START=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
-          uv run python -m mare.fetch --data data
+          uv run python -m mare.fetch --data data --runner ci
 
       - name: Fetch headlines and the release calendar
         run: |
           uv run python -m mare.news --data data
           uv run python -m mare.calendar --data data
+
+      - name: Check for problems and update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          uv run python -m mare.check --data data --since "$RUN_START" --body problems.md
+          echo "CHECK_FAILED=$?" >> "$GITHUB_ENV"
+          set -e
+          open=$(gh issue list --label data-problem --state open --json number --jq '.[0].number')
+          if [ -s problems.md ]; then
+            gh label create data-problem --color C4462F --description "A tracked series is not current" --force > /dev/null
+            if [ -z "$open" ]; then
+              gh issue create --title "Data problems" --label data-problem --body-file problems.md
+            else
+              gh issue edit "$open" --body-file problems.md
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Every series is current again."
+          fi
 
       - name: Commit the data
         run: |
@@ -106,23 +128,8 @@ jobs:
         uses: actions/deploy-pages@v5
         if: env.CHANGED == '1' || github.event_name != 'schedule'
 
-      - name: Report problems
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Fail on a problem that lasted into a second run
+        if: env.CHECK_FAILED != '0'
         run: |
-          set +e
-          uv run python -m mare.check --data data --since "$RUN_START" --body problems.md
-          code=$?
-          set -e
-          open=$(gh issue list --label data-problem --state open --json number --jq '.[0].number')
-          if [ -s problems.md ]; then
-            gh label create data-problem --color C4462F --description "A tracked series is not current" --force > /dev/null
-            if [ -z "$open" ]; then
-              gh issue create --title "Data problems" --label data-problem --body-file problems.md
-            else
-              gh issue edit "$open" --body-file problems.md
-            fi
-          elif [ -n "$open" ]; then
-            gh issue close "$open" --comment "Every series is current again."
-          fi
-          exit $code
+          echo "A tracked series has a problem that lasted into a second run; see the Data problems issue."
+          exit 1

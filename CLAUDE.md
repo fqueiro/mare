@@ -14,4 +14,4 @@ Maré is a public dashboard of the Portuguese economy, in Portuguese and English
 - Never run npm or Astro in `site/`: npm replaces a junctioned `node_modules` with a real folder that Dropbox uploads and locks. Build with `uv run python scripts/build_local.py`, which builds a mirror in `~/.local/share/mare/build`.
 - Portuguese text uses the pre-1990 spelling (actualizado, actividade, perspectivas, sector).
 - The repository is public and the site unsigned: commit messages and files say "the owner", never a personal name.
-- A failing or stale source keeps its last good value on the page, dated and marked overdue, and fails the run once when the problem appears.
+- A failing or stale source keeps its last good value on the page, dated and marked overdue, and fails the run once, when the problem has lasted into a second run. A source that refuses GitHub's servers is marked `runner = "local"` and fetched by the daily briefing task on the owner's machine.
