@@ -50,7 +50,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
               {f!.deltas.map((d) => (
                 <li class={d.value > 0 ? "up" : d.value < 0 ? "down" : "flat"}>
                   <span class="arr" aria-hidden="true">{d.value > 0 ? "↗" : d.value < 0 ? "↘" : "→"}</span>
-                  {withUnit(d.value, d.unit, lang, ["pp", "pct", "pct_gdp"].includes(d.unit) ? 1 : 0, true)}{" "}
+                  {withUnit(d.value, d.unit, lang, ["pp", "pct", "pct_gdp", "pts"].includes(d.unit) ? 1 : 0, true)}{" "}
                   <span class="muted">{daily && d.basis === "prev" ? tr.basisDaily.prev : tr.basisShort[d.basis]}</span>
                 </li>
               ))}

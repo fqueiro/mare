@@ -117,8 +117,14 @@ export function figure(s: Series): Figure | null {
       const b = yearBefore(pt, s.freq, last);
       if (b) deltas.push({ value: v - b[1], unit, basis: "year" });
     }
+  } else if (s.unit === "index") {
+    // Indices such as EU27 = 100 move in points; for annual series the previous
+    // period is the year before, so one comparison is enough.
+    const b = yearBefore(pt, s.freq, last);
+    if (last > 0 && s.freq !== "A") deltas.push({ value: v - pt[last - 1][1], unit: "pts", basis: "prev" });
+    if (b) deltas.push({ value: v - b[1], unit: "pts", basis: "year" });
   } else {
-    if (last > 0 && pt[last - 1][1] !== 0)
+    if (last > 0 && pt[last - 1][1] !== 0 && s.freq !== "A")
       deltas.push({ value: (v / pt[last - 1][1] - 1) * 100, unit: "pct", basis: "prev" });
     const b = yearBefore(pt, s.freq, last);
     if (b && b[1] !== 0) deltas.push({ value: (v / b[1] - 1) * 100, unit: "pct", basis: "year" });

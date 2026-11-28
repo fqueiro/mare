@@ -38,6 +38,8 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} p.p.` : `${n} pp`;
     case "bp":
       return lang === "pt" ? `${n} p.b.` : `${n} bp`;
+    case "pts":
+      return lang === "pt" ? `${n} pontos` : `${n} points`;
     case "eur_m2":
       return lang === "pt" ? `${n} €/m²` : `€${n}/m²`;
     case "eur_l":
