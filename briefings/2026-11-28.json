@@ -1,117 +1,29 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T15:32:49+00:00",
+ "generated_at": "2026-11-28T15:36:32+00:00",
  "lead": {
   "pt": {
-   "head": "Crédito à habitação em máximo e avaliação bancária sobe 12,7%",
-   "dek": "O stock de empréstimos à habitação cresceu ao mesmo ritmo pelo terceiro mês, segundo o Banco de Portugal. A avaliação bancária mediana chegou a 2282 euros por metro quadrado."
+   "head": "Orçamento de 2027: Governo recusa aplicar fim da taxa de 10% nas rendas",
+   "dek": "O Parlamento revogou a taxa reduzida de IRS para rendas moderadas. O primeiro-ministro diz que não a aplicará e não recorre ao Tribunal Constitucional. A decisão passa para o Presidente."
   },
   "en": {
-   "head": "Mortgage lending at a record as bank appraisals rise 12.7%",
-   "dek": "Housing loans grew at the same pace for a third month, Banco de Portugal data show. The median bank appraisal reached €2282 per square metre in October."
+   "head": "2027 budget: Government refuses to scrap the 10% rate on rents",
+   "dek": "Parliament revoked the reduced income-tax rate on moderate rents. The Prime Minister says he will not apply it and will not go to the Constitutional Court. The President now decides."
   },
   "series": [
-   "appraisal"
+   "rent"
   ]
  },
  "topics": [
   {
-   "id": "credito-habitacao",
+   "id": "oe2027-rendas",
    "title": {
-    "pt": "Crédito à habitação mantém ritmo de 11,2%",
-    "en": "Housing credit keeps growing at 11.2%"
+    "pt": "Orçamento de 2027: impasse sobre o IRS das rendas",
+    "en": "2027 budget: standoff over tax on rents"
    },
    "body": {
-    "pt": "Segundo dados do Banco de Portugal citados pela imprensa, o stock de empréstimos à habitação cresceu 11,2% em Outubro face a um ano antes, pelo terceiro mês consecutivo, e atingiu o valor mais alto de sempre. O crédito total a particulares subiu 10,8% e o crédito ao consumo acelerou para 9,8%, o ritmo mais rápido desde Fevereiro de 2020.\n\nNo painel, os novos empréstimos à habitação somaram 2171 milhões de euros em Setembro, com uma taxa de juro de 3,07%. O INE indica que a avaliação bancária mediana chegou a 2282 euros por metro quadrado em Outubro, mais 12,7% do que um ano antes, depois de 14,2% em Setembro. O próximo índice de preços da habitação do INE, do terceiro trimestre, é o dado a seguir.",
-    "en": "According to Banco de Portugal data reported in the press, the stock of housing loans grew by 11.2% in October on a year earlier, the same pace for a third month, and reached its highest level on record. Total lending to households rose by 10.8%, and consumer credit picked up to 9.8%, its fastest pace since February 2020.\n\nOn the dashboard, new mortgage loans came to €2171 million in September, at an interest rate of 3.07%. INE reports that the median bank appraisal reached €2282 per square metre in October, up 12.7% on a year earlier, after 14.2% in September. INE's house price index for the third quarter is the next release to watch."
-   },
-   "series": [
-    "mortgage_new",
-    "mortgage_rate",
-    "appraisal"
-   ],
-   "sources": [
-    {
-     "publisher": "ECO",
-     "title": "Crédito à habitação cresce 11,2% em outubro e supera 121 mil milhões de euros",
-     "url": "https://eco.sapo.pt/2026/11/26/credito-a-habitacao-cresce-112-em-outubro-e-supera-121-mil-milhoes-de-euros/"
-    },
-    {
-     "publisher": "Notícias ao Minuto",
-     "title": "Empréstimos à habitação ultrapassam 121.300 milhões em outubro",
-     "url": "https://www.noticiasaominuto.com/economia/3090610/emprestimos-a-habitacao-ultrapassam-121300-me-em-outubro-e-crescem-acima-da-zona-euro-bdp"
-    },
-    {
-     "publisher": "INE",
-     "title": "Avaliação da habitação aumentou 12,7%",
-     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296433&DESTAQUESmodo=2&xlang=pt"
-    }
-   ]
-  },
-  {
-   "id": "confianca-consumidores",
-   "title": {
-    "pt": "Confiança dos consumidores recupera em Novembro",
-    "en": "Consumer confidence recovers in November"
-   },
-   "body": {
-    "pt": "Segundo o INE, a confiança dos consumidores subiu em Novembro, depois de três meses de queda, com melhores expectativas sobre a economia do país, a situação financeira das famílias e as grandes compras. No painel, o indicador passou de -26,9 para -25,1. O clima económico estabilizou em 2,3, depois de dois meses a descer. A confiança caiu no comércio e na construção e subiu na indústria e nos serviços.\n\nAs expectativas dos consumidores sobre os preços futuros recuaram de 46,2 para 37,2, o segundo mês de descida. A estimativa rápida da inflação de Novembro, a publicar pelo INE, dirá se esse alívio se reflecte nos preços.",
-    "en": "According to INE, consumer confidence rose in November after three months of decline, helped by better expectations for the country's economy, households' finances and major purchases. On the dashboard, the indicator moved from -26.9 to -25.1. The economic climate indicator held at 2.3 after falling for two months. Confidence fell in trade and construction and rose in manufacturing and services.\n\nConsumers' expectations for future prices eased from 46.2 to 37.2, a second monthly fall. INE's flash estimate of November inflation will show whether that easing carries through to prices."
-   },
-   "series": [
-    "consumer_conf",
-    "climate",
-    "price_expectations"
-   ],
-   "sources": [
-    {
-     "publisher": "INE",
-     "title": "Indicador de confiança dos Consumidores aumenta e indicador de clima económico estabiliza",
-     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770299984&DESTAQUESmodo=2&xlang=pt"
-    },
-    {
-     "publisher": "INE",
-     "title": "Consumer confidence indicator increases and economic climate indicator stabilizes",
-     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en"
-    }
-   ]
-  },
-  {
-   "id": "comercio-black-friday",
-   "title": {
-    "pt": "Vendas no comércio aceleram e Black Friday bate recordes",
-    "en": "Trade sales pick up and Black Friday sets records"
-   },
-   "body": {
-    "pt": "Segundo o INE, o volume de negócios no comércio cresceu 4,0% em Outubro em termos homólogos, puxado pelo comércio por grosso, que subiu 6,0%. No retalho, o painel mostra um aumento de 2,1%. Os pagamentos com cartão somaram 7623 milhões de euros em Outubro, mais 10,3% do que um ano antes.\n\nOs dados da Black Friday apontam no mesmo sentido. Segundo a SIBS, citada pelo Jornal de Negócios, o MB Way registou 6,89 milhões de transacções, com um pico de 150 por segundo, e a rede Multibanco 21,2 milhões. Os dados do INE para Novembro mostrarão se o consumo se mantém na época de Natal.",
-    "en": "According to INE, trade turnover grew by 4.0% in October on a year earlier, driven by wholesale trade, which rose by 6.0%. On the dashboard, retail sales were up 2.1%. Card payments came to €7623 million in October, 10.3% more than a year before.\n\nBlack Friday data point the same way. SIBS, as reported by Jornal de Negócios, counted 6.89 million MB Way transactions, with a peak of 150 per second, and 21.2 million on the Multibanco network. INE's November figures will show whether spending holds up into the Christmas season."
-   },
-   "series": [
-    "retail",
-    "card_purchases"
-   ],
-   "sources": [
-    {
-     "publisher": "INE",
-     "title": "Vendas no comércio aumentaram 4,0%",
-     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
-    },
-    {
-     "publisher": "Jornal de Negócios",
-     "title": "MBWay bate recorde de transações na Black Friday",
-     "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/mbway-bate-recorde-de-transacoes-na-black-friday"
-    }
-   ]
-  },
-  {
-   "id": "orcamento-2027-rendas",
-   "title": {
-    "pt": "Orçamento para 2027: Governo e Parlamento divergem sobre rendas e IVA",
-    "en": "2027 budget: Government and Parliament split over rents and VAT"
-   },
-   "body": {
-    "pt": "O Parlamento aprovou no Orçamento do Estado para 2027 propostas da oposição que o Governo diz não tencionar aplicar. Segundo o Jornal de Negócios, uma emenda do PS, com apoio do Chega, elimina a taxa de IRS de 10% sobre rendas moderadas, o que deixaria esses senhorios na taxa normal de 25% ou no regime de arrendamento acessível. O ECO refere também o IVA zero num cabaz de bens alimentares essenciais.\n\nO primeiro-ministro recusa mudar a taxa sobre as rendas e deixa ao Presidente a decisão de pedir a fiscalização preventiva ao Tribunal Constitucional. No painel, a renda mediana era de 9,76 euros por metro quadrado no segundo trimestre. A decisão do Presidente é o passo seguinte.",
-    "en": "Parliament approved opposition measures in the 2027 State Budget that the Government says it does not intend to apply. According to Jornal de Negócios, a PS amendment backed by Chega removes the 10% income-tax rate on moderate rents, which would leave those landlords on the standard 25% rate or in the affordable-rent scheme. ECO also reports a zero VAT rate on a basket of essential foods.\n\nThe Prime Minister refuses to change the tax rate on rents and leaves it to the President to decide whether to ask the Constitutional Court for a preventive review. On the dashboard, the median rent was €9.76 per square metre in the second quarter. The President's decision is the next step."
+    "pt": "Uma proposta do PS, aprovada com o Chega no Orçamento de 2027, revoga a taxa de IRS de 10% para rendas moderadas, em vigor desde Maio. Segundo o Jornal de Negócios, os senhorios voltariam à taxa normal de 25% ou passariam ao regime de arrendamento acessível, com isenção. O primeiro-ministro recusa aplicar a norma e não pretende recorrer ao Tribunal Constitucional. José Luís Carneiro pede a intervenção do Presidente, António José Seguro.\n\nSegundo o INE, a renda mediana dos novos contratos foi de 9,76 €/m² no segundo trimestre, mais 9,4% num ano. A observar: se o Presidente pede a fiscalização preventiva antes da entrada em vigor do Orçamento, em 1 de Janeiro.",
+    "en": "A Socialist amendment, passed with Chega's votes in the 2027 budget, revokes the 10% income-tax rate on moderate rents in force since May. According to Jornal de Negócios, landlords would return to the standard 25% rate or move to the affordable-rent scheme, which is tax-exempt. The Prime Minister refuses to apply the rule and does not intend to go to the Constitutional Court. PS leader José Luís Carneiro has asked President António José Seguro to intervene.\n\nAccording to INE, the median rent on new leases was 9.76 €/m² in the second quarter, up 9.4% on a year earlier. To watch: whether the President seeks a preventive constitutional review before the budget takes effect on 1 January."
    },
    "series": [
     "rent"
@@ -130,29 +42,50 @@
    ]
   },
   {
-   "id": "bce-hernandez-de-cos",
+   "id": "idade-reforma-2028",
    "title": {
-    "pt": "Hernández de Cos escolhido para suceder a Lagarde no BCE",
-    "en": "Hernández de Cos chosen to succeed Lagarde at the ECB"
+    "pt": "Idade da reforma sobe para 67 anos em 2028",
+    "en": "Retirement age rises to 67 in 2028"
    },
    "body": {
-    "pt": "Os líderes da zona euro apoiaram Pablo Hernández de Cos, antigo governador do Banco de Espanha, para suceder a Christine Lagarde na presidência do BCE, segundo a CNBC. O Parlamento Europeu e o Conselho do BCE ainda têm de ser consultados. Lagarde disse que sai a 7 de Fevereiro de 2027. O ECO descreve-o como um moderado, que se apresentou como \"coruja\" e não como falcão ou pomba.\n\nHernández de Cos chega com a inflação da zona euro em 4% em Outubro, segundo a CNBC, puxada pela energia. Em Portugal, a inflação harmonizada foi de 3,9% nesse mês e a taxa de depósito do BCE está em 2,5%. A seguir: a consulta ao Parlamento Europeu e a nomeação formal.",
-    "en": "Euro area leaders backed Pablo Hernández de Cos, a former governor of the Bank of Spain, to succeed Christine Lagarde as ECB president, CNBC reports. The European Parliament and the ECB's Governing Council must still be consulted. Lagarde has said she will step down on 7 February 2027. ECO describes him as a moderate who has called himself an \"owl\" rather than a hawk or a dove.\n\nHe takes over with euro area inflation at 4% in October, according to CNBC, driven by energy. In Portugal, harmonised inflation was 3.9% that month, and the ECB deposit rate stands at 2.5%. Next come the consultation of the European Parliament and the formal appointment."
+    "pt": "Segundo o INE, a esperança de vida aos 65 anos foi estimada provisoriamente em 20,29 anos no triénio 2024-2026, mais 0,10 anos do que no triénio anterior. Como a idade legal da reforma está ligada a este indicador, sobe para 67 anos em 2028, um mês acima da exigida em 2027 e o nível mais alto de sempre, segundo o Público.\n\nO factor de sustentabilidade, o corte aplicado a quem se reforma antecipadamente, passa para 18% em 2027, contra 17,63% em 2026, segundo o mesmo jornal. Há excepções para carreiras contributivas longas. A observar: a portaria do Governo que fixa estes valores.",
+    "en": "According to INE, life expectancy at 65 was provisionally estimated at 20.29 years for 2024-2026, 0.10 years more than in the previous three-year period. Because the statutory retirement age is linked to this indicator, it rises to 67 in 2028, one month above the age required in 2027 and the highest level yet, according to Público.\n\nThe sustainability factor, the cut applied to early retirees, rises to 18% in 2027 from 17.63% in 2026, the paper reports. Long contribution careers are exempt. To watch: the Government ordinance that sets these values."
    },
    "series": [
-    "hicp",
-    "ecb_dfr"
+    "employment"
    ],
    "sources": [
     {
-     "publisher": "CNBC",
-     "title": "Pablo Hernández de Cos set to succeed Lagarde as ECB president",
-     "url": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
+     "publisher": "INE",
+     "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
     },
     {
-     "publisher": "ECO",
-     "title": "Pablo Hernández de Cos, a nova \"coruja\" que vai liderar o BCE",
-     "url": "https://eco.sapo.pt/especiais/pablo-hernandez-de-cos-a-nova-coruja-que-vai-liderar-o-bce/"
+     "publisher": "Público",
+     "title": "Idade da reforma sobe para 67 anos em 2028, o nível mais alto de sempre",
+     "url": "https://www.publico.pt/2026/11/27/economia/noticia/idade-reforma-sobe-67-anos-2028-nivel-alto-2196546"
+    }
+   ]
+  },
+  {
+   "id": "custo-habitacao-familias",
+   "title": {
+    "pt": "Despesas com a casa abaixo da média europeia",
+    "en": "Housing costs below the EU average"
+   },
+   "body": {
+    "pt": "Segundo dados do Eurostat citados pelo Jornal de Negócios, as famílias portuguesas gastaram em 2025, em média, 16,3% do rendimento disponível com a habitação e despesas associadas, abaixo da média da UE, de 19%. Na União, o peso variou entre 11% no Chipre e 35% na Grécia. Ainda assim, 16% da população não conseguia manter a casa adequadamente aquecida.\n\nOs preços continuam a subir. Segundo o INE, os preços da habitação aumentaram 16,5% no segundo trimestre, face a um ano antes, e o valor de avaliação bancária chegou aos 2282 €/m² em Outubro. A observar: o índice de preços da habitação do terceiro trimestre.",
+    "en": "According to Eurostat data cited by Jornal de Negócios, Portuguese households spent on average 16.3% of disposable income on housing and related costs in 2025, below the EU average of 19%. Across the Union the share ranged from 11% in Cyprus to 35% in Greece. Even so, 16% of the population could not keep their home adequately warm.\n\nPrices keep rising. According to INE, house prices rose 16.5% on a year earlier in the second quarter, and the bank appraisal value reached 2282 €/m² in October. To watch: the house price index for the third quarter."
+   },
+   "series": [
+    "house_prices",
+    "appraisal"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Portugueses gastam em média 16,3% do rendimento com despesas da casa",
+     "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/portugueses-gastam-em-media-16-3-do-rendimento-com-despesas-da-casa"
     }
    ]
   }
