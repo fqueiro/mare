@@ -4,18 +4,33 @@ import "@fontsource-variable/fraunces/full-italic.css";
 import "@fontsource-variable/instrument-sans/wdth.css";
 import "@fontsource-variable/geist-mono/wght.css";
 import "../styles/global.css";
+import { ARCHIVE, PATHS } from "../lib/briefings";
 import type { Lang } from "../lib/data";
 import { T } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
+  /** The page's own title, shown before "· Maré"; the front page has none and shows the tagline. */
+  title?: string;
+  /** The page's description; the site's by default. */
+  description?: string;
+  /** This page's path after the base in each language; the front page's by default. */
+  paths?: Record<Lang, string>;
 }
-const { lang } = Astro.props;
+const { lang, title, description, paths = { pt: "", en: "en/" } } = Astro.props;
 const tr = T[lang];
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const site = (Astro.site?.toString() ?? "").replace(/\/$/, "");
-const ptUrl = `${site}${base}`;
-const enUrl = `${site}${base}en/`;
+const ptUrl = `${site}${base}${paths.pt}`;
+const enUrl = `${site}${base}${paths.en}`;
+const fullTitle = title ? `${title} · Maré` : `Maré · ${tr.tagline}`;
+const desc = description ?? tr.description;
+// The commentary feeds, the page's language first.
+const feeds = (lang === "pt" ? (["pt", "en"] as const) : (["en", "pt"] as const)).map((l) => ({
+  title: ARCHIVE[l].feedTitle,
+  href: `${site}${base}${PATHS.feed[l]}`,
+  hreflang: ARCHIVE[l].feedLang,
+}));
 ---
 
 <!doctype html>
@@ -23,19 +38,35 @@ const enUrl = `${site}${base}en/`;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{`Maré · ${tr.tagline}`}</title>
-    <meta name="description" content={tr.description} />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
     <link rel="canonical" href={lang === "pt" ? ptUrl : enUrl} />
     <link rel="alternate" hreflang="pt-PT" href={ptUrl} />
     <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={ptUrl} />
+    {feeds.map((f) => <link rel="alternate" type="application/rss+xml" title={f.title} href={f.href} hreflang={f.hreflang} />)}
+    <link rel="icon" href={`${base}favicon-32.png`} type="image/png" sizes="32x32" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={`${base}apple-touch-icon.png`} />
     <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#06101d" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Maré" />
-    <meta property="og:title" content={`Maré · ${tr.tagline}`} />
-    <meta property="og:description" content={tr.description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
     <meta property="og:locale" content={lang === "pt" ? "pt_PT" : "en_GB"} />
+    <meta property="og:url" content={lang === "pt" ? ptUrl : enUrl} />
+    <!-- The share image is the site's, on every page (scripts/og/make_og.py). -->
+    <meta property="og:image" content={`${site}${base}og/og-${lang}.png`} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`Maré: ${tr.tagline}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={desc} />
+    <meta name="twitter:image" content={`${site}${base}og/og-${lang}.png`} />
+    <meta name="twitter:image:alt" content={`Maré: ${tr.tagline}`} />
     <script is:inline>
       (function () {
         var d = document.documentElement;

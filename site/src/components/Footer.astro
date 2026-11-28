@@ -1,4 +1,5 @@
 ---
+import { ARCHIVE, base, PATHS } from "../lib/briefings";
 import type { Lang } from "../lib/data";
 import { T } from "../lib/i18n";
 import Calcada from "./Calcada.astro";
@@ -42,6 +43,9 @@ const about = {
       {about.p.map((p) => <p>{p}</p>)}
     </div>
     <p class="foot-links">
+      <a href={`${base}${lang === "en" ? "en/table/" : "tabela/"}`}>{tr.allSeries}</a>
+      <a href={`${base}${PATHS.list[lang]}`}>{ARCHIVE[lang].earlier}</a>
+      <a href={`${base}${PATHS.feed[lang]}`} type="application/rss+xml">RSS</a>
       <a href="https://github.com/fqueiro/mare">{tr.code}</a>
     </p>
   </div>
@@ -79,6 +83,9 @@ const about = {
     line-height: 1.6;
   }
   .foot-links {
+    display: grid;
+    gap: 0.5rem;
+    justify-items: start;
     font-family: var(--f-mono);
     font-size: 0.8rem;
   }

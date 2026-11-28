@@ -105,6 +105,8 @@ AO90 = {
 AO90 = {k: v for k, v in AO90.items() if v}
 # Links and markup, which the text may not hold.
 MARKUP = re.compile(r"https?://|www\.|[<>]", re.IGNORECASE)
+# Characters XML forbids (the RSS feeds), tab, line feed and carriage return aside.
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f￾￿]")
 # A leading +, − or - is a sign at the start of a text or after a space or an
 # opening bracket or quote; anywhere else a dash joins words or numbers
 # (COVID-19, 2026-11-28, 2,3%-2,5%).
@@ -300,7 +302,15 @@ def check(b: dict, tracking, data: Path) -> list[str]:
             for k in ("title", "publisher"):
                 if MARKUP.search(s[k]):
                     problems.append(f"topic {t['id']}: source {k} {s[k]!r} holds a link or markup; write plain text")
+            if not s["publisher"].strip() or CONTROL.search(s["publisher"]):
+                problems.append(f"topic {t['id']}: source publisher {s['publisher']!r} is empty or holds a control character")
     for where, lang, text in _texts(b):
+        # The archive pages and RSS feeds (site/src/lib/briefings.ts) refuse empty
+        # texts and characters XML forbids, and would stop the site's build.
+        if not text.strip():
+            problems.append(f"{where} ({lang}) is empty")
+        if CONTROL.search(text):
+            problems.append(f"{where} ({lang}) holds a control character")
         # Links belong in sources, where their host is shown; the text is plain.
         if MARKUP.search(text):
             problems.append(f"{where} ({lang}): the text holds a link or markup ({MARKUP.search(text).group(0)!r}); "

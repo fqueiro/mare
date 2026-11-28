@@ -1,0 +1,407 @@
+---
+// One archived briefing in full: the lead, each topic with its commentary, the
+// tracked series it names (linked to their cards on the front page) and its
+// sources, the note on how it was written, and links to the briefings either
+// side. Text from a briefing is untrusted and goes through Astro's escaping
+// only. The Portuguese page, comentarios/[date].astro, is this file with
+// lang = "pt" and one directory shallower.
+import Footer from "../../../components/Footer.astro";
+import Base from "../../../layouts/Base.astro";
+import {
+  allBriefings,
+  ARCHIVE,
+  base,
+  detailPath,
+  other,
+  paragraphs,
+  PATHS,
+  seriesLinks,
+  type ArchivedBriefing,
+} from "../../../lib/briefings";
+import type { Lang } from "../../../lib/data";
+import { period } from "../../../lib/format";
+import { T } from "../../../lib/i18n";
+import { figureRuns } from "../../../lib/sentences";
+
+export function getStaticPaths() {
+  const all = allBriefings();
+  // Newest first: the newer briefing is the one before, the older the one after.
+  return all.map((b, i) => ({
+    params: { date: b.date },
+    props: { b, newer: i > 0 ? all[i - 1] : null, older: i < all.length - 1 ? all[i + 1] : null },
+  }));
+}
+
+interface Props {
+  b: ArchivedBriefing;
+  newer: ArchivedBriefing | null;
+  older: ArchivedBriefing | null;
+}
+const { b, newer, older } = Astro.props;
+const lang: Lang = "en";
+const S = ARCHIVE[lang];
+const tr = T[lang];
+const ol = other(lang);
+const dateText = period(b.date, "D", lang);
+const lead = b.lead[lang];
+---
+
+<Base
+  lang={lang}
+  title={S.detailTitle(dateText)}
+  description={lead.dek}
+  paths={{ pt: detailPath("pt", b.date), en: detailPath("en", b.date) }}
+>
+  <header class="ah">
+    <div class="wrap ah-bar">
+      <a class="ah-mark display" href={`${base}${PATHS.home[lang]}`} aria-label={S.home}>Maré</a>
+      <a class="ah-crumb kicker" href={`${base}${PATHS.list[lang]}`}>{S.archive}</a>
+      <div class="ah-tools">
+        <a class="ah-pill" href={`${base}${detailPath(ol, b.date)}`} hreflang={ARCHIVE[ol].feedLang} title={S.otherLang}>{ol.toUpperCase()}</a>
+        <button class="ah-pill" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+            <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap brief">
+    <div class="b-head">
+      <p class="b-back"><a href={`${base}${PATHS.list[lang]}`}>← {S.all}</a></p>
+      <p class="kicker b-kicker"><time datetime={b.date}>{dateText}</time></p>
+      <h1 class="b-title display">
+        {figureRuns(lead.head).map((r) => ("t" in r ? r.t : <span class="fig">{r.fig}</span>))}
+      </h1>
+      <p class="b-dek">{figureRuns(lead.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}</p>
+    </div>
+
+    <div class="b-topics">
+      {
+        b.topics.map((tp, i) => {
+          const links = seriesLinks(tp.series, lang);
+          const anchor = `${S.topicAnchor}-${i + 1}`;
+          return (
+            <article class="b-topic" id={anchor} aria-labelledby={`${anchor}-h`}>
+              <p class="n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</p>
+              <h2 class="display" id={`${anchor}-h`}>{tp.title[lang]}</h2>
+              <div class="b-body">
+                {paragraphs(tp.body[lang]).map((para) => <p>{para}</p>)}
+              </div>
+              <div class="b-aside">
+                {links.length > 0 && (
+                  <div>
+                    <h3 class="kicker">{S.series}</h3>
+                    <ul class="b-series">
+                      {links.map((l) => (
+                        <li>
+                          <a href={l.href}>
+                            <span>{l.name}</span>
+                            <span class="arr" aria-hidden="true">→</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {tp.sources.length > 0 && (
+                  <div>
+                    <h3 class="kicker">{S.sources}</h3>
+                    <ul class="b-srcs">
+                      {tp.sources.map((s) => (
+                        <li>
+                          <span class="pub">{s.publisher}</span>
+                          <a href={s.url} rel="noopener nofollow" target="_blank">{s.title.trim() || s.publisher}</a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </article>
+          );
+        })
+      }
+    </div>
+
+    <p class="ai">{S.note}</p>
+
+    {
+      (older || newer) && (
+        <nav class="b-pager" aria-label={S.pager}>
+          {older ? (
+            <a class="pg pg-old" rel="prev" href={`${base}${detailPath(lang, older.date)}`}>
+              <span class="kicker">← {S.older} · {period(older.date, "D", lang, "short")}</span>
+              <span class="pg-h display">{older.lead[lang].head}</span>
+            </a>
+          ) : (
+            <span />
+          )}
+          {newer && (
+            <a class="pg pg-new" rel="next" href={`${base}${detailPath(lang, newer.date)}`}>
+              <span class="kicker">{S.newer} · {period(newer.date, "D", lang, "short")} →</span>
+              <span class="pg-h display">{newer.lead[lang].head}</span>
+            </a>
+          )}
+        </nav>
+      )
+    }
+  </main>
+  <Footer lang={lang} />
+</Base>
+
+<style>
+  .ah {
+    border-bottom: 1px solid var(--ink);
+  }
+  .ah-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 64px;
+  }
+  .ah-mark {
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .ah-crumb {
+    padding-left: 1rem;
+    border-left: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .ah-crumb:hover {
+    color: var(--azul);
+  }
+  .ah-tools {
+    margin-left: auto;
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+  }
+  .ah-pill {
+    display: inline-grid;
+    place-items: center;
+    height: 34px;
+    min-width: 34px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink);
+    font: 600 0.78rem/1 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .ah-pill:hover {
+    border-color: var(--azul);
+    color: var(--azul);
+  }
+
+  /* A long word in a briefing breaks rather than widening the page on a phone;
+     "anywhere", unlike "break-word", also lets flex and grid items shrink. */
+  .brief {
+    overflow-wrap: anywhere;
+  }
+  .b-head {
+    padding-block: clamp(28px, 5vw, 64px) clamp(32px, 5vw, 64px);
+  }
+  .b-back {
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: clamp(24px, 4vw, 48px);
+  }
+  .b-back a {
+    text-decoration: none;
+  }
+  .b-kicker {
+    color: var(--azul);
+    margin-bottom: 1rem;
+  }
+  .b-title {
+    font-size: var(--step-4);
+    line-height: 1.02;
+    font-weight: 380;
+    max-width: 22ch;
+    letter-spacing: -0.03em;
+    font-variation-settings: "SOFT" 0, "WONK" 1, "opsz" 144;
+    text-wrap: balance;
+  }
+  .fig {
+    font-weight: 600;
+    color: var(--azul);
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+  .b-dek {
+    margin-top: 1.3rem;
+    max-width: 50ch;
+    font-family: var(--f-display);
+    font-size: var(--step-2);
+    line-height: 1.3;
+    font-weight: 340;
+    color: var(--ink-2);
+    font-variation-settings: "SOFT" 50, "opsz" 36;
+  }
+  .b-dek b {
+    font-weight: 560;
+    color: var(--ink);
+  }
+
+  .b-topics {
+    display: grid;
+    gap: clamp(40px, 6vw, 72px);
+  }
+  .b-topic {
+    border-top: 2px solid var(--ink);
+    padding-top: 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+    /* A tall side column stretches the last row, not the space under the title. */
+    grid-template-rows: auto auto 1fr;
+    gap: 0.9rem clamp(28px, 5vw, 80px);
+    align-content: start;
+  }
+  .b-topic > :not(.b-aside) {
+    grid-column: 1;
+  }
+  .b-aside {
+    grid-column: 2;
+    grid-row: 2 / span 2;
+    display: grid;
+    gap: 1.6rem;
+    align-content: start;
+  }
+  .n {
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    color: var(--azul);
+  }
+  h2 {
+    font-size: var(--step-3);
+    line-height: 1.08;
+    font-weight: 460;
+    max-width: 28ch;
+    font-variation-settings: "SOFT" 30, "WONK" 1, "opsz" 72;
+    text-wrap: balance;
+  }
+  .b-body {
+    max-width: 66ch;
+  }
+  .b-body p {
+    font-size: 1.05rem;
+    line-height: 1.68;
+    color: var(--ink-2);
+  }
+  .b-body p + p {
+    margin-top: 0.9rem;
+  }
+  .b-aside h3 {
+    font-size: 0.72rem;
+    margin-bottom: 0.6rem;
+  }
+  .b-series,
+  .b-srcs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .b-series a {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+    align-items: center;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    background: var(--paper-2);
+    text-decoration: none;
+    font-size: 0.88rem;
+  }
+  .b-series a:hover {
+    border-color: var(--azul);
+  }
+  .arr {
+    color: var(--azul);
+    flex: none;
+  }
+  .b-srcs li {
+    display: grid;
+    gap: 0.1rem;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .pub {
+    font: 0.68rem/1.4 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+  .ai {
+    margin-top: clamp(32px, 5vw, 56px);
+    font-size: 0.78rem;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+
+  .b-pager {
+    margin-top: clamp(36px, 5vw, 64px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(20px, 4vw, 64px);
+  }
+  .pg {
+    display: grid;
+    gap: 0.5rem;
+    align-content: start;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .pg-new {
+    grid-column: 2;
+    text-align: right;
+  }
+  .pg:hover .pg-h {
+    color: var(--azul);
+  }
+  .pg-h {
+    font-size: var(--step-1);
+    line-height: 1.2;
+    font-weight: 420;
+    text-wrap: balance;
+  }
+
+  @media (max-width: 900px) {
+    .b-topic {
+      grid-template-columns: 1fr;
+      grid-template-rows: none;
+    }
+    .b-aside {
+      grid-column: 1;
+      grid-row: auto;
+    }
+  }
+  @media (max-width: 640px) {
+    .b-pager {
+      grid-template-columns: 1fr;
+    }
+    .b-pager > span:empty {
+      display: none;
+    }
+    .pg-new {
+      grid-column: 1;
+      text-align: left;
+    }
+  }
+</style>

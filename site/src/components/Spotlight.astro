@@ -5,6 +5,7 @@
 // it is published; the page says so.
 import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
+import { ARCHIVE, base, PATHS } from "../lib/briefings";
 import type { Briefing, Data, Lang } from "../lib/data";
 import { period, withUnit } from "../lib/format";
 
@@ -85,6 +86,7 @@ const T = {
     }
   </div>
   <p class="ai">{T.note}</p>
+  <p class="more"><a href={`${base}${PATHS.list[lang]}`}>{ARCHIVE[lang].earlier} →</a></p>
 </section>
 
 <style>
@@ -183,6 +185,18 @@ const T = {
   }
   .srcs span {
     margin-right: 0.4rem;
+  }
+  .more {
+    margin-top: 1rem;
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .more a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
   }
   .ai {
     margin-top: 1.6rem;

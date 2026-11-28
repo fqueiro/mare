@@ -1,0 +1,271 @@
+---
+// The archive of daily briefings, newest first: date, lead headline and
+// standfirst, and the day's topics. Text from a briefing is untrusted and goes
+// through Astro's escaping only. The English page, en/commentary/index.astro,
+// is this file with lang = "en" and one directory deeper.
+import Footer from "../../components/Footer.astro";
+import Base from "../../layouts/Base.astro";
+import { allBriefings, ARCHIVE, base, detailPath, other, PATHS } from "../../lib/briefings";
+import type { Lang } from "../../lib/data";
+import { period } from "../../lib/format";
+import { T } from "../../lib/i18n";
+import { figureRuns } from "../../lib/sentences";
+
+const lang: Lang = "pt";
+const S = ARCHIVE[lang];
+const tr = T[lang];
+const ol = other(lang);
+const list = allBriefings();
+---
+
+<Base lang={lang} title={S.listTitle} description={S.listDek} paths={PATHS.list}>
+  <header class="ah">
+    <div class="wrap ah-bar">
+      <a class="ah-mark display" href={`${base}${PATHS.home[lang]}`} aria-label={S.home}>Maré</a>
+      <a class="ah-crumb kicker" href={`${base}${PATHS.list[lang]}`} aria-current="page">{S.archive}</a>
+      <div class="ah-tools">
+        <a class="ah-pill" href={`${base}${PATHS.list[ol]}`} hreflang={ARCHIVE[ol].feedLang} title={S.otherLang}>{ol.toUpperCase()}</a>
+        <button class="ah-pill" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+            <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap arc">
+    <div class="arc-head">
+      <p class="kicker arc-kicker">{S.archive}</p>
+      <h1 class="arc-title display">{S.listTitle}</h1>
+      <p class="arc-dek">{S.listDek}</p>
+      <p class="arc-feed"><a href={`${base}${PATHS.feed[lang]}`} type="application/rss+xml">{S.feed}</a></p>
+    </div>
+
+    {list.length === 0 && <p class="empty">{S.empty}</p>}
+    {
+      list.length > 0 && (
+        <ol class="entries">
+          {list.map((b) => {
+            const href = `${base}${detailPath(lang, b.date)}`;
+            return (
+              <li class="entry">
+                <p class="e-date kicker">
+                  <time datetime={b.date}>{period(b.date, "D", lang)}</time>
+                </p>
+                <div class="e-main">
+                  <h2 class="e-head display">
+                    <a href={href}>
+                      {figureRuns(b.lead[lang].head).map((r) => ("t" in r ? r.t : <span class="fig">{r.fig}</span>))}
+                    </a>
+                  </h2>
+                  <p class="e-dek">{figureRuns(b.lead[lang].dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}</p>
+                  <ol class="e-topics" aria-label={S.topics}>
+                    {b.topics.map((tp, i) => (
+                      <li>
+                        <span class="n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                        <a href={`${href}#${S.topicAnchor}-${i + 1}`}>{tp.title[lang]}</a>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      )
+    }
+    {list.length > 0 && <p class="ai">{S.note}</p>}
+  </main>
+  <Footer lang={lang} />
+</Base>
+
+<style>
+  .ah {
+    border-bottom: 1px solid var(--ink);
+  }
+  .ah-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 64px;
+  }
+  .ah-mark {
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .ah-crumb {
+    padding-left: 1rem;
+    border-left: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .ah-crumb:hover {
+    color: var(--azul);
+  }
+  .ah-tools {
+    margin-left: auto;
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+  }
+  .ah-pill {
+    display: inline-grid;
+    place-items: center;
+    height: 34px;
+    min-width: 34px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink);
+    font: 600 0.78rem/1 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .ah-pill:hover {
+    border-color: var(--azul);
+    color: var(--azul);
+  }
+
+  /* A long word in a briefing breaks rather than widening the page on a phone;
+     "anywhere", unlike "break-word", also lets flex and grid items shrink. */
+  .arc {
+    overflow-wrap: anywhere;
+  }
+  .arc-head {
+    padding-block: clamp(40px, 6vw, 88px) clamp(28px, 4vw, 52px);
+  }
+  .arc-kicker {
+    color: var(--azul);
+    margin-bottom: 1rem;
+  }
+  .arc-title {
+    font-size: var(--step-5);
+    line-height: 0.98;
+    font-weight: 380;
+    letter-spacing: -0.035em;
+    font-variation-settings: "SOFT" 0, "WONK" 1, "opsz" 144;
+  }
+  .arc-dek {
+    margin-top: 1.2rem;
+    max-width: 52ch;
+    font-size: var(--step-1);
+    line-height: 1.4;
+    color: var(--ink-2);
+  }
+  .arc-feed {
+    margin-top: 1.4rem;
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .arc-feed a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+  }
+  .empty {
+    border-top: 2px solid var(--ink);
+    padding-top: 1.4rem;
+    color: var(--ink-2);
+  }
+
+  .entries {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 2px solid var(--ink);
+  }
+  .entry {
+    display: grid;
+    grid-template-columns: minmax(150px, 240px) minmax(0, 1fr);
+    gap: 0.6rem clamp(20px, 4vw, 64px);
+    padding-block: clamp(24px, 3.5vw, 40px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .e-date {
+    padding-top: 0.5rem;
+  }
+  .e-head {
+    font-size: var(--step-3);
+    line-height: 1.05;
+    font-weight: 420;
+    max-width: 26ch;
+    font-variation-settings: "SOFT" 30, "WONK" 1, "opsz" 72;
+    text-wrap: balance;
+  }
+  .e-head a {
+    text-decoration: none;
+  }
+  .e-head a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
+  .fig {
+    font-weight: 600;
+    color: var(--azul);
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+  .e-dek {
+    margin-top: 0.8rem;
+    max-width: 60ch;
+    font-family: var(--f-display);
+    font-size: var(--step-1);
+    line-height: 1.35;
+    font-weight: 340;
+    color: var(--ink-2);
+    font-variation-settings: "SOFT" 50, "opsz" 36;
+  }
+  .e-dek b {
+    font-weight: 560;
+    color: var(--ink);
+  }
+  .e-topics {
+    list-style: none;
+    margin: 1.1rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 0.35rem;
+  }
+  .e-topics li {
+    display: flex;
+    gap: 0.7rem;
+    align-items: baseline;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+  }
+  .e-topics .n {
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    color: var(--azul);
+    flex: none;
+  }
+  .e-topics a {
+    text-decoration: none;
+  }
+  .e-topics a:hover {
+    text-decoration: underline;
+  }
+  .ai {
+    margin-top: 1.6rem;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+
+  @media (max-width: 760px) {
+    .entry {
+      grid-template-columns: 1fr;
+    }
+    .e-date {
+      padding-top: 0;
+    }
+  }
+</style>
