@@ -1,9 +1,7 @@
-// The ridgeline beside the front-page story: which series it draws, and the
-// waves themselves.
+// The ridgeline beside the front-page story, drawn when the lead's series suits
+// the form (Lead.astro draws the lead's own chart otherwise), and its waves.
 //
-// It follows the lead: the briefing's lead series in their order, then the
-// series the rule-written headline is about, the first of them that suits the
-// form. A ridgeline reads only when every country's line stays by its own row:
+// A ridgeline reads only when every country's line stays by its own row:
 // many countries on one scale, enough periods to make a wave, values mostly
 // positive and starting near zero (each wave rises from a common floor), and
 // countries that differ less from each other than over time. In the window to
@@ -88,15 +86,4 @@ export function ridgeFor(id: string, data: Data): RidgeData | null {
   if (!c) return null;
   const r = windowOf(c, data);
   return r && suits(r) ? r : null;
-}
-
-/** The first of these ids whose series suits a ridgeline; inflation when none does. */
-export function chooseRidge(ids: string[], data: Data): RidgeData | null {
-  for (const id of ids) {
-    const r = ridgeFor(id, data);
-    if (r) return r;
-  }
-  // The default when no lead series has European comparators (a lead on the
-  // budget, say): Europe's inflation, which always suits the form.
-  return ridgeFor("hicp", data);
 }
