@@ -45,11 +45,11 @@
 # no end. Its label is in Portuguese and English.
 
 [countries]
-# Comparators, drawn faintly behind Portugal and coloured by group.
-# Codes are Eurostat's (Greece is EL). The euro area (EA) is a reference line.
-south = ["ES", "IT", "EL"]
-north = ["DE", "NL", "DK", "SE", "FI"]
-east = ["PL", "CZ", "SK", "SI", "HU", "RO", "LT", "EE"]
+# Comparators. Charts draw them as a band, the range of the middle 80%, and name
+# a country only when it changed places with Portugal over the chart's window
+# (site/src/lib/named.ts). Codes are Eurostat's (Greece is EL). The euro area
+# (EA) is a reference line.
+europe = ["CZ", "DE", "DK", "EE", "EL", "ES", "FI", "HU", "IT", "LT", "NL", "PL", "RO", "SE", "SI", "SK"]
 reference = ["EA"]
 
 # ---------------------------------------------------------------- activity
@@ -1277,4 +1277,4 @@ note = { pt = "O saldo é o das administrações públicas nos últimos quatro t
 id = "convergence"
 ask = { pt = "Portugal está a aproximar-se da Europa?", en = "Is Portugal catching up with Europe?" }
 series = ["gdp_pps", "productivity_hour"]
-note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, com a média da União Europeia igual a 100. Os gráficos comparam Portugal com os países do Sul, do Norte e do Leste.", en = "GDP per head and productivity per hour in purchasing power standards, with the EU average at 100. The charts compare Portugal with southern, northern and eastern Europe." }
+note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, com a média da União Europeia igual a 100. Os gráficos comparam Portugal com dezasseis economias europeias e nomeiam as que trocaram de lugar com ele.", en = "GDP per head and productivity per hour in purchasing power standards, with the EU average at 100. The charts compare Portugal with sixteen European economies and name those that changed places with it." }

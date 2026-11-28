@@ -7,10 +7,10 @@
 import "../styles/plot.css";
 import { figure, t } from "../lib/calc";
 import { chartCore, RANGES, WINDOW } from "../lib/chart";
-import { chartInput, plotMeta } from "../lib/chartdata";
+import { chartInput, namedFor, plotMeta } from "../lib/chartdata";
 import { shownState, type Data, type Lang, type Series } from "../lib/data";
 import { ago, num, period, unitHead, unitTail } from "../lib/format";
-import { T } from "../lib/i18n";
+import { COUNTRY, T } from "../lib/i18n";
 import { plotHTML } from "../lib/plot";
 import { rankLine } from "../lib/rank";
 import { partText, story } from "../lib/sentences";
@@ -30,8 +30,21 @@ const m = chartCore(input, lang);
 const f = figure(s);
 const sto = story(s, lang);
 const rank = rankLine(s, data, lang, meta.digits);
-const hasPeers = s.compare || !!s.peers;
-const groups = hasPeers ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
+const hasPeers = input.others.length > 0;
+const packSize = input.others.filter(([g]) => g !== input.reference).length;
+// The countries the chart names, grouped by where they now stand against Portugal.
+const { named, since } = namedFor(s, data);
+const list = (gs: string[]) => {
+  const ns = gs.map((g) => COUNTRY[g]?.[lang] ?? g);
+  const and = lang === "pt" ? " e " : " and ";
+  return ns.length > 1 ? `${ns.slice(0, -1).join(", ")}${and}${ns[ns.length - 1]}` : ns[0];
+};
+const namedText = (["above", "below"] as const)
+  .map((side) => ({ side, gs: named.filter((n) => n.now === side).map((n) => n.geo) }))
+  .filter((x) => x.gs.length)
+  .map(({ side, gs }) =>
+    (side === "above" ? tr.namedAbove : tr.namedBelow).replace("{year}", String(since)).replace("{list}", list(gs)),
+  );
 
 // Time ranges: the spans shorter than the whole series, and the whole series.
 const full = input.pt.length > 1 ? t(input.pt[input.pt.length - 1][0], s.freq) - t(input.pt[0][0], s.freq) : 0;
@@ -97,20 +110,30 @@ const stateText =
     {
       hasPeers && m && (
         <ul class="legend">
-          <li data-g="pt">
+          <li>
             <i class="sw g-pt" />
             {tr.portugal}
           </li>
-          {groups.map((g) => (
-            <li data-g={g} tabindex="0">
-              <i class={`sw g-${g}`} />
-              {tr.groups[g]}
+          {input.reference && (
+            <li>
+              <i class="sw g-reference" />
+              {tr.euroArea}
             </li>
-          ))}
+          )}
+          <li>
+            <i class="sw g-band" />
+            {tr.band.replace("{n}", String(packSize))}
+          </li>
+          {named.length > 0 && (
+            <li>
+              <i class="sw g-named" />
+              {tr.namedKey}
+            </li>
+          )}
         </ul>
       )
     }
-    {m?.clipped && <p class="clip">{tr.clipped}</p>}
+    {namedText.map((t) => <p class="named">{t}</p>)}
     {
       s.explain && (
         <details class="explain">
@@ -253,14 +276,6 @@ const stateText =
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    cursor: default;
-  }
-  .legend li[tabindex] {
-    cursor: pointer;
-  }
-  .legend li[tabindex]:hover,
-  .legend li[tabindex]:focus-visible {
-    color: var(--ink);
   }
   .sw {
     display: inline-block;
@@ -272,22 +287,21 @@ const stateText =
     background: var(--azul);
     height: 4px;
   }
-  .sw.g-south {
-    background: var(--south);
-  }
-  .sw.g-north {
-    background: var(--north);
-  }
-  .sw.g-east {
-    background: var(--east);
-  }
   .sw.g-reference {
     background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 8px);
   }
-  .clip {
-    font-size: 0.74rem;
-    color: var(--ink-3);
-    font-style: italic;
+  .sw.g-band {
+    height: 10px;
+    background: color-mix(in oklab, var(--ink) 12%, transparent);
+  }
+  .sw.g-named {
+    background: var(--ink-2);
+    opacity: 0.8;
+  }
+  .named {
+    font-size: 0.8rem;
+    color: var(--ink-2);
+    max-width: 62ch;
   }
   .explain {
     font-size: 0.84rem;

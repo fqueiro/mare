@@ -1,6 +1,6 @@
 // Interactions that work with or without motion: the theme switch, the sticky
 // section bar (its wordmark and edge fade), the section highlight in the bar,
-// chart tooltips, legend focus, time ranges and the cards' link and citation.
+// chart tooltips, time ranges and the cards' link and citation.
 import type { Freq, Lang } from "../lib/data";
 import { period, withUnit } from "../lib/format";
 
@@ -83,18 +83,19 @@ const spy = new IntersectionObserver(
 document.querySelectorAll("[data-section]").forEach((s) => spy.observe(s));
 
 // Chart tooltips: the nearest period to the pointer; Portugal, the euro area,
-// and the country whose line passes closest to the pointer.
+// and the country nearest the pointer, whose line is traced while the tooltip
+// is open.
 interface Hover {
   p: string[];
   x: number[];
   s: Record<string, (number | null)[]>;
+  role: Record<string, string>;
   yd: [number, number];
   unit: string;
   digits: number;
   freq: Freq;
   lang: Lang;
   names: Record<string, string>;
-  groupOf: Record<string, string>;
 }
 
 // The plot's current chart: read again after a redraw for another time range.
@@ -102,7 +103,7 @@ interface Parts {
   h: Hover;
   rule: HTMLElement;
   tip: HTMLElement;
-  paths: NodeListOf<SVGPathElement>;
+  near: SVGPathElement | null;
 }
 const parts = new WeakMap<HTMLElement, Parts>();
 function partsOf(plot: HTMLElement): Parts | null {
@@ -114,11 +115,27 @@ function partsOf(plot: HTMLElement): Parts | null {
       h: JSON.parse(src.textContent),
       rule: plot.querySelector<HTMLElement>(".rule")!,
       tip: plot.querySelector<HTMLElement>(".tip")!,
-      paths: plot.querySelectorAll<SVGPathElement>(".ln[data-geo]"),
+      near: plot.querySelector<SVGPathElement>(".ln.near"),
     };
     parts.set(plot, p);
   }
   return p;
+}
+
+/** A country's line from the tooltip data, in the plot's 1000-unit box. */
+function trace(h: Hover, g: string): string {
+  const [lo, hi] = h.yd;
+  let d = "";
+  let pen = false;
+  h.s[g].forEach((v, i) => {
+    if (v === null) {
+      pen = false;
+      return;
+    }
+    d += `${pen ? "L" : "M"}${Math.round(h.x[i] * 10)} ${Math.round(((hi - v) / (hi - lo)) * 1000)}`;
+    pen = true;
+  });
+  return d;
 }
 
 // A tooltip opened by a tap stays until the reader taps elsewhere or scrolls:
@@ -134,61 +151,62 @@ document.addEventListener("pointerdown", (ev) => {
 addEventListener("scroll", unpin, { passive: true });
 
 function leave(plot: HTMLElement) {
-  plot.classList.remove("hovering", "focus");
-  partsOf(plot)?.paths.forEach((p) => p.classList.remove("on"));
+  plot.classList.remove("hovering");
 }
+
+const COLOUR: Record<string, string> = { pt: "var(--azul)", reference: "var(--ink)", named: "var(--ink-2)", europe: "var(--ink-3)" };
 
 function move(plot: HTMLElement, ev: PointerEvent) {
   const pp = partsOf(plot);
   if (!pp) return;
-  const { h, rule, tip, paths } = pp;
+  const { h, rule, tip, near: nearPath } = pp;
   const fmt = (v: number | null) => (v === null ? "–" : withUnit(v, h.unit, h.lang, h.digits));
-  const dot = (g: string) => `<i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--${g === "PT" ? "azul" : h.groupOf[g] === "reference" ? "ink" : h.groupOf[g]})"></i>`;
-  {
-    const r = plot.getBoundingClientRect();
-    const px = ((ev.clientX - r.left) / r.width) * 100;
-    const py = ((ev.clientY - r.top) / r.height) * 100;
-    let i = 0;
-    let best = Infinity;
-    h.x.forEach((x, j) => {
-      const d = Math.abs(x - px);
-      if (d < best) {
-        best = d;
-        i = j;
-      }
-    });
-    const vAtPointer = h.yd[1] - (py / 100) * (h.yd[1] - h.yd[0]);
-    let near = "";
-    let nd = Infinity;
-    for (const [g, vs] of Object.entries(h.s)) {
-      if (g === "PT" || h.groupOf[g] === "reference" || vs[i] === null) continue;
-      const d = Math.abs((vs[i] as number) - vAtPointer);
-      if (d < nd) {
-        nd = d;
-        near = g;
-      }
+  const dot = (g: string) => `<i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:${COLOUR[h.role[g]] ?? COLOUR.europe}"></i>`;
+  const r = plot.getBoundingClientRect();
+  const px = ((ev.clientX - r.left) / r.width) * 100;
+  const py = ((ev.clientY - r.top) / r.height) * 100;
+  let i = 0;
+  let best = Infinity;
+  h.x.forEach((x, j) => {
+    const d = Math.abs(x - px);
+    if (d < best) {
+      best = d;
+      i = j;
     }
-    paths.forEach((p) => p.classList.toggle("on", p.dataset.geo === near));
-    plot.classList.toggle("focus", !!near);
-    const rows = [["PT", h.s.PT[i]]] as [string, number | null][];
-    const ref = Object.keys(h.s).find((g) => h.groupOf[g] === "reference");
-    if (ref) rows.push([ref, h.s[ref][i]]);
-    if (near) rows.push([near, h.s[near][i]]);
-    tip.innerHTML =
-      `<div style="color:var(--ink-3);margin-bottom:2px">${period(h.p[i], h.freq, h.lang)}</div>` +
-      rows
-        .map(([g, v]) => `<div style="display:flex;justify-content:space-between;gap:1rem"><span>${dot(g)}${h.names[g] ?? g}</span><b>${fmt(v)}</b></div>`)
-        .join("");
-    const x = h.x[i];
-    rule.style.left = `${x}%`;
-    // Beside the rule, on the side with more room, and never past the plot's
-    // edges (on a phone the tooltip is wider than half the chart).
-    const at = (x / 100) * r.width;
-    const tw = tip.offsetWidth;
-    const want = x > 55 ? at - tw - 12 : at + 12;
-    tip.style.left = `${Math.max(0, Math.min(want, r.width - tw))}px`;
-    plot.classList.add("hovering");
+  });
+  const vAtPointer = h.yd[1] - (py / 100) * (h.yd[1] - h.yd[0]);
+  let near = "";
+  let nd = Infinity;
+  for (const [g, vs] of Object.entries(h.s)) {
+    if (g === "PT" || h.role[g] === "reference" || vs[i] === null) continue;
+    const d = Math.abs((vs[i] as number) - vAtPointer);
+    if (d < nd) {
+      nd = d;
+      near = g;
+    }
   }
+  if (nearPath && nearPath.dataset.geo !== near) {
+    nearPath.setAttribute("d", near ? trace(h, near) : "");
+    nearPath.dataset.geo = near;
+  }
+  const rows = [["PT", h.s.PT[i]]] as [string, number | null][];
+  const ref = Object.keys(h.s).find((g) => h.role[g] === "reference");
+  if (ref) rows.push([ref, h.s[ref][i]]);
+  if (near) rows.push([near, h.s[near][i]]);
+  tip.innerHTML =
+    `<div style="color:var(--ink-3);margin-bottom:2px">${period(h.p[i], h.freq, h.lang)}</div>` +
+    rows
+      .map(([g, v]) => `<div style="display:flex;justify-content:space-between;gap:1rem"><span>${dot(g)}${h.names[g] ?? g}</span><b>${fmt(v)}</b></div>`)
+      .join("");
+  const x = h.x[i];
+  rule.style.left = `${x}%`;
+  // Beside the rule, on the side with more room, and never past the plot's
+  // edges (on a phone the tooltip is wider than half the chart).
+  const at = (x / 100) * r.width;
+  const tw = tip.offsetWidth;
+  const want = x > 55 ? at - tw - 12 : at + 12;
+  tip.style.left = `${Math.max(0, Math.min(want, r.width - tw))}px`;
+  plot.classList.add("hovering");
 }
 
 document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
@@ -204,21 +222,7 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
     if (ev.pointerType === "mouse") leave(plot);
   });
 
-  // Legend: hovering or focusing a group brings its countries forward.
   const card = plot.closest(".card");
-  card?.querySelectorAll<HTMLElement>(".legend li[data-g]").forEach((li) => {
-    const g = li.dataset.g!;
-    if (g === "pt") return;
-    const on = () => {
-      plot.classList.add("focus");
-      partsOf(plot)?.paths.forEach((p) => p.classList.toggle("on", p.classList.contains(`g-${g}`)));
-    };
-    const off = () => leave(plot);
-    li.addEventListener("pointerenter", on);
-    li.addEventListener("focus", on);
-    li.addEventListener("pointerleave", off);
-    li.addEventListener("blur", off);
-  });
 
   // Time ranges: the chart is redrawn by scripts/ranges.ts, loaded on first use.
   card?.querySelectorAll<HTMLButtonElement>(".ranges button").forEach((b) =>
@@ -231,7 +235,7 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
         await redraw(plot, years);
         parts.delete(plot);
         if (pinned === plot) pinned = null;
-        plot.classList.remove("hovering", "focus");
+        plot.classList.remove("hovering");
         card.querySelectorAll(".ranges button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
       } catch (e) {
         // The chart stays on its range; the failure is reported, not hidden.

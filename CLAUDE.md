@@ -1,6 +1,6 @@
 # Description
 
-Maré is a public dashboard of the Portuguese economy, in Portuguese and English, at https://fqueiro.github.io/mare/: official series fetched as they are published, Portugal against southern, northern and eastern European comparators, and a daily briefing on the topics in the news. The owner decides what is tracked; design and implementation are delegated.
+Maré is a public dashboard of the Portuguese economy, in Portuguese and English, at https://fqueiro.github.io/mare/: official series fetched as they are published, Portugal against sixteen European economies and the euro area, and a daily briefing on the topics in the news. The owner decides what is tracked; design and implementation are delegated.
 
 # Layout
 

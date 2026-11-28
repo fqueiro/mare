@@ -23,25 +23,30 @@ export interface Line {
 export interface ChartInput {
   freq: Freq;
   pt: Obs[];
-  /** Comparator countries, Portugal excluded. */
+  /** Comparator countries and the euro area, Portugal excluded. */
   others: [string, Obs[]][];
-  groupOf: Record<string, string>;
+  /** The euro area's code among `others`, drawn as a line. */
+  reference: string | null;
+  /** The countries drawn as lines of their own (lib/named.ts); the rest form the band. */
+  named: string[];
   refs: Ref[];
   events: ChartEvent[];
 }
 
 export interface ChartModel {
-  lines: Line[]; // comparators and reference, drawn behind
+  lines: Line[]; // the euro area and the named countries, drawn behind Portugal
   pt: Line;
   area: string | null;
+  /** The European band: the middle 80% of the comparator countries, period by period. */
+  band: string | null;
   yTicks: { v: number; y: number }[];
   xTicks: { label: string; x: number }[];
-  clipped: boolean;
   /** Reference lines inside the scale, in percent from the top. */
   refs: { v: number; y: number; label: string }[];
   /** Events inside the window: a band from x0 to x1, or a line at x0 when x1 is null (percent). */
   events: { x0: number; x1: number | null; label: string }[];
-  hover: { p: string[]; x: number[]; s: Record<string, (number | null)[]>; yd: [number, number] };
+  /** Tooltip data: every country's value at Portugal's periods, and each country's role. */
+  hover: { p: string[]; x: number[]; s: Record<string, (number | null)[]>; role: Record<string, string>; yd: [number, number] };
 }
 
 /** The years a chart shows by default. */
@@ -63,6 +68,10 @@ const MAX_COMPARATOR = 150;
 // Lines with more points than this are drawn straight: a monotone curve looks
 // the same there and its Bézier commands triple the path data.
 const SMOOTH_UP_TO = 150;
+// The band covers the middle 80% of the countries, at the periods where at
+// least BAND_COVERAGE of them have published.
+const BAND = [0.1, 0.9];
+const BAND_COVERAGE = 0.75;
 // A reference value is brought into the scale when that widens it by at most
 // half; one further out is left off rather than drawn at the edge.
 const REF_STRETCH = 0.5;
@@ -109,7 +118,7 @@ function monthSpan(p: string): [number, number] {
 
 /** The chart over the last `years` (Infinity: the whole series). */
 export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.freq]): ChartModel | null {
-  const { freq, groupOf } = input;
+  const { freq } = input;
   const ptAll = input.pt;
   if (ptAll.length < 2) return null;
   const tEnd = t(ptAll[ptAll.length - 1][0], freq);
@@ -118,20 +127,25 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   const inWin = (obs: Obs[]) => obs.filter(([p]) => t(p, freq) >= tStart && t(p, freq) <= tEnd + 1e-9);
   const pt = thin(inWin(ptAll));
   if (pt.length < 2) return null;
+  const drawn = new Set([input.reference, ...input.named]);
   const others = input.others
-    .map(([g, obs]) => [g, thin(inWin(obs), MAX_COMPARATOR)] as [string, Obs[]])
+    .filter(([g]) => drawn.has(g))
+    .map(([g, obs]) => [g, thin(inWin(obs), g === input.reference ? MAX_POINTS : MAX_COMPARATOR)] as [string, Obs[]])
     .filter(([, obs]) => obs.length > 0);
-  const withPeers = others.length > 0;
+  const withPeers = input.others.length > 0;
 
-  // y range: Portugal and the reference in full, other countries' central 90%.
-  const firm = [...pt, ...others.filter(([g]) => groupOf[g] === "reference").flatMap(([, o]) => o)].map((o) => o[1]);
-  const loose = others.filter(([g]) => groupOf[g] !== "reference").flatMap(([, o]) => o.map((x) => x[1]));
-  let lo = Math.min(...firm);
-  let hi = Math.max(...firm);
-  if (loose.length) {
-    lo = Math.min(lo, quantile(loose, 0.05)!);
-    hi = Math.max(hi, quantile(loose, 0.95)!);
-  }
+  // The band, at Portugal's periods: the middle 80% of the countries that have published.
+  const pack = input.others.filter(([g]) => g !== input.reference).map(([, obs]) => new Map(obs));
+  const bandAt = pt.map(([p]) => {
+    const vs = pack.filter((m) => m.has(p)).map((m) => m.get(p)!).sort((a, b) => a - b);
+    return vs.length >= BAND_COVERAGE * pack.length && vs.length > 2 ? ([quantile(vs, BAND[0])!, quantile(vs, BAND[1])!] as [number, number]) : null;
+  });
+
+  // y range: Portugal, the euro area, the named countries and the band.
+  const firm = [...pt, ...others.flatMap(([, o]) => o)].map((o) => o[1]);
+  const banded = bandAt.flatMap((b) => b ?? []);
+  let lo = Math.min(...firm, ...banded);
+  let hi = Math.max(...firm, ...banded);
   // Reference values close enough to the data join the scale.
   const span0 = hi - lo || 1;
   const refsIn = input.refs.filter((r) => r.value >= lo - REF_STRETCH * span0 && r.value <= hi + REF_STRETCH * span0);
@@ -147,7 +161,6 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   const yLo = snapped || (lo >= 0 && lo - pad < 0) ? 0 : lo - pad;
   const y = scaleLinear().domain([yLo, hi + pad]).nice(5).range([1000, 0]);
   const [dLo, dHi] = y.domain();
-  const clipped = loose.some((v) => v < dLo || v > dHi);
   const x = scaleLinear().domain([tStart, tEnd]).range([0, 1000]);
 
   // Portugal's line: a smooth curve when sparse, else straight segments; the
@@ -159,17 +172,32 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
     .y((o) => r1(y(o[1])))
     .curve(curveMonotoneX);
   const path = (obs: Obs[], curved: boolean) => (obs.length < 2 ? "" : curved ? (smooth(obs) ?? "") : relPath(obs.map(xy)));
+  const role = (geo: string) => (geo === "PT" ? "pt" : geo === input.reference ? "reference" : input.named.includes(geo) ? "named" : "europe");
   const mk = (geo: string, obs: Obs[], curved: boolean): Line => {
     const last = obs[obs.length - 1];
     return {
       geo,
-      group: geo === "PT" ? "pt" : groupOf[geo] ?? "other",
+      group: role(geo),
       d: path(obs, curved),
       end: last ? { x: x(t(last[0], freq)) / 10, y: y(last[1]) / 10, v: last[1] } : null,
     };
   };
   const lines = others.map(([g, obs]) => mk(g, obs, false));
   const ptLine = mk("PT", pt, pt.length <= SMOOTH_UP_TO);
+  // The band as one closed shape per run of periods with enough countries.
+  const runs: string[] = [];
+  let run: number[] = [];
+  const close = () => {
+    if (run.length > 1) {
+      const top = run.map((i) => [x(t(pt[i][0], freq)), y(bandAt[i]![1])] as [number, number]);
+      const bottom = run.map((i) => [x(t(pt[i][0], freq)), y(bandAt[i]![0])] as [number, number]).reverse();
+      runs.push(relPath([...top, ...bottom]) + "Z");
+    }
+    run = [];
+  };
+  bandAt.forEach((b, i) => (b ? run.push(i) : close()));
+  close();
+  const band = runs.length ? runs.join("") : null;
   // The area under a single series reuses its line and closes it along the zero
   // line when the series crosses it, else along the bottom.
   const base = dLo < 0 && dHi > 0 ? r1(y(0)) : 1000;
@@ -198,24 +226,29 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
     }
   }
 
-  // Hover table: Portugal's periods, with every country's value on each.
+  // Hover table: Portugal's periods, with every country's value on each, so
+  // the tooltip can name and trace the country nearest the pointer.
   const periods = pt.map((o) => o[0]);
   const s2: Record<string, (number | null)[]> = { PT: pt.map((o) => r3(o[1])) };
-  for (const [g] of others) {
-    // Comparators may be thinned on other dates: look up the full series.
-    const m = new Map(input.others.find(([c]) => c === g)![1]);
-    s2[g] = periods.map((p) => (m.has(p) ? r3(m.get(p)!) : null));
+  const roles: Record<string, string> = { PT: "pt" };
+  for (const [g, obs] of input.others) {
+    const m = new Map(obs);
+    const vs = periods.map((p) => (m.has(p) ? r3(m.get(p)!) : null));
+    if (vs.some((v) => v !== null)) {
+      s2[g] = vs;
+      roles[g] = role(g);
+    }
   }
   return {
     lines,
     pt: ptLine,
     area,
+    band,
     yTicks,
     xTicks,
-    clipped,
     refs,
     events,
-    hover: { p: periods, x: periods.map((p) => pct1(x(t(p, freq)) / 10)), s: s2, yd: [dLo, dHi] },
+    hover: { p: periods, x: periods.map((p) => pct1(x(t(p, freq)) / 10)), s: s2, role: roles, yd: [dLo, dHi] },
   };
 }
 

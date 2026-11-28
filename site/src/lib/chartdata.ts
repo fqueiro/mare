@@ -1,16 +1,39 @@
 // A series' chart input, gathered at build time: Portugal's values and the
 // comparator countries (its own, or those of its peers series), as charted,
-// with its reference lines and the events. The page draws the default range
-// from it, and chart/<id>.json hands it to the browser for the other ranges.
+// which of them the chart names, its reference lines and the events. The page
+// draws the default range from it, and chart/<id>.json hands it to the browser
+// for the other ranges, so the named countries stay the same on every range.
 import { figure } from "./calc";
 import { chartCore, charted, WINDOW, type ChartInput, type ChartModel } from "./chart";
 import { comparators, type Data, type Lang, type Series } from "./data";
+import { namedCountries, type Named } from "./named";
 import type { PlotMeta } from "./plot";
+
+/** The countries a card names, and the first year of the window they are judged over. */
+export function namedFor(s: Series, data: Data): { named: Named[]; since: number } {
+  const src = s.peers ? data.series.find((x) => x.id === s.peers) : s.compare ? s : undefined;
+  if (!src) return { named: [], since: 0 };
+  const ref = data.countries.reference ?? [];
+  // Portugal in the comparators' own source, like the rank sentence (lib/rank.ts).
+  const pt = charted(s, src.values.PT ?? []);
+  const others = comparators(s, data)
+    .filter(([g]) => !ref.includes(g))
+    .map(([g, obs]) => [g, charted(s, obs)] as [string, typeof obs]);
+  return namedCountries(pt, others, s.freq, WINDOW[s.freq]);
+}
 
 export function chartInput(s: Series, data: Data): ChartInput {
   const others = comparators(s, data).map(([g, obs]) => [g, charted(s, obs)] as [string, typeof obs]);
-  const groupOf = Object.fromEntries(others.map(([g]) => [g, data.groupOf[g] ?? "other"]));
-  return { freq: s.freq, pt: charted(s, s.values.PT ?? []), others, groupOf, refs: s.refs, events: data.events };
+  const reference = others.find(([g]) => (data.countries.reference ?? []).includes(g))?.[0] ?? null;
+  return {
+    freq: s.freq,
+    pt: charted(s, s.values.PT ?? []),
+    others,
+    reference,
+    named: namedFor(s, data).named.map((n) => n.geo),
+    refs: s.refs,
+    events: data.events,
+  };
 }
 
 /** How the chart's values are written: a series shown on a year earlier is charted as a rate. */

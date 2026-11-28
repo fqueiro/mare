@@ -51,7 +51,12 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
     if (ea !== undefined) {
       const d = v - ea;
       const pp = unit === "pct" || unit === "pct_gdp" || unit === "pp";
-      const size = pp ? (lang === "pt" ? `${num(Math.abs(d), lang, digits)} p.p.` : `${num(Math.abs(d), lang, digits)} pp`) : withUnit(Math.abs(d), unit, lang, digits);
+      // An index's gap is in points.
+      const size = pp
+        ? lang === "pt"
+          ? `${num(Math.abs(d), lang, digits)} p.p.`
+          : `${num(Math.abs(d), lang, digits)} pp`
+        : withUnit(Math.abs(d), unit === "index" ? "pts" : unit, lang, digits);
       gap =
         Math.abs(d) < 0.5 * 10 ** -digits
           ? lang === "pt"

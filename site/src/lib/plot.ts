@@ -28,8 +28,21 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
     freq: meta.freq,
     lang,
     names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, COUNTRY[g]?.[lang] ?? g])),
-    groupOf: Object.fromEntries(m.lines.map((l) => [l.geo, l.group])),
   };
+  // Named countries are labelled at the end of their lines, nudged apart (and
+  // away from Portugal's end) so that labels never overlap.
+  const GAP = 5.5;
+  const taken = m.pt.end ? [m.pt.end.y] : [];
+  const labels = m.lines
+    .filter((l) => l.group === "named" && l.end)
+    .sort((a, b) => a.end!.y - b.end!.y)
+    .map((l) => {
+      let y = l.end!.y;
+      while (taken.some((u) => Math.abs(u - y) < GAP)) y += 1;
+      taken.push(y);
+      return `<span class="nl" style="left:${l.end!.x.toFixed(1)}%;top:${y.toFixed(1)}%">${esc(COUNTRY[l.geo]?.[lang] ?? l.geo)}</span>`;
+    })
+    .join("");
   // "<" never appears raw inside the script element.
   const json = JSON.stringify(hover).replace(/</g, "\\u003c");
   const svg = [
@@ -43,9 +56,12 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
         : `<rect class="ev" x="${e.x0 * 10}" y="0" width="${(e.x1 - e.x0) * 10}" height="1000"/>`,
     ),
     ...m.yTicks.map((tk) => `<line x1="0" x2="1000" y1="${tk.y * 10}" y2="${tk.y * 10}" class="grid${tk.v === 0 ? " zero" : ""}"/>`),
+    m.band ? `<path d="${m.band}" class="spread"/>` : "",
     ...m.refs.map((r) => `<line x1="0" x2="1000" y1="${r.y * 10}" y2="${r.y * 10}" class="ref"/>`),
     m.area ? `<path d="${m.area}" class="area" fill="url(#fill-${esc(id)})"/>` : "",
     ...m.lines.map((l) => `<path d="${l.d}" class="ln g-${esc(l.group)}" data-geo="${esc(l.geo)}"/>`),
+    // The country nearest the pointer, traced by the tooltip (scripts/interact.ts).
+    m.lines.length || m.band ? `<path class="ln near" d=""/>` : "",
     `<path d="${m.pt.d}" class="ln pt"/>`,
     `</svg>`,
   ].join("");
@@ -65,7 +81,7 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
     svg +
     `<div class="yt" aria-hidden="true">${yt}</div>` +
     `<div class="xt" aria-hidden="true">${xt}</div>` +
-    `<div class="marks" aria-hidden="true">${refs}${evs}</div>` +
+    `<div class="marks" aria-hidden="true">${refs}${evs}${labels}</div>` +
     end +
     `<div class="hover" aria-hidden="true"><div class="rule"></div><div class="tip"></div></div>` +
     `<script type="application/json" data-hover>${json}</script>`
