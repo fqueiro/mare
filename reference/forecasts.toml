@@ -127,14 +127,14 @@ institution = { pt = "Fundo Monetário Internacional", en = "International Monet
 document = "World Economic Outlook, October 2026"
 published = 2026-10-13
 url = "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PRT"
-inflation_measure = "IMF average consumer prices (series for Portugal not checked: HICP or CPI)"
+inflation_measure = "CPI (IMF: inflation rate, average consumer prices)"
 gdp = { 2026 = 2.1, 2027 = 1.9 }
 inflation = { 2026 = 3.2, 2027 = 3.0 }
 unemployment = { 2026 = 5.9, 2027 = 5.9 }
 balance = { 2026 = 0.0, 2027 = 0.0 }
-verified = []
-unverified = ["published", "gdp", "inflation", "unemployment", "balance"]
-note = "imf.org refuses curl (Akamai 'Access Denied'). Values from the IMF DataMapper API (NGDP_RPCH, PCPIPCH, LUR, GGXCNL_NGDP for PRT), read through a summarising web fetch, so recheck them; GDP matches RTP's report of the October WEO. The DataMapper shows the latest WEO, assumed to be October 2026. Date from DN's report of the release in Bangkok."
+verified = ["gdp", "inflation", "unemployment", "balance"]
+unverified = ["published"]
+note = "Read on 28 Nov 2026 from the IMF DataMapper API (NGDP_RPCH, PCPIPCH, LUR, GGXCNL_NGDP for PRT) through the owner's browser session, since imf.org refuses scripts (Akamai); the API names its source 'World Economic Outlook (October 2026)' and defines PCPIPCH as the change in the average consumer price index. Date from DN's report of the release."
 
 [forecast.previous]
 document = "Article IV consultation"
