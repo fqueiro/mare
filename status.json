@@ -98,7 +98,9 @@
  "dei": {
   "last_period": "2026-11-19",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 403 from https://www.bportugal.pt/sites/default/files/documents/2026-10/dei_e.xlsx",
+  "since": "2026-11-28T14:48:01Z"
  },
  "diesel": {
   "changed_at": "2026-11-28T14:34:30Z",
