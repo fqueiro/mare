@@ -7,9 +7,16 @@ dimension; exactly one row per period must match, or the spec is ambiguous.
 Indicator codes and their dimensions are on https://www.ine.pt/xurl/indx/<code>.
 """
 
+import time
+
 from .. import net, periods
 
 URL = "https://www.ine.pt/ine/json_indicador/pindica.jsp"
+NAME = "INE"
+
+
+def page(spec: dict) -> str:
+    return f"https://www.ine.pt/xurl/indx/{spec['code']}"
 
 
 def fetch(series, geos):
@@ -18,9 +25,15 @@ def fetch(series, geos):
     spec = series.fetch
     geo, where = spec["geo"], spec.get("where", {})
     params = {"op": "2", "varcd": spec["code"], "Dim1": "T", "Dim2": geo, "lang": "PT"}
-    rec = net.get_json(URL, params)[0]
-    if "Verdadeiro" not in rec["Sucesso"]:
-        raise RuntimeError(f"INE refused {spec['code']}: {rec['Sucesso']}")
+    for wait in (5, 20, 60, None):
+        rec = net.get_json(URL, params)[0]
+        if "Verdadeiro" in rec["Sucesso"]:
+            break
+        # Code 5 is INE's database connection failing on their side; it passes.
+        transient = any(str(e.get("Cod")) == "5" for e in rec["Sucesso"].get("Falso", []))
+        if not transient or wait is None:
+            raise RuntimeError(f"INE refused {spec['code']}: {rec['Sucesso']}")
+        time.sleep(wait)
     out = []
     for label, rows in rec["Dados"].items():
         hits = [r for r in rows if r["geocod"] == geo and all(r.get(k) == v for k, v in where.items())]

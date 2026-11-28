@@ -13,6 +13,11 @@ from . import START
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 SINCE = {"D": START[:10], "W": START[:10], "M": START[:7], "Q": START[:4] + "-Q1", "A": START[:4]}
+NAME = "Eurostat"
+
+
+def page(spec: dict) -> str:
+    return f"https://ec.europa.eu/eurostat/databrowser/view/{spec['dataset']}/default/table"
 
 
 def fetch(series, geos):

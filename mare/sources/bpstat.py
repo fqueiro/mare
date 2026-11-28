@@ -11,6 +11,11 @@ from .. import net, periods
 from . import START
 
 URL = "https://bpstat.bportugal.pt/data/v1"
+NAME = "Banco de Portugal"
+
+
+def page(spec: dict) -> str:
+    return f"https://bpstat.bportugal.pt/serie/{spec['series']}"
 
 
 def fetch(series, geos):

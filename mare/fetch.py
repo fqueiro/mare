@@ -20,8 +20,8 @@ import sys
 from datetime import UTC, date, datetime
 from pathlib import Path
 
-from . import config, periods
-from .sources import NAMES, PAGES, SOURCES
+from . import config, periods, sources
+from .sources import derived, module
 
 
 def now() -> str:
@@ -53,13 +53,16 @@ def validate(sid: str, values: dict, old: dict | None) -> None:
             raise ValueError(f"{sid}: history shrank from {len(old['values']['PT'])} to {len(pt)} points")
 
 
-def run(data: Path, only: set[str] | None) -> dict:
-    tracking = config.load()
+def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING) -> dict:
+    tracking = config.load(tracking_path)
     (data / "series").mkdir(parents=True, exist_ok=True)
+    sources.DATA = data
     status_path = data / "status.json"
     status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
     today = date.today()
-    for s in tracking.series:
+    # Derived series read the files of others, so they come last.
+    ordered = sorted(tracking.series, key=lambda s: s.fetch["source"] == "derived")
+    for s in ordered:
         if only and s.id not in only:
             continue
         path = data / "series" / f"{s.id}.json"
@@ -67,12 +70,15 @@ def run(data: Path, only: set[str] | None) -> dict:
         prev = status.get(s.id, {})
         entry = {k: prev[k] for k in ("changed_at", "last_period", "due") if k in prev}
         try:
-            src = s.fetch["source"]
-            values = SOURCES[src](s, tracking.comparators if s.compare else [])
+            src = module(s.fetch["source"])
+            values = src.fetch(s, tracking.comparators if s.compare else [])
             validate(s.id, values, old)
+            source = {"name": src.NAME, "url": src.page(s.fetch)}
+            if src is derived:
+                names = sorted({module(tracking.get(i).fetch["source"]).NAME for i in derived.inputs(s.fetch)})
+                source = {"name": " + ".join(names), "url": source["url"], "derived": True}
             doc = {
-                "id": s.id, "freq": s.freq, "unit": s.unit,
-                "source": {"name": NAMES[src], "url": PAGES[src](s.fetch)},
+                "id": s.id, "freq": s.freq, "unit": s.unit, "source": source,
                 "values": {g: [[p, v] for p, v in obs] for g, obs in values.items()},
             }
             text = dump_series(doc)
@@ -103,10 +109,11 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", required=True, type=Path, help="the data folder (a checkout of the data branch)")
     ap.add_argument("--only", help="comma-separated series ids")
+    ap.add_argument("--tracking", type=Path, default=config.TRACKING, help="another tracking file, for testing entries")
     a = ap.parse_args()
     if not a.data.is_dir():
         sys.exit(f"data folder {a.data} does not exist")
-    status = run(a.data, set(a.only.split(",")) if a.only else None)
+    status = run(a.data, set(a.only.split(",")) if a.only else None, a.tracking)
     for sid, e in status.items():
         print(f"{e['state']:8} {sid:16} {e.get('last_period', '-'):12} {e.get('message', '')}")
 
