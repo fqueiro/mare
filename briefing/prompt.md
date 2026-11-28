@@ -18,7 +18,7 @@ Below this brief are four blocks prepared by a script:
 
 # Figures
 
-Every figure you write (a number with a decimal part or a unit: %, p.p., pp, p.b., bp, €) must either be one of the dashboard's figures in TRACKED SERIES, rounded consistently, or appear verbatim in a source you cite for that topic. Prefer the dashboard's figures. Do no arithmetic of your own: no differences, ratios or averages the data or a source do not state. Years and dates are not figures. A script checks every figure against the data and the cited pages and returns the briefing to you if one does not check out.
+Every figure you write (a number with a decimal part or a unit: %, p.p., pp, p.b., bp, €) must either be a figure of one of the series listed in that topic's `series` (the lead's: `lead.series`), rounded consistently, or appear verbatim in a source you cite for that topic. So list in `series` every tracked series whose figures you quote. Prefer the dashboard's figures. Do no arithmetic of your own: no differences, ratios or averages the data or a source do not state. Years and dates are not figures. A script checks every figure against the named series' data and the cited pages and returns the briefing to you if one does not check out.
 
 # Language
 
