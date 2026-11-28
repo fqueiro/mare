@@ -1,5 +1,5 @@
-# Fetch every tracked series, keep the data on the `data` branch, rebuild the
-# site when anything changed, and publish it on GitHub Pages.
+# Fetch every tracked series, keep the data on the `data` branch, and rebuild and
+# publish the site on GitHub Pages.
 #
 # Runs hourly on weekdays from 06:17 to 19:17 UTC (Lisbon office hours, when INE,
 # Banco de Portugal and Eurostat publish), once a day at weekends, on every push
@@ -61,10 +61,16 @@ jobs:
           echo "RUN_START=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
           uv run python -m mare.fetch --data data --runner ci
 
+      # Each exits non-zero only when every feed failed (news.json or calendar.json
+      # then stays as it was); the series fetched above must still be committed,
+      # so a failure here marks the step and the run continues.
       - name: Fetch headlines and the release calendar
+        continue-on-error: true
         run: |
-          uv run python -m mare.news --data data
-          uv run python -m mare.calendar --data data
+          status=0
+          uv run python -m mare.news --data data || status=1
+          uv run python -m mare.calendar --data data || status=1
+          exit $status
 
       - name: Check for problems and update the issue
         env:
@@ -94,23 +100,29 @@ jobs:
             echo "CHANGED=0" >> "$GITHUB_ENV"
           else
             git commit -q -m "Data $(date -u +%Y-%m-%dT%H:%MZ)"
-            # The local daily briefing may have pushed meanwhile; it touches only briefings/.
-            if git ls-remote --exit-code --heads origin data > /dev/null; then
-              git pull -q --rebase origin data
-            fi
-            git push -q origin data
+            # The owner's daily task may push meanwhile (briefings/, series/dei.json,
+            # news_local.json, files this run does not write): rebase and retry.
+            for attempt in 1 2 3 4; do
+              if git ls-remote --exit-code --heads origin data > /dev/null; then
+                git pull -q --rebase origin data
+              fi
+              if git push -q origin data; then break; fi
+              if [ "$attempt" = 4 ]; then echo "could not push the data branch"; exit 1; fi
+              sleep $((attempt * 10))
+            done
             echo "CHANGED=1" >> "$GITHUB_ENV"
           fi
 
+      # Every run builds and deploys, so a briefing pushed from the owner's machine
+      # is published even when a scheduled run with no new data replaced the
+      # dispatched run that would have deployed it.
       - uses: actions/setup-node@v7
-        if: env.CHANGED == '1' || github.event_name != 'schedule'
         with:
           node-version: 24
           cache: npm
           cache-dependency-path: site/package-lock.json
 
       - name: Build the site
-        if: env.CHANGED == '1' || github.event_name != 'schedule'
         working-directory: site
         env:
           MARE_DATA_DIR: ${{ github.workspace }}/data
@@ -120,13 +132,11 @@ jobs:
           npx astro build
 
       - uses: actions/upload-pages-artifact@v5
-        if: env.CHANGED == '1' || github.event_name != 'schedule'
         with:
           path: site/dist
 
       - id: deploy
         uses: actions/deploy-pages@v5
-        if: env.CHANGED == '1' || github.event_name != 'schedule'
 
       - name: Fail on a problem that lasted into a second run
         if: env.CHECK_FAILED != '0'
