@@ -1,61 +1,69 @@
 ---
-// Europe's inflation as a ridgeline: one wave per economy since 2019, the
-// northern countries at the back, Portugal at the front in cobalt. Each ridge is
-// filled with paper so the waves in front hide those behind. Drawn like the
-// charts: a stretchable box with non-scaling strokes and HTML labels, so it can
-// be taller on a phone without shrinking its text.
-import type { Data, Lang, Series } from "../lib/data";
-import { num, period } from "../lib/format";
+// A series across Europe as a ridgeline: one wave per economy over the last
+// years, the northern countries at the back, Portugal at the front in cobalt.
+// Each ridge is filled with paper so the waves in front hide those behind, and
+// every wave rises from the chart's lowest value (zero for positive series), so
+// a dip shows as a dip; each country's label sits at its row's zero. Drawn like the charts: a stretchable box with
+// non-scaling strokes and HTML labels, so it can be taller on a phone without
+// shrinking its text. Which series it draws is chosen in lib/ridge.ts.
+import { digitsFor } from "../lib/calc";
+import type { Data, Lang } from "../lib/data";
+import { num, period, withUnit } from "../lib/format";
 import { COUNTRY } from "../lib/i18n";
+import type { RidgeData } from "../lib/ridge";
 
 interface Props {
-  s: Series;
+  r: RidgeData;
   data: Data;
   lang: Lang;
-  from?: string;
 }
-const { s, data, lang, from = "2019-01" } = Astro.props;
-const back = [...(data.countries.north ?? []), ...(data.countries.east ?? []), ...(data.countries.south ?? [])];
-const order = [...back, ...(data.countries.reference ?? []), "PT"].filter((g) => (s.values[g] ?? []).length);
-const periods = (s.values.PT ?? []).map((o) => o[0]).filter((p) => p >= from);
+const { r, data, lang } = Astro.props;
+const { s, periods, rows } = r;
 const W = 1000;
 const gap = 17;
 const top = 150;
-const H = top + gap * (order.length - 1) + 8;
-const maxV = Math.max(...order.flatMap((g) => s.values[g].filter(([p]) => p >= from).map((o) => o[1])));
-const k = (gap * 7.5) / maxV;
-const xAt = (i: number) => (W * i) / Math.max(1, periods.length - 1);
+const H = top + gap * (rows.length - 1) + 8;
+const vals = rows.flatMap((x) => x.obs.map((o) => o[1]));
+const lo = Math.min(0, ...vals);
+const k = (gap * 7.5) / (Math.max(...vals) - lo || 1);
+const xOf = new Map(periods.map((p, i) => [p, (W * i) / Math.max(1, periods.length - 1)]));
 const r1 = (v: number) => Math.round(v * 10) / 10;
 const display = (g: string) => (g === "EL" ? "GR" : g === "EA" ? "€" : g);
 const pct = (y: number) => `${((y / H) * 100).toFixed(2)}%`;
+const digits = s.unit === "eur_l" ? 2 : Math.min(digitsFor(s), 1);
+// The end label stays short: "%" for shares of GDP too.
+const short = (v: number) => (s.unit === "pct" || s.unit === "pct_gdp" ? `${num(v, lang, digits)}%` : withUnit(v, s.unit, lang, digits));
 
-const ridges = order.map((g, row) => {
+const ridges = rows.map(({ geo, obs }, row) => {
   const base = top + row * gap;
-  const m = new Map(s.values[g]);
-  const pts = periods.map((p, i) => [xAt(i), base - k * (m.get(p) ?? 0)] as [number, number]);
+  // A country without a value in some period is drawn across the gap; its wave
+  // ends at its own latest period.
+  const pts = obs.map(([p, v]) => [xOf.get(p)!, base - k * (v - lo)] as [number, number]);
   const d = "M" + pts.map(([x, y]) => `${r1(x)} ${r1(y)}`).join("L");
-  const fill = `${d}L${W} ${base + 3}L0 ${base + 3}Z`;
-  const last = s.values[g].filter(([p]) => p >= from).at(-1);
-  return { g, base, d, fill, group: g === "PT" ? "pt" : data.groupOf[g], last, endY: pts[pts.length - 1][1] };
+  const fill = `${d}L${r1(pts[pts.length - 1][0])} ${base + 3}L${r1(pts[0][0])} ${base + 3}Z`;
+  const last = obs[obs.length - 1];
+  return { g: geo, base, d, fill, group: geo === "PT" ? "pt" : data.groupOf[geo], last, endY: pts[pts.length - 1][1] };
 });
 const years: { x: number; label: string }[] = [];
 periods.forEach((p, i) => {
-  if (p.endsWith("-01")) years.push({ x: (xAt(i) / W) * 100, label: p.slice(0, 4) });
+  if (i === 0 || p.slice(0, 4) !== periods[i - 1].slice(0, 4)) years.push({ x: (xOf.get(p)! / W) * 100, label: p.slice(0, 4) });
 });
-const pt = ridges.find((r) => r.g === "PT");
+const pt = ridges.find((x) => x.g === "PT");
+const endLabel = pt?.last ? short(pt.last[1]) : "";
+const span = `${period(periods[0], s.freq, lang, "short")} ${lang === "pt" ? "a" : "to"} ${period(periods.at(-1)!, s.freq, lang, "short")}`;
 const caption =
   lang === "pt"
-    ? `Inflação homóloga (IHPC), ${period(periods[0], "M", lang, "short")} a ${period(periods.at(-1)!, "M", lang, "short")}, em ${order.length - 1} economias europeias. Portugal à frente.`
-    : `Annual inflation (HICP), ${period(periods[0], "M", lang, "short")} to ${period(periods.at(-1)!, "M", lang, "short")}, in ${order.length - 1} European economies. Portugal in front.`;
+    ? `${s.name.pt}, ${span}, em ${rows.length - 1} economias europeias. Portugal à frente.`
+    : `${s.name.en}, ${span}, in ${rows.length - 1} European economies. Portugal in front.`;
 ---
 
-<figure class="ridges" data-ridges style={`--ar:${W / H}`}>
+<figure class="ridges" data-ridges style={`--ar:${W / H}; --endw:${endLabel.length * 0.56 + 0.7}rem`}>
   <div class="box">
     <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={caption}>
       {
         ridges.map((r) => (
           <g class={`ridge g-${r.group}`} data-geo={r.g} data-base={r.base}>
-            <title>{`${COUNTRY[r.g]?.[lang] ?? r.g}: ${r.last ? num(r.last[1], lang, 1) + "% (" + period(r.last[0], "M", lang, "short") + ")" : ""}`}</title>
+            <title>{`${COUNTRY[r.g]?.[lang] ?? r.g}: ${short(r.last[1])} (${period(r.last[0], s.freq, lang, "short")})`}</title>
             <path class="fill" d={r.fill} />
             <path class="line" d={r.d} />
           </g>
@@ -63,14 +71,17 @@ const caption =
       }
     </svg>
     <div class="lbls" aria-hidden="true">
-      {ridges.map((r) => <span class={`lbl g-${r.group}`} style={`top:${pct(r.base)}`}>{display(r.g)}</span>)}
+      {ridges.map((r) => <span class={`lbl g-${r.group}`} style={`top:${pct(r.base + k * lo)}`}>{display(r.g)}</span>)}
     </div>
-    {pt?.last && <span class="pt-end" style={`top:${pct(pt.endY)}`}>{`${num(pt.last[1], lang, 1)}%`}</span>}
+    {pt && <span class="pt-end" style={`top:${pct(pt.endY)}`}>{endLabel}</span>}
     <div class="years" aria-hidden="true">
       {years.map((y) => <span style={`left:${y.x}%`}>{y.label}</span>)}
     </div>
   </div>
-  <figcaption class="kicker">{caption}</figcaption>
+  <figcaption class="kicker">
+    {caption}
+    {r.card && <> <a href={`#s-${r.card}`}>{lang === "pt" ? "Ver o gráfico" : "See the chart"} ↓</a></>}
+  </figcaption>
 </figure>
 
 <style>
@@ -81,14 +92,14 @@ const caption =
     position: relative;
     aspect-ratio: var(--ar);
     margin-left: 2.4rem;
-    margin-right: 3.2rem;
+    margin-right: max(3.2rem, var(--endw));
     margin-bottom: 1.8rem;
   }
   @media (max-width: 700px) {
     .box {
       aspect-ratio: 0.95;
       margin-left: 1.9rem;
-      margin-right: 2.6rem;
+      margin-right: max(2.6rem, var(--endw));
     }
   }
   svg {

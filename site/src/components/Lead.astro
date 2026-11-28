@@ -1,9 +1,11 @@
 ---
 // The front-page story. Its headline is the rule-written sentence on the most
 // recent release among the headline series; the daily briefing, when there is
-// one, will take its place. The ridgeline below is Europe's inflation.
+// one, takes its place. The ridgeline below draws the lead's series across
+// Europe (lib/ridge.ts).
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { T } from "../lib/i18n";
+import { chooseRidge } from "../lib/ridge";
 import { figureRuns, partText, story } from "../lib/sentences";
 import Releases from "./Releases.astro";
 import Ridges from "./Ridges.astro";
@@ -30,7 +32,7 @@ const pick = [...candidates].sort((a, b) => {
   return (b.compare ? 1 : 0) - (a.compare ? 1 : 0) || order(a) - order(b);
 })[0];
 const st = pick ? story(pick, lang) : null;
-const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.series.find((s) => s.compare);
+const ridge = chooseRidge([...(bl ? (briefing?.lead?.series ?? []) : []), ...(pick ? [pick.id] : [])], data);
 ---
 
 <section class="lead wrap" id="top">
@@ -87,7 +89,7 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
   </div>
   <Releases lang={lang} data={data} built={built} />
   </div>
-  {ridge && <div class="lead-art" data-reveal="ridges"><Ridges s={ridge} data={data} lang={lang} /></div>}
+  {ridge && <div class="lead-art" data-reveal="ridges"><Ridges r={ridge} data={data} lang={lang} /></div>}
 </section>
 
 <style>
