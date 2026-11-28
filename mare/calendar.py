@@ -175,7 +175,7 @@ def ine(start: date, end: date) -> list[dict]:
             url = f"{INE}?xpid=INE&xpgid=ine_calendarios&xlang={lang}&DESTAQUESpagenumber={page}"
             req = urllib.request.Request(url, headers={**net.HEADERS, "Accept": "text/html",
                                                        "Accept-Language": "pt-PT,pt;q=0.9" if lang == "pt" else "en"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=30) as r:
                 text = r.read().decode("utf-8")
             rows = [_cells(r) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.S)]
             heads = [c for c in rows if c[:3] == INE_HEAD[lang]]

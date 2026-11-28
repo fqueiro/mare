@@ -186,7 +186,8 @@ def xml_entries(raw: bytes) -> list[dict]:
 
 
 def read(feed: Feed) -> list[dict]:
-    raw = net.get_bytes(feed.url)
+    # Short patience: a slow feed fails this run's copy and the next run catches up.
+    raw = net.get_bytes(feed.url, timeout=25, waits=(5,))
     if len(raw) > MAX_BYTES:
         raise ValueError(f"feed is {len(raw)} bytes, more than {MAX_BYTES}")
     if feed.form == "bpstat":
