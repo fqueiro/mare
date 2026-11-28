@@ -1,0 +1,55 @@
+---
+import type { Lang } from "../lib/data";
+import { T } from "../lib/i18n";
+import Calcada from "./Calcada.astro";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const tr = T[lang];
+---
+
+<footer class="foot">
+  <Calcada id="cf" />
+  <div class="wrap foot-in">
+    <p class="foot-mark display">Maré</p>
+    <p class="foot-text">{tr.footer}</p>
+    <p class="foot-links">
+      <a href="https://github.com/fqueiro/mare">{tr.code}</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .foot {
+    margin-top: clamp(48px, 8vw, 120px);
+  }
+  .foot-in {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 2rem;
+    align-items: center;
+    padding-block: 2.4rem 3rem;
+  }
+  .foot-mark {
+    font-size: 2.6rem;
+    font-weight: 560;
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .foot-text {
+    max-width: 70ch;
+    color: var(--ink-2);
+    font-size: 0.9rem;
+  }
+  .foot-links {
+    font-family: var(--f-mono);
+    font-size: 0.8rem;
+  }
+  @media (max-width: 760px) {
+    .foot-in {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+  }
+</style>

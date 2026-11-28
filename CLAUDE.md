@@ -1,0 +1,17 @@
+# Description
+
+Maré is a public dashboard of the Portuguese economy, in Portuguese and English, at https://fqueiro.github.io/mare/: official series fetched as they are published, Portugal against southern, northern and eastern European comparators, and a daily briefing on the topics in the news. The owner decides what is tracked; design and implementation are delegated.
+
+# Layout
+
+- [`tracking.toml`](tracking.toml): what is tracked, the file the owner edits; fetchers, page, staleness checks and briefing all read it.
+- `mare/`: the Python fetchers, one module per source in `mare/sources/`, and the run check.
+- `site/`: the Astro site; `src/lib` computes figures, charts and sentences at build time, `src/scripts` holds motion and interactions.
+- The `data` branch holds the fetched series, `status.json` and the briefings, and is never merged into `main`; locally it is checked out at `~/.local/share/mare/data`.
+
+# Conventions
+
+- Never run npm or Astro in `site/`: npm replaces a junctioned `node_modules` with a real folder that Dropbox uploads and locks. Build with `uv run python scripts/build_local.py`, which builds a mirror in `~/.local/share/mare/build`.
+- Portuguese text uses the pre-1990 spelling (actualizado, actividade, perspectivas, sector).
+- The repository is public and the site unsigned: commit messages and files say "the owner", never a personal name.
+- A failing or stale source keeps its last good value on the page, dated and marked overdue, and fails the run once when the problem appears.

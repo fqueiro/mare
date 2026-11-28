@@ -1,0 +1,28 @@
+---
+import type { Data, Lang } from "../lib/data";
+import { T } from "../lib/i18n";
+import ChartCard from "./ChartCard.astro";
+
+interface Props {
+  id: string;
+  index: number;
+  lang: Lang;
+  data: Data;
+  built: Date;
+}
+const { id, index, lang, data, built } = Astro.props;
+const tr = T[lang];
+const list = data.series.filter((s) => s.section === id);
+const key = id as keyof typeof tr.sections;
+---
+
+<section class="section wrap" id={id} data-section>
+  <header class="section-head">
+    <span class="idx" aria-hidden="true">{String(index).padStart(2, "0")}</span>
+    <h2 class="display liquid" data-split="section">{tr.sections[key]}</h2>
+    <p class="dek" data-reveal="fade">{tr.deks[key]}</p>
+  </header>
+  <div class="cards">
+    {list.map((s) => <ChartCard s={s} data={data} lang={lang} built={built} />)}
+  </div>
+</section>

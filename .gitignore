@@ -1,0 +1,10 @@
+# Tool folders: junctions to ~/.local/share/mare, kept out of Dropbox and git
+site/node_modules
+site/dist
+site/.astro
+.venv
+__pycache__/
+*.pyc
+
+# A local checkout of the data branch, when one is made inside the project
+/data/

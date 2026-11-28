@@ -1,0 +1,62 @@
+---
+import "@fontsource-variable/fraunces/full.css";
+import "@fontsource-variable/fraunces/full-italic.css";
+import "@fontsource-variable/instrument-sans/wdth.css";
+import "@fontsource-variable/geist-mono/wght.css";
+import "../styles/global.css";
+import type { Lang } from "../lib/data";
+import { T } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const tr = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const site = (Astro.site?.toString() ?? "").replace(/\/$/, "");
+const ptUrl = `${site}${base}`;
+const enUrl = `${site}${base}en/`;
+---
+
+<!doctype html>
+<html lang={lang === "pt" ? "pt-PT" : "en"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{`Maré · ${tr.tagline}`}</title>
+    <meta name="description" content={tr.description} />
+    <link rel="canonical" href={lang === "pt" ? ptUrl : enUrl} />
+    <link rel="alternate" hreflang="pt-PT" href={ptUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#06101d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Maré" />
+    <meta property="og:title" content={`Maré · ${tr.tagline}`} />
+    <meta property="og:description" content={tr.description} />
+    <meta property="og:locale" content={lang === "pt" ? "pt_PT" : "en_GB"} />
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        try {
+          var th = localStorage.getItem("mare-theme");
+          if (th === "light" || th === "dark") d.dataset.theme = th;
+        } catch (e) {}
+        if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          d.dataset.motion = "on";
+          setTimeout(function () {
+            if (d.dataset.motion === "on") d.dataset.motion = "off";
+          }, 3000);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <slot />
+    <script>
+      import "../scripts/interact";
+      import "../scripts/motion";
+    </script>
+  </body>
+</html>

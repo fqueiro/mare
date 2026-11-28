@@ -1,0 +1,379 @@
+---
+// One series: its latest figure, a chart of Portugal (cobalt) over the
+// comparator countries (faint, coloured by group), and its source and status.
+import { figure } from "../lib/calc";
+import { chartModel } from "../lib/chart";
+import type { Data, Lang, Series } from "../lib/data";
+import { ago, num, period, unitTail, withUnit } from "../lib/format";
+import { COUNTRY, T } from "../lib/i18n";
+
+interface Props {
+  s: Series;
+  data: Data;
+  lang: Lang;
+  built: Date;
+}
+const { s, data, lang, built } = Astro.props;
+const tr = T[lang];
+const m = chartModel(s, data);
+const f = figure(s);
+const groups = s.compare ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
+const step = m && m.yTicks.length > 1 ? Math.abs(m.yTicks[1].v - m.yTicks[0].v) : 1;
+const tickDigits = Math.max(0, Math.min(2, -Math.floor(Math.log10(step) + 1e-9)));
+const hover = m
+  ? JSON.stringify({
+      ...m.hover,
+      unit: s.unit,
+      digits: f?.digits ?? 1,
+      freq: s.freq,
+      lang,
+      names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, COUNTRY[g]?.[lang] ?? g])),
+      groupOf: data.groupOf,
+    })
+  : "";
+const st = s.status;
+const stateText =
+  st.state === "overdue"
+    ? `${tr.overdue}${st.due ? (lang === "pt" ? ` (esperado até ${period(st.due, "D", lang, "short")})` : ` (due by ${period(st.due, "D", lang, "short")})`) : ""}`
+    : st.state === "error"
+      ? tr.error
+      : st.state === "missing"
+        ? tr.missing
+        : null;
+---
+
+<article class="card" id={`s-${s.id}`} data-state={st.state} data-chart={s.id}>
+  <header class="card-head">
+    <h3 class="card-title display" data-split="title">{s.name[lang]}</h3>
+    <p class="card-note">{s.note[lang]}</p>
+  </header>
+  {
+    f && (
+      <p class="card-fig">
+        <span class="num big" data-odo data-value={f.value} data-digits={f.digits} data-lang={lang}>
+          {num(f.value, lang, f.digits)}
+        </span>
+        <span class="tail">{unitTail(f.unit, lang)}</span>
+        <span class="when">
+          {period(f.period, s.freq, lang)}
+          {s.show === "yoy" ? ` · ${tr.yoyNote}` : ""}
+        </span>
+      </p>
+    )
+  }
+  {
+    m ? (
+      <div class="plot" data-plot data-reveal="plot">
+        <svg class="lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id={`fill-${s.id}`} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--azul)" stop-opacity="0.22" />
+              <stop offset="1" stop-color="var(--azul)" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          {m.yTicks.map((tk) => (
+            <line x1="0" x2="1000" y1={tk.y * 10} y2={tk.y * 10} class:list={["grid", { zero: tk.v === 0 }]} />
+          ))}
+          {m.area && <path d={m.area} class="area" fill={`url(#fill-${s.id})`} />}
+          {m.lines.map((l) => (
+            <path d={l.d} class={`ln g-${l.group}`} data-geo={l.geo} />
+          ))}
+          <path d={m.pt.d} class="ln pt" />
+        </svg>
+        <div class="yt" aria-hidden="true">
+          {m.yTicks.map((tk) => (
+            <span style={`top:${tk.y}%`}>{num(tk.v, lang, tickDigits)}</span>
+          ))}
+        </div>
+        <div class="xt" aria-hidden="true">
+          {m.xTicks.map((tk) => (
+            <span style={`left:${tk.x}%`}>{tk.label}</span>
+          ))}
+        </div>
+        {m.pt.end && <span class="end-dot" style={`left:${m.pt.end.x}%;top:${m.pt.end.y}%`} />}
+        <div class="hover" aria-hidden="true">
+          <div class="rule" />
+          <div class="tip" />
+        </div>
+        <script type="application/json" data-hover set:html={hover} />
+      </div>
+    ) : (
+      <p class="nodata">{tr.missing}</p>
+    )
+  }
+  <footer class="card-foot">
+    {
+      s.compare && (
+        <ul class="legend">
+          <li data-g="pt">
+            <i class="sw g-pt" />
+            {tr.portugal}
+          </li>
+          {groups.map((g) => (
+            <li data-g={g} tabindex="0">
+              <i class={`sw g-${g}`} />
+              {tr.groups[g]}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    {m?.clipped && <p class="clip">{tr.clipped}</p>}
+    <p class="src">
+      {tr.source}:{" "}
+      {s.source ? <a href={s.source.url} rel="noopener">{s.source.name}</a> : "-"}
+      {st.changed_at && <span class="muted"> · {ago(st.changed_at, built, lang)}</span>}
+      {stateText && <span class="late">{stateText}</span>}
+    </p>
+  </footer>
+</article>
+
+<style>
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: clamp(18px, 2vw, 26px);
+    background: var(--paper-2);
+    border: 1px solid var(--rule-2);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    min-width: 0;
+  }
+  .card-title {
+    font-size: var(--step-2);
+    font-weight: 480;
+    line-height: 1.08;
+    font-variation-settings: "SOFT" var(--soft), "WONK" 0, "opsz" 72;
+  }
+  .card-note {
+    margin-top: 0.35rem;
+    font-size: 0.86rem;
+    color: var(--ink-3);
+  }
+  .card-fig {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.1em 0.18em;
+  }
+  .big {
+    font-size: clamp(2rem, 1.6rem + 1.2vw, 2.6rem);
+    line-height: 1;
+    color: var(--azul);
+    font-weight: 450;
+  }
+  .tail {
+    font-family: var(--f-mono);
+    color: var(--azul);
+  }
+  .when {
+    margin-left: 0.6rem;
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    color: var(--ink-3);
+  }
+  .plot {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: 0.2rem 2.6rem 1.6rem 0;
+    touch-action: pan-y;
+  }
+  @media (max-width: 520px) {
+    .plot {
+      aspect-ratio: 4 / 3.4;
+    }
+  }
+  .lines {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .grid {
+    stroke: var(--rule);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+    stroke-dasharray: 2 3;
+  }
+  .grid.zero {
+    stroke: var(--ink-3);
+    stroke-dasharray: none;
+  }
+  .ln {
+    fill: none;
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    opacity: 0.3;
+    transition: opacity 0.25s, stroke-width 0.25s;
+  }
+  .ln.g-south {
+    stroke: var(--south);
+  }
+  .ln.g-north {
+    stroke: var(--north);
+  }
+  .ln.g-east {
+    stroke: var(--east);
+  }
+  .ln.g-reference {
+    stroke: var(--ink);
+    stroke-dasharray: 5 4;
+    opacity: 0.7;
+    stroke-width: 1.4;
+  }
+  .ln.pt {
+    stroke: var(--azul);
+    stroke-width: 2.6;
+    opacity: 1;
+  }
+  :global(.plot.focus) .ln:not(.pt):not(.on) {
+    opacity: 0.08;
+  }
+  :global(.plot.focus) .ln.on {
+    opacity: 0.95;
+    stroke-width: 1.8;
+  }
+  .yt span {
+    position: absolute;
+    right: -2.6rem;
+    width: 2.3rem;
+    transform: translateY(-50%);
+    font-family: var(--f-mono);
+    font-size: 0.7rem;
+    color: var(--ink-3);
+  }
+  .xt span {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    transform: translateX(-50%);
+    font-family: var(--f-mono);
+    font-size: 0.7rem;
+    color: var(--ink-3);
+  }
+  .end-dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    border-radius: 50%;
+    background: var(--azul);
+    box-shadow: 0 0 0 4px color-mix(in oklab, var(--azul) 22%, transparent);
+  }
+  .hover {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+  :global(.plot.hovering) .hover {
+    opacity: 1;
+  }
+  .rule {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--ink);
+    opacity: 0.35;
+  }
+  .tip {
+    position: absolute;
+    top: 0;
+    min-width: 9.5rem;
+    padding: 0.55rem 0.7rem;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    font-family: var(--f-mono);
+    font-size: 0.74rem;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .card-foot {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: auto;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.9rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.8rem;
+    color: var(--ink-2);
+  }
+  .legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: default;
+  }
+  .legend li[tabindex] {
+    cursor: pointer;
+  }
+  .legend li[tabindex]:hover,
+  .legend li[tabindex]:focus-visible {
+    color: var(--ink);
+  }
+  .sw {
+    display: inline-block;
+    width: 16px;
+    height: 3px;
+    border-radius: 2px;
+  }
+  .sw.g-pt {
+    background: var(--azul);
+    height: 4px;
+  }
+  .sw.g-south {
+    background: var(--south);
+  }
+  .sw.g-north {
+    background: var(--north);
+  }
+  .sw.g-east {
+    background: var(--east);
+  }
+  .sw.g-reference {
+    background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 8px);
+  }
+  .clip {
+    font-size: 0.74rem;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+  .src {
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    color: var(--ink-3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    align-items: center;
+  }
+  .late {
+    margin-left: auto;
+    color: var(--coral);
+    border: 1px solid color-mix(in oklab, var(--coral) 50%, transparent);
+    border-radius: 99px;
+    padding: 0.15em 0.6em;
+  }
+  .nodata {
+    padding: 3rem 0;
+    text-align: center;
+    color: var(--ink-3);
+  }
+  .card[data-state="overdue"] .big,
+  .card[data-state="error"] .big {
+    color: var(--ink-3);
+  }
+</style>

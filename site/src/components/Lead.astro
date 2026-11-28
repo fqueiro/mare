@@ -1,0 +1,134 @@
+---
+// The front-page story. Its headline is the rule-written sentence on the most
+// recent release among the headline series; the daily briefing, when there is
+// one, will take its place. The ridgeline below is Europe's inflation.
+import type { Data, Lang, Series } from "../lib/data";
+import { T } from "../lib/i18n";
+import { partText, story } from "../lib/sentences";
+import Ridges from "./Ridges.astro";
+
+interface Props {
+  lang: Lang;
+  data: Data;
+}
+const { lang, data } = Astro.props;
+const tr = T[lang];
+
+const order = (s: Series) => data.series.indexOf(s);
+const candidates = data.series.filter((s) => s.status.state !== "missing" && (s.values.PT ?? []).length > 1);
+const pick = [...candidates].sort((a, b) => {
+  const ca = a.status.changed_at ?? "";
+  const cb = b.status.changed_at ?? "";
+  if (ca.slice(0, 13) !== cb.slice(0, 13)) return cb.localeCompare(ca);
+  return (b.compare ? 1 : 0) - (a.compare ? 1 : 0) || order(a) - order(b);
+})[0];
+const st = pick ? story(pick, lang) : null;
+const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.series.find((s) => s.compare);
+---
+
+<section class="lead wrap" id="top">
+  {
+    pick && st && (
+      <>
+        <p class="kicker lead-kicker" data-reveal="fade">
+          <span class="pulse" aria-hidden="true" />
+          {tr.inFocus} · {tr.sections[pick.section as keyof typeof tr.sections]}
+        </p>
+        <h2 class="lead-title display" data-split="lead">
+          {st.head.map((p) =>
+            "t" in p ? (
+              p.t
+            ) : (
+              <span class="fig" data-odo data-value={p.n} data-digits={p.digits} data-lang={lang} data-sign={p.sign ? "1" : null}>
+                {partText(p, lang)}
+              </span>
+            ),
+          )}
+        </h2>
+        <p class="lead-dek" data-reveal="fade">
+          {st.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}
+        </p>
+        <p class="lead-more" data-reveal="fade">
+          <a href={`#s-${pick.id}`}>{lang === "pt" ? "Ver o gráfico" : "See the chart"} ↓</a>
+        </p>
+      </>
+    )
+  }
+  {ridge && <div class="lead-art" data-reveal="ridges"><Ridges s={ridge} data={data} lang={lang} /></div>}
+</section>
+
+<style>
+  .lead {
+    padding-top: clamp(36px, 6vw, 84px);
+    padding-bottom: clamp(24px, 4vw, 48px);
+  }
+  .lead-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1.1rem;
+    color: var(--azul);
+  }
+  .pulse {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--azul);
+    box-shadow: 0 0 0 0 var(--azul);
+    animation: pulse 2.4s ease-out infinite;
+  }
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 0 0 color-mix(in oklab, var(--azul) 55%, transparent);
+    }
+    80%,
+    100% {
+      box-shadow: 0 0 0 12px transparent;
+    }
+  }
+  .lead-dek {
+    margin-top: 1.4rem;
+    max-width: 46ch;
+    font-family: var(--f-display);
+    font-size: var(--step-2);
+    line-height: 1.3;
+    font-weight: 340;
+    color: var(--ink-2);
+    font-variation-settings: "SOFT" 50, "opsz" 36;
+  }
+  .lead-dek b {
+    font-weight: 560;
+    color: var(--ink);
+  }
+  .lead-title {
+    font-size: var(--step-5);
+    line-height: 0.98;
+    font-weight: 380;
+    max-width: 15ch;
+    letter-spacing: -0.035em;
+    font-variation-settings: "SOFT" var(--soft), "WONK" 1, "opsz" 144;
+    text-wrap: balance;
+  }
+  .fig {
+    font-family: var(--f-display);
+    font-weight: 620;
+    color: var(--azul);
+    font-variant-numeric: lining-nums tabular-nums;
+    white-space: nowrap;
+  }
+  .lead-more {
+    margin-top: 1.6rem;
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .lead-more a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+  }
+  .lead-art {
+    margin-top: clamp(28px, 5vw, 64px);
+  }
+</style>

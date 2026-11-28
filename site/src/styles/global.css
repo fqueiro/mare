@@ -1,0 +1,323 @@
+/* Maré: design tokens and base styles.
+   Light theme: lioz limestone paper, Atlantic-navy ink, azulejo cobalt for Portugal.
+   Dark theme: deep ocean, foam-white ink, a brighter cobalt. */
+
+:root {
+  --paper: #f3efe6;
+  --paper-2: #ebe5d8;
+  --paper-3: #e2dacb;
+  --ink: #0b1626;
+  --ink-2: #364256;
+  --ink-3: #6a7484;
+  --rule: #cdc4b2;
+  --rule-2: #ddd5c5;
+  --azul: #2140c4;
+  --azul-2: #4b66da;
+  --azul-wash: rgba(33, 64, 196, 0.1);
+  --sun: #e0a01b;
+  --coral: #c4462f;
+  --sea: #1d7a69;
+  --south: #c8693c;
+  --north: #2f7f8f;
+  --east: #7e58b0;
+  --ref: #0b1626;
+  --stone-a: #0b1626;
+  --stone-b: #f3efe6;
+  --shadow: 0 1px 0 rgba(11, 22, 38, 0.04), 0 12px 32px -18px rgba(11, 22, 38, 0.28);
+
+  --f-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --f-sans: "Instrument Sans Variable", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "Geist Mono Variable", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --step--1: clamp(0.78rem, 0.76rem + 0.1vw, 0.84rem);
+  --step-0: clamp(0.95rem, 0.92rem + 0.15vw, 1.05rem);
+  --step-1: clamp(1.15rem, 1.08rem + 0.35vw, 1.4rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.75vw, 2rem);
+  --step-3: clamp(1.9rem, 1.6rem + 1.5vw, 3rem);
+  --step-4: clamp(2.5rem, 1.9rem + 3vw, 4.75rem);
+  --step-5: clamp(3rem, 2rem + 5.2vw, 7.25rem);
+
+  --gutter: clamp(16px, 4vw, 56px);
+  --maxw: 1360px;
+  --radius: 14px;
+  --soft: 0;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #06101d;
+    --paper-2: #0b1828;
+    --paper-3: #112238;
+    --ink: #e8eef6;
+    --ink-2: #aab6c7;
+    --ink-3: #77869b;
+    --rule: #1c2c43;
+    --rule-2: #15243a;
+    --azul: #7b96ff;
+    --azul-2: #a3b6ff;
+    --azul-wash: rgba(123, 150, 255, 0.12);
+    --sun: #f2c14e;
+    --coral: #ff7a5c;
+    --sea: #47c2a8;
+    --south: #e08a5c;
+    --north: #4fb0c0;
+    --east: #a88ae0;
+    --ref: #e8eef6;
+    --stone-a: #e8eef6;
+    --stone-b: #06101d;
+    --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #06101d;
+  --paper-2: #0b1828;
+  --paper-3: #112238;
+  --ink: #e8eef6;
+  --ink-2: #aab6c7;
+  --ink-3: #77869b;
+  --rule: #1c2c43;
+  --rule-2: #15243a;
+  --azul: #7b96ff;
+  --azul-2: #a3b6ff;
+  --azul-wash: rgba(123, 150, 255, 0.12);
+  --sun: #f2c14e;
+  --coral: #ff7a5c;
+  --sea: #47c2a8;
+  --south: #e08a5c;
+  --north: #4fb0c0;
+  --east: #a88ae0;
+  --ref: #e8eef6;
+  --stone-a: #e8eef6;
+  --stone-b: #06101d;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f-sans);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  font-variation-settings: "wdth" 100;
+  overflow-x: clip;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  color: var(--azul);
+}
+:focus-visible {
+  outline: 2px solid var(--azul);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+::selection {
+  background: var(--azul);
+  color: var(--paper);
+}
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 500;
+}
+p {
+  margin: 0;
+}
+
+/* Paper grain: a faint noise over the page, like limestone. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+:root[data-theme="dark"] body::before {
+  mix-blend-mode: screen;
+  opacity: 0.035;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body::before {
+    mix-blend-mode: screen;
+    opacity: 0.035;
+  }
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.display {
+  font-family: var(--f-display);
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" var(--soft), "WONK" 0;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+}
+.kicker {
+  font-family: var(--f-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.num {
+  font-family: var(--f-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum", "zero" 0;
+  letter-spacing: -0.02em;
+}
+.muted {
+  color: var(--ink-3);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* The calçada band: black-and-white stone waves, after Lisbon's Rossio. */
+.calcada {
+  height: 34px;
+  color: var(--stone-a);
+  background: var(--stone-b);
+  overflow: hidden;
+  border-block: 1px solid var(--rule);
+}
+.calcada svg {
+  width: calc(100% + 240px);
+  height: 100%;
+  max-width: none;
+}
+
+/* Section scaffolding */
+.section {
+  padding-block: clamp(56px, 9vw, 120px) clamp(32px, 5vw, 64px);
+}
+.section-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.2em 1.2rem;
+  align-items: baseline;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+.section-head .idx {
+  font-family: var(--f-mono);
+  font-size: var(--step-1);
+  color: var(--azul);
+}
+.section-head h2 {
+  font-size: var(--step-4);
+}
+.section-head .dek {
+  grid-column: 2;
+  max-width: 62ch;
+  color: var(--ink-2);
+  font-size: var(--step-1);
+  line-height: 1.4;
+}
+
+/* Grid of chart cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+  gap: clamp(16px, 2vw, 28px);
+}
+/* The first chart of a section is its feature: two columns wide on a desk. */
+@media (min-width: 900px) {
+  .cards > .card:first-child {
+    grid-column: span 2;
+  }
+  .cards > .card:first-child .plot {
+    aspect-ratio: 2.4 / 1;
+  }
+}
+
+/* Motion: text is visible without JavaScript. An inline script in the head sets
+   data-motion="on" when motion is allowed; the motion script then sets "ready"
+   and reveals each element itself (GSAP writes an inline visibility). If the
+   script has not started within three seconds, the head script sets "off" and
+   everything shows as it is. */
+html[data-motion="on"] [data-reveal],
+html[data-motion="ready"] [data-reveal],
+html[data-motion="on"] [data-split],
+html[data-motion="ready"] [data-split] {
+  visibility: hidden;
+}
+
+/* Odometer digits: the final digit keeps the layout; while rolling it hides
+   and a strip of 0–9 twice slides past behind a clip. */
+.odo-d {
+  display: inline-block;
+  position: relative;
+  clip-path: inset(0 -0.15em);
+}
+.odo-d.rolling .odo-f {
+  visibility: hidden;
+}
+.odo-s {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.odo-s > span {
+  display: block;
+  text-align: center;
+}
+
+/* "Since your last visit", under a tile's figure. */
+.since {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--azul);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

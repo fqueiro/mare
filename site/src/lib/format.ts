@@ -1,0 +1,104 @@
+// Numbers, units and dates in Portuguese (pre-1990 spelling, as the owner chose) and English.
+import type { Freq, Lang } from "./data";
+
+const LOCALE: Record<Lang, string> = { pt: "pt-PT", en: "en-GB" };
+const MINUS = "−";
+
+export const MONTHS: Record<Lang, string[]> = {
+  pt: ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"],
+  en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+};
+export const MONTHS_SHORT: Record<Lang, string[]> = {
+  pt: ["Jan.", "Fev.", "Mar.", "Abr.", "Maio", "Jun.", "Jul.", "Ago.", "Set.", "Out.", "Nov.", "Dez."],
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+};
+const WEEKDAYS: Record<Lang, string[]> = {
+  pt: ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"],
+  en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+};
+
+export function num(x: number, lang: Lang, digits = 1, sign = false): string {
+  const s = new Intl.NumberFormat(LOCALE[lang], {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
+    signDisplay: sign ? "exceptZero" : "auto",
+  }).format(x);
+  return s.replace("-", MINUS);
+}
+
+/** A value with its unit: "4,0%", "2282 €/m²", "€2,282/m²". */
+export function withUnit(x: number, unit: string, lang: Lang, digits: number, sign = false): string {
+  const n = num(x, lang, digits, sign);
+  switch (unit) {
+    case "pct":
+      return `${n}%`;
+    case "pct_gdp":
+      return lang === "pt" ? `${n}% do PIB` : `${n}% of GDP`;
+    case "pp":
+      return lang === "pt" ? `${n} p.p.` : `${n} pp`;
+    case "bp":
+      return lang === "pt" ? `${n} p.b.` : `${n} bp`;
+    case "eur_m2":
+      return lang === "pt" ? `${n} €/m²` : `€${n}/m²`;
+    case "eur":
+      return lang === "pt" ? `${n} €` : `€${n}`;
+    case "eur_m":
+      return lang === "pt" ? `${n} M€` : `€${n}m`;
+    case "eur_bn":
+      return lang === "pt" ? `${n} mil M€` : `€${n}bn`;
+    case "thousand":
+      return lang === "pt" ? `${n} mil` : `${n}k`;
+    default:
+      return n;
+  }
+}
+
+/** The unit written after a figure in a tile, split from the number. */
+export function unitTail(unit: string, lang: Lang): string {
+  return withUnit(0, unit, lang, 0).replace(/^.*?0/, "").replace(/^€/, "");
+}
+
+export function period(p: string, freq: Freq, lang: Lang, style: "long" | "short" = "long"): string {
+  const y = p.slice(0, 4);
+  if (freq === "A") return y;
+  if (freq === "Q") {
+    const q = p.slice(6);
+    if (lang === "en") return `Q${q} ${y}`;
+    return style === "long" ? `${q}.º trimestre de ${y}` : `${q}.º trim. ${y}`;
+  }
+  const m = +p.slice(5, 7) - 1;
+  if (freq === "M") {
+    if (style === "short") return `${MONTHS_SHORT[lang][m]} ${y}`;
+    return lang === "pt" ? `${MONTHS[lang][m]} de ${y}` : `${MONTHS[lang][m]} ${y}`;
+  }
+  const d = +p.slice(8, 10);
+  if (style === "short") return `${d} ${MONTHS_SHORT[lang][m]} ${y}`;
+  return lang === "pt" ? `${d} de ${MONTHS[lang][m]} de ${y}` : `${d} ${MONTHS[lang][m]} ${y}`;
+}
+
+/** "Sábado, 28 de Novembro de 2026" in Lisbon time. */
+export function longDate(d: Date, lang: Lang): string {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/Lisbon", year: "numeric", month: "2-digit", day: "2-digit", weekday: "short",
+  }).formatToParts(d);
+  const get = (k: string) => parts.find((x) => x.type === k)!.value;
+  const wd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
+  const day = +get("day");
+  const m = +get("month") - 1;
+  const y = get("year");
+  return lang === "pt"
+    ? `${WEEKDAYS.pt[wd]}, ${day} de ${MONTHS.pt[m]} de ${y}`
+    : `${WEEKDAYS.en[wd]} ${day} ${MONTHS.en[m]} ${y}`;
+}
+
+export function timeLisbon(d: Date): string {
+  return new Intl.DateTimeFormat("pt-PT", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" }).format(d);
+}
+
+/** "há 3 dias" / "3 days ago", from an ISO timestamp, relative to the build. */
+export function ago(iso: string, now: Date, lang: Lang): string {
+  const days = Math.floor((now.getTime() - new Date(iso).getTime()) / 86400e3);
+  if (days <= 0) return lang === "pt" ? "hoje" : "today";
+  if (days === 1) return lang === "pt" ? "ontem" : "yesterday";
+  return lang === "pt" ? `há ${days} dias` : `${days} days ago`;
+}

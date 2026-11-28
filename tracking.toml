@@ -1,0 +1,83 @@
+# What Maré tracks.
+#
+# This file is the one place that decides what the dashboard shows. The fetchers,
+# the page, the staleness checks and the daily briefing all read it.
+#
+# Each [[series]] is one time series. Its fields:
+#   id        short name, used in file names and by the briefing
+#   section   where it appears on the page: activity, labour, prices, housing,
+#             markets, public, external, outlook
+#   headline  true puts it in the strip of headline figures at the top
+#   name      label in Portuguese (pre-1990 spelling) and English
+#   note      one line under the label: definition and unit
+#   unit      how values are written: pct (a rate in %), pp (percentage points),
+#             eur_m2, index, eur_m (millions of euros), count, bp (basis points)
+#   show      the figure the page leads with: level, yoy (change on a year
+#             earlier, for indices and levels), change (difference from the
+#             previous period, for rates)
+#   freq      D daily, W weekly, M monthly, Q quarterly, A annual
+#   lag       days after the end of the next period by which its value should
+#             be out; past that date the series is marked overdue
+#   compare   true also fetches the comparator countries below
+#   topics    words that tie the series to news stories, for the briefing
+#   say       how a sentence names the series, with its article in Portuguese
+#             ("a inflação" / "inflation"); used by the sentences written from
+#             the numbers
+#   fetch     where the data comes from (source, code and filters)
+
+[countries]
+# Comparators, drawn faintly behind Portugal and coloured by group.
+# Codes are Eurostat's (Greece is EL). The euro area (EA) is a reference line.
+south = ["ES", "IT", "EL"]
+north = ["DE", "NL", "DK", "SE", "FI"]
+east = ["PL", "CZ", "SK", "SI", "HU", "RO", "LT", "EE"]
+reference = ["EA"]
+
+# ---------------------------------------------------------------- prices
+
+[[series]]
+id = "hicp"
+section = "prices"
+headline = false
+name = { pt = "Inflação harmonizada (IHPC)", en = "Harmonised inflation (HICP)" }
+note = { pt = "Variação homóloga, %", en = "Change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 20
+compare = true
+topics = ["inflação", "preços", "inflation", "prices", "BCE", "ECB"]
+say = { pt = "a inflação harmonizada", en = "harmonised inflation" }
+fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOTAL" } }
+
+# ---------------------------------------------------------------- housing
+
+[[series]]
+id = "appraisal"
+section = "housing"
+headline = true
+name = { pt = "Avaliação bancária", en = "Bank appraisal" }
+note = { pt = "Valor mediano da avaliação de habitação pelos bancos, €/m²", en = "Median value of housing appraised by banks, €/m²" }
+unit = "eur_m2"
+show = "yoy"
+freq = "M"
+lag = 45
+topics = ["habitação", "casas", "crédito à habitação", "housing", "house prices", "mortgages"]
+say = { pt = "o valor mediano de avaliação bancária", en = "the median bank appraisal" }
+fetch = { source = "ine", code = "0012248", geo = "PT", where = { dim_3 = "T" } }
+
+# ---------------------------------------------------------------- markets
+
+[[series]]
+id = "pt10y"
+section = "markets"
+headline = true
+name = { pt = "Juro a 10 anos", en = "10-year yield" }
+note = { pt = "Obrigações do Tesouro, taxa fixa, prazo residual de 10 anos, %", en = "Portuguese Treasury bonds, fixed rate, 10 years to maturity, %" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 12
+topics = ["dívida pública", "juros", "obrigações", "spread", "rating", "bond yields", "sovereign debt"]
+say = { pt = "o juro da dívida a 10 anos", en = "the 10-year government bond yield" }
+fetch = { source = "bpstat", series = 12099459 }

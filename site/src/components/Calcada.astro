@@ -1,0 +1,31 @@
+---
+// A band of calçada: a black stone wave on white stone, after the pavement of
+// Lisbon's Rossio. Drawn 240 px wider than its box so the motion script can
+// slide it by two wave lengths on scroll and loop without a seam.
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+---
+
+<div class="calcada" aria-hidden="true" data-calcada>
+  <svg height="34">
+    <defs>
+      <pattern id={`${id}-w`} width="120" height="34" patternUnits="userSpaceOnUse">
+        <path
+          d="M0 9 C15 2 45 2 60 9 C75 16 105 16 120 9 L120 21 C105 28 75 28 60 21 C45 14 15 14 0 21 Z"
+          fill="currentColor"></path>
+      </pattern>
+      <pattern id={`${id}-s`} width="6" height="6" patternUnits="userSpaceOnUse">
+        <rect x="0.5" y="0.5" width="5" height="5" rx="1.4" fill="none" stroke="var(--stone-b)" stroke-width="0.9"
+        ></rect>
+      </pattern>
+      <filter id={`${id}-f`} x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="1" seed="7"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" scale="2.4"></feDisplacementMap>
+      </filter>
+    </defs>
+    <rect width="100%" height="34" fill={`url(#${id}-w)`} filter={`url(#${id}-f)`}></rect>
+    <rect width="100%" height="34" fill={`url(#${id}-s)`} opacity="0.7"></rect>
+  </svg>
+</div>

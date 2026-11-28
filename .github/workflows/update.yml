@@ -1,0 +1,122 @@
+# Fetch every tracked series, keep the data on the `data` branch, rebuild the
+# site when anything changed, and publish it on GitHub Pages.
+#
+# Runs hourly on weekdays from 06:17 to 19:17 UTC (Lisbon office hours, when INE,
+# Banco de Portugal and Eurostat publish), once a day at weekends, on every push
+# to main, and on demand (`gh workflow run update.yml`, which the local daily
+# briefing uses after it pushes a briefing to the data branch).
+#
+# A source that fails or goes stale keeps its last good data on the page, marked
+# overdue; the run fails once, when the problem first appears, and an issue
+# titled "Data problems" lists what is open until it is fixed.
+name: Update
+
+on:
+  schedule:
+    - cron: "17 6-19 * * 1-5"
+    - cron: "17 9 * * 0,6"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check out the data branch into data/
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data > /dev/null; then
+            git fetch --depth 1 origin data
+            git worktree add data FETCH_HEAD
+            git -C data switch -c data
+          else
+            echo "The data branch does not exist yet: starting it."
+            git worktree add --orphan -b data data
+          fi
+
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+
+      - name: Fetch the series
+        run: |
+          echo "RUN_START=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
+          uv run python -m mare.fetch --data data
+
+      - name: Commit the data
+        run: |
+          cd data
+          git add -A
+          if git diff --cached --quiet; then
+            echo "CHANGED=0" >> "$GITHUB_ENV"
+          else
+            git commit -q -m "Data $(date -u +%Y-%m-%dT%H:%MZ)"
+            # The local daily briefing may have pushed meanwhile; it touches only briefings/.
+            if git ls-remote --exit-code --heads origin data > /dev/null; then
+              git pull -q --rebase origin data
+            fi
+            git push -q origin data
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/setup-node@v7
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build the site
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+        working-directory: site
+        env:
+          MARE_DATA_DIR: ${{ github.workspace }}/data
+          ASTRO_TELEMETRY_DISABLED: "1"
+        run: |
+          npm ci --no-audit --no-fund
+          npx astro build
+
+      - uses: actions/upload-pages-artifact@v5
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+        with:
+          path: site/dist
+
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        if: env.CHANGED == '1' || github.event_name != 'schedule'
+
+      - name: Report problems
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e
+          uv run python -m mare.check --data data --since "$RUN_START" --body problems.md
+          code=$?
+          set -e
+          open=$(gh issue list --label data-problem --state open --json number --jq '.[0].number')
+          if [ -s problems.md ]; then
+            gh label create data-problem --color C4462F --description "A tracked series is not current" --force > /dev/null
+            if [ -z "$open" ]; then
+              gh issue create --title "Data problems" --label data-problem --body-file problems.md
+            else
+              gh issue edit "$open" --body-file problems.md
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Every series is current again."
+          fi
+          exit $code

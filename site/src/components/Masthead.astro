@@ -1,0 +1,274 @@
+---
+// The nameplate, newspaper style: "Maré" across the page with the tide moving
+// inside the letters, the date and edition time in the ears, and below it the
+// section bar, which sticks to the top of the window.
+import type { Data, Lang } from "../lib/data";
+import { longDate, timeLisbon } from "../lib/format";
+import { SECTIONS, T } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+  data: Data;
+  built: Date;
+}
+const { lang, data, built } = Astro.props;
+const tr = T[lang];
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const other = lang === "pt" ? `${base}en/` : base;
+const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s));
+---
+
+<header class="masthead">
+  <div class="wrap plate">
+    <p class="ear ear-l">
+      <span class="kicker">{longDate(built, lang)}</span>
+      <span class="kicker">{tr.updated} <time datetime={built.toISOString()}>{timeLisbon(built)}</time></span>
+    </p>
+    <h1 class="nameplate display" aria-label="Maré">
+      <span class="wordmark" data-text="Maré" data-wordmark>Maré</span>
+    </h1>
+    <p class="ear ear-r">
+      <span class="tagline">{tr.tagline}</span>
+    </p>
+  </div>
+  <div class="secbar" data-secbar>
+    <div class="wrap secbar-in">
+      <a class="mini display" href={base + (lang === "en" ? "en/" : "")} aria-label="Maré">Maré</a>
+      <nav aria-label={tr.nav}>
+        <ul>
+          {
+            present.map((s, i) => (
+              <li>
+                <a href={`#${s}`} data-spy={s}>
+                  <span class="n">{String(i + 1).padStart(2, "0")}</span>
+                  {tr.sections[s]}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <div class="tools">
+        <a class="lang" href={other} hreflang={lang === "pt" ? "en" : "pt-PT"}>{lang === "pt" ? "EN" : "PT"}</a>
+        <button class="theme" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+            <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+  .masthead {
+    position: relative;
+  }
+  .plate {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    gap: 1.5rem;
+    padding-top: clamp(18px, 3vw, 36px);
+    padding-bottom: clamp(6px, 1vw, 12px);
+    border-bottom: 1px solid var(--ink);
+  }
+  .ear {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding-bottom: 1.4rem;
+  }
+  .ear-r {
+    text-align: right;
+    align-items: flex-end;
+  }
+  .tagline {
+    font-family: var(--f-display);
+    font-style: italic;
+    font-size: var(--step-1);
+    line-height: 1.25;
+    max-width: 22ch;
+    color: var(--ink-2);
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .nameplate {
+    font-size: clamp(5.2rem, 17vw, 15.5rem);
+    line-height: 0.8;
+    font-weight: 560;
+    letter-spacing: -0.045em;
+    font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
+    padding-bottom: 0.06em;
+  }
+  .wordmark {
+    position: relative;
+    display: inline-block;
+    color: var(--ink);
+  }
+  /* The tide inside the letters: the same word in cobalt, masked below a wave
+     that slides sideways and rises and falls. */
+  .wordmark::after {
+    content: attr(data-text);
+    position: absolute;
+    inset: 0;
+    color: var(--azul);
+    -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'><path d='M0 150 C 75 120, 150 120, 225 150 S 375 180, 450 150 S 525 120, 600 150 L600 300 L0 300 Z' fill='black'/></svg>");
+    mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'><path d='M0 150 C 75 120, 150 120, 225 150 S 375 180, 450 150 S 525 120, 600 150 L600 300 L0 300 Z' fill='black'/></svg>");
+    -webkit-mask-size: 60% 170%;
+    mask-size: 60% 170%;
+    -webkit-mask-repeat: repeat-x;
+    mask-repeat: repeat-x;
+    -webkit-mask-position: 0 40%;
+    mask-position: 0 40%;
+    animation: tide-x 9s linear infinite, tide-y 13s ease-in-out infinite alternate;
+  }
+  @keyframes tide-x {
+    to {
+      -webkit-mask-position-x: 150%;
+      mask-position-x: 150%;
+    }
+  }
+  @keyframes tide-y {
+    from {
+      -webkit-mask-position-y: 22%;
+      mask-position-y: 22%;
+    }
+    to {
+      -webkit-mask-position-y: 62%;
+      mask-position-y: 62%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .wordmark::after {
+      animation: none;
+    }
+  }
+
+  .secbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: color-mix(in oklab, var(--paper) 86%, transparent);
+    backdrop-filter: blur(10px) saturate(1.2);
+    -webkit-backdrop-filter: blur(10px) saturate(1.2);
+    border-bottom: 1px solid var(--rule);
+  }
+  .secbar-in {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: 52px;
+  }
+  .mini {
+    font-size: 1.45rem;
+    font-weight: 600;
+    text-decoration: none;
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.35s, transform 0.35s;
+    pointer-events: none;
+    flex: none;
+  }
+  :global(.secbar.stuck) .mini {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+  nav {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask-image: linear-gradient(90deg, #000 85%, transparent);
+  }
+  nav::-webkit-scrollbar {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+  }
+  nav a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4em;
+    padding: 0.4rem 0.7rem;
+    border-radius: 99px;
+    text-decoration: none;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+    transition: background 0.2s, color 0.2s;
+  }
+  nav a .n {
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    color: var(--ink-3);
+  }
+  nav a:hover,
+  nav a:global(.on) {
+    background: var(--azul-wash);
+    color: var(--azul);
+  }
+  .tools {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+    flex: none;
+  }
+  .lang,
+  .theme {
+    display: inline-grid;
+    place-items: center;
+    height: 34px;
+    min-width: 34px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink);
+    font: 600 0.78rem/1 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .lang:hover,
+  .theme:hover {
+    border-color: var(--azul);
+    color: var(--azul);
+  }
+
+  @media (max-width: 760px) {
+    .plate {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      text-align: center;
+      gap: 0.6rem;
+    }
+    .ear {
+      padding-bottom: 0;
+      align-items: center;
+      text-align: center;
+    }
+    .ear-l {
+      order: 0;
+      flex-direction: row;
+      gap: 0.8rem;
+    }
+    .nameplate {
+      order: 1;
+    }
+    .ear-r {
+      order: 2;
+      padding-bottom: 0.9rem;
+    }
+    .tagline {
+      max-width: none;
+    }
+  }
+</style>

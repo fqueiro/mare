@@ -1,0 +1,22 @@
+# Maré
+
+A running read on the Portuguese economy: growth, jobs, prices, housing, interest rates, public finances and convergence with Europe, updated as the numbers are published. In Portuguese and English at **https://fqueiro.github.io/mare/**.
+
+## How it works
+
+- [`tracking.toml`](tracking.toml) lists every series the dashboard tracks: its source, frequency and how late a new value may be before it is marked overdue.
+- A GitHub Actions workflow ([`update.yml`](.github/workflows/update.yml)) fetches the series from the official sources several times a day, stores them on the [`data`](../../tree/data) branch, and rebuilds and publishes the site when anything changes.
+- A series whose source fails or stops updating keeps its last published value on the page, with its date and an overdue mark, and is listed in the repository's "Data problems" issue until it is current again.
+- Sentences under the figures are written by rule from the data. The daily briefing is written with the help of an AI model and its figures are checked against the data before publication.
+
+## Sources
+
+Statistics Portugal (INE), Banco de Portugal (BPstat), Eurostat and the European Central Bank, among others; each chart links to its source.
+
+## Running it locally
+
+```sh
+uv run python -m mare.fetch --data ~/.local/share/mare/data   # fetch the series
+uv run python scripts/build_local.py                           # build the site
+cd ~/.local/share/mare/build/site && npx astro preview         # http://localhost:4321/mare/
+```

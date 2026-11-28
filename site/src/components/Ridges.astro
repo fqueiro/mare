@@ -1,0 +1,156 @@
+---
+// Europe's inflation as a ridgeline: one wave per economy since 2019, the
+// northern countries at the back, Portugal at the front in cobalt. Each ridge is
+// filled with paper so the waves in front hide those behind.
+import type { Data, Lang, Series } from "../lib/data";
+import { MONTHS_SHORT, num, period } from "../lib/format";
+import { COUNTRY } from "../lib/i18n";
+
+interface Props {
+  s: Series;
+  data: Data;
+  lang: Lang;
+  from?: string;
+}
+const { s, data, lang, from = "2019-01" } = Astro.props;
+const back = [...(data.countries.north ?? []), ...(data.countries.east ?? []), ...(data.countries.south ?? [])];
+const order = [...back, ...(data.countries.reference ?? []), "PT"].filter((g) => (s.values[g] ?? []).length);
+const periods = (s.values.PT ?? []).map((o) => o[0]).filter((p) => p >= from);
+const W = 1000;
+const left = 64;
+const right = 990;
+const gap = 17;
+const top = 150;
+const H = top + gap * (order.length - 1) + 44;
+const maxV = Math.max(...order.flatMap((g) => s.values[g].filter(([p]) => p >= from).map((o) => o[1])));
+const k = (gap * 7.5) / maxV;
+const xAt = (i: number) => left + ((right - left) * i) / Math.max(1, periods.length - 1);
+const r1 = (v: number) => Math.round(v * 10) / 10;
+const display = (g: string) => (g === "EL" ? "GR" : g === "EA" ? "€" : g);
+
+const ridges = order.map((g, row) => {
+  const base = top + row * gap;
+  const m = new Map(s.values[g]);
+  const pts = periods.map((p, i) => [xAt(i), base - k * (m.get(p) ?? 0)] as [number, number]);
+  const d = "M" + pts.map(([x, y]) => `${r1(x)} ${r1(y)}`).join("L");
+  const fill = `${d}L${r1(pts[pts.length - 1][0])} ${base + 3}L${r1(pts[0][0])} ${base + 3}Z`;
+  const last = s.values[g].filter(([p]) => p >= from).at(-1);
+  return { g, base, d, fill, group: g === "PT" ? "pt" : data.groupOf[g], last };
+});
+const years: { x: number; label: string }[] = [];
+periods.forEach((p, i) => {
+  if (p.endsWith("-01")) years.push({ x: xAt(i), label: p.slice(0, 4) });
+});
+const pt = ridges.find((r) => r.g === "PT");
+const firstP = periods[0];
+const lastP = periods[periods.length - 1];
+const caption =
+  lang === "pt"
+    ? `Inflação homóloga (IHPC), ${period(firstP, "M", lang, "short")} a ${period(lastP, "M", lang, "short")}, em ${order.length - 1} economias europeias. Portugal à frente.`
+    : `Annual inflation (HICP), ${period(firstP, "M", lang, "short")} to ${period(lastP, "M", lang, "short")}, in ${order.length - 1} European economies. Portugal in front.`;
+---
+
+<figure class="ridges" data-ridges>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={caption}>
+    {
+      ridges.map((r) => (
+        <g class={`ridge g-${r.group}`} data-geo={r.g}>
+          <title>{`${COUNTRY[r.g]?.[lang] ?? r.g}: ${r.last ? num(r.last[1], lang, 1) + "% (" + period(r.last[0], "M", lang, "short") + ")" : ""}`}</title>
+          <path class="fill" d={r.fill} />
+          <path class="line" d={r.d} pathLength="1" />
+          <text class="lbl" x={left - 12} y={r.base + 4} text-anchor="end">
+            {display(r.g)}
+          </text>
+        </g>
+      ))
+    }
+    <g class="years">
+      {
+        years.map((y) => (
+          <text x={y.x} y={H - 8} text-anchor="middle">
+            {y.label}
+          </text>
+        ))
+      }
+    </g>
+    {
+      pt?.last && (
+        <text class="pt-end" x={right} y={pt.base - k * pt.last[1] - 12} text-anchor="end">
+          {`${num(pt.last[1], lang, 1)}%`}
+        </text>
+      )
+    }
+  </svg>
+  <figcaption class="kicker">{caption}</figcaption>
+</figure>
+
+<style>
+  .ridges {
+    margin: 0;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .fill {
+    fill: var(--paper);
+  }
+  .line {
+    fill: none;
+    stroke: var(--ink-3);
+    stroke-width: 1.1;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+    transition: stroke 0.25s, stroke-width 0.25s;
+  }
+  .g-south .line {
+    stroke: color-mix(in oklab, var(--south) 75%, var(--ink-3));
+  }
+  .g-north .line {
+    stroke: color-mix(in oklab, var(--north) 70%, var(--ink-3));
+  }
+  .g-east .line {
+    stroke: color-mix(in oklab, var(--east) 70%, var(--ink-3));
+  }
+  .g-reference .line {
+    stroke: var(--ink);
+    stroke-dasharray: 0.006 0.004;
+  }
+  .g-pt .fill {
+    fill: color-mix(in oklab, var(--azul) 14%, var(--paper));
+  }
+  .g-pt .line {
+    stroke: var(--azul);
+    stroke-width: 2.6;
+  }
+  .lbl {
+    font: 500 11px var(--f-mono);
+    fill: var(--ink-3);
+    letter-spacing: 0.06em;
+  }
+  .g-pt .lbl {
+    fill: var(--azul);
+    font-weight: 700;
+  }
+  .ridge:hover .line {
+    stroke-width: 2.4;
+    stroke: var(--ink);
+  }
+  .ridge:hover .lbl {
+    fill: var(--ink);
+  }
+  .years text {
+    font: 11px var(--f-mono);
+    fill: var(--ink-3);
+  }
+  .pt-end {
+    font: 600 15px var(--f-mono);
+    fill: var(--azul);
+  }
+  figcaption {
+    margin-top: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: none;
+  }
+</style>

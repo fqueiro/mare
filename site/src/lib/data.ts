@@ -1,0 +1,80 @@
+// Load tracking.toml (what is tracked) and the data branch (what was fetched).
+// The data folder comes from MARE_DATA_DIR; the build stops if it is not set.
+import fs from "node:fs";
+import path from "node:path";
+import { parse } from "smol-toml";
+
+export type Lang = "pt" | "en";
+export type Obs = [string, number];
+export type Freq = "D" | "W" | "M" | "Q" | "A";
+export type State = "ok" | "overdue" | "error" | "missing";
+
+export interface Status {
+  state: State;
+  last_period?: string;
+  due?: string;
+  changed_at?: string;
+  message?: string;
+  since?: string;
+}
+
+export interface Series {
+  id: string;
+  section: string;
+  headline: boolean;
+  compare: boolean;
+  name: Record<Lang, string>;
+  note: Record<Lang, string>;
+  unit: string;
+  show: "level" | "yoy" | "change";
+  freq: Freq;
+  lag: number;
+  topics: string[];
+  source?: { name: string; url: string };
+  values: Record<string, Obs[]>;
+  status: Status;
+}
+
+export interface Data {
+  series: Series[];
+  countries: Record<string, string[]>;
+  groupOf: Record<string, string>;
+  dir: string;
+}
+
+let cache: Data | null = null;
+
+export function load(): Data {
+  if (cache) return cache;
+  const root = path.resolve(process.cwd(), "..");
+  const raw = parse(fs.readFileSync(path.join(root, "tracking.toml"), "utf8")) as any;
+  const dir = process.env.MARE_DATA_DIR;
+  if (!dir) throw new Error("MARE_DATA_DIR is not set: point it at a checkout of the data branch");
+  const statusPath = path.join(dir, "status.json");
+  if (!fs.existsSync(statusPath)) throw new Error(`${statusPath} is missing`);
+  const status = JSON.parse(fs.readFileSync(statusPath, "utf8"));
+  const series: Series[] = raw.series.map((s: any) => {
+    const file = path.join(dir, "series", `${s.id}.json`);
+    const doc = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+    return {
+      ...s,
+      headline: Boolean(s.headline),
+      compare: Boolean(s.compare),
+      topics: s.topics ?? [],
+      source: doc?.meta.source,
+      values: doc?.values ?? {},
+      status: status[s.id] ?? { state: "missing" },
+    };
+  });
+  const groupOf: Record<string, string> = {};
+  for (const [g, list] of Object.entries(raw.countries as Record<string, string[]>)) {
+    for (const c of list) groupOf[c] = g;
+  }
+  cache = { series, countries: raw.countries, groupOf, dir };
+  return cache;
+}
+
+export function readJSON<T>(rel: string): T | null {
+  const file = path.join(load().dir, rel);
+  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as T) : null;
+}
