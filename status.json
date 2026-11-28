@@ -11,6 +11,7 @@
  "bond10y_m": {
   "last_period": "2026-10",
   "due": "2026-12-20",
+  "changed_at": "2026-11-28T23:21:41Z",
   "state": "ok"
  },
  "ca_balance_q": {
@@ -62,6 +63,7 @@
  "core_hicp": {
   "last_period": "2026-10",
   "due": "2026-12-25",
+  "changed_at": "2026-11-28T23:21:25Z",
   "state": "ok"
  },
  "cpi": {
@@ -202,6 +204,7 @@
  "gdp_growth": {
   "last_period": "2026-Q3",
   "due": "2027-02-21",
+  "changed_at": "2026-11-28T23:19:32Z",
   "state": "ok"
  },
  "gdp_nominal_q": {
@@ -212,11 +215,13 @@
  "gdp_pps": {
   "last_period": "2025",
   "due": "2027-07-19",
+  "changed_at": "2026-11-28T23:21:59Z",
   "state": "ok"
  },
  "gdp_qoq": {
   "last_period": "2026-Q3",
   "due": "2027-02-21",
+  "changed_at": "2026-11-28T23:19:31Z",
   "state": "ok"
  },
  "gdp_yoy": {
@@ -258,15 +263,17 @@
  "gov_balance": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
+  "changed_at": "2026-11-28T23:21:50Z",
   "state": "ok"
  },
  "gov_debt": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
+  "changed_at": "2026-11-28T23:21:52Z",
   "state": "ok"
  },
  "hicp": {
-  "changed_at": "2026-11-28T13:28:03Z",
+  "changed_at": "2026-11-28T23:21:23Z",
   "last_period": "2026-10",
   "due": "2026-12-20",
   "state": "ok"
@@ -274,6 +281,7 @@
  "house_prices": {
   "last_period": "2026-Q2",
   "due": "2027-01-08",
+  "changed_at": "2026-11-28T23:21:33Z",
   "state": "ok"
  },
  "hpi": {
@@ -380,6 +388,7 @@
  "productivity_hour": {
   "last_period": "2025",
   "due": "2027-07-19",
+  "changed_at": "2026-11-28T23:21:59Z",
   "state": "ok"
  },
  "psi_daily": {
@@ -457,6 +466,7 @@
  "unemployment_eu": {
   "last_period": "2026-09",
   "due": "2026-12-10",
+  "changed_at": "2026-11-28T23:21:07Z",
   "state": "ok"
  },
  "unemployment_youth": {
@@ -470,6 +480,7 @@
  "vacancy_rate": {
   "last_period": "2026-Q1",
   "due": "2026-09-24",
+  "changed_at": "2026-11-28T23:21:10Z",
   "state": "overdue",
   "message": "next value was due by 2026-09-24, latest is 2026-Q1",
   "since": "2026-11-28T14:33:56Z",

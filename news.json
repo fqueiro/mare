@@ -1,12 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-11-28T22:43:06Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Assembleia Municipal de Ferreira do Zêzere rejeita prospeção de ouro em nome da proteção da água",
+   "url": "https://expresso.pt/economia/2026-11-28-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-em-nome-da-protecao-da-agua-0f1cee01"
+  },
+  {
    "date": "2026-11-28T22:23:30Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Prospeção de ouro chumbada em Ferreira do Zêzere",
    "url": "https://observador.pt/2026/11/28/a-agua-e-o-ouro-do-seculo-xxi-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-devido-a-riscos-ambientais/"
+  },
+  {
+   "date": "2026-11-28T22:14:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "22h. PCP diz que problema do OE está na exequibilidade",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1907/"
   },
   {
    "date": "2026-11-28T22:12:00Z",
@@ -137,14 +153,6 @@
    "url": "https://eco.sapo.pt/2026/11/28/carneiro-pressiona-montenegro-a-aplicar-medidas-do-oe-e-aponta-caminho-a-seguro/"
   },
   {
-   "date": "2026-11-28T12:43:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carneiro pede intervenção de Seguro",
-   "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/"
-  },
-  {
    "date": "2026-11-28T11:00:24Z",
    "source": "ECO",
    "kind": "press",
@@ -231,14 +239,6 @@
    "lang": "pt",
    "title": "Um em cada oito portugueses já recorre regularmente ao “Compre Agora, Pague Depois”",
    "url": "https://expresso.pt/economia/2026-11-27-estudo-revela-que-cerca-de-45-dos-portugueses-estao-dispostos-a-fazer-compras-se-puder-comprar-e-pagar-depois-54b532cb"
-  },
-  {
-   "date": "2026-11-27T08:06:04Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Black Friday com falsos descontos. Deco alerta para campanhas enganadoras",
-   "url": "https://expresso.pt/economia/2026-11-27-black-friday-com-falsos-descontos.-deco-alerta-para-campanhas-enganadoras-015d4a9c"
   },
   {
    "date": "2026-11-26T10:55:00Z",
