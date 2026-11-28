@@ -1,4 +1,7 @@
-// Chart geometry, computed at build time.
+// Chart geometry. It runs at build time and in the browser, where a chart is
+// redrawn for another time range, so nothing here reads files: lib/chartdata.ts
+// gathers a series' input at build time, and the browser fetches the same input
+// from chart/<id>.json.
 //
 // Lines live in a 1000 x 1000 box drawn with preserveAspectRatio="none" and
 // non-scaling strokes, so a chart can take any shape (wide on a desk, taller on
@@ -7,7 +10,7 @@ import { quantile } from "d3-array";
 import { scaleLinear } from "d3-scale";
 import { curveMonotoneX, line } from "d3-shape";
 import { t, yoy } from "./calc";
-import { comparators, type Data, type Freq, type Obs, type Series } from "./data";
+import type { ChartEvent, Freq, Lang, Obs, Ref, Series } from "./data";
 
 export interface Line {
   geo: string;
@@ -15,6 +18,18 @@ export interface Line {
   d: string;
   end: { x: number; y: number; v: number } | null;
 }
+
+/** What a chart is drawn from: values already as charted (lib/chartdata.ts). */
+export interface ChartInput {
+  freq: Freq;
+  pt: Obs[];
+  /** Comparator countries, Portugal excluded. */
+  others: [string, Obs[]][];
+  groupOf: Record<string, string>;
+  refs: Ref[];
+  events: ChartEvent[];
+}
+
 export interface ChartModel {
   lines: Line[]; // comparators and reference, drawn behind
   pt: Line;
@@ -22,10 +37,17 @@ export interface ChartModel {
   yTicks: { v: number; y: number }[];
   xTicks: { label: string; x: number }[];
   clipped: boolean;
+  /** Reference lines inside the scale, in percent from the top. */
+  refs: { v: number; y: number; label: string }[];
+  /** Events inside the window: a band from x0 to x1, or a line at x0 when x1 is null (percent). */
+  events: { x0: number; x1: number | null; label: string }[];
   hover: { p: string[]; x: number[]; s: Record<string, (number | null)[]>; yd: [number, number] };
 }
 
-const WINDOW: Record<Freq, number> = { D: 3, W: 5, M: 10, Q: 15, A: 26 };
+/** The years a chart shows by default. */
+export const WINDOW: Record<Freq, number> = { D: 3, W: 5, M: 10, Q: 15, A: 26 };
+/** The other spans a reader can pick, besides the whole series. */
+export const RANGES: Record<Freq, number[]> = { D: [1, 3, 10], W: [1, 5], M: [1, 5, 10], Q: [5, 15], A: [10] };
 // Coordinates in whole units of the 1000-wide box: a tenth of a percent of the
 // chart, finer than a pixel at any width the page uses.
 const r1 = (v: number) => Math.round(v);
@@ -41,6 +63,9 @@ const MAX_COMPARATOR = 150;
 // Lines with more points than this are drawn straight: a monotone curve looks
 // the same there and its Bézier commands triple the path data.
 const SMOOTH_UP_TO = 150;
+// A reference value is brought into the scale when that widens it by at most
+// half; one further out is left off rather than drawn at the edge.
+const REF_STRETCH = 0.5;
 
 /** Every k-th observation, keeping the last, so a line has at most `max` points. */
 function thin(obs: Obs[], max = MAX_POINTS): Obs[] {
@@ -69,39 +94,50 @@ export function relPath(pts: [number, number][]): string {
   return out;
 }
 
-export function windowed(obs: Obs[], freq: Freq, years = WINDOW[freq]): Obs[] {
-  if (!obs.length) return obs;
-  const end = t(obs[obs.length - 1][0], freq);
-  return obs.filter(([p]) => t(p, freq) >= end - years);
-}
-
 /** What a chart draws: the change on a year earlier for series that lead with it
  *  (it also removes seasonal swings, such as June and December bonuses), else the level. */
 export function charted(s: Series, obs: Obs[]): Obs[] {
   return s.show === "yoy" ? yoy(obs, s.freq) : obs;
 }
 
-export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): ChartModel | null {
-  const ptAll = charted(s, s.values.PT ?? []);
+/** Start and end of a month "YYYY-MM" in numeric years. */
+function monthSpan(p: string): [number, number] {
+  const y = +p.slice(0, 4);
+  const m = +p.slice(5, 7);
+  return [y + (m - 1) / 12, y + m / 12];
+}
+
+/** The chart over the last `years` (Infinity: the whole series). */
+export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.freq]): ChartModel | null {
+  const { freq, groupOf } = input;
+  const ptAll = input.pt;
   if (ptAll.length < 2) return null;
-  const tEnd = t(ptAll[ptAll.length - 1][0], s.freq);
+  const tEnd = t(ptAll[ptAll.length - 1][0], freq);
   // The window is a maximum: a shorter series fills the width from its first period.
-  const tStart = Math.max(tEnd - years, t(ptAll[0][0], s.freq));
-  const inWin = (obs: Obs[]) => obs.filter(([p]) => t(p, s.freq) >= tStart && t(p, s.freq) <= tEnd + 1e-9);
+  const tStart = Math.max(tEnd - years, t(ptAll[0][0], freq));
+  const inWin = (obs: Obs[]) => obs.filter(([p]) => t(p, freq) >= tStart && t(p, freq) <= tEnd + 1e-9);
   const pt = thin(inWin(ptAll));
-  const others = comparators(s, data)
-    .map(([g, obs]) => [g, thin(inWin(charted(s, obs)), MAX_COMPARATOR)] as [string, Obs[]])
+  if (pt.length < 2) return null;
+  const others = input.others
+    .map(([g, obs]) => [g, thin(inWin(obs), MAX_COMPARATOR)] as [string, Obs[]])
     .filter(([, obs]) => obs.length > 0);
   const withPeers = others.length > 0;
 
   // y range: Portugal and the reference in full, other countries' central 90%.
-  const firm = [...pt, ...others.filter(([g]) => data.groupOf[g] === "reference").flatMap(([, o]) => o)].map((o) => o[1]);
-  const loose = others.filter(([g]) => data.groupOf[g] !== "reference").flatMap(([, o]) => o.map((x) => x[1]));
+  const firm = [...pt, ...others.filter(([g]) => groupOf[g] === "reference").flatMap(([, o]) => o)].map((o) => o[1]);
+  const loose = others.filter(([g]) => groupOf[g] !== "reference").flatMap(([, o]) => o.map((x) => x[1]));
   let lo = Math.min(...firm);
   let hi = Math.max(...firm);
   if (loose.length) {
     lo = Math.min(lo, quantile(loose, 0.05)!);
     hi = Math.max(hi, quantile(loose, 0.95)!);
+  }
+  // Reference values close enough to the data join the scale.
+  const span0 = hi - lo || 1;
+  const refsIn = input.refs.filter((r) => r.value >= lo - REF_STRETCH * span0 && r.value <= hi + REF_STRETCH * span0);
+  for (const r of refsIn) {
+    lo = Math.min(lo, r.value);
+    hi = Math.max(hi, r.value);
   }
   // Positive values near zero start the axis at zero, and padding never takes
   // the axis below zero for values that are not negative.
@@ -117,9 +153,9 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
   // Portugal's line: a smooth curve when sparse, else straight segments; the
   // comparators, faint, always straight. Straight lines are written as relative
   // moves (relPath), about half the size of absolute coordinates.
-  const xy = (o: Obs) => [x(t(o[0], s.freq)), y(o[1])] as [number, number];
+  const xy = (o: Obs) => [x(t(o[0], freq)), y(o[1])] as [number, number];
   const smooth = line<Obs>()
-    .x((o) => r1(x(t(o[0], s.freq))))
+    .x((o) => r1(x(t(o[0], freq))))
     .y((o) => r1(y(o[1])))
     .curve(curveMonotoneX);
   const path = (obs: Obs[], curved: boolean) => (obs.length < 2 ? "" : curved ? (smooth(obs) ?? "") : relPath(obs.map(xy)));
@@ -127,9 +163,9 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
     const last = obs[obs.length - 1];
     return {
       geo,
-      group: geo === "PT" ? "pt" : data.groupOf[geo] ?? "other",
+      group: geo === "PT" ? "pt" : groupOf[geo] ?? "other",
       d: path(obs, curved),
-      end: last ? { x: x(t(last[0], s.freq)) / 10, y: y(last[1]) / 10, v: last[1] } : null,
+      end: last ? { x: x(t(last[0], freq)) / 10, y: y(last[1]) / 10, v: last[1] } : null,
     };
   };
   const lines = others.map(([g, obs]) => mk(g, obs, false));
@@ -137,36 +173,49 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
   // The area under a single series reuses its line and closes it along the zero
   // line when the series crosses it, else along the bottom.
   const base = dLo < 0 && dHi > 0 ? r1(y(0)) : 1000;
-  const fill =
+  const area =
     withPeers || !ptLine.d
       ? null
-      : `${ptLine.d}L${r1(x(t(pt[pt.length - 1][0], s.freq)))} ${base}L${r1(x(t(pt[0][0], s.freq)))} ${base}Z`;
+      : `${ptLine.d}L${r1(x(t(pt[pt.length - 1][0], freq)))} ${base}L${r1(x(t(pt[0][0], freq)))} ${base}Z`;
 
   const span = tEnd - tStart;
-  const step = span <= 6 ? 1 : span <= 12 ? 2 : 5;
+  const step = span <= 6 ? 1 : span <= 12 ? 2 : span <= 30 ? 5 : 10;
   const xTicks: ChartModel["xTicks"] = [];
   for (let yr = Math.ceil(tStart); yr <= tEnd; yr++) {
     if (yr % step === 0) xTicks.push({ label: String(yr), x: x(yr) / 10 });
   }
   const yTicks = y.ticks(5).map((v) => ({ v, y: y(v) / 10 }));
 
+  const refs = refsIn.map((r) => ({ v: r.value, y: pct1(y(r.value) / 10), label: r.label[lang] }));
+  const events: ChartModel["events"] = [];
+  for (const ev of input.events) {
+    const a = monthSpan(ev.from)[0];
+    const b = ev.to ? monthSpan(ev.to)[1] : null;
+    if (b === null) {
+      if (a >= tStart && a <= tEnd) events.push({ x0: pct1(x(a) / 10), x1: null, label: ev.label[lang] });
+    } else if (b > tStart && a < tEnd) {
+      events.push({ x0: pct1(x(Math.max(a, tStart)) / 10), x1: pct1(x(Math.min(b, tEnd)) / 10), label: ev.label[lang] });
+    }
+  }
+
   // Hover table: Portugal's periods, with every country's value on each.
   const periods = pt.map((o) => o[0]);
   const s2: Record<string, (number | null)[]> = { PT: pt.map((o) => r3(o[1])) };
   for (const [g] of others) {
-    // Comparators may be thinned on other dates: look up the full window.
-    const full = charted(s, comparators(s, data).find(([c]) => c === g)![1]);
-    const m = new Map(full);
+    // Comparators may be thinned on other dates: look up the full series.
+    const m = new Map(input.others.find(([c]) => c === g)![1]);
     s2[g] = periods.map((p) => (m.has(p) ? r3(m.get(p)!) : null));
   }
   return {
     lines,
     pt: ptLine,
-    area: fill,
+    area,
     yTicks,
     xTicks,
     clipped,
-    hover: { p: periods, x: periods.map((p) => pct1(x(t(p, s.freq)) / 10)), s: s2, yd: [dLo, dHi] },
+    refs,
+    events,
+    hover: { p: periods, x: periods.map((p) => pct1(x(t(p, freq)) / 10)), s: s2, yd: [dLo, dHi] },
   };
 }
 

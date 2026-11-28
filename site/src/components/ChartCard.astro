@@ -1,11 +1,18 @@
 ---
 // One series: its latest figure, a chart of Portugal (cobalt) over the
-// comparator countries (faint, coloured by group), and its source and status.
-import { figure } from "../lib/calc";
-import { chartModel } from "../lib/chart";
+// comparator countries (faint, coloured by group), Portugal's place among them,
+// what the series measures, and its source, status and data. The chart's
+// markup comes from lib/plot.ts, which the browser reuses to redraw it for
+// another time range (scripts/ranges.ts).
+import "../styles/plot.css";
+import { figure, t } from "../lib/calc";
+import { chartCore, RANGES, WINDOW } from "../lib/chart";
+import { chartInput, plotMeta } from "../lib/chartdata";
 import { shownState, type Data, type Lang, type Series } from "../lib/data";
-import { ago, num, period, unitHead, unitTail, withUnit } from "../lib/format";
-import { COUNTRY, T } from "../lib/i18n";
+import { ago, num, period, unitHead, unitTail } from "../lib/format";
+import { T } from "../lib/i18n";
+import { plotHTML } from "../lib/plot";
+import { rankLine } from "../lib/rank";
 import { partText, story } from "../lib/sentences";
 
 interface Props {
@@ -16,24 +23,24 @@ interface Props {
 }
 const { s, data, lang, built } = Astro.props;
 const tr = T[lang];
-const m = chartModel(s, data);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const input = chartInput(s, data);
+const meta = plotMeta(s, lang);
+const m = chartCore(input, lang);
 const f = figure(s);
 const sto = story(s, lang);
+const rank = rankLine(s, data, lang, meta.digits);
 const hasPeers = s.compare || !!s.peers;
 const groups = hasPeers ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
-const step = m && m.yTicks.length > 1 ? Math.abs(m.yTicks[1].v - m.yTicks[0].v) : 1;
-const tickDigits = Math.max(0, Math.min(2, -Math.floor(Math.log10(step) + 1e-9)));
-const hover = m
-  ? JSON.stringify({
-      ...m.hover,
-      unit: s.show === "yoy" ? "pct" : s.unit,
-      digits: s.show === "yoy" ? 1 : (f?.digits ?? 1),
-      freq: s.freq,
-      lang,
-      names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, COUNTRY[g]?.[lang] ?? g])),
-      groupOf: data.groupOf,
-    })
-  : "";
+
+// Time ranges: the spans shorter than the whole series, and the whole series.
+const full = input.pt.length > 1 ? t(input.pt[input.pt.length - 1][0], s.freq) - t(input.pt[0][0], s.freq) : 0;
+const spans = RANGES[s.freq].filter((y) => y < full);
+const ranges = full > (spans[0] ?? Infinity) ? [...spans, Infinity] : [];
+const current = WINDOW[s.freq] < full ? WINDOW[s.freq] : Infinity;
+const rangeLabel = (y: number) => (y === Infinity ? tr.rangeAll : `${y}${tr.yearsShort}`);
+const rangeAria = (y: number) => (y === Infinity ? tr.rangeAll : y === 1 ? tr.lastYear : tr.lastYears.replace("{n}", String(y)));
+
 const st = s.status;
 const state = shownState(s, built);
 const stateText =
@@ -44,7 +51,7 @@ const stateText =
       : null;
 ---
 
-<article class="card" id={`s-${s.id}`} data-state={state} data-chart={s.id}>
+<article class="card" id={`s-${s.id}`} data-state={state} data-chart={s.id} data-name={s.name[lang]} data-src={s.source?.name ?? ""}>
   <header class="card-head">
     <h3 class="card-title display" data-split="title">{s.name[lang]}</h3>
     <p class="card-note">{s.note[lang]}</p>
@@ -67,49 +74,28 @@ const stateText =
     )
   }
   {sto && <p class="card-say">{sto.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}</p>}
+  {rank && <p class="rank">{rank}</p>}
+  {
+    m && ranges.length > 1 && (
+      <div class="ranges" role="group" aria-label={tr.range}>
+        {ranges.map((y) => (
+          <button type="button" data-years={y === Infinity ? "all" : y} aria-pressed={y === current ? "true" : "false"} aria-label={rangeAria(y)}>
+            {rangeLabel(y)}
+          </button>
+        ))}
+      </div>
+    )
+  }
   {
     m ? (
-      <div class="plot" data-plot data-reveal="plot">
-        <svg class="lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id={`fill-${s.id}`} x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="var(--azul)" stop-opacity="0.22" />
-              <stop offset="1" stop-color="var(--azul)" stop-opacity="0" />
-            </linearGradient>
-          </defs>
-          {m.yTicks.map((tk) => (
-            <line x1="0" x2="1000" y1={tk.y * 10} y2={tk.y * 10} class:list={["grid", { zero: tk.v === 0 }]} />
-          ))}
-          {m.area && <path d={m.area} class="area" fill={`url(#fill-${s.id})`} />}
-          {m.lines.map((l) => (
-            <path d={l.d} class={`ln g-${l.group}`} data-geo={l.geo} />
-          ))}
-          <path d={m.pt.d} class="ln pt" />
-        </svg>
-        <div class="yt" aria-hidden="true">
-          {m.yTicks.map((tk) => (
-            <span style={`top:${tk.y}%`}>{num(tk.v, lang, tickDigits)}</span>
-          ))}
-        </div>
-        <div class="xt" aria-hidden="true">
-          {m.xTicks.map((tk) => (
-            <span style={`left:${tk.x}%`}>{tk.label}</span>
-          ))}
-        </div>
-        {m.pt.end && <span class="end-dot" style={`left:${m.pt.end.x}%;top:${m.pt.end.y}%`} />}
-        <div class="hover" aria-hidden="true">
-          <div class="rule" />
-          <div class="tip" />
-        </div>
-        <script type="application/json" data-hover set:html={hover} />
-      </div>
+      <div class="plot" data-plot data-reveal="plot" data-series={s.id} data-lang={lang} set:html={plotHTML(m, meta)} />
     ) : (
       <p class="nodata">{tr.missing}</p>
     )
   }
   <footer class="card-foot">
     {
-      hasPeers && (
+      hasPeers && m && (
         <ul class="legend">
           <li data-g="pt">
             <i class="sw g-pt" />
@@ -125,12 +111,30 @@ const stateText =
       )
     }
     {m?.clipped && <p class="clip">{tr.clipped}</p>}
+    {
+      s.explain && (
+        <details class="explain">
+          <summary>{tr.whatIs}</summary>
+          <p>{s.explain[lang]}</p>
+        </details>
+      )
+    }
     <p class="src">
       {tr.source}:{" "}
       {s.source ? <a href={s.source.url} rel="noopener">{s.source.name}</a> : "-"}
       {st.changed_at && <span class="muted"> · {ago(st.changed_at, built, lang)}</span>}
       {stateText && <span class="late">{stateText}</span>}
     </p>
+    {
+      m && (
+        <p class="actions">
+          <button type="button" data-act="link">{tr.link}</button>
+          <a href={`${base}data/${s.id}.csv`} download={`mare-${s.id}.csv`}>{tr.csv}</a>
+          <button type="button" data-act="cite">{tr.cite}</button>
+          <span class="said" role="status" aria-live="polite" data-copied={tr.copied} data-failed={tr.copyFailed} data-accessed={tr.accessed} />
+        </p>
+      )
+    }
   </footer>
 </article>
 
@@ -145,6 +149,8 @@ const stateText =
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     min-width: 0;
+    /* The sticky section bar would cover a card reached through its link. */
+    scroll-margin-top: 5rem;
   }
   .card-title {
     font-size: var(--step-2);
@@ -180,12 +186,17 @@ const stateText =
     font-family: var(--f-mono);
     color: var(--azul);
   }
-  .card-say {
+  .card-say,
+  .rank {
     margin-top: -0.4rem;
     font-size: 0.9rem;
     line-height: 1.45;
     color: var(--ink-2);
     max-width: 60ch;
+  }
+  .rank {
+    font-size: 0.84rem;
+    color: var(--ink-3);
   }
   .card-say b {
     font-weight: 600;
@@ -196,131 +207,31 @@ const stateText =
     font-size: 0.78rem;
     color: var(--ink-3);
   }
-  .plot {
-    position: relative;
-    aspect-ratio: 16 / 9;
-    margin: 0.2rem 2.6rem 1.6rem 0;
-    touch-action: pan-y;
+  .ranges {
+    display: flex;
+    gap: 0.25rem;
+    justify-content: flex-end;
+    margin: -0.3rem 2.6rem -0.5rem 0;
   }
-  @media (max-width: 520px) {
-    .plot {
-      aspect-ratio: 4 / 3.4;
-    }
-  }
-  .lines {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    overflow: visible;
-    /* Lines that leave the scale stop at the plot's edge instead of running over
-       the text above; the 1% leaves room for a stroke on the edge. motion.ts
-       reveals the plot with the same inset. */
-    clip-path: inset(-1% 0 -1% 0);
-  }
-  .grid {
-    stroke: var(--rule);
-    stroke-width: 1;
-    vector-effect: non-scaling-stroke;
-    stroke-dasharray: 2 3;
-  }
-  .grid.zero {
-    stroke: var(--ink-3);
-    stroke-dasharray: none;
-  }
-  .ln {
-    fill: none;
-    stroke-width: 1;
-    vector-effect: non-scaling-stroke;
-    stroke-linejoin: round;
-    stroke-linecap: round;
-    opacity: 0.3;
-    transition: opacity 0.25s, stroke-width 0.25s;
-  }
-  .ln.g-south {
-    stroke: var(--south);
-  }
-  .ln.g-north {
-    stroke: var(--north);
-  }
-  .ln.g-east {
-    stroke: var(--east);
-  }
-  .ln.g-reference {
-    stroke: var(--ink);
-    stroke-dasharray: 5 4;
-    opacity: 0.7;
-    stroke-width: 1.4;
-  }
-  .ln.pt {
-    stroke: var(--azul);
-    stroke-width: 2.6;
-    opacity: 1;
-  }
-  :global(.plot.focus) .ln:not(.pt):not(.on) {
-    opacity: 0.08;
-  }
-  :global(.plot.focus) .ln.on {
-    opacity: 0.95;
-    stroke-width: 1.8;
-  }
-  .yt span {
-    position: absolute;
-    right: -2.6rem;
-    width: 2.3rem;
-    transform: translateY(-50%);
-    font-family: var(--f-mono);
-    font-size: 0.7rem;
+  .ranges button {
+    font: 500 0.68rem/1 var(--f-mono);
+    letter-spacing: 0.04em;
     color: var(--ink-3);
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 99px;
+    padding: 0.35em 0.7em;
+    cursor: pointer;
   }
-  .xt span {
-    position: absolute;
-    top: calc(100% + 0.5rem);
-    transform: translateX(-50%);
-    font-family: var(--f-mono);
-    font-size: 0.7rem;
-    color: var(--ink-3);
+  .ranges button:hover,
+  .ranges button:focus-visible {
+    color: var(--ink);
+    border-color: var(--rule);
   }
-  .end-dot {
-    position: absolute;
-    width: 10px;
-    height: 10px;
-    margin: -5px 0 0 -5px;
-    border-radius: 50%;
-    background: var(--azul);
-    box-shadow: 0 0 0 4px color-mix(in oklab, var(--azul) 22%, transparent);
-  }
-  .hover {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.15s;
-  }
-  :global(.plot.hovering) .hover {
-    opacity: 1;
-  }
-  .rule {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 1px;
-    background: var(--ink);
-    opacity: 0.35;
-  }
-  .tip {
-    position: absolute;
-    top: 0;
-    min-width: 9.5rem;
-    padding: 0.55rem 0.7rem;
-    background: var(--paper);
-    border: 1px solid var(--rule);
-    border-radius: 10px;
-    box-shadow: var(--shadow);
-    font-family: var(--f-mono);
-    font-size: 0.74rem;
-    line-height: 1.5;
-    white-space: nowrap;
+  .ranges button[aria-pressed="true"] {
+    color: var(--azul);
+    border-color: color-mix(in oklab, var(--azul) 45%, transparent);
+    background: color-mix(in oklab, var(--azul) 8%, transparent);
   }
   .card-foot {
     display: flex;
@@ -378,7 +289,28 @@ const stateText =
     color: var(--ink-3);
     font-style: italic;
   }
-  .src {
+  .explain {
+    font-size: 0.84rem;
+    color: var(--ink-2);
+  }
+  .explain summary {
+    cursor: pointer;
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+    width: fit-content;
+  }
+  .explain summary:hover {
+    color: var(--ink);
+  }
+  .explain p {
+    margin-top: 0.4rem;
+    max-width: 62ch;
+    line-height: 1.5;
+  }
+  .src,
+  .actions {
     font-family: var(--f-mono);
     font-size: 0.72rem;
     color: var(--ink-3);
@@ -386,6 +318,28 @@ const stateText =
     flex-wrap: wrap;
     gap: 0.3rem;
     align-items: center;
+  }
+  .actions {
+    gap: 0.2rem 0.9rem;
+  }
+  .actions button,
+  .actions a {
+    font: inherit;
+    color: var(--ink-3);
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+  }
+  .actions button:hover,
+  .actions a:hover {
+    color: var(--ink);
+  }
+  .said {
+    color: var(--azul);
   }
   .late {
     margin-left: auto;
@@ -402,5 +356,10 @@ const stateText =
   .card[data-state="overdue"] .big,
   .card[data-state="overdue"] .tail {
     color: var(--ink-3);
+  }
+  @media (max-width: 520px) {
+    .ranges {
+      margin-right: 0;
+    }
   }
 </style>

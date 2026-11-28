@@ -1,0 +1,176 @@
+/* A chart's plot box (lib/plot.ts writes its contents): the cards' charts and
+   the large chart beside the front-page story. Global, because the browser
+   rewrites the box's contents when a reader picks another time range. */
+.plot {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: 0.2rem 2.6rem 1.6rem 0;
+  touch-action: pan-y;
+}
+@media (max-width: 520px) {
+  .plot {
+    aspect-ratio: 4 / 3.4;
+  }
+}
+.plot .lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  /* Lines that leave the scale stop at the plot's edge instead of running over
+     the text above; the 1% leaves room for a stroke on the edge. motion.ts
+     reveals the plot with the same inset. */
+  clip-path: inset(-1% 0 -1% 0);
+}
+.plot .grid {
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 2 3;
+}
+.plot .grid.zero {
+  stroke: var(--ink-3);
+  stroke-dasharray: none;
+}
+.plot .ref {
+  stroke: var(--coral);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 6 4;
+  opacity: 0.75;
+}
+.plot .ev {
+  fill: var(--ink);
+  opacity: 0.05;
+}
+.plot .ev-line {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1 3;
+}
+.plot .ln {
+  fill: none;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.3;
+  transition: opacity 0.25s, stroke-width 0.25s;
+}
+.plot .ln.g-south {
+  stroke: var(--south);
+}
+.plot .ln.g-north {
+  stroke: var(--north);
+}
+.plot .ln.g-east {
+  stroke: var(--east);
+}
+.plot .ln.g-reference {
+  stroke: var(--ink);
+  stroke-dasharray: 5 4;
+  opacity: 0.7;
+  stroke-width: 1.4;
+}
+.plot .ln.pt {
+  stroke: var(--azul);
+  stroke-width: 2.6;
+  opacity: 1;
+}
+.plot.focus .ln:not(.pt):not(.on) {
+  opacity: 0.08;
+}
+.plot.focus .ln.on {
+  opacity: 0.95;
+  stroke-width: 1.8;
+}
+.plot .yt span {
+  position: absolute;
+  right: -2.6rem;
+  width: 2.3rem;
+  transform: translateY(-50%);
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  color: var(--ink-3);
+}
+.plot .xt span {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  transform: translateX(-50%);
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  color: var(--ink-3);
+}
+.plot .marks span {
+  position: absolute;
+  font-family: var(--f-mono);
+  font-size: 0.62rem;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+/* A reference line's label sits just above the line, at the right. */
+.plot .ref-l {
+  right: 0.3rem;
+  transform: translateY(calc(-100% - 2px));
+  color: var(--coral);
+  background: color-mix(in oklab, var(--paper-2) 80%, transparent);
+  padding: 0 0.2em;
+}
+.plot .ev-l {
+  top: 0.25rem;
+  padding-left: 0.3rem;
+  color: var(--ink-3);
+}
+.plot .ev-l.band {
+  overflow: hidden;
+  text-overflow: clip;
+}
+.plot .end-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--azul);
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--azul) 22%, transparent);
+}
+.plot .hover {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.plot.hovering .hover {
+  opacity: 1;
+}
+.plot .rule {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ink);
+  opacity: 0.35;
+}
+.plot .tip {
+  position: absolute;
+  top: 0;
+  min-width: 9.5rem;
+  padding: 0.55rem 0.7rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.plot.loading {
+  opacity: 0.45;
+  transition: opacity 0.2s;
+}

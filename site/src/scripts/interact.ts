@@ -1,6 +1,6 @@
 // Interactions that work with or without motion: the theme switch, the sticky
 // section bar (its wordmark and edge fade), the section highlight in the bar,
-// chart tooltips and legend focus.
+// chart tooltips, legend focus, time ranges and the cards' link and citation.
 import type { Freq, Lang } from "../lib/data";
 import { period, withUnit } from "../lib/format";
 
@@ -97,17 +97,54 @@ interface Hover {
   groupOf: Record<string, string>;
 }
 
-document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
-  const src = plot.querySelector("script[data-hover]");
-  if (!src?.textContent) return;
-  const h: Hover = JSON.parse(src.textContent);
-  const rule = plot.querySelector<HTMLElement>(".rule")!;
-  const tip = plot.querySelector<HTMLElement>(".tip")!;
-  const paths = plot.querySelectorAll<SVGPathElement>(".ln[data-geo]");
+// The plot's current chart: read again after a redraw for another time range.
+interface Parts {
+  h: Hover;
+  rule: HTMLElement;
+  tip: HTMLElement;
+  paths: NodeListOf<SVGPathElement>;
+}
+const parts = new WeakMap<HTMLElement, Parts>();
+function partsOf(plot: HTMLElement): Parts | null {
+  let p = parts.get(plot);
+  if (!p) {
+    const src = plot.querySelector("script[data-hover]");
+    if (!src?.textContent) return null;
+    p = {
+      h: JSON.parse(src.textContent),
+      rule: plot.querySelector<HTMLElement>(".rule")!,
+      tip: plot.querySelector<HTMLElement>(".tip")!,
+      paths: plot.querySelectorAll<SVGPathElement>(".ln[data-geo]"),
+    };
+    parts.set(plot, p);
+  }
+  return p;
+}
+
+// A tooltip opened by a tap stays until the reader taps elsewhere or scrolls:
+// on a touch screen the finger lifting would otherwise close it at once.
+let pinned: HTMLElement | null = null;
+const unpin = () => {
+  if (pinned) leave(pinned);
+  pinned = null;
+};
+document.addEventListener("pointerdown", (ev) => {
+  if (pinned && !pinned.contains(ev.target as Node)) unpin();
+});
+addEventListener("scroll", unpin, { passive: true });
+
+function leave(plot: HTMLElement) {
+  plot.classList.remove("hovering", "focus");
+  partsOf(plot)?.paths.forEach((p) => p.classList.remove("on"));
+}
+
+function move(plot: HTMLElement, ev: PointerEvent) {
+  const pp = partsOf(plot);
+  if (!pp) return;
+  const { h, rule, tip, paths } = pp;
   const fmt = (v: number | null) => (v === null ? "–" : withUnit(v, h.unit, h.lang, h.digits));
   const dot = (g: string) => `<i style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--${g === "PT" ? "azul" : h.groupOf[g] === "reference" ? "ink" : h.groupOf[g]})"></i>`;
-
-  const move = (ev: PointerEvent) => {
+  {
     const r = plot.getBoundingClientRect();
     const px = ((ev.clientX - r.left) / r.width) * 100;
     const py = ((ev.clientY - r.top) / r.height) * 100;
@@ -144,17 +181,28 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
         .join("");
     const x = h.x[i];
     rule.style.left = `${x}%`;
-    const left = x > 55 ? `calc(${x}% - ${tip.offsetWidth + 12}px)` : `calc(${x}% + 12px)`;
-    tip.style.left = left;
+    // Beside the rule, on the side with more room, and never past the plot's
+    // edges (on a phone the tooltip is wider than half the chart).
+    const at = (x / 100) * r.width;
+    const tw = tip.offsetWidth;
+    const want = x > 55 ? at - tw - 12 : at + 12;
+    tip.style.left = `${Math.max(0, Math.min(want, r.width - tw))}px`;
     plot.classList.add("hovering");
-  };
-  const leave = () => {
-    plot.classList.remove("hovering", "focus");
-    paths.forEach((p) => p.classList.remove("on"));
-  };
-  plot.addEventListener("pointermove", move);
-  plot.addEventListener("pointerdown", move);
-  plot.addEventListener("pointerleave", leave);
+  }
+}
+
+document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
+  plot.addEventListener("pointermove", (ev) => move(plot, ev));
+  plot.addEventListener("pointerdown", (ev) => {
+    if (ev.pointerType !== "mouse") {
+      if (pinned && pinned !== plot) unpin();
+      pinned = plot;
+    }
+    move(plot, ev);
+  });
+  plot.addEventListener("pointerleave", (ev) => {
+    if (ev.pointerType === "mouse") leave(plot);
+  });
 
   // Legend: hovering or focusing a group brings its countries forward.
   const card = plot.closest(".card");
@@ -163,12 +211,66 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
     if (g === "pt") return;
     const on = () => {
       plot.classList.add("focus");
-      paths.forEach((p) => p.classList.toggle("on", p.classList.contains(`g-${g}`)));
+      partsOf(plot)?.paths.forEach((p) => p.classList.toggle("on", p.classList.contains(`g-${g}`)));
     };
-    const off = () => leave();
+    const off = () => leave(plot);
     li.addEventListener("pointerenter", on);
     li.addEventListener("focus", on);
     li.addEventListener("pointerleave", off);
     li.addEventListener("blur", off);
+  });
+
+  // Time ranges: the chart is redrawn by scripts/ranges.ts, loaded on first use.
+  card?.querySelectorAll<HTMLButtonElement>(".ranges button").forEach((b) =>
+    b.addEventListener("click", async () => {
+      if (b.getAttribute("aria-pressed") === "true") return;
+      const years = b.dataset.years === "all" ? Infinity : Number(b.dataset.years);
+      plot.classList.add("loading");
+      try {
+        const { redraw } = await import("./ranges");
+        await redraw(plot, years);
+        parts.delete(plot);
+        if (pinned === plot) pinned = null;
+        plot.classList.remove("hovering", "focus");
+        card.querySelectorAll(".ranges button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      } catch (e) {
+        // The chart stays on its range; the failure is reported, not hidden.
+        console.error(e);
+        b.setAttribute("title", String(e));
+      } finally {
+        plot.classList.remove("loading");
+      }
+    }),
+  );
+});
+
+// Card actions: copy a link to the card, copy a citation. The CSV is a plain link.
+document.querySelectorAll<HTMLElement>(".card .actions").forEach((bar) => {
+  const card = bar.closest<HTMLElement>(".card")!;
+  const said = bar.querySelector<HTMLElement>(".said")!;
+  const url = `${location.origin}${location.pathname}#${card.id}`;
+  const say = (text: string) => {
+    said.textContent = text;
+    setTimeout(() => {
+      if (said.textContent === text) said.textContent = "";
+    }, 2500);
+  };
+  const copy = async (text: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      say(said.dataset.copied!);
+    } catch {
+      say(said.dataset.failed!);
+    }
+  };
+  bar.querySelector('[data-act="link"]')?.addEventListener("click", () => {
+    history.replaceState(null, "", `#${card.id}`);
+    copy(url);
+  });
+  bar.querySelector('[data-act="cite"]')?.addEventListener("click", () => {
+    const lang: Lang = document.documentElement.lang.startsWith("pt") ? "pt" : "en";
+    const today = period(new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Lisbon" }), "D", lang);
+    const src = card.dataset.src ? ` (${card.dataset.src})` : "";
+    copy(`“${card.dataset.name}”, Maré${src}, ${said.dataset.accessed} ${today}, ${url}`);
   });
 });

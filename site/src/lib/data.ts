@@ -9,6 +9,20 @@ export type Obs = [string, number];
 export type Freq = "D" | "W" | "M" | "Q" | "A";
 export type State = "ok" | "overdue" | "error" | "missing";
 
+/** A fixed reference value drawn on a series' chart (tracking.toml `refs`). */
+export interface Ref {
+  value: number;
+  label: Record<Lang, string>;
+}
+
+/** A period marked on every chart that spans it (tracking.toml `[[event]]`): a band, or a line without `to`. */
+export interface ChartEvent {
+  id: string;
+  from: string;
+  to?: string;
+  label: Record<Lang, string>;
+}
+
 export interface Status {
   state: State;
   last_period?: string;
@@ -32,6 +46,8 @@ export interface Series {
   topics: string[];
   hide: boolean;
   peers?: string;
+  refs: Ref[];
+  explain?: Record<Lang, string>;
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;
@@ -85,6 +101,7 @@ export interface Data {
   countries: Record<string, string[]>;
   groupOf: Record<string, string>;
   questions: Question[];
+  events: ChartEvent[];
   dir: string;
 }
 
@@ -108,6 +125,7 @@ export function load(): Data {
       compare: Boolean(s.compare),
       hide: Boolean(s.hide),
       topics: s.topics ?? [],
+      refs: s.refs ?? [],
       source: doc?.meta.source,
       values: doc?.values ?? {},
       status: status[s.id] ?? { state: "missing" },
@@ -117,7 +135,7 @@ export function load(): Data {
   for (const [g, list] of Object.entries(raw.countries as Record<string, string[]>)) {
     for (const c of list) groupOf[c] = g;
   }
-  cache = { series, countries: raw.countries, groupOf, questions: raw.question ?? [], dir };
+  cache = { series, countries: raw.countries, groupOf, questions: raw.question ?? [], events: raw.event ?? [], dir };
   return cache;
 }
 
