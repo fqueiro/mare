@@ -1,9 +1,11 @@
 ---
 // The latest releases, set like a newspaper's tide table: the series whose
-// values changed most recently, with the new figure and its direction.
+// values changed most recently, with the new figure and its direction; then the
+// next few releases that feed a card, with a link to the full calendar below.
 import { figure } from "../lib/calc";
-import type { Data, Lang } from "../lib/data";
-import { ago, period, withUnit } from "../lib/format";
+import type { Data, Lang, Series } from "../lib/data";
+import { ago, MONTHS_SHORT, period, withUnit } from "../lib/format";
+import { cardFor, upcoming } from "../lib/releases";
 
 interface Props {
   lang: Lang;
@@ -24,6 +26,17 @@ const rows = data.series
   })
   .slice(0, n);
 const title = lang === "pt" ? "Últimas publicações" : "Latest releases";
+
+// Coming up: one line per card and day, the first four.
+const next: { date: string; s: Series; source: string }[] = [];
+for (const r of upcoming(built, lang)) {
+  const id = cardFor(r, data);
+  if (!id || next.some((x) => x.date === r.date && x.s.id === id)) continue;
+  next.push({ date: r.date, s: data.series.find((x) => x.id === id)!, source: r.source });
+  if (next.length === 4) break;
+}
+const dayOf = (d: string) => `${+d.slice(8, 10)} ${MONTHS_SHORT[lang][+d.slice(5, 7) - 1]}`;
+const nextTitle = lang === "pt" ? "Próximas publicações" : "Coming up";
 ---
 
 <aside class="tide" aria-label={title} data-reveal="fade">
@@ -51,6 +64,29 @@ const title = lang === "pt" ? "Últimas publicações" : "Latest releases";
       })
     }
   </ol>
+  {
+    next.length > 0 && (
+      <div class="next">
+        <h3 class="kicker">{nextTitle}</h3>
+        <ol>
+          {next.map((x) => (
+            <li>
+              <a href={`#s-${x.s.id}`}>
+                <span class="when">{dayOf(x.date)}</span>
+                <span class="what">
+                  {x.s.name[lang]}
+                  <small>{x.source}</small>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <p class="all">
+          <a href="#agenda">{lang === "pt" ? "Calendário completo" : "Full calendar"} ↓</a>
+        </p>
+      </div>
+    )
+  }
 </aside>
 
 <style>
@@ -109,5 +145,30 @@ const title = lang === "pt" ? "Últimas publicações" : "Latest releases";
   }
   .down .val i {
     color: var(--ink-3);
+  }
+  .next {
+    margin-top: 1.4rem;
+  }
+  .next li a {
+    grid-template-columns: 4.6rem 1fr;
+    padding: 0.5rem 0;
+  }
+  .next .what {
+    font-size: 0.95rem;
+  }
+  .next .what small {
+    display: inline;
+    margin-left: 0.4rem;
+  }
+  .all {
+    margin-top: 0.6rem;
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .all a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
   }
 </style>

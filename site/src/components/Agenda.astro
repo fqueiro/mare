@@ -1,18 +1,17 @@
 ---
 // The tide table: releases due in the coming weeks, day by day, beside the
 // latest official releases and economy headlines. Headlines and links only.
-import { newsFor, readJSON, type Lang, type Release } from "../lib/data";
+import { load, newsFor, type Lang, type Release } from "../lib/data";
 import { ago, MONTHS_SHORT } from "../lib/format";
+import { cardFor, upcoming } from "../lib/releases";
 
 interface Props {
   lang: Lang;
   built: Date;
 }
 const { lang, built } = Astro.props;
-const cal = readJSON<{ items: Release[] } | Release[]>("calendar.json");
-const releases = (Array.isArray(cal) ? cal : (cal?.items ?? [])).filter(
-  (r) => r.date >= built.toISOString().slice(0, 10) && (!r.lang || r.lang === lang),
-);
+const data = load();
+const releases = upcoming(built, lang);
 const items = newsFor(lang);
 const official = items.filter((n) => n.kind === "official").slice(0, 8);
 const press = items.filter((n) => n.kind === "press").slice(0, 8);
@@ -60,7 +59,13 @@ const T = {
                       <li>
                         <span class="t num">{r.time ?? ""}</span>
                         <span class="s">{r.source}</span>
-                        <span class="ti" lang={tl(r)}>{lang === "pt" ? r.title_pt : r.title_en}</span>
+                        {cardFor(r, data) ? (
+                          <a class="ti" lang={tl(r)} href={`#s-${cardFor(r, data)}`}>
+                            {lang === "pt" ? r.title_pt : r.title_en}
+                          </a>
+                        ) : (
+                          <span class="ti" lang={tl(r)}>{lang === "pt" ? r.title_pt : r.title_en}</span>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -174,6 +179,15 @@ const T = {
   }
   .ti {
     grid-column: 2;
+  }
+  a.ti {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+  }
+  a.ti:hover {
+    color: var(--azul);
   }
   .news li {
     padding: 0.8rem 0;
