@@ -1,0 +1,330 @@
+<!doctype html>
+<!--
+  The images shown when a link to Maré is shared (1200 x 630, one per language)
+  and the phone's home-screen icon (180 x 180), drawn from the site's design:
+  the paper, the "Maré" nameplate with the cobalt tide inside its letters (the
+  .wordmark rule in site/src/components/Masthead.astro, frozen where the tide
+  rests with reduced motion), the tagline, a faint ridgeline sea and a calçada
+  band (site/src/components/Calcada.astro, at twice its size so its stones
+  survive a thumbnail). Colours are the light theme's tokens in
+  site/src/styles/global.css.
+
+  make_og.py opens this file with a query string:
+    ?view=og&lang=pt|en&fonts=<file URL of node_modules/@fontsource-variable>
+    ?view=touch
+  and waits for window.ogReady, which rejects when a font fails to load.
+
+  The square crop some apps take is the centre 630 px of the width: the
+  nameplate, the rule and the tagline stay inside it; the kicker, the ridges
+  and the band may be cut.
+-->
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <title>Maré share image</title>
+    <style>
+      :root {
+        --paper: #f3efe6;
+        --ink: #0b1626;
+        --ink-2: #364256;
+        --ink-3: #566070;
+        --rule: #cdc4b2;
+        --azul: #2140c4;
+        --stone-a: #0b1626;
+        --stone-b: #f3efe6;
+        --f-display: "Fraunces Variable";
+        --f-mono: "Geist Mono Variable";
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+      }
+      body {
+        width: 1200px;
+        height: 630px;
+        position: relative;
+        overflow: hidden;
+      }
+      [hidden] {
+        display: none !important;
+      }
+
+      /* The share image */
+      .kicker {
+        position: absolute;
+        top: 46px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        text-align: center;
+        font: 500 20px/1 var(--f-mono);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .nameplate {
+        position: absolute;
+        top: 92px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        text-align: center;
+        font-family: var(--f-display);
+        font-size: 262px;
+        line-height: 0.8;
+        font-weight: 560;
+        letter-spacing: -0.045em;
+        font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144;
+        padding-bottom: 0.06em;
+      }
+      .wordmark {
+        position: relative;
+        display: inline-block;
+        color: var(--ink);
+      }
+      /* The tide inside the letters, as on the masthead, held still. */
+      .wordmark::after {
+        content: attr(data-text);
+        position: absolute;
+        inset: 0;
+        color: var(--azul);
+        -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'><path d='M0 150 C 75 120, 150 120, 225 150 S 375 180, 450 150 S 525 120, 600 150 L600 300 L0 300 Z' fill='black'/></svg>");
+        mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='300' viewBox='0 0 600 300'><path d='M0 150 C 75 120, 150 120, 225 150 S 375 180, 450 150 S 525 120, 600 150 L600 300 L0 300 Z' fill='black'/></svg>");
+        -webkit-mask-size: 60% 170%;
+        mask-size: 60% 170%;
+        -webkit-mask-repeat: repeat-x;
+        mask-repeat: repeat-x;
+        -webkit-mask-position: 0 40%;
+        mask-position: 0 40%;
+      }
+      .rule {
+        position: absolute;
+        top: 336px;
+        left: 72px;
+        right: 72px;
+        height: 0;
+        border-top: 1.5px solid var(--ink);
+      }
+      .tagline {
+        position: absolute;
+        top: 362px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        text-align: center;
+        font-family: var(--f-display);
+        font-style: italic;
+        font-size: 42px;
+        line-height: 1.24;
+        font-weight: 400;
+        color: var(--ink-2);
+        font-variation-settings: "SOFT" 100, "WONK" 1;
+      }
+      .tagline span {
+        display: block;
+      }
+
+      /* Ridgeline sea: the site's ridgeline chart as a motif, smooth swells
+         filled with paper so the front ones hide those behind. */
+      .ridges {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1200px;
+        height: 630px;
+      }
+      .ridges .fill {
+        fill: var(--paper);
+      }
+      .ridges .line {
+        fill: none;
+        stroke: color-mix(in oklab, var(--ink-3) 40%, var(--paper));
+        stroke-width: 1.4;
+        stroke-linejoin: round;
+      }
+      .ridges .pt .line {
+        stroke: color-mix(in oklab, var(--azul) 70%, var(--paper));
+        stroke-width: 2.4;
+      }
+
+      .calcada {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 70px;
+        color: var(--stone-a);
+        background: var(--stone-b);
+        border-top: 1.5px solid var(--rule);
+        overflow: hidden;
+      }
+      .calcada svg {
+        display: block;
+        width: 1200px;
+        height: 68px;
+      }
+
+      /* The home-screen icon */
+      .touch {
+        position: absolute;
+        inset: 0;
+        width: 180px;
+        height: 180px;
+      }
+      body.view-touch {
+        width: 180px;
+        height: 180px;
+      }
+
+      .error {
+        position: absolute;
+        inset: 0;
+        padding: 40px;
+        background: #fff;
+        color: #b00;
+        font: 24px/1.3 monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="og" hidden>
+      <svg class="ridges" id="ridges" viewBox="0 0 1200 630" aria-hidden="true"></svg>
+      <p class="kicker" id="kicker"></p>
+      <h1 class="nameplate"><span class="wordmark" data-text="Maré">Maré</span></h1>
+      <div class="rule"></div>
+      <p class="tagline" id="tagline"></p>
+      <div class="calcada" aria-hidden="true">
+        <svg viewBox="0 0 1200 68">
+          <defs>
+            <pattern id="w" width="240" height="68" patternUnits="userSpaceOnUse">
+              <path
+                d="M0 18 C30 4 90 4 120 18 C150 32 210 32 240 18 L240 42 C210 56 150 56 120 42 C90 28 30 28 0 42 Z"
+                fill="currentColor"
+              ></path>
+            </pattern>
+            <pattern id="s" width="12" height="12" patternUnits="userSpaceOnUse">
+              <rect x="1" y="1" width="10" height="10" rx="2.8" fill="none" stroke="var(--stone-b)" stroke-width="1.8"></rect>
+            </pattern>
+            <filter id="f" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="1" seed="7"></feTurbulence>
+              <feDisplacementMap in="SourceGraphic" scale="4.8"></feDisplacementMap>
+            </filter>
+          </defs>
+          <rect width="1200" height="68" fill="url(#w)" filter="url(#f)"></rect>
+          <rect width="1200" height="68" fill="url(#s)" opacity="0.7"></rect>
+        </svg>
+      </div>
+    </div>
+
+    <!-- The home-screen icon: favicon.svg's wave, full bleed and opaque, since
+         iOS rounds the corners itself and paints transparency black. -->
+    <svg class="touch" id="touch" viewBox="0 0 64 64" hidden aria-hidden="true">
+      <rect width="64" height="64" fill="#f3efe6"></rect>
+      <path d="M0 31 C9 22 21 22 32 31 S55 40 64 31 L64 64 L0 64 Z" fill="#2140c4"></path>
+      <path d="M-2 42 C9 33 21 33 32 42 S55 51 66 42" fill="none" stroke="#f3efe6" stroke-width="3"></path>
+      <path d="M-2 31 C9 22 21 22 32 31 S55 40 66 31" fill="none" stroke="#0b1626" stroke-width="3"></path>
+    </svg>
+
+    <script>
+      const TEXT = {
+        pt: {
+          html: "pt-PT",
+          kicker: "INE · Banco de Portugal · Eurostat · BCE",
+          tagline: ["A economia portuguesa,", "à medida que os números saem."],
+        },
+        en: {
+          html: "en",
+          kicker: "INE · Banco de Portugal · Eurostat · ECB",
+          tagline: ["The Portuguese economy,", "as the numbers come in."],
+        },
+      };
+      const FACES = [
+        ["Fraunces Variable", "fraunces/files/fraunces-latin-full-normal.woff2", { style: "normal", weight: "100 900" }],
+        ["Fraunces Variable", "fraunces/files/fraunces-latin-full-italic.woff2", { style: "italic", weight: "100 900" }],
+        ["Geist Mono Variable", "geist-mono/files/geist-mono-latin-wght-normal.woff2", { style: "normal", weight: "100 900" }],
+      ];
+
+      // Smooth swells, back to front; the front one is Portugal's cobalt. Each
+      // is a sum of fixed sines and one soft crest, placed differently on each
+      // line so the front ones hide part of those behind, as on the site.
+      function drawRidges(svg) {
+        const ns = "http://www.w3.org/2000/svg";
+        const n = 6;
+        const top = 492;
+        const gap = 11;
+        const crests = [0.18, 0.74, 0.36, 0.9, 0.08, 0.58];
+        for (let i = 0; i < n; i++) {
+          const base = top + i * gap;
+          const pts = [];
+          for (let x = -10; x <= 1210; x += 10) {
+            const u = x / 1200;
+            const crest = 16 * Math.exp(-Math.pow((u - crests[i]) / 0.07, 2));
+            const swell = Math.sin(u * 13.1 + i * 0.9) * 2.4 + Math.sin(u * 29.3 + i * 2.1) * 1.2;
+            pts.push([x, base - crest - swell]);
+          }
+          const d = "M" + pts.map(([x, y]) => `${x} ${y.toFixed(1)}`).join("L");
+          const g = document.createElementNS(ns, "g");
+          if (i === n - 1) g.setAttribute("class", "pt");
+          const fill = document.createElementNS(ns, "path");
+          fill.setAttribute("class", "fill");
+          fill.setAttribute("d", `${d}L1210 640L-10 640Z`);
+          const line = document.createElementNS(ns, "path");
+          line.setAttribute("class", "line");
+          line.setAttribute("d", d);
+          g.append(fill, line);
+          svg.append(g);
+        }
+      }
+
+      async function render() {
+        const q = new URLSearchParams(location.search);
+        const view = q.get("view");
+        if (view === "touch") {
+          document.body.className = "view-touch";
+          document.getElementById("touch").removeAttribute("hidden");
+          return;
+        }
+        if (view !== "og") throw new Error(`unknown view ${JSON.stringify(view)}: use view=og or view=touch`);
+        const lang = q.get("lang");
+        const t = TEXT[lang];
+        if (!t) throw new Error(`unknown lang ${JSON.stringify(lang)}: use lang=pt or lang=en`);
+        const fonts = q.get("fonts");
+        if (!fonts) throw new Error("no fonts= parameter: the file URL of node_modules/@fontsource-variable");
+        const faces = FACES.map(([family, file, desc]) => new FontFace(family, `url("${fonts}/${file}")`, desc));
+        await Promise.all(
+          faces.map((f, i) =>
+            f.load().catch(() => {
+              throw new Error(`font did not load: ${fonts}/${FACES[i][1]}`);
+            }),
+          ),
+        );
+        faces.forEach((f) => document.fonts.add(f));
+
+        document.documentElement.lang = t.html;
+        document.getElementById("kicker").textContent = t.kicker;
+        const tag = document.getElementById("tagline");
+        t.tagline.forEach((line) => {
+          const s = document.createElement("span");
+          s.textContent = line;
+          tag.append(s);
+        });
+        drawRidges(document.getElementById("ridges"));
+        document.getElementById("og").hidden = false;
+        await document.fonts.ready;
+      }
+
+      window.ogReady = render().catch((e) => {
+        const box = document.createElement("pre");
+        box.className = "error";
+        box.textContent = String(e && e.message ? e.message : e);
+        document.body.append(box);
+        throw e;
+      });
+    </script>
+  </body>
+</html>
