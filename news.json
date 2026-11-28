@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-11-28T17:01:12Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Açores: greve dos trabalhadores do ‘handling’ da SATA com adesão de 90%",
+   "url": "https://expresso.pt/economia/2026-11-28-acores-greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-b36a3d17-1"
+  },
+  {
+   "date": "2026-11-28T17:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresas portuguesas querem faturar e crescer em Espanha",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/empresas-portuguesas-querem-faturar-e-crescer-em-espanha"
+  },
+  {
+   "date": "2026-11-28T15:14:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15h. PS acusa Primeiro-Ministro de afrontar os portugueses",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2530/"
+  },
+  {
    "date": "2026-11-28T15:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -97,14 +121,6 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2510/"
   },
   {
-   "date": "2026-11-28T11:22:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aguiar-Branco já ganhou a Taça do Divisionismo?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/aguiar-branco-ja-ganhou-a-taca-do-divisionismo/"
-  },
-  {
    "date": "2026-11-28T11:00:24Z",
    "source": "ECO",
    "kind": "press",
@@ -119,14 +135,6 @@
    "lang": "pt",
    "title": "Imigração, salários e habitação: as “dores de crescimento” da economia espanhola",
    "url": "https://eco.sapo.pt/especiais/imigracao-salarios-e-habitacao-as-dores-de-crescimento-da-economia-espanhola/"
-  },
-  {
-   "date": "2026-11-28T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugueses gastam em média 16,3% do rendimento com despesas da casa",
-   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/portugueses-gastam-em-media-16-3-do-rendimento-com-despesas-da-casa"
   },
   {
    "date": "2026-11-28T09:13:26Z",
@@ -213,16 +221,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
+   "title": "Vendas no comércio aumentaram 4,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-27T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Vendas no comércio aumentaram 4,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
+   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-27T11:00:00Z",
@@ -309,16 +317,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
+   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",

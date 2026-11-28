@@ -3,7 +3,9 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:52Z"
  },
  "bond10y_m": {
   "last_period": "2026-10",
@@ -33,7 +35,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:41:34Z"
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -48,7 +52,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:42:11Z"
  },
  "core_hicp": {
   "last_period": "2026-10",
@@ -58,7 +64,9 @@
  "cpi": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:56:34Z"
  },
  "cpi_core": {
   "last_period": "2026-10",
@@ -109,17 +117,23 @@
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012098&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:55Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012785&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:54Z"
  },
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011130&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:54:22Z"
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
@@ -140,7 +154,9 @@
  "employment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:52:43Z"
  },
  "euribor_12m": {
   "last_period": "2026-10",
@@ -231,22 +247,30 @@
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:49Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:51Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:50Z"
  },
  "ipi": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:42:48Z"
  },
  "loans_households": {
   "last_period": "2026-10",
@@ -298,12 +322,16 @@
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011996&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:11Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014335&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:48Z"
  },
  "productivity_hour": {
   "last_period": "2025",
@@ -329,7 +357,9 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014696&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T17:01:53Z"
  },
  "retail": {
   "last_period": "2026-10",
@@ -359,7 +389,9 @@
  "unemployment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:47:41Z"
  },
  "unemployment_eu": {
   "last_period": "2026-09",
@@ -369,7 +401,9 @@
  "unemployment_youth": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T16:50:20Z"
  },
  "vacancy_rate": {
   "last_period": "2026-Q1",
