@@ -5,10 +5,314 @@
   "due": "2027-01-14",
   "state": "ok"
  },
+ "bond10y_m": {
+  "last_period": "2026-10",
+  "due": "2026-12-20",
+  "state": "ok"
+ },
+ "ca_balance_q": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-26",
+  "state": "ok"
+ },
+ "ca_gdp": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-08",
+  "state": "ok"
+ },
+ "car_registrations": {
+  "last_period": "2026-10",
+  "due": "2026-12-23",
+  "state": "ok"
+ },
+ "card_purchases": {
+  "last_period": "2026-10",
+  "due": "2026-12-31",
+  "state": "ok"
+ },
+ "climate": {
+  "last_period": "2026-11",
+  "due": "2027-01-11",
+  "state": "ok"
+ },
+ "coinc_activity": {
+  "last_period": "2026-10",
+  "due": "2026-12-26",
+  "state": "ok"
+ },
+ "coinc_consumption": {
+  "last_period": "2026-10",
+  "due": "2026-12-26",
+  "state": "ok"
+ },
+ "consumer_conf": {
+  "last_period": "2026-11",
+  "due": "2027-01-11",
+  "state": "ok"
+ },
+ "core_hicp": {
+  "last_period": "2026-10",
+  "due": "2026-12-25",
+  "state": "ok"
+ },
+ "cpi": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_core": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_energy": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_food_processed": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_food_unprocessed": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_goods": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "cpi_services": {
+  "last_period": "2026-10",
+  "due": "2026-12-21",
+  "state": "ok"
+ },
+ "de10y": {
+  "last_period": "2026-11-27",
+  "due": "2026-12-06",
+  "state": "ok"
+ },
+ "dei": {
+  "last_period": "2026-11-19",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "diesel": {
+  "changed_at": "2026-11-28T14:34:30Z",
+  "last_period": "2026-11-23",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "dwelling_permits": {
+  "last_period": "2026-09",
+  "due": "2027-02-16",
+  "state": "ok"
+ },
+ "dwellings_sold": {
+  "last_period": "2026-Q2",
+  "due": "2026-12-30",
+  "state": "ok"
+ },
+ "earnings": {
+  "last_period": "2026-09",
+  "due": "2027-02-26",
+  "state": "ok"
+ },
+ "ecb_dfr": {
+  "last_period": "2026-11-25",
+  "due": "2026-12-06",
+  "state": "ok"
+ },
+ "elec_consumption": {
+  "changed_at": "2026-11-28T14:33:14Z",
+  "last_period": "2026-11-27",
+  "due": "2026-12-06",
+  "state": "ok"
+ },
+ "elec_renewables": {
+  "last_period": "2026-11-27",
+  "due": "2026-12-06",
+  "state": "ok"
+ },
+ "employment": {
+  "last_period": "2026-09",
+  "due": "2026-12-14",
+  "state": "ok"
+ },
+ "euribor_12m": {
+  "last_period": "2026-10",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "euribor_3m": {
+  "last_period": "2026-10",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "euribor_6m": {
+  "last_period": "2026-10",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "gdp_growth": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-21",
+  "state": "ok"
+ },
+ "gdp_nominal_q": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-08",
+  "state": "ok"
+ },
+ "gdp_pps": {
+  "last_period": "2025",
+  "due": "2027-07-19",
+  "state": "ok"
+ },
+ "gdp_qoq": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-21",
+  "state": "ok"
+ },
+ "gdp_yoy": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-06",
+  "state": "ok"
+ },
+ "gg_balance": {
+  "last_period": "2026-Q2",
+  "due": "2026-12-31",
+  "state": "ok"
+ },
+ "gg_budget_balance": {
+  "last_period": "2026-09",
+  "due": "2026-12-11",
+  "state": "ok"
+ },
+ "gg_debt_gdp": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-09",
+  "state": "ok"
+ },
+ "goods_exports": {
+  "last_period": "2026-09",
+  "due": "2026-12-18",
+  "state": "ok"
+ },
+ "goods_imports": {
+  "last_period": "2026-09",
+  "due": "2026-12-18",
+  "state": "ok"
+ },
+ "gov_balance": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-29",
+  "state": "ok"
+ },
+ "gov_debt": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-29",
+  "state": "ok"
+ },
  "hicp": {
   "changed_at": "2026-11-28T13:28:03Z",
   "last_period": "2026-10",
   "due": "2026-12-20",
+  "state": "ok"
+ },
+ "house_prices": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-08",
+  "state": "ok"
+ },
+ "hpi": {
+  "last_period": "2026-Q2",
+  "due": "2026-12-30",
+  "state": "ok"
+ },
+ "hpi_existing": {
+  "last_period": "2026-Q2",
+  "due": "2026-12-30",
+  "state": "ok"
+ },
+ "hpi_new": {
+  "last_period": "2026-Q2",
+  "due": "2026-12-30",
+  "state": "ok"
+ },
+ "ipi": {
+  "last_period": "2026-09",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "loans_households": {
+  "last_period": "2026-10",
+  "due": "2027-01-02",
+  "state": "ok"
+ },
+ "loans_nfc": {
+  "last_period": "2026-10",
+  "due": "2027-01-02",
+  "state": "ok"
+ },
+ "min_wage_median": {
+  "last_period": "2026",
+  "due": "2028-02-07",
+  "state": "ok"
+ },
+ "mortgage_new": {
+  "last_period": "2026-09",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "mortgage_rate": {
+  "last_period": "2026-09",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "niip_gdp": {
+  "last_period": "2026-Q3",
+  "due": "2027-02-26",
+  "state": "ok"
+ },
+ "npl_ratio": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-03",
+  "state": "ok"
+ },
+ "petrol95": {
+  "changed_at": "2026-11-28T14:34:30Z",
+  "last_period": "2026-11-23",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "power_price": {
+  "changed_at": "2026-11-28T14:34:30Z",
+  "last_period": "2026-11-29",
+  "due": "2026-12-07",
+  "state": "ok"
+ },
+ "ppi_domestic": {
+  "last_period": "2026-10",
+  "due": "2026-12-25",
+  "state": "ok"
+ },
+ "price_expectations": {
+  "last_period": "2026-11",
+  "due": "2027-01-11",
+  "state": "ok"
+ },
+ "productivity_hour": {
+  "last_period": "2025",
+  "due": "2027-07-19",
+  "state": "ok"
+ },
+ "psi_daily": {
+  "last_period": "2026-11-27",
+  "due": "2026-12-06",
   "state": "ok"
  },
  "pt10y": {
@@ -16,5 +320,62 @@
   "last_period": "2026-11-20",
   "due": "2026-12-03",
   "state": "ok"
+ },
+ "registered_unemployment": {
+  "last_period": "2026-09",
+  "due": "2026-12-07",
+  "state": "ok"
+ },
+ "rent": {
+  "last_period": "2026-Q2",
+  "due": "2027-01-15",
+  "state": "ok"
+ },
+ "retail": {
+  "last_period": "2026-10",
+  "due": "2027-01-04",
+  "state": "ok"
+ },
+ "spread10y": {
+  "last_period": "2026-11-20",
+  "due": "2026-12-03",
+  "state": "ok"
+ },
+ "tourism_nonres": {
+  "last_period": "2026-09",
+  "due": "2026-12-08",
+  "state": "ok"
+ },
+ "tourism_nonres_share": {
+  "last_period": "2026-09",
+  "due": "2026-12-08",
+  "state": "ok"
+ },
+ "tourism_stays": {
+  "last_period": "2026-09",
+  "due": "2026-12-08",
+  "state": "ok"
+ },
+ "unemployment": {
+  "last_period": "2026-09",
+  "due": "2026-12-14",
+  "state": "ok"
+ },
+ "unemployment_eu": {
+  "last_period": "2026-09",
+  "due": "2026-12-10",
+  "state": "ok"
+ },
+ "unemployment_youth": {
+  "last_period": "2026-09",
+  "due": "2026-12-14",
+  "state": "ok"
+ },
+ "vacancy_rate": {
+  "last_period": "2026-Q1",
+  "due": "2026-09-24",
+  "state": "overdue",
+  "message": "next value was due by 2026-09-24, latest is 2026-Q1",
+  "since": "2026-11-28T14:33:56Z"
  }
 }

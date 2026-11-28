@@ -1,0 +1,69 @@
+# Sovereign ratings of Portugal: long-term foreign-currency rating, as of 28 November 2026.
+#
+# Fields per agency:
+#   rating, outlook      the current long-term rating and its outlook (DBRS calls it a trend)
+#   last_action          the agency's most recent rating decision on Portugal
+#   reviews_2026         the dates the agency scheduled for Portugal in 2026 (all have passed)
+#   next_reviews         scheduled dates still to come; empty because no agency has yet
+#                        published its 2027 calendar (see calendar_2027 below)
+#   source_url           the source for rating, outlook and last_action
+#   *_source             the source for the field named before the underscore
+#
+# Calendars are indicative: an agency may skip a scheduled date or act outside it.
+# EU-registered agencies publish each year's sovereign calendar around the end of the
+# year before; the deadline usually cited is the end of December (Article 8a of the
+# CRA Regulation, inserted by Regulation (EU) No 462/2013), not checked here against
+# the text, which EUR-Lex did not serve to a script.
+
+[calendar_2027]
+published = false
+note = "No 2027 sovereign calendar from S&P, Moody's, Fitch or Morningstar DBRS was found on 28 November 2026; MNI's compilation of the agencies' 2026 calendars appeared on 29 December 2025 (https://mnimarkets.com/articles/mni-sovereign-rating-review-calendar-2026-1767004684700)."
+source_url = "https://eur-lex.europa.eu/eli/reg/2013/462/oj"
+
+[sp]
+agency = "S&P Global Ratings"
+rating = "A+"
+outlook = "positive"
+last_action = { date = "2026-08-28", action = "affirmed A+/A-1, positive outlook maintained" }
+source_url = "https://in.investing.com/news/stock-market-news/sp-affirms-portugals-a-rating-on-resilient-growth-outlook-93CH-5576344"
+outlook_change = { date = "2026-02-27", action = "affirmed A+, outlook revised from stable to positive" }
+outlook_change_source = "https://eco.sapo.pt/2026/02/27/sp-mantem-rating-mas-melhora-perspectiva-de-portugal/"
+reviews_2026 = ["2026-02-27", "2026-08-28"]
+reviews_2026_source = "https://executivedigest.sapo.pt/?p=702672"
+next_reviews = []
+
+[moodys]
+agency = "Moody's Ratings"
+rating = "A2"
+outlook = "stable"
+last_action = { date = "2026-11-20", action = "upgraded from A3 to A2, outlook stable" }
+source_url = "https://eco.sapo.pt/2026/11/20/moodys-sobe-rating-de-portugal-para-a2-com-perspetiva-estavel/"
+reviews_2026 = ["2026-05-22", "2026-11-20"]
+reviews_2026_source = "https://executivedigest.sapo.pt/?p=702672"
+next_reviews = []
+
+[fitch]
+agency = "Fitch Ratings"
+rating = "A+"
+outlook = "stable"
+last_action = { date = "2026-09-04", action = "upgraded from A to A+, outlook stable" }
+source_url = "https://www.euronews.com/2026/09/05/fitch-upgrades-portugals-rating-to-a-and-says-outlook-is-stable"
+reviews_2026 = ["2026-03-06", "2026-09-04"]
+reviews_2026_source = "https://executivedigest.sapo.pt/?p=702672"
+next_reviews = []
+
+[dbrs]
+agency = "Morningstar DBRS"
+rating = "A (high)"
+outlook = "positive"
+last_action = { date = "2026-11-13", action = "confirmed A (high), positive trend; short-term R-1 (middle) confirmed" }
+source_url = "https://observador.pt/2026/11/14/dbrs-confirma-rating-de-portugal-em-a-elevado-com-tendencia-positiva-ministro-preve-mais-subidas/"
+trend_change = { date = "2026-05-15", action = "confirmed A (high), trend revised from stable to positive" }
+trend_change_source = "https://eco.sapo.pt/2026/05/15/dbrs-melhora-perpetiva-de-portugal-para-positiva/"
+reviews_2026 = ["2026-01-16", "2026-05-15", "2026-11-13"]
+reviews_2026_source = "https://executivedigest.sapo.pt/?p=702672"
+next_reviews = []
+
+# A cross-check of all four ratings and outlooks before the November actions (DBRS and
+# Moody's then pending for 13 and 20 November 2026): IGCP, Investor Presentation,
+# October 2026, p. 47, https://www.igcp.pt/sites/default/files/2026-10/IGCP_Investor_Presentation_0.pdf

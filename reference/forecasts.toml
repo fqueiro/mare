@@ -1,0 +1,173 @@
+# Latest published forecasts for Portugal, 2026 and 2027, as of 28 Nov 2026.
+#
+# One [[forecast]] per institution. Values in %:
+#   gdp           real GDP growth
+#   inflation     annual average inflation, on the index in `inflation_measure`
+#   unemployment  unemployment rate, % of the labour force, annual average
+#   balance       general government balance, % of GDP, national accounts (ESA 2010);
+#                 positive is a surplus
+# A field that is missing was not published or not found; `note` says which.
+# balance_document, balance_published and balance_url appear where the balance
+# comes from a later document than the other figures.
+# `verified` lists the fields read in the institution's own document or data;
+# `unverified` lists those taken from a secondary source, which `note` names.
+# [forecast.previous] is the same institution's preceding forecast for 2026,
+# for showing revisions; its fields follow the same rules.
+#
+# 2026 is the current year, so every 2026 figure is an estimate that includes
+# observed data for part of the year.
+
+[[forecast]]
+id = "government"
+institution = { pt = "Governo (Ministério das Finanças)", en = "Government (Ministry of Finance)" }
+document = "Relatório da Proposta de Orçamento do Estado para 2027"
+published = 2026-10-08
+url = "https://www.oe.gov.pt/media/nqjhjumt/relatorio-oe27.pdf"
+inflation_measure = "HICP"
+gdp = { 2026 = 2.3, 2027 = 2.1 }
+inflation = { 2026 = 2.9, 2027 = 2.3 }
+unemployment = { 2026 = 5.8, 2027 = 5.7 }
+balance = { 2026 = 0.0, 2027 = 0.1 }
+verified = ["published", "gdp", "inflation", "unemployment", "balance"]
+unverified = []
+note = "Quadro 2.3 and the MF column of Quadro 2.4 for the macro figures; chapter 3 text for the balance (2026 'nulo', 2027 0.1%). Published: presentation on 8 Oct 2026 (portugal.gov.pt news of that date)."
+
+[forecast.previous]
+document = "Relatório do Orçamento do Estado para 2026"
+url = "https://www.oe.gov.pt/media/caijtnil/relatorio-oe2026.pdf"
+gdp_2026 = 2.3
+inflation_2026 = 2.1
+unemployment_2026 = 6.0
+balance_2026 = 0.1
+verified = ["gdp_2026", "inflation_2026", "unemployment_2026", "balance_2026"]
+unverified = []
+note = "MF column of Quadro 2.4 and chapter 3 of the OE2026 report. No publication date given: the report states information up to 9 Oct 2025, so it came out on or soon after that day. The OE2027 report says its 2026 balance of 0.0 matches the target in the Government's latest Annual Progress Report; that report's other figures were not looked up."
+
+[[forecast]]
+id = "bdp"
+institution = { pt = "Banco de Portugal", en = "Banco de Portugal" }
+document = "Boletim Económico, outubro de 2026"
+published = 2026-10-07
+inflation_measure = "HICP"
+gdp = { 2026 = 2.3, 2027 = 1.8 }
+inflation = { 2026 = 3.1, 2027 = 2.4 }
+unemployment = { 2026 = 5.6, 2027 = 5.6 }
+verified = []
+unverified = ["published", "gdp", "inflation", "unemployment"]
+note = "bportugal.pt answers automated requests with a Cloudflare challenge, so BdP's document was not read and no URL is given. Figures and date from the BdP column of Quadro 2.4 of the OE2027 report (which cites 'Boletim Económico, 7 de outubro de 2026'); GDP and inflation match press reports (Forbes Portugal, Portugal Global). The October 2025 bulletin was at https://www.bportugal.pt/sites/default/files/documents/2025-10/be_out2025.pdf, so this one is probably at .../2026-10/be_out2026.pdf (not opened). No balance projection found for October; BdP's latest one, in the June 2026 bulletin, is -0.2 (2026) and -0.5 (2027), from press reports (RTP, Renascença, ECO). The December 2026 bulletin is not out yet."
+
+[forecast.previous]
+document = "Boletim Económico, junho de 2026"
+published = 2026-06-15
+gdp_2026 = 1.8
+balance_2026 = -0.2
+verified = []
+unverified = ["published", "gdp_2026", "balance_2026"]
+note = "From press reports of 15 Jun 2026 (ECO, RTP, Renascença); BdP's document not read. June's 2026 inflation (reportedly about 3.1) and unemployment not established."
+
+[[forecast]]
+id = "cfp"
+institution = { pt = "Conselho das Finanças Públicas", en = "Portuguese Public Finance Council" }
+document = "Perspetivas Económicas e Orçamentais 2026-2030 (atualização), Relatório n.º 07/2026"
+published = 2026-09-24
+url = "https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-07-2026_peo_2026-2030_atualizacao.pdf"
+inflation_measure = "HICP"
+gdp = { 2026 = 2.2, 2027 = 1.8 }
+inflation = { 2026 = 3.2, 2027 = 2.6 }
+unemployment = { 2026 = 5.9, 2027 = 5.8 }
+balance = { 2026 = 0.1, 2027 = -0.1 }
+balance_document = "Análise da proposta de Orçamento do Estado para 2027, Relatório n.º 08/2026"
+balance_published = 2026-10-26
+balance_url = "https://www.cfp.pt/uploads/publicacoes_ficheiros/comunicado-de-imprensa-rel-08-2026.pdf"
+verified = ["published", "gdp", "inflation", "unemployment", "balance", "balance_published"]
+unverified = []
+note = "Macro figures from the September report (press release and text). The balance is CFP's newer projection of 26 Oct 2026, which adds INE's provisional 2025 accounts and the OE2027 measures; the September report, policy-unchanged and without the announced IRS cut, had 0.2 (2026) and -0.2 (2027). CFP did not update its macro figures in October."
+
+[forecast.previous]
+document = "Perspetivas Económicas e Orçamentais 2026-2030, Relatório n.º 02/2026"
+published = 2026-04-15
+url = "https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-02-2026_peo_2026-2030.pdf"
+gdp_2026 = 1.6
+inflation_2026 = 2.9
+unemployment_2026 = 5.8
+balance_2026 = 0.1
+verified = ["published", "gdp_2026", "inflation_2026", "unemployment_2026", "balance_2026"]
+unverified = []
+note = "Press release of 15 Apr 2026 and report text."
+
+[[forecast]]
+id = "ec"
+institution = { pt = "Comissão Europeia", en = "European Commission" }
+document = "Autumn 2026 Economic Forecast"
+published = 2026-11-17
+url = "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/portugal/economic-forecast-portugal_en"
+inflation_measure = "HICP"
+gdp = { 2026 = 2.3, 2027 = 1.9 }
+inflation = { 2026 = 3.2, 2027 = 3.0 }
+unemployment = { 2026 = 5.8, 2027 = 5.7 }
+balance = { 2026 = 0.1, 2027 = -0.1 }
+verified = ["published", "gdp", "inflation", "unemployment", "balance"]
+unverified = []
+note = "Commission's Portugal forecast page, dated 17 Nov 2026; it also gives 2028 (2.1, 2.2, 5.6, -0.3)."
+
+[forecast.previous]
+document = "Spring 2026 Economic Forecast"
+published = 2026-05-21
+gdp_2026 = 1.7
+inflation_2026 = 3.0
+unemployment_2026 = 5.7
+balance_2026 = -0.1
+verified = []
+unverified = ["published", "gdp_2026", "inflation_2026", "unemployment_2026", "balance_2026"]
+note = "Date, GDP, inflation and unemployment from the CE column of Quadro 2.4 of the OE2027 report; the balance from a search-engine summary of the Commission's May 2026 page. The Commission's spring document was not read."
+
+[[forecast]]
+id = "imf"
+institution = { pt = "Fundo Monetário Internacional", en = "International Monetary Fund" }
+document = "World Economic Outlook, October 2026"
+published = 2026-10-13
+url = "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO/PRT"
+inflation_measure = "IMF average consumer prices (series for Portugal not checked: HICP or CPI)"
+gdp = { 2026 = 2.1, 2027 = 1.9 }
+inflation = { 2026 = 3.2, 2027 = 3.0 }
+unemployment = { 2026 = 5.9, 2027 = 5.9 }
+balance = { 2026 = 0.0, 2027 = 0.0 }
+verified = []
+unverified = ["published", "gdp", "inflation", "unemployment", "balance"]
+note = "imf.org refuses curl (Akamai 'Access Denied'). Values from the IMF DataMapper API (NGDP_RPCH, PCPIPCH, LUR, GGXCNL_NGDP for PRT), read through a summarising web fetch, so recheck them; GDP matches RTP's report of the October WEO. The DataMapper shows the latest WEO, assumed to be October 2026. Date from DN's report of the release in Bangkok."
+
+[forecast.previous]
+document = "Article IV consultation"
+published = 2026-06-24
+gdp_2026 = 1.7
+inflation_2026 = 3.4
+unemployment_2026 = 5.9
+verified = []
+unverified = ["published", "gdp_2026", "inflation_2026", "unemployment_2026"]
+note = "FMI column of Quadro 2.4 of the OE2027 report (which cites the Article IV of 24 Jun 2026; inflation labelled HICP there). ECO reported a balanced budget for 2026 in it. The previous WEO, April 2026, had 2026 GDP of 1.9 (press reports)."
+
+[[forecast]]
+id = "oecd"
+institution = { pt = "OCDE", en = "OECD" }
+document = "OECD Economic Outlook No. 119"
+published = 2026-06-03
+url = "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,1.5/PRT.GDPV_ANNPCT+CPIH_YTYPCT+UNR+NLGQ.A?startPeriod=2026&endPeriod=2027&format=csvfilewithlabels"
+inflation_measure = "HICP"
+gdp = { 2026 = 1.8, 2027 = 1.7 }
+inflation = { 2026 = 3.2, 2027 = 2.5 }
+unemployment = { 2026 = 5.8, 2027 = 5.8 }
+balance = { 2026 = 0.0, 2027 = -0.1 }
+verified = ["gdp", "inflation", "unemployment", "balance"]
+unverified = ["published"]
+note = "OECD data API, Economic Outlook 119 dataflow, rounded to one decimal (1.760, 1.747; 3.226, 2.451; 5.769, 5.752; 0.036, -0.144). Date from Quadro 2.4 of the OE2027 report. The December 2026 Outlook (No. 120) is not out: the API's newest dataflow is No. 119."
+
+[forecast.previous]
+document = "OECD Economic Outlook No. 118"
+url ="https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,1.4/PRT.GDPV_ANNPCT+CPIH_YTYPCT+UNR+NLGQ.A?startPeriod=2026&endPeriod=2026&format=csvfilewithlabels"
+gdp_2026 = 2.2
+inflation_2026 = 2.2
+unemployment_2026 = 6.0
+balance_2026 = -0.6
+verified = ["gdp_2026", "inflation_2026", "unemployment_2026", "balance_2026"]
+unverified = []
+note = "OECD data API, Economic Outlook 118 dataflow (2.217, 2.240, 5.968, -0.560). The December 2025 edition; its exact date was not checked, so none is given."
