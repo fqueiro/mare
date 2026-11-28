@@ -25,8 +25,10 @@ from .. import net, periods
 URL = "https://www.ine.pt/ine/json_indicador/pindica.jsp"
 NAME = "INE"
 TIMEOUT = 30  # seconds without an answer before a request is retried
+DOWN_AFTER = 2  # indicators failing in a row after their retries: INE's API is down
 _cache: dict[tuple, dict] = {}
 _failed: dict[tuple, Exception] = {}
+_streak: list[Exception] = []  # consecutive indicators that failed in this run
 
 
 def page(spec: dict) -> str:
@@ -40,6 +42,12 @@ def _get(code: str, geo: str) -> dict:
     if key in _failed:
         e = _failed[key]
         raise RuntimeError(f"indicator {code} failed earlier in this run: {type(e).__name__}: {e}")
+    # Each failing indicator costs about 85 seconds of retries; when INE's API is
+    # down (28 Nov 2026) that would spend the run's whole fetch budget. After
+    # DOWN_AFTER failures in a row the rest of INE is skipped for this run.
+    if len(_streak) >= DOWN_AFTER:
+        e = _streak[-1]
+        raise RuntimeError(f"not fetched: INE's API failed for {len(_streak)} indicators in a row ({e})")
     params = {"op": "2", "varcd": code, "Dim1": "T", "Dim2": geo, "lang": "PT"}
     try:
         for wait in (5, 20, 60, None):
@@ -61,7 +69,9 @@ def _get(code: str, geo: str) -> dict:
             time.sleep(wait)
     except Exception as e:
         _failed[key] = e
+        _streak.append(e)
         raise
+    _streak.clear()
     _cache[key] = rec
     return rec
 
