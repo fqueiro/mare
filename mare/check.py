@@ -4,7 +4,8 @@
 
 A series' problem (an error or an overdue value) fails the run once it has
 lasted into a second run, so a passing outage at a source (INE answers 502 a
-few times a day) does not send an email, and only once: the problem is then
+few times a day) does not send an email; this grace of one run is an exception
+to the no-fallback rule that the owner approved. It fails only once: the problem is then
 marked notified in status.json, and later runs pass while it lasts. Run this
 before the data are committed, so the mark is saved with them; the workflow
 fails at its end, after the site is deployed, when this exits 1.

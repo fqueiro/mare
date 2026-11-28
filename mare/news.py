@@ -17,8 +17,8 @@ is refused, so it cannot define XML entities.
 A feed that fails is listed under "errors" and on stderr while the others are
 still written, and the run exits non-zero only when every feed fails (news.json
 is then left as it was). This is a deliberate exception to the project's rule
-that a failure stops the work: the feeds are independent of each other, and one
-site being down should not hide the news from the rest.
+that a failure stops the work, approved by the owner: the feeds are independent
+of each other, and one site being down should not hide the news from the rest.
 
 Not covered, because no feed could be read (checked 28 Nov 2026): Banco de
 Portugal's own site, so its press releases other than the statistical ones

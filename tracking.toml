@@ -642,6 +642,7 @@ compare = true
 topics = ["habitação", "casas", "preços das casas", "imobiliário", "housing", "house prices"]
 say = { pt = "a variação dos preços da habitação", en = "house price growth" }
 hide = true
+# Eurostat publishes no house price index for Greece; the chart goes without it (approved by the owner).
 fetch = { source = "eurostat", dataset = "prc_hpi_q", filters = { unit = "RCH_A", purchase = "TOTAL" }, missing = ["EL"] }
 
 [[series]]
@@ -942,6 +943,7 @@ freq = "Q"
 lag = 92
 topics = ["défice", "excedente", "contas públicas", "orçamento", "deficit", "surplus", "public finances"]
 say = { pt = "o saldo orçamental", en = "the budget balance" }
+# INE's data repeat 2000-Q1 with two values, so the series starts in 2001 (approved by the owner).
 fetch = { source = "ine", code = "0009797", geo = "PT", since = "2001" }
 
 [[series]]
