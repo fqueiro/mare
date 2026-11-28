@@ -197,14 +197,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Vendas no comércio aumentaram 4,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
   },
@@ -212,9 +204,9 @@
    "date": "2026-11-27T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "en",
-   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
+   "lang": "pt",
+   "title": "Vendas no comércio aumentaram 4,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-27T11:00:00Z",
@@ -223,6 +215,14 @@
    "lang": "en",
    "title": "Trade turnover increased 4.0%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-27T09:30:00Z",
@@ -277,16 +277,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
+   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",

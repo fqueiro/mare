@@ -3,9 +3,7 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T15:09:27Z"
+  "state": "ok"
  },
  "bond10y_m": {
   "last_period": "2026-10",
@@ -35,7 +33,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T15:15:28Z"
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -182,7 +182,9 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-28T15:14:01Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
