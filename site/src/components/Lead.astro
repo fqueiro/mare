@@ -1,18 +1,16 @@
 ---
 // The front-page story. Its headline is the rule-written sentence on the most
 // recent release among the headline series; the daily briefing, when there is
-// one, takes its place. The picture beside it follows the lead's first series:
-// a ridgeline across Europe when the series suits one (lib/ridge.ts), else the
-// series' own chart, large.
+// one, takes its place. The chart beside it is the lead's first series with a
+// card, drawn large as on its card.
 import "../styles/plot.css";
-import { chartModel, plotMeta } from "../lib/chartdata";
+import { chartCore } from "../lib/chart";
+import { chartInput, plotMeta } from "../lib/chartdata";
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { T } from "../lib/i18n";
 import { plotHTML } from "../lib/plot";
-import { ridgeFor, type RidgeData } from "../lib/ridge";
 import { figureRuns, partText, story } from "../lib/sentences";
 import Releases from "./Releases.astro";
-import Ridges from "./Ridges.astro";
 
 interface Props {
   lang: Lang;
@@ -36,35 +34,26 @@ const pick = [...candidates].sort((a, b) => {
   return (b.compare ? 1 : 0) - (a.compare ? 1 : 0) || order(a) - order(b);
 })[0];
 const st = pick ? story(pick, lang) : null;
-type Hero = { kind: "ridge"; r: RidgeData } | { kind: "chart"; s: Series; html: string; peers: number };
-let hero: Hero | null = null;
+let hero: { s: Series; html: string; pack: number } | null = null;
 // The lead's series in order; one without a card or data passes to the next.
-for (const id of [...(bl ? (briefing?.lead?.series ?? []) : []), ...(pick ? [pick.id] : [])]) {
-  const r = ridgeFor(id, data);
-  if (r) {
-    hero = { kind: "ridge", r };
-    break;
-  }
+// With no usable lead at all (no briefing, no current headline series), inflation.
+for (const id of [...(bl ? (briefing?.lead?.series ?? []) : []), ...(pick ? [pick.id] : []), "hicp"]) {
   const s = data.series.find((x) => x.id === id && !x.hide);
-  const m = s ? chartModel(s, data, lang) : null;
-  if (s && m) {
-    hero = { kind: "chart", s, html: plotHTML(m, plotMeta(s, lang)), peers: m.lines.filter((l) => l.group !== "reference").length };
+  if (!s) continue;
+  const input = chartInput(s, data);
+  const m = chartCore(input, lang);
+  if (m) {
+    hero = { s, html: plotHTML(m, plotMeta(s, lang)), pack: input.others.filter(([g]) => g !== input.reference).length };
     break;
   }
 }
-// With no usable lead at all (no briefing, no current headline series): Europe's inflation.
-if (!hero) {
-  const r = ridgeFor("hicp", data);
-  if (r) hero = { kind: "ridge", r };
-}
-const heroCaption =
-  hero?.kind === "chart"
-    ? hero.peers
-      ? lang === "pt"
-        ? `${hero.s.name.pt}: Portugal, a azul, e ${hero.peers} economias europeias.`
-        : `${hero.s.name.en}: Portugal, in blue, and ${hero.peers} European economies.`
-      : `${hero.s.name[lang]}, Portugal.`
-    : "";
+const heroCaption = !hero
+  ? ""
+  : hero.pack
+    ? lang === "pt"
+      ? `${hero.s.name.pt}: Portugal a azul, a área do euro a tracejado e, a cinzento, o intervalo dos 80% centrais de ${hero.pack} economias europeias.`
+      : `${hero.s.name.en}: Portugal in blue, the euro area dashed and, in grey, the range of the middle 80% of ${hero.pack} European economies.`
+    : `${hero.s.name[lang]}, Portugal.`;
 ---
 
 <section class="lead wrap" id="top">
@@ -121,9 +110,8 @@ const heroCaption =
   </div>
   <Releases lang={lang} data={data} built={built} />
   </div>
-  {hero?.kind === "ridge" && <div class="lead-art" data-reveal="ridges"><Ridges r={hero.r} data={data} lang={lang} /></div>}
   {
-    hero?.kind === "chart" && (
+    hero && (
       <figure class="lead-art lead-chart" data-reveal="fade">
         <div class="plot" data-plot data-series={hero.s.id} data-lang={lang} set:html={hero.html} />
         <figcaption class="kicker">

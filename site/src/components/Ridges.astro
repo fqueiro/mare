@@ -1,11 +1,11 @@
 ---
-// A series across Europe as a ridgeline: one wave per economy over the last
-// years, the northern countries at the back, Portugal at the front in cobalt.
-// Each ridge is filled with paper so the waves in front hide those behind, and
-// every wave rises from the chart's lowest value (zero for positive series), so
-// a dip shows as a dip; each country's label sits at its row's zero. Drawn like the charts: a stretchable box with
-// non-scaling strokes and HTML labels, so it can be taller on a phone without
-// shrinking its text. Which series it draws is chosen in lib/ridge.ts.
+// Europe's inflation as a ridgeline, in the Prices section: one wave per
+// economy over the last years, in the order lib/ridge.ts sets, Portugal at the
+// front in cobalt. Each ridge is filled with paper so the waves in front hide
+// those behind, and every wave rises from the chart's lowest value (zero for
+// positive series), so a dip shows as a dip; each country's label sits at its
+// row's zero. Drawn like the charts: a stretchable box with non-scaling strokes
+// and HTML labels, so it can be taller on a phone without shrinking its text.
 import { digitsFor } from "../lib/calc";
 import type { Data, Lang } from "../lib/data";
 import { num, period, withUnit } from "../lib/format";
@@ -16,8 +16,9 @@ interface Props {
   r: RidgeData;
   data: Data;
   lang: Lang;
+  title: string;
 }
-const { r, data, lang } = Astro.props;
+const { r, data, lang, title } = Astro.props;
 const { s, periods, rows } = r;
 const W = 1000;
 const gap = 17;
@@ -42,7 +43,7 @@ const ridges = rows.map(({ geo, obs }, row) => {
   const d = "M" + pts.map(([x, y]) => `${r1(x)} ${r1(y)}`).join("L");
   const fill = `${d}L${r1(pts[pts.length - 1][0])} ${base + 3}L${r1(pts[0][0])} ${base + 3}Z`;
   const last = obs[obs.length - 1];
-  return { g: geo, base, d, fill, group: geo === "PT" ? "pt" : data.groupOf[geo], last, endY: pts[pts.length - 1][1] };
+  return { g: geo, base, d, fill, group: geo === "PT" ? "pt" : data.groupOf[geo] === "reference" ? "reference" : "europe", last, endY: pts[pts.length - 1][1] };
 });
 const years: { x: number; label: string }[] = [];
 periods.forEach((p, i) => {
@@ -58,6 +59,7 @@ const caption =
 ---
 
 <figure class="ridges" data-ridges style={`--ar:${W / H}; --endw:${endLabel.length * 0.56 + 0.7}rem`}>
+  <h3 class="wave-title display">{title}</h3>
   <div class="box">
     <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={caption}>
       {
@@ -79,14 +81,19 @@ const caption =
     </div>
   </div>
   <figcaption class="kicker">
-    {caption}
-    {r.card && <> <a href={`#s-${r.card}`}>{lang === "pt" ? "Ver o gráfico" : "See the chart"} ↓</a></>}
+    {caption} <a href={`#s-${s.id}`}>{lang === "pt" ? "Ver o gráfico" : "See the chart"} ↓</a>
   </figcaption>
 </figure>
 
 <style>
   .ridges {
-    margin: 0;
+    margin: 0 0 clamp(32px, 5vw, 64px);
+  }
+  .wave-title {
+    font-size: var(--step-2);
+    font-weight: 480;
+    line-height: 1.1;
+    margin-bottom: 1.2rem;
   }
   .box {
     position: relative;
@@ -119,15 +126,6 @@ const caption =
     stroke-linejoin: round;
     vector-effect: non-scaling-stroke;
     transition: stroke 0.25s, stroke-width 0.25s;
-  }
-  .g-south .line {
-    stroke: color-mix(in oklab, var(--south) 78%, var(--ink-3));
-  }
-  .g-north .line {
-    stroke: color-mix(in oklab, var(--north) 72%, var(--ink-3));
-  }
-  .g-east .line {
-    stroke: color-mix(in oklab, var(--east) 72%, var(--ink-3));
   }
   .g-reference .line {
     stroke: var(--ink);

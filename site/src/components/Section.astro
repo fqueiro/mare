@@ -22,6 +22,7 @@ const key = id as keyof typeof tr.sections;
     <h2 class="display liquid" data-split="section">{tr.sections[key]}</h2>
     <p class="dek" data-reveal="fade">{tr.deks[key]}</p>
   </header>
+  <slot name="top" />
   <div class="cards">
     {list.map((s) => <ChartCard s={s} data={data} lang={lang} built={built} />)}
   </div>

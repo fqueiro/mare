@@ -10,7 +10,9 @@ import Masthead from "./Masthead.astro";
 import Outlook from "./Outlook.astro";
 import Questions from "./Questions.astro";
 import Ratings from "./Ratings.astro";
+import Ridges from "./Ridges.astro";
 import Section from "./Section.astro";
+import { ridgeData } from "../lib/ridge";
 import Spotlight from "./Spotlight.astro";
 import Ticker from "./Ticker.astro";
 import Tiles from "./Tiles.astro";
@@ -27,6 +29,8 @@ const present = SECTIONS.filter(
   (s) => data.series.some((x) => x.section === s && !x.hide) || (s === "outlook" && hasOutlook),
 );
 const chartSections = present.filter((s) => s !== "outlook");
+// The Prices section opens with Europe's inflation as a ridgeline.
+const wave = ridgeData("hicp", data);
 ---
 
 <Base lang={lang}>
@@ -41,6 +45,11 @@ const chartSections = present.filter((s) => s !== "outlook");
     {
       chartSections.map((id, i) => (
         <Section id={id} index={i + 1} lang={lang} data={data} built={built}>
+          {id === "prices" && wave && (
+            <div slot="top" data-reveal="ridges">
+              <Ridges r={wave} data={data} lang={lang} title={lang === "pt" ? "A onda da inflação na Europa" : "Europe's inflation wave"} />
+            </div>
+          )}
           {id === "markets" && <Ratings lang={lang} built={built} />}
         </Section>
       ))
