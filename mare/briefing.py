@@ -9,9 +9,10 @@
    (WebSearch, WebFetch) and a JSON schema. The model has no tool that writes
    files or runs commands; this script decides what is published.
 4. Checks the result: structure and lengths, both languages, known series ids,
-   https sources, pre-1990 Portuguese spelling, and every figure against the
-   dashboard's data or the text of a page cited for it. Problems go back to the
-   model, at most twice.
+   https sources, no links or markup in the text, pre-1990 Portuguese spelling,
+   and every figure, with its sign, against the dashboard's data or the text of
+   a page cited for it. Problems go back to the model, at most twice. Hyphens
+   used as minus signs become the minus sign before the check.
 5. Without --publish, writes the briefing and a readable copy to
    ~/.local/share/mare/review and stops. With --publish, commits it to the data
    branch as briefings/<date>.json, pushes, and starts the site's workflow.
@@ -102,6 +103,19 @@ AO90 = {
     "receção": "recepção", "ação": None,
 }
 AO90 = {k: v for k, v in AO90.items() if v}
+# Links and markup, which the text may not hold.
+MARKUP = re.compile(r"https?://|www\.|[<>]", re.IGNORECASE)
+# A leading +, − or - is a sign at the start of a text or after a space or an
+# opening bracket or quote; anywhere else a dash joins words or numbers
+# (COVID-19, 2026-11-28, 2,3%-2,5%).
+OPENERS = "([\"'«“"
+
+
+def _is_sign(text: str, i: int) -> bool:
+    return text[i] in "+−-" and (i == 0 or text[i - 1].isspace() or text[i - 1] in OPENERS)
+
+
+HYPHEN_MINUS = re.compile(r"(?<![^\s(\[\"'«“])-(?=\d)")
 FIG = re.compile(r"[+−-]?(?:€\s?)?\d+(?:[.,   ]\d{3})*(?:[.,]\d+)?(?:\s?(?:%|p\.p\.|pp|p\.b\.|bp|€))?")
 
 
@@ -238,11 +252,14 @@ def _texts(b: dict):
 
 
 def _page_text(url: str, cache: dict) -> str | None:
+    """The text a reader sees on a page: scripts, styles and comments are dropped
+    first, since the numbers in them would otherwise count as found."""
     if url not in cache:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; mare-dashboard)"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 raw = r.read(4_000_000).decode("utf-8", errors="replace")
+            raw = re.sub(r"(?is)<(script|style|noscript)\b.*?</\1\s*>|<!--.*?-->", " ", raw)
             txt = html.unescape(re.sub(r"<[^>]+>", " ", raw))
             cache[url] = re.sub(r"[\s  ]+", " ", txt)
         except Exception:
@@ -252,8 +269,9 @@ def _page_text(url: str, cache: dict) -> str | None:
 
 def check(b: dict, tracking, data: Path) -> list[str]:
     """Problems with a briefing, for the model to fix. A figure must match a value of
-    the series its topic names (the lead: lead.series) at the precision written, or
-    appear as a whole number in a page cited for its topic."""
+    the series its topic names (the lead: lead.series) at the precision written, and
+    with its sign when one is written, or appear as a whole number in a page cited
+    for its topic. The text may hold no links or markup."""
     problems = []
     ids = {s.id for s in tracking.series}
     for lang in LANGS:
@@ -279,7 +297,14 @@ def check(b: dict, tracking, data: Path) -> list[str]:
         for s in t["sources"]:
             if not s["url"].startswith("https://"):
                 problems.append(f"topic {t['id']}: source URL {s['url']!r} is not https")
+            for k in ("title", "publisher"):
+                if MARKUP.search(s[k]):
+                    problems.append(f"topic {t['id']}: source {k} {s[k]!r} holds a link or markup; write plain text")
     for where, lang, text in _texts(b):
+        # Links belong in sources, where their host is shown; the text is plain.
+        if MARKUP.search(text):
+            problems.append(f"{where} ({lang}): the text holds a link or markup ({MARKUP.search(text).group(0)!r}); "
+                            "write plain text and put sources in sources")
         if lang == "pt":
             for w in re.findall(r"[A-Za-zÀ-ÿ]+", text):
                 if w.lower() in AO90:
@@ -305,7 +330,13 @@ def check(b: dict, tracking, data: Path) -> list[str]:
             if not re.search(r"[%€]|p\.p\.|pp|p\.b\.|bp|\d[.,]\d", s):
                 continue
             x, k = _number(s, lang)
-            if any(abs(round(abs(c), k) - x) < 1e-9 for c in cands.get(where, [])):
+            # A written sign must match: "−3,9%" is not the data's +3.9.
+            signed = _is_sign(text, m.start())
+            if signed:
+                x = -x if s[0] in "−-" else x
+                if any(abs(round(c, k) - x) < 1e-9 for c in cands.get(where, [])):
+                    continue
+            elif any(abs(round(abs(c), k) - x) < 1e-9 for c in cands.get(where, [])):
                 continue
             digits = re.sub(r"[^\d.,]", "", s).strip(".,")
             variants = {digits, digits.replace(",", "."), digits.replace(".", ",")}
@@ -339,24 +370,40 @@ def ask(prompt: str) -> dict:
     return out["structured_output"]
 
 
+def minus_signs(b: dict) -> dict:
+    """The briefing with hyphens used as minus signs written as the minus sign
+    (−26,9), as everywhere else on the site. Ranges and words keep theirs."""
+    def fix(s: str) -> str:
+        return HYPHEN_MINUS.sub("−", s)
+
+    for lang in LANGS:
+        for k in ("head", "dek"):
+            b["lead"][lang][k] = fix(b["lead"][lang][k])
+    for t in b["topics"]:
+        for lang in LANGS:
+            t["title"][lang] = fix(t["title"][lang])
+            t["body"][lang] = fix(t["body"][lang])
+    return b
+
+
 def write_checked(prompt: str, tracking, data: Path, model=None) -> tuple[dict, list[str]]:
     """Ask for a briefing, check it, and send it back with its problems at most REPAIRS times.
     `model` replaces `ask` in tests."""
     model = model or ask
-    b = model(prompt)
+    b = minus_signs(model(prompt))
     problems = check(b, tracking, data)
     for attempt in range(REPAIRS):
         if not problems:
             break
         print(f"repair {attempt + 1}: {len(problems)} problem(s)", file=sys.stderr)
-        b = model(
+        b = minus_signs(model(
             prompt
             + "\n\n# YOUR PREVIOUS ANSWER\n" + json.dumps(b, ensure_ascii=False)
             + "\n\n# PROBLEMS TO FIX\n" + "\n".join(f"- {p}" for p in problems)
             + "\n\nReturn the whole corrected JSON. Change only what the problems require; where a figure "
             "cannot be verified, use the figure of a series the topic names, add the series it comes from "
             "to the topic's series, or drop the figure."
-        )
+        ))
         problems = check(b, tracking, data)
     return b, problems
 
