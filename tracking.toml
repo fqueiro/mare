@@ -67,6 +67,7 @@ lag = 37
 topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
 say = { pt = "o crescimento homólogo do PIB", en = "year-on-year GDP growth" }
 peers = "gdp_growth"
+explain = { pt = "O PIB real é o valor de tudo o que se produz em Portugal, descontada a variação dos preços. Aqui compara-se cada trimestre com o mesmo trimestre do ano anterior (variação homóloga), em %, com dados corrigidos de sazonalidade: acima de zero, a economia produz mais do que há um ano. É a medida mais ampla do crescimento.", en = "Real GDP is the value of everything produced in Portugal, with price changes taken out. Here each quarter is compared with the same quarter a year earlier, in %, seasonally adjusted: above zero, the economy produces more than a year before. It is the broadest measure of growth, on which jobs, incomes and tax revenue depend." }
 fetch = { source = "ine", code = "0013431", geo = "PT" }
 
 [[series]]
@@ -82,6 +83,7 @@ lag = 52
 compare = true
 topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
 say = { pt = "o crescimento em cadeia do PIB", en = "quarterly GDP growth" }
+explain = { pt = "A variação do PIB real face ao trimestre anterior (variação em cadeia), em %, corrigida de sazonalidade e de efeitos de calendário, segundo o Eurostat, o que permite comparar Portugal com outros países europeus. Reage mais depressa do que a variação homóloga, mas oscila mais. Um valor negativo significa que a produção caiu no trimestre.", en = "The change in real GDP from the previous quarter, in %, seasonally and calendar adjusted, from Eurostat, so that Portugal can be set against other European countries. It reacts faster than the change on a year earlier but is more erratic. A negative value means output fell during the quarter." }
 fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_PRE", s_adj = "SCA", na_item = "B1GQ" } }
 
 [[series]]
@@ -112,6 +114,7 @@ freq = "M"
 lag = 26
 topics = ["actividade económica", "crescimento", "PIB", "conjuntura", "economic activity", "growth", "GDP"]
 say = { pt = "o indicador coincidente da actividade económica", en = "the coincident indicator of economic activity" }
+explain = { pt = "Indicador do Banco de Portugal que combina várias estatísticas mensais numa estimativa da tendência do crescimento homólogo do PIB, em %. Sai todos os meses, antes dos números trimestrais do PIB, e atenua as oscilações passageiras. Acima de zero, a actividade cresce face a um ano antes; uma linha a descer sinaliza um abrandamento.", en = "A Banco de Portugal indicator that combines several monthly statistics into one estimate of the underlying growth of GDP on a year earlier, in %. It comes out every month, ahead of the quarterly GDP figures, and smooths out short-lived swings. Above zero, activity is higher than a year before; a falling line signals a slowdown." }
 fetch = { source = "bpstat", series = 12099329 }
 
 [[series]]
@@ -126,6 +129,7 @@ freq = "M"
 lag = 26
 topics = ["consumo", "consumo privado", "famílias", "conjuntura", "consumption", "household spending"]
 say = { pt = "o indicador coincidente do consumo privado", en = "the coincident indicator of private consumption" }
+explain = { pt = "Indicador do Banco de Portugal que combina estatísticas mensais numa estimativa da tendência do crescimento homólogo do consumo das famílias (consumo privado), em %. Dá uma leitura mensal do consumo, que as contas nacionais só medem por trimestre. O consumo das famílias é uma parte grande da procura e pesa muito no crescimento do PIB.", en = "A Banco de Portugal indicator that combines monthly statistics into one estimate of the underlying growth of household spending (private consumption) on a year earlier, in %. It gives a monthly read on consumption, which the national accounts measure only quarterly. Household spending is a large part of demand, so its trend weighs heavily on GDP growth." }
 fetch = { source = "bpstat", series = 12099330 }
 
 [[series]]
@@ -142,6 +146,7 @@ topics = ["actividade económica", "economia", "conjuntura", "PIB", "economic ac
 say = { pt = "o indicador diário de actividade económica", en = "the daily economic activity indicator" }
 # bportugal.pt refuses GitHub's servers (Cloudflare), so the owner's machine fetches this
 # one, in the daily briefing task.
+explain = { pt = "Indicador do Banco de Portugal construído com dados diários, como pagamentos com cartões, consumo de electricidade e gás e tráfego de pesados nas auto-estradas, na escala do crescimento homólogo do PIB, em %. Cada valor é uma média móvel centrada de 7 dias. Mostra viragens em poucos dias, antes das estatísticas oficiais, mas oscila muito e é revisto.", en = "A Banco de Portugal indicator built from daily data, such as card payments, electricity and gas use and heavy-vehicle traffic on motorways, scaled to read like GDP growth on a year earlier, in %. Each value is a centred 7-day average. It shows turning points within days, before official statistics, but it is noisy and past days are revised." }
 fetch = { source = "dei", file = "documents/2026-10/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)", runner = "local" }
 
 [[series]]
@@ -156,6 +161,7 @@ freq = "M"
 lag = 11
 topics = ["conjuntura", "clima económico", "empresas", "inquéritos", "business surveys", "economic climate", "sentiment"]
 say = { pt = "o indicador de clima económico", en = "the economic climate indicator" }
+explain = { pt = "O indicador de clima económico do INE resume num só número os inquéritos mensais em que as empresas dizem como vai a sua actividade, calibrado pelo crescimento do PIB, em %. Um valor mais alto indica empresas mais optimistas; uma descida aponta para menor crescimento. Sai antes dos dados de produção e de vendas do mesmo mês.", en = "INE's economic climate indicator sums up the monthly surveys in which firms say how their business is going, in one figure calibrated to GDP growth and expressed in %. A higher value means firms are more upbeat; a fall points to slower growth. It comes out before the production and sales figures for the same month." }
 fetch = { source = "ine", code = "0014334", geo = "PT" }
 
 [[series]]
@@ -170,6 +176,7 @@ freq = "M"
 lag = 11
 topics = ["confiança", "consumidores", "famílias", "consumo", "consumer confidence", "households", "sentiment"]
 say = { pt = "a confiança dos consumidores", en = "consumer confidence" }
+explain = { pt = "Todos os meses o INE pergunta às famílias como vêem as suas finanças e a economia. O indicador é o saldo entre respostas optimistas e pessimistas, em pontos percentuais: abaixo de zero, há mais pessimistas do que optimistas, e uma subida indica que a confiança melhora. A confiança pode mudar antes do consumo, por isso é um sinal precoce.", en = "Every month INE asks households how they see their finances and the economy. The indicator is the balance between optimistic and pessimistic answers, in percentage points: below zero, pessimists outnumber optimists, and a rise means confidence is improving. Confidence can shift before household spending does, so it is an early signal." }
 fetch = { source = "ine", code = "0001173", geo = "PT" }
 
 [[series]]
@@ -184,6 +191,7 @@ freq = "M"
 lag = 40
 topics = ["indústria", "produção industrial", "fábricas", "industry", "manufacturing", "industrial output"]
 say = { pt = "a produção industrial", en = "industrial production" }
+explain = { pt = "Índice do volume da produção da indústria (sem a construção), corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %: acima de zero, a indústria produz mais. Parte da produção é exportada, por isso reflecte também a procura externa.", en = "An index of the volume of output of Portuguese industry (construction not included), calendar and seasonally adjusted, 2021 = 100. The figure shown is its change on the same month a year earlier, in %: above zero, industry produces more than a year before. Part of what industry makes is exported, so it also reflects demand abroad." }
 fetch = { source = "ine", code = "0011889", geo = "PT", where = { dim_3 = "TOT" } }
 
 [[series]]
@@ -198,6 +206,7 @@ freq = "M"
 lag = 35
 topics = ["comércio", "retalho", "consumo", "vendas", "retail", "consumer spending", "shops"]
 say = { pt = "as vendas a retalho", en = "retail sales" }
+explain = { pt = "Índice do volume de vendas do comércio a retalho, descontada a variação dos preços, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %: acima de zero, o comércio vende mais. É um indicador mensal do consumo de bens pelas famílias.", en = "An index of the volume of retail sales, with price changes taken out, calendar and seasonally adjusted, 2021 = 100. The figure shown is its change on the same month a year earlier, in %: above zero, retailers sell more than a year before. It is a monthly gauge of household spending on goods." }
 fetch = { source = "ine", code = "0012039", geo = "PT", where = { dim_3 = "47" } }
 
 [[series]]
@@ -212,6 +221,7 @@ freq = "M"
 lag = 31
 topics = ["cartões", "pagamentos", "consumo", "Multibanco", "SIBS", "card payments", "spending"]
 say = { pt = "o valor das compras com cartões", en = "the value of card purchases" }
+explain = { pt = "O valor das compras feitas em Portugal em terminais de pagamento automático com cartões emitidos em Portugal, em milhões de euros; os cartões dos turistas estrangeiros ficam de fora. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. Os valores não descontam os preços: parte de uma subida pode ser inflação.", en = "The value of purchases made at payment terminals in Portugal with cards issued in Portugal, in € million, so foreign tourists' cards are left out. The figure shown is the change on the same month a year earlier, in %. Values are not adjusted for prices, so part of a rise can be inflation rather than more buying." }
 fetch = { source = "bpstat", series = 12500734 }
 
 [[series]]
@@ -226,6 +236,7 @@ freq = "M"
 lag = 23
 topics = ["automóveis", "carros", "vendas de automóveis", "ACAP", "car sales", "cars"]
 say = { pt = "as vendas de automóveis novos", en = "new car sales" }
+explain = { pt = "O número de automóveis ligeiros de passageiros novos matriculados em cada mês, segundo a associação do sector automóvel ACAP; inclui os comprados por empresas e por empresas de aluguer. O valor mostrado é a variação homóloga, em %, o que evita os efeitos sazonais. Comprar carro é uma despesa grande e adiável, que reage depressa à confiança e ao crédito.", en = "The number of new passenger cars registered each month, from the motor trade association ACAP, including cars bought by firms and rental companies. The figure shown is the change on the same month a year earlier, in %, which avoids seasonal swings. Cars are large purchases that can be put off, so sales react fast to confidence and credit." }
 fetch = { source = "bpstat", series = 12560926 }
 
 [[series]]
@@ -240,6 +251,7 @@ freq = "M"
 lag = 38
 topics = ["turismo", "dormidas", "hotelaria", "turistas", "tourism", "hotels", "tourists"]
 say = { pt = "as dormidas turísticas", en = "tourist overnight stays" }
+explain = { pt = "O número de noites passadas por hóspedes na hotelaria, no alojamento local com 10 ou mais camas e no turismo no espaço rural, por mês; um hóspede que fica três noites conta três. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. O turismo é uma fonte importante de rendimento, emprego e exportações.", en = "The number of nights guests spent in hotels, local accommodation with ten or more beds and rural tourism each month; a guest staying three nights counts three times. The figure shown is the change on the same month a year earlier, in %. Tourism is an important source of income, jobs and exports for Portugal." }
 fetch = { source = "ine", code = "0010415", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -269,6 +281,7 @@ freq = "M"
 lag = 38
 topics = ["turismo", "turistas estrangeiros", "não residentes", "tourism", "foreign tourists", "non-residents"]
 say = { pt = "o peso dos não residentes nas dormidas", en = "the non-residents' share of overnight stays" }
+explain = { pt = "A parte das dormidas no alojamento turístico feita por hóspedes residentes no estrangeiro, em %, calculada a partir dos dados do INE. Um valor mais alto significa um turismo mais dependente dos visitantes estrangeiros, cujas despesas contam como exportações. A parte varia com a época do ano, por isso compare cada mês com o mesmo mês de outros anos.", en = "The share of overnight stays in tourist accommodation made by guests who live abroad, in %, computed from INE's figures. A higher value means tourism depends more on foreign visitors, whose spending counts as exports. The share varies with the season, so compare a month with the same month of other years." }
 fetch = { source = "derived", op = "ratio", of = ["tourism_nonres", "tourism_stays"] }
 
 [[series]]
@@ -283,6 +296,7 @@ freq = "D"
 lag = 8
 topics = ["electricidade", "consumo de energia", "energia", "REN", "electricity", "energy demand"]
 say = { pt = "o consumo de electricidade", en = "electricity consumption" }
+explain = { pt = "A electricidade consumida em Portugal continental nos últimos 28 dias, em gigawatts-hora (um GWh são um milhão de quilowatts-hora), corrigida do efeito da temperatura, segundo a REN. O valor mostrado é a variação homóloga, em %. As empresas gastam muita electricidade, por isso este dado dá uma leitura da actividade com poucos dias de atraso.", en = "Electricity used in mainland Portugal over the last 28 days, in gigawatt-hours (one GWh is a million kilowatt-hours), corrected for the effect of temperature, from the grid operator REN. The figure shown is the change on a year earlier, in %. Firms use a lot of electricity, so it gives a read on activity only days old." }
 fetch = { source = "ren", sum = ["CORRIGIDO_TEMPERATURA"], n = 28, since = "2024-01-01" }
 
 [[series]]
@@ -297,6 +311,7 @@ freq = "D"
 lag = 8
 topics = ["energias renováveis", "electricidade", "eólica", "solar", "renewables", "electricity", "energy"]
 say = { pt = "a parte renovável da electricidade consumida", en = "the renewable share of electricity consumed" }
+explain = { pt = "A parte da electricidade abastecida a Portugal continental nos últimos 28 dias que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Passa de 100% quando a produção renovável excede o consumo e o excedente é exportado. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 28 days that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. It can pass 100% when renewable output exceeds domestic use and the surplus is exported. More renewables mean less imported fuel." }
 fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
 
 # ---------------------------------------------------------------- labour
@@ -314,6 +329,7 @@ lag = 44
 topics = ["desemprego", "emprego", "mercado de trabalho", "unemployment", "jobs", "labour market"]
 say = { pt = "a taxa de desemprego", en = "the unemployment rate" }
 peers = "unemployment_eu"
+explain = { pt = "A parte da população activa (pessoas dos 16 aos 74 anos que trabalham ou procuram trabalho e estão disponíveis) que não tem emprego, em %, estimativa mensal do INE corrigida de sazonalidade. Uma taxa mais alta significa mais pessoas que querem trabalhar e não encontram emprego. As variações medem-se em pontos percentuais.", en = "The share of the labour force (people aged 16–74 who work, or are looking for work and available for it) that has no job, in %, INE's monthly estimate, seasonally adjusted. A higher rate means more people want work and cannot find it. Changes are measured in percentage points." }
 fetch = { source = "ine", code = "0007984", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -344,6 +360,7 @@ freq = "M"
 lag = 44
 topics = ["desemprego jovem", "jovens", "emprego", "youth unemployment", "young people", "jobs"]
 say = { pt = "o desemprego jovem", en = "youth unemployment" }
+explain = { pt = "A taxa de desemprego dos menores de 25 anos, em %, estimativa mensal do INE corrigida de sazonalidade. Conta apenas quem trabalha ou procura trabalho: os estudantes que não procuram emprego ficam de fora. Costuma ser mais alta do que a taxa global e oscilar mais com a conjuntura.", en = "The unemployment rate of people under 25, in %, INE's monthly estimate, seasonally adjusted. It counts only those working or looking for work, so students who are not seeking a job are left out. It is usually higher than the overall rate and swings more with the economy." }
 fetch = { source = "ine", code = "0007984", geo = "PT", where = { dim_3 = "1" } }
 
 [[series]]
@@ -358,6 +375,7 @@ freq = "M"
 lag = 44
 topics = ["emprego", "empregados", "mercado de trabalho", "employment", "jobs", "labour market"]
 say = { pt = "o emprego", en = "employment" }
+explain = { pt = "O número de pessoas empregadas dos 16 aos 74 anos, em milhares, estimativa mensal do INE corrigida de sazonalidade. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %: acima de zero, há mais pessoas empregadas do que há um ano. Com a taxa de desemprego, mostra se a economia está a criar emprego.", en = "The number of people aged 16–74 in work, in thousands, INE's monthly estimate, seasonally adjusted. The figure shown is the change on the same month a year earlier, in %: above zero, more people are employed than a year before. With the unemployment rate, it shows whether the economy is creating jobs." }
 fetch = { source = "ine", code = "0007978", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -372,6 +390,7 @@ freq = "M"
 lag = 37
 topics = ["desemprego", "desemprego registado", "IEFP", "centros de emprego", "unemployment", "jobs"]
 say = { pt = "o desemprego registado", en = "registered unemployment" }
+explain = { pt = "O número de desempregados inscritos nos centros de emprego do IEFP no fim de cada mês, sem ajustamento sazonal. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. Difere da taxa de desemprego do inquérito do INE: há desempregados que não se inscrevem, e inscritos que o inquérito não contaria como desempregados.", en = "The number of unemployed people registered at IEFP job centres at the end of each month, not seasonally adjusted. The figure shown is the change on the same month a year earlier, in %. It differs from INE's survey-based unemployment rate: some jobless people never register, and some who do would not count as unemployed in the survey." }
 fetch = { source = "bpstat", series = 12586976 }
 
 [[series]]
@@ -386,6 +405,7 @@ freq = "M"
 lag = 118
 topics = ["salários", "remunerações", "rendimentos", "poder de compra", "wages", "earnings", "pay"]
 say = { pt = "a remuneração média", en = "average earnings" }
+explain = { pt = "Remuneração bruta mensal média por trabalhador, antes de impostos e contribuições, em euros, nos três meses terminados no mês indicado, com base nos registos da Segurança Social e da Caixa Geral de Aposentações. Inclui os subsídios de férias e de Natal, por isso o valor mostrado é a variação homóloga, em %. Não desconta a inflação.", en = "Average gross monthly pay per employee, before tax and social contributions, in €, over the three months to the month shown, from Social Security and civil service pension (CGA) records. It includes holiday and Christmas allowances, so the figure shown is the change on a year earlier, in %. It is not adjusted for inflation." }
 fetch = { source = "ine", code = "0011130", geo = "PT", where = { dim_3 = "T", dim_4 = "T", dim_5 = "TOT" } }
 
 [[series]]
@@ -400,6 +420,7 @@ freq = "M"
 lag = 118
 topics = ["salários reais", "poder de compra", "inflação", "salários", "real wages", "purchasing power"]
 say = { pt = "a remuneração média real", en = "real average earnings" }
+explain = { pt = "A variação homóloga da remuneração bruta mensal média descontada a inflação (IPC do INE) dos mesmos três meses, em %, calculada pela Maré a partir dos dados do INE. Acima de zero, o salário médio compra mais do que há um ano; abaixo de zero, os preços subiram mais do que os salários. Mede directamente o poder de compra de quem trabalha.", en = "The change in average gross monthly earnings on a year earlier, with inflation (INE's CPI) over the same three months taken out, in %, computed by Maré from INE's figures. Above zero, average pay buys more than a year before; below zero, prices have risen faster than pay. It is a direct measure of workers' purchasing power." }
 fetch = { source = "derived", op = "real", of = ["earnings", "cpi"], kinds = ["level", "rate"], mean = [1, 3] }
 
 [[series]]
@@ -415,6 +436,7 @@ lag = 86
 compare = true
 topics = ["vagas", "emprego", "mercado de trabalho", "falta de trabalhadores", "job vacancies", "labour shortages"]
 say = { pt = "a taxa de vagas de emprego", en = "the job vacancy rate" }
+explain = { pt = "As vagas de emprego em % do total de postos de trabalho, ocupados e vagos, na indústria, construção e serviços, por trimestre e sem ajustamento sazonal, segundo o Eurostat. Uma taxa mais alta significa que as empresas procuram mais trabalhadores, sinal de um mercado de trabalho apertado. A comparação com outros países mostra onde falta mais mão-de-obra.", en = "Job vacancies as a share of all posts, filled or vacant, in industry, construction and services, in %, quarterly and not seasonally adjusted, from Eurostat. A higher rate means employers are looking for more workers, a sign of a tight labour market. Comparing countries shows where labour is scarcest." }
 fetch = { source = "eurostat", dataset = "jvs_q_r21", filters = { indic_em = "JVR", nace_r2_1 = "B-T", sizeclas = "TOTAL", s_adj = "NSA" }, ea = "EA21" }
 
 [[series]]
@@ -430,6 +452,7 @@ lag = 38
 compare = false
 topics = ["salário mínimo", "salários", "rendimentos", "minimum wage", "wages", "earnings"]
 say = { pt = "o salário mínimo em percentagem do mediano", en = "the minimum wage as a share of the median wage" }
+explain = { pt = "O salário mínimo mensal em % do ganho bruto mensal mediano (o do trabalhador a meio da distribuição salarial), na indústria, construção e serviços, segundo o Eurostat, por ano. Um valor mais alto significa um salário mínimo mais próximo do salário típico. É a forma habitual de comparar o nível do salário mínimo entre países.", en = "The monthly minimum wage as a % of median gross monthly earnings (the pay of the worker in the middle of the pay scale), in industry, construction and services, yearly, from Eurostat. A higher value means the minimum wage is closer to typical pay. It is the usual way to compare minimum wages across countries." }
 fetch = { source = "eurostat", dataset = "earn_mw_avgr2", filters = { unit = "PC", nace_r2 = "B-S", indic_se = "MMW_MED_ME_PP" } }
 
 # ---------------------------------------------------------------- prices
@@ -447,6 +470,7 @@ lag = 21
 topics = ["inflação", "preços", "custo de vida", "IPC", "inflation", "prices", "cost of living"]
 say = { pt = "a inflação", en = "inflation" }
 refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
+explain = { pt = "O índice de preços no consumidor do INE mede o custo de um cabaz de bens e serviços típico das famílias; aqui mostra-se a sua variação homóloga, face ao mesmo mês do ano anterior, em %. Uma taxa positiva significa preços mais altos do que há um ano. A inflação reduz o que salários, pensões e poupanças compram.", en = "INE's consumer price index measures the cost of a basket of goods and services typical of household spending; this is its change on the same month a year earlier, in %. A positive rate means prices are higher than a year before. Inflation erodes what wages, pensions and savings can buy." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -461,6 +485,7 @@ freq = "M"
 lag = 21
 topics = ["inflação subjacente", "preços", "BCE", "core inflation", "prices", "ECB"]
 say = { pt = "a inflação subjacente", en = "core inflation" }
+explain = { pt = "A inflação no consumidor excepto produtos alimentares não transformados e energéticos, a medida de inflação subjacente do INE: variação homóloga, em %. Ao deixar de fora os preços mais voláteis, mostra a tendência de fundo. As exclusões não são as da inflação subjacente harmonizada usada na área do euro, por isso as duas podem divergir.", en = "Consumer price inflation excluding unprocessed food and energy, INE's measure of core inflation: the change on the same month a year earlier, in %. Leaving out the most volatile prices shows the underlying trend. Its exclusions differ from those of the harmonised core rate used across the euro area, so the two can diverge." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "002" } }
 
 [[series]]
@@ -477,6 +502,7 @@ compare = true
 topics = ["inflação", "preços", "inflation", "prices", "BCE", "ECB"]
 say = { pt = "a inflação harmonizada", en = "harmonised inflation" }
 refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
+explain = { pt = "O índice harmonizado de preços no consumidor segue regras comuns a toda a UE, o que permite comparar a inflação entre países; mostra-se a variação homóloga, em %. Ao contrário do IPC, inclui as despesas de visitantes estrangeiros em Portugal. O objectivo do BCE é uma inflação de 2% no médio prazo, medida pelo IHPC da área do euro.", en = "The harmonised index of consumer prices follows rules common to every EU country, so inflation can be compared; this is its change on the same month a year earlier, in %. Unlike INE's CPI, it includes spending in Portugal by foreign visitors. The ECB aims at 2% inflation over the medium term, measured by the euro-area HICP." }
 fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOTAL" } }
 
 [[series]]
@@ -492,6 +518,7 @@ lag = 25
 compare = true
 topics = ["inflação subjacente", "preços", "BCE", "core inflation", "prices", "ECB"]
 say = { pt = "a inflação subjacente", en = "core inflation" }
+explain = { pt = "Inflação harmonizada excepto energia, alimentação, bebidas alcoólicas e tabaco: variação homóloga, em %, segundo o Eurostat. É a medida de inflação subjacente habitual para comparar os países da área do euro. Exclui mais produtos do que a inflação subjacente do INE, que mantém os alimentos transformados.", en = "Harmonised inflation excluding energy, food, alcohol and tobacco: the change on the same month a year earlier, in %, from Eurostat. It is the core measure commonly used to compare euro-area countries. It leaves out more than INE's core rate, which keeps processed food." }
 fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOT_X_NRG_FOOD" } }
 
 [[series]]
@@ -506,6 +533,7 @@ freq = "M"
 lag = 21
 topics = ["energia", "combustíveis", "electricidade", "gás", "energy", "fuel", "electricity"]
 say = { pt = "a inflação da energia", en = "energy inflation" }
+explain = { pt = "A variação homóloga dos preços da energia no consumidor, como a electricidade, o gás e os combustíveis, em %, no IPC do INE. Estes preços oscilam muito com os mercados do petróleo, do gás e da electricidade e explicam muitas vezes os altos e baixos da inflação total. Pesam também nos custos das empresas e, por essa via, noutros preços.", en = "The change in consumer prices of energy, such as electricity, gas and fuels, on the same month a year earlier, in %, from INE's CPI. These prices swing with oil, gas and wholesale electricity markets and often explain the ups and downs of headline inflation. They also feed into firms' costs, and through them into other prices." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "007" } }
 
 [[series]]
@@ -520,6 +548,7 @@ freq = "M"
 lag = 21
 topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
 say = { pt = "a inflação dos alimentos não transformados", en = "unprocessed food inflation" }
+explain = { pt = "A variação homóloga dos preços no consumidor dos alimentos não transformados, como a carne e o peixe frescos, a fruta e os legumes, em %, no IPC do INE. Dependem das colheitas, do tempo e da pesca, por isso oscilam muito. A alimentação pesa mais no orçamento das famílias de menores rendimentos, que sentem mais estas subidas.", en = "The change in consumer prices of unprocessed food, such as fresh meat, fish, fruit and vegetables, on the same month a year earlier, in %, from INE's CPI. These prices depend on harvests, weather and fishing, so they are volatile. Food takes a larger share of the budget of lower-income households, who feel these rises most." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "005" } }
 
 [[series]]
@@ -534,6 +563,7 @@ freq = "M"
 lag = 21
 topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
 say = { pt = "a inflação dos alimentos transformados", en = "processed food inflation" }
+explain = { pt = "A variação homóloga dos preços no consumidor dos alimentos transformados, como o pão, os lacticínios e outros alimentos preparados pela indústria, em %, no IPC do INE. Mexem-se mais devagar do que os alimentos frescos, porque reflectem com atraso os custos das matérias-primas, da energia e dos salários. A alimentação é uma despesa essencial de todas as famílias.", en = "The change in consumer prices of processed food, such as bread, dairy products and other foods prepared by industry, on the same month a year earlier, in %, from INE's CPI. They move more slowly than fresh food, passing on the costs of ingredients, energy and wages with a delay. Food is an essential expense for every household." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "006" } }
 
 [[series]]
@@ -548,6 +578,7 @@ freq = "M"
 lag = 21
 topics = ["bens", "preços", "inflação", "goods", "prices", "inflation"]
 say = { pt = "a inflação dos bens", en = "goods inflation" }
+explain = { pt = "A variação homóloga dos preços no consumidor dos bens, da alimentação e dos combustíveis ao vestuário e aos automóveis, em %, no IPC do INE. Muitos bens são transaccionados entre países, e os seus preços seguem as matérias-primas, a taxa de câmbio do euro e os custos de importação. A comparação com os serviços mostra de onde vem a inflação.", en = "The change in consumer prices of goods, from food and fuel to clothes and cars, on the same month a year earlier, in %, from INE's CPI. Many goods are traded across borders, so their prices follow commodity prices, the euro's exchange rate and import costs. Comparing them with services shows where inflation comes from." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "008" } }
 
 [[series]]
@@ -562,6 +593,7 @@ freq = "M"
 lag = 21
 topics = ["serviços", "preços", "inflação", "services", "prices", "inflation"]
 say = { pt = "a inflação dos serviços", en = "services inflation" }
+explain = { pt = "A variação homóloga dos preços no consumidor dos serviços, como as rendas de casa, a restauração, a hotelaria, os transportes e as telecomunicações, em %, no IPC do INE. Os serviços dependem sobretudo de custos internos, em especial dos salários, por isso a sua inflação tende a ser mais persistente do que a dos bens.", en = "The change in consumer prices of services, such as rents, restaurants, hotels, transport and telecommunications, on the same month a year earlier, in %, from INE's CPI. Services depend mostly on domestic costs, above all wages, so their inflation tends to be more persistent than that of goods." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "009" } }
 
 [[series]]
@@ -576,6 +608,7 @@ freq = "D"
 lag = 7
 topics = ["electricidade", "preço da luz", "mercado grossista", "OMIE", "electricity prices", "energy prices"]
 say = { pt = "o preço grossista da electricidade", en = "the wholesale electricity price" }
+explain = { pt = "O preço médio do mercado diário da electricidade para Portugal no mercado ibérico (OMIE), por dia de entrega, em euros por megawatt-hora (1 MWh = 1000 kWh). É o preço grossista pago aos produtores, não a factura das famílias, que soma redes, impostos e margens. Portugal e Espanha partilham o mercado; os preços só diferem quando a interligação está congestionada.", en = "The average day-ahead wholesale price of electricity for Portugal on the Iberian market (OMIE), by delivery day, in € per megawatt-hour (1 MWh = 1,000 kWh). It is what generators are paid, not the household bill, which adds networks, taxes and margins. Portugal and Spain share the market; prices differ only when the link between them is congested." }
 fetch = { source = "omie", file = "marginalpdbcpt", since = "2024-01-01" }
 
 [[series]]
@@ -591,6 +624,7 @@ lag = 10
 compare = true
 topics = ["combustíveis", "gasóleo", "preço dos combustíveis", "ISP", "fuel prices", "diesel"]
 say = { pt = "o preço do gasóleo", en = "the price of diesel" }
+explain = { pt = "O preço médio de venda ao público do gasóleo rodoviário em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. Como combustível dos camiões e de muitos automóveis, pesa nos custos de transporte.", en = "The average pump price of road diesel in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. As the fuel of lorries and many cars, it feeds into transport costs." }
 fetch = { source = "wob", product = "diesel" }
 
 [[series]]
@@ -606,6 +640,7 @@ lag = 10
 compare = true
 topics = ["combustíveis", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "petrol"]
 say = { pt = "o preço da gasolina", en = "the price of petrol" }
+explain = { pt = "O preço médio de venda ao público da gasolina sem chumbo 95 em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. O boletim usa o mesmo método em toda a UE.", en = "The average pump price of unleaded 95 petrol in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. The bulletin uses the same method in every EU country." }
 fetch = { source = "wob", product = "euro95" }
 
 [[series]]
@@ -620,6 +655,7 @@ freq = "M"
 lag = 25
 topics = ["preços na produção", "indústria", "custos", "energia", "producer prices", "industry", "costs"]
 say = { pt = "os preços na produção industrial", en = "producer prices" }
+explain = { pt = "A variação homóloga dos preços que os produtores industriais cobram pelos bens vendidos em Portugal, sem IVA, em %, segundo o INE. Abrange da energia e das matérias-primas aos produtos acabados. As variações destes preços chegam muitas vezes mais tarde aos preços no consumidor, por isso são um sinal antecipado da inflação.", en = "The change in the prices industrial producers charge for goods sold in Portugal, excluding VAT, on the same month a year earlier, in %, from INE. It covers everything from energy and materials to finished products. Changes in these prices often reach consumer prices later, so they are an early sign of inflation." }
 fetch = { source = "ine", code = "0011996", geo = "PT", where = { dim_3 = "TOT" } }
 
 [[series]]
@@ -634,6 +670,7 @@ freq = "M"
 lag = 11
 topics = ["expectativas", "inflação", "consumidores", "preços", "price expectations", "inflation", "consumers"]
 say = { pt = "as expectativas de preços dos consumidores", en = "consumers' price expectations" }
+explain = { pt = "Todos os meses o INE pergunta às famílias como esperam que os preços evoluam nos próximos 12 meses. O indicador é um saldo dessas respostas, em pontos percentuais, corrigido de sazonalidade: quanto mais alto, mais espalhada está a expectativa de subida de preços. Mede quantas famílias esperam subidas, não o tamanho da subida.", en = "Every month INE asks households how they expect prices to move over the next 12 months. The indicator is a balance of their answers, in percentage points, seasonally adjusted: the higher it is, the more widespread the expectation of rising prices. It shows how many expect rises, not how large they will be." }
 fetch = { source = "ine", code = "0014335", geo = "PT" }
 
 # ---------------------------------------------------------------- housing
@@ -651,6 +688,7 @@ lag = 91
 topics = ["habitação", "casas", "preços das casas", "imobiliário", "housing", "house prices", "real estate"]
 say = { pt = "o crescimento dos preços da habitação", en = "house price growth" }
 peers = "house_prices"
+explain = { pt = "O índice de preços da habitação do INE acompanha os preços das casas vendidas, novas e existentes; aqui mostra-se a sua variação homóloga, face ao mesmo trimestre do ano anterior, em %. Acima de zero, as casas custam mais do que há um ano. Comparado com os salários e os juros, mostra se comprar casa está a ficar mais difícil.", en = "INE's house price index tracks the prices of homes sold, new and existing; this is its change on the same quarter a year earlier, in %. Above zero, homes cost more than a year before. Set against wages and mortgage rates, it shows whether buying a home is getting harder." }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H1" } }
 
 [[series]]
@@ -682,6 +720,7 @@ freq = "Q"
 lag = 91
 topics = ["habitação nova", "casas", "construção", "imobiliário", "new housing", "house prices"]
 say = { pt = "o crescimento dos preços da habitação nova", en = "new dwelling price growth" }
+explain = { pt = "O índice de preços da habitação do INE para as casas novas: variação homóloga, face ao mesmo trimestre do ano anterior, em %. Baseia-se em menos vendas do que o índice total, por isso pode oscilar mais. Reflecte os custos de construção e a oferta de habitação nova.", en = "INE's house price index for newly built homes: the change in their prices on the same quarter a year earlier, in %. It rests on fewer sales than the overall index, so it can swing more. It reflects building costs and the supply of new housing." }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H11" } }
 
 [[series]]
@@ -696,6 +735,7 @@ freq = "Q"
 lag = 91
 topics = ["habitação usada", "casas", "imobiliário", "existing homes", "house prices", "real estate"]
 say = { pt = "o crescimento dos preços da habitação existente", en = "existing dwelling price growth" }
+explain = { pt = "O índice de preços da habitação do INE para as casas existentes, já habitadas antes: variação homóloga, face ao mesmo trimestre do ano anterior, em %. Acima de zero, as casas usadas custam mais do que há um ano. A comparação com as casas novas mostra se as subidas vêm da construção nova ou das casas existentes.", en = "INE's house price index for existing, previously owned homes: the change in their prices on the same quarter a year earlier, in %. Above zero, second-hand homes cost more than a year before. Set against new homes, it shows whether price rises come from new building or from the existing stock." }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H12" } }
 
 [[series]]
@@ -710,6 +750,7 @@ freq = "Q"
 lag = 118
 topics = ["habitação", "acessibilidade", "salários", "preços das casas", "housing affordability", "house prices", "wages"]
 say = { pt = "o crescimento dos preços da habitação face aos salários", en = "house price growth relative to earnings" }
+explain = { pt = "O crescimento homólogo dos preços da habitação descontado o da remuneração média, em %, calculado pela Maré a partir dos dados do INE. Positivo significa que as casas encarecem face aos salários; negativo, que os salários recuperam terreno. Com os juros do crédito, mostra se comprar casa está a ficar mais difícil para quem vive do salário.", en = "House price growth on a year earlier with the growth of average earnings taken out, in %, computed by Maré from INE's figures. Positive means homes are getting dearer relative to wages; negative, that pay is catching up. With mortgage rates, it shows whether buying a home is getting harder for people living on their pay." }
 fetch = { source = "derived", op = "real", of = ["hpi", "earnings"], kinds = ["rate", "level"] }
 
 [[series]]
@@ -724,6 +765,7 @@ freq = "M"
 lag = 45
 topics = ["habitação", "casas", "crédito à habitação", "housing", "house prices", "mortgages"]
 say = { pt = "o valor mediano de avaliação bancária", en = "the median bank appraisal" }
+explain = { pt = "O valor mediano por metro quadrado que os avaliadores dos bancos atribuem às casas nos pedidos de crédito à habitação, em €/m², segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. É uma avaliação, não um preço de venda, mas sai todos os meses e influencia quanto os bancos emprestam.", en = "The median value per square metre that banks' appraisers put on homes when assessing mortgage applications, in €/m², from INE. The figure shown is its change on the same month a year earlier, in %. It is a valuation, not a sale price, but it comes out monthly and affects how much banks will lend." }
 fetch = { source = "ine", code = "0012248", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
@@ -738,6 +780,7 @@ freq = "Q"
 lag = 107
 topics = ["rendas", "arrendamento", "habitação", "inquilinos", "rents", "renting", "housing"]
 say = { pt = "a renda mediana dos novos contratos", en = "the median rent on new leases" }
+explain = { pt = "A renda mediana por metro quadrado dos novos contratos de arrendamento dos últimos 12 meses, em €/m², segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo trimestre do ano anterior, em %. Só conta contratos novos: mostra quanto paga quem arrenda agora, não os inquilinos com contratos antigos.", en = "The median rent per square metre of new lease contracts over the last 12 months, in €/m², from INE. The figure shown is the change on the same quarter a year earlier, in %. It covers new contracts only, so it shows what someone renting now pays, not what sitting tenants pay." }
 fetch = { source = "ine", code = "0014696", geo = "PT" }
 
 [[series]]
@@ -752,6 +795,7 @@ freq = "Q"
 lag = 91
 topics = ["habitação", "vendas de casas", "transacções", "imobiliário", "housing", "home sales", "real estate"]
 say = { pt = "as vendas de casas", en = "home sales" }
+explain = { pt = "O número de casas vendidas em Portugal no trimestre, segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo trimestre do ano anterior, em %. As vendas mostram o dinamismo do mercado: reagem ao custo do crédito, aos preços e ao número de casas à venda.", en = "The number of homes sold in Portugal in the quarter, from INE. The figure shown is the change on the same quarter a year earlier, in %. Sales show how active the market is: they react to the cost of credit, to prices and to how many homes are for sale." }
 fetch = { source = "ine", code = "0012785", geo = "PT", where = { dim_3 = "H1", dim_4 = "T", dim_5 = "T" } }
 
 [[series]]
@@ -766,6 +810,7 @@ freq = "M"
 lag = 108
 topics = ["construção", "licenciamento", "habitação nova", "oferta de habitação", "construction", "building permits", "housing supply"]
 say = { pt = "os fogos licenciados", en = "dwelling permits" }
+explain = { pt = "O número de fogos licenciados em construções novas para habitação familiar nos últimos três meses, segundo o INE. O valor mostrado é a variação homóloga, em %. A licença vem antes da obra, por isso este número indica quanta habitação nova vem a caminho.", en = "The number of homes licensed in new residential buildings over the last three months, from INE. The figure shown is the change on a year earlier, in %. A licence comes before building starts, so permits signal how much new housing is on the way." }
 fetch = { source = "ine", code = "0012098", geo = "PT" }
 
 [[series]]
@@ -780,6 +825,7 @@ freq = "M"
 lag = 40
 topics = ["crédito à habitação", "empréstimos", "habitação", "bancos", "mortgages", "housing", "house purchase"]
 say = { pt = "o montante de novos empréstimos à habitação", en = "new mortgage lending" }
+explain = { pt = "O montante dos novos empréstimos à habitação concedidos no mês, em milhões de euros, sem contar as renegociações de empréstimos existentes. Sobe com as vendas e os preços das casas e com a vontade dos bancos de emprestar, e tende a cair quando os juros sobem. Mostra quanto crédito entra no mercado da habitação.", en = "The amount of new loans for house purchase made in the month, in € million, not counting renegotiations of existing loans. It rises with home sales, prices and banks' willingness to lend, and tends to fall when interest rates rise. It shows how much credit is flowing into the housing market." }
 fetch = { source = "bpstat", series = 12748357 }
 
 [[series]]
@@ -794,6 +840,7 @@ freq = "M"
 lag = 40
 topics = ["taxa de juro", "crédito à habitação", "Euribor", "prestação", "mortgage rates", "interest rates"]
 say = { pt = "a taxa de juro dos novos créditos à habitação", en = "the interest rate on new mortgages" }
+explain = { pt = "A taxa de juro média acordada nos novos empréstimos à habitação do mês, anualizada, em %, sem renegociações. É a taxa do contrato, sem comissões nem seguros, por isso fica abaixo da TAEG. Acompanha os juros de mercado, como a Euribor, a que muitos créditos à habitação em Portugal estão indexados.", en = "The average interest rate agreed on new loans for house purchase in the month, annualised, in %, excluding renegotiations. It is the contract rate, without fees or insurance, so it is below the APR (TAEG). It moves with market rates such as Euribor, to which many Portuguese mortgages are tied." }
 fetch = { source = "bpstat", series = 12748362 }
 
 # ---------------------------------------------------------------- rates and markets
@@ -810,6 +857,7 @@ freq = "D"
 lag = 12
 topics = ["dívida pública", "juros", "obrigações", "spread", "rating", "bond yields", "sovereign debt"]
 say = { pt = "o juro da dívida a 10 anos", en = "the 10-year government bond yield" }
+explain = { pt = "A rendibilidade das Obrigações do Tesouro portuguesas a dez anos do vencimento, em %, em cada dia: o rendimento anual de quem compra hoje essa dívida. Um juro mais alto significa que o Estado paga mais para se financiar. As variações aparecem em pontos base; um ponto base é um centésimo de ponto percentual.", en = "The yield on Portuguese Treasury bonds with ten years left to maturity, in %, each day: the annual return to someone buying that debt today. A higher yield means the state pays more to borrow. Changes are shown in basis points; a basis point is one hundredth of a percentage point." }
 fetch = { source = "bpstat", series = 12099459 }
 
 [[series]]
@@ -839,6 +887,7 @@ freq = "D"
 lag = 12
 topics = ["spread", "dívida pública", "juros", "rating", "sovereign spread", "bond yields"]
 say = { pt = "o spread da dívida portuguesa face à alemã", en = "the Portuguese spread over Germany" }
+explain = { pt = "O juro português a 10 anos menos o alemão, em pontos percentuais: quanto mais os investidores pedem para emprestar a Portugal do que à Alemanha, a referência da área do euro. Um spread maior indica que o risco percebido é maior. As variações aparecem em pontos base, cada um um centésimo de ponto percentual.", en = "The Portuguese 10-year yield minus the German one, in percentage points: how much more investors ask to lend to Portugal than to Germany, the euro area's benchmark. A wider spread signals more perceived risk. Changes are shown in basis points, each one hundredth of a percentage point." }
 fetch = { source = "derived", op = "sub", of = ["pt10y", "de10y"] }
 
 [[series]]
@@ -854,6 +903,7 @@ lag = 20
 compare = true
 topics = ["juros", "dívida pública", "obrigações", "spread", "bond yields", "sovereign debt"]
 say = { pt = "o juro médio da dívida a 10 anos", en = "the average 10-year government bond yield" }
+explain = { pt = "A rendibilidade média mensal das obrigações do Estado a 10 anos, em %, como medida para o critério de convergência da UEM dos juros de longo prazo, segundo o Eurostat. É menos actual do que o juro diário, mas usa a mesma definição em todos os países da UE, o que permite comparar o custo da dívida.", en = "The monthly average yield on 10-year government bonds, in %, as measured for the EMU convergence criterion on long-term interest rates, from Eurostat. It is less current than the daily yield but uses the same definition in every EU country, so borrowing costs can be compared." }
 fetch = { source = "eurostat", dataset = "irt_lt_mcby_m", filters = { int_rt = "MCBY" } }
 
 [[series]]
@@ -868,6 +918,7 @@ freq = "M"
 lag = 10
 topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
 say = { pt = "a Euribor a 12 meses", en = "12-month Euribor" }
+explain = { pt = "A taxa de juro a que os bancos da área do euro se financiam no mercado monetário a doze meses, média mensal dos valores diários, em %. Muitos créditos à habitação em Portugal pagam a Euribor mais um spread, com a taxa revista periodicamente, por isso uma subida aumenta as prestações. Acompanha as expectativas sobre as taxas do BCE.", en = "The interest rate at which euro-area banks borrow on the money market for twelve months, monthly average of daily values, in %. Many Portuguese mortgages pay Euribor plus a spread, with the rate reset periodically, so a rise increases instalments. It moves with expectations of the ECB's rates." }
 fetch = { source = "bpstat", series = 13168437 }
 
 [[series]]
@@ -882,6 +933,7 @@ freq = "M"
 lag = 10
 topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
 say = { pt = "a Euribor a 6 meses", en = "6-month Euribor" }
+explain = { pt = "A taxa de juro a que os bancos da área do euro se financiam no mercado monetário a seis meses, média mensal dos valores diários, em %. É um dos indexantes dos créditos à habitação de taxa variável em Portugal: a prestação é revista com ela, a cada seis meses. Acompanha as expectativas sobre as taxas do BCE.", en = "The interest rate at which euro-area banks borrow on the money market for six months, monthly average of daily values, in %. It is one of the indices of variable-rate mortgages in Portugal, whose instalments are then reset every six months. It moves with expectations of the ECB's rates." }
 fetch = { source = "bpstat", series = 13168438 }
 
 [[series]]
@@ -896,6 +948,7 @@ freq = "M"
 lag = 10
 topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
 say = { pt = "a Euribor a 3 meses", en = "3-month Euribor" }
+explain = { pt = "A taxa de juro a que os bancos da área do euro se financiam no mercado monetário a três meses, média mensal dos valores diários, em %. É a mais curta das três e a que mais depressa reflecte as decisões do BCE. Como as outras Euribor, serve de referência a empréstimos de taxa variável.", en = "The interest rate at which euro-area banks borrow on the money market for three months, monthly average of daily values, in %. It is the shortest of the three and the quickest to reflect ECB decisions. Like the other Euribor rates, it serves as a reference for variable-rate loans." }
 fetch = { source = "bpstat", series = 13168436 }
 
 [[series]]
@@ -910,6 +963,7 @@ freq = "D"
 lag = 10
 topics = ["BCE", "taxas de juro", "política monetária", "Lagarde", "ECB", "interest rates", "monetary policy"]
 say = { pt = "a taxa de depósito do BCE", en = "the ECB deposit rate" }
+explain = { pt = "A taxa que o Banco Central Europeu paga aos bancos pelo dinheiro que estes lhe depositam de um dia para o outro, em %. É a taxa com que o BCE conduz a política monetária: a Euribor e os juros dos empréstimos e dos depósitos acompanham-na. As variações aparecem em pontos base, cada um um centésimo de ponto percentual.", en = "The rate the European Central Bank pays banks on money they deposit with it overnight, in %. It is the rate through which the ECB steers monetary policy: Euribor and the rates on loans and deposits follow it. Changes are shown in basis points, each one hundredth of a percentage point." }
 fetch = { source = "bpstat", series = 12504591 }
 
 [[series]]
@@ -924,6 +978,7 @@ freq = "D"
 lag = 8
 topics = ["bolsa", "PSI", "acções", "Euronext Lisboa", "stock market", "shares"]
 say = { pt = "o PSI", en = "the PSI" }
+explain = { pt = "O índice de referência da Euronext Lisboa, com as maiores e mais transaccionadas empresas cotadas, valor de fecho em cada sessão, em pontos. O nível em si não tem significado; conta a variação, que se mostra também desde o fim do ano anterior, em %. As cotações reflectem o que os investidores esperam dos lucros das empresas.", en = "Euronext Lisbon's benchmark index of the largest and most traded listed companies, closing value each trading day, in points. The level itself means little; what matters is the change, also shown since the end of last year, in %. Share prices reflect what investors expect of companies' profits." }
 fetch = { source = "euronext", isin = "PTING0200002", mic = "XLIS" }
 
 [[series]]
@@ -938,6 +993,7 @@ freq = "M"
 lag = 33
 topics = ["crédito", "empresas", "empréstimos", "bancos", "credit", "bank lending", "firms"]
 say = { pt = "o crédito bancário às empresas", en = "bank lending to firms" }
+explain = { pt = "Quanto cresceu em doze meses o crédito dos bancos às empresas não financeiras, em %, contando novos empréstimos menos reembolsos e corrigido de titularizações (empréstimos que os bancos venderam a investidores). Acima de zero, as empresas devem mais aos bancos do que há um ano. Reflecte a procura de crédito e a disponibilidade dos bancos para emprestar.", en = "How much bank lending to non-financial companies has grown over twelve months, in %, counting new loans minus repayments and adjusted for securitisation (loans banks have sold to investors). Above zero, firms owe banks more than a year earlier. It reflects both firms' demand for credit and banks' willingness to lend." }
 fetch = { source = "bpstat", series = 12530279 }
 
 [[series]]
@@ -952,6 +1008,7 @@ freq = "M"
 lag = 33
 topics = ["crédito", "famílias", "particulares", "crédito à habitação", "bancos", "credit", "household loans"]
 say = { pt = "o crédito bancário às famílias", en = "bank lending to households" }
+explain = { pt = "Quanto cresceu em doze meses o crédito dos bancos aos particulares (famílias e instituições sem fim lucrativo ao seu serviço), em %, contando novos empréstimos menos reembolsos e corrigido de titularizações. Inclui o crédito à habitação e ao consumo, por isso acompanha a habitação e o consumo. Acima de zero, as famílias devem mais do que há um ano.", en = "How much bank lending to households (and the non-profit institutions serving them) has grown over twelve months, in %, counting new loans minus repayments and adjusted for securitisation. It includes mortgages and consumer credit, so it moves with the housing market and spending. Above zero, households owe banks more than a year earlier." }
 fetch = { source = "bpstat", series = 12558222 }
 
 [[series]]
@@ -966,6 +1023,7 @@ freq = "Q"
 lag = 95
 topics = ["crédito malparado", "NPL", "bancos", "sistema bancário", "bad loans", "banks"]
 say = { pt = "o rácio de crédito malparado", en = "the non-performing loan ratio" }
+explain = { pt = "A parte dos empréstimos do sector bancário que são não produtivos, em termos brutos, antes de imparidades, em %: com mais de 90 dias de atraso ou com pagamento integral improvável. Um rácio mais alto significa mais devedores em dificuldade e menos margem dos bancos para emprestar. É um indicador central da saúde da banca.", en = "The share of the banking sector's loans that are non-performing, gross of provisions, in %: more than 90 days overdue or unlikely to be repaid in full. A higher ratio means more borrowers in trouble and less room for banks to lend. It is a key gauge of the health of the banking system." }
 fetch = { source = "bpstat", series = 12504544 }
 
 # ---------------------------------------------------------------- public finances
@@ -984,6 +1042,7 @@ topics = ["défice", "excedente", "contas públicas", "orçamento", "deficit", "
 say = { pt = "o saldo orçamental", en = "the budget balance" }
 # INE's data repeat 2000-Q1 with two values, so the series starts in 2001 (approved by the owner).
 refs = [{ value = -3, label = { pt = "Referência do défice (−3%)", en = "Deficit reference (−3%)" } }]
+explain = { pt = "Receitas menos despesas das administrações públicas nos quatro trimestres terminados no trimestre indicado, em % do PIB, em contas nacionais, segundo o INE. Um valor positivo é um excedente; um negativo, um défice, que aumenta a dívida. É o saldo usado nas regras orçamentais europeias, que fixam um valor de referência de 3% do PIB para o défice.", en = "General government revenue minus spending over the four quarters to the one shown, as a % of GDP, in national accounts, from INE. A positive value is a surplus, a negative one a deficit, which adds to debt. It is the balance used in the EU's fiscal rules, which set a reference value of 3% of GDP for deficits." }
 fetch = { source = "ine", code = "0009797", geo = "PT", since = "2001" }
 
 [[series]]
@@ -999,6 +1058,7 @@ lag = 121
 compare = true
 topics = ["défice", "excedente orçamental", "finanças públicas", "orçamento", "budget deficit", "public finances"]
 say = { pt = "o saldo orçamental", en = "the government balance" }
+explain = { pt = "Receitas menos despesas das administrações públicas num só trimestre, em % do PIB, corrigidas de sazonalidade e de efeitos de calendário, segundo o Eurostat, o que permite comparar os países da UE. Positivo é excedente; negativo, défice. Os trimestres isolados oscilam, por isso o saldo dos últimos quatro trimestres dá uma imagem mais estável.", en = "General government revenue minus spending in a single quarter, as a % of GDP, seasonally and calendar adjusted, from Eurostat, so EU countries can be compared. Positive is a surplus, negative a deficit. Single quarters are erratic, so the balance over four quarters gives a steadier picture." }
 fetch = { source = "eurostat", dataset = "gov_10q_ggnfa", filters = { unit = "PC_GDP", s_adj = "SCA", sector = "S13", na_item = "B9" }, ea = "EA21" }
 
 [[series]]
@@ -1015,6 +1075,7 @@ topics = ["dívida pública", "contas públicas", "défice", "Maastricht", "publ
 say = { pt = "o rácio da dívida pública", en = "the government debt ratio" }
 peers = "gov_debt"
 refs = [{ value = 60, label = { pt = "Referência de Maastricht (60%)", en = "Maastricht reference (60%)" } }]
+explain = { pt = "O que as administrações públicas devem no fim do trimestre, em % do PIB, na definição de Maastricht usada nas regras europeias: dívida bruta consolidada, ao valor nominal, segundo o Banco de Portugal. Um rácio mais baixo dá mais margem para responder a choques e pesa menos em juros no orçamento. O valor de referência europeu é 60% do PIB.", en = "What the general government owes at the end of the quarter, as a % of GDP, under the Maastricht definition used in EU rules: consolidated gross debt at face value, from Banco de Portugal. A lower ratio leaves more room to respond to shocks and less of the budget spent on interest. The EU's reference value is 60% of GDP." }
 fetch = { source = "bpstat", series = 12561507 }
 
 [[series]]
@@ -1045,6 +1106,7 @@ freq = "M"
 lag = 41
 topics = ["execução orçamental", "saldo orçamental", "excedente", "défice", "contas públicas", "budget", "deficit"]
 say = { pt = "o saldo orçamental acumulado no ano", en = "the year-to-date budget balance" }
+explain = { pt = "O saldo das administrações públicas em contabilidade pública (óptica de caixa): dinheiro recebido menos dinheiro pago desde Janeiro, em milhões de euros. O total recomeça em cada Janeiro, por isso compara-se com o mesmo mês do ano anterior. Sai todos os meses, mas regista os pagamentos quando são feitos, ao contrário das contas nacionais usadas nas regras europeias.", en = "The general government balance on a cash basis (public accounts): money received minus money paid out since January, in € million. The total restarts every January, so it is compared with the same month a year earlier. It comes out monthly, but records payments when made, unlike the national accounts used in EU rules." }
 fetch = { source = "bpstat", series = 12560943 }
 
 # ---------------------------------------------------------------- external and convergence
@@ -1061,6 +1123,7 @@ freq = "Q"
 lag = 100
 topics = ["balança corrente", "exportações", "turismo", "contas externas", "current account", "external balance"]
 say = { pt = "o saldo da balança corrente e de capital", en = "the current and capital account balance" }
+explain = { pt = "O saldo da balança corrente e de capital nos últimos quatro trimestres, em % do PIB do mesmo período: o que Portugal recebe do exterior (exportações, rendimentos e transferências, incluindo fundos europeus) menos o que paga. Positivo significa que Portugal empresta ao resto do mundo; negativo, que pede emprestado.", en = "The current and capital account balance over the last four quarters, as a % of GDP over the same period: what Portugal earns from abroad (exports, income and transfers, EU funds included) minus what it pays. Positive means Portugal lends to the rest of the world; negative, that it borrows from it." }
 fetch = { source = "derived", op = "rolling_ratio", of = ["ca_balance_q", "gdp_nominal_q"], n = 4 }
 
 [[series]]
@@ -1099,6 +1162,7 @@ freq = "M"
 lag = 48
 topics = ["exportações", "comércio internacional", "comércio externo", "tarifas", "exports", "trade", "tariffs"]
 say = { pt = "as exportações de bens", en = "goods exports" }
+explain = { pt = "O valor dos bens vendidos ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE; os serviços, como o turismo, ficam de fora. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. Não desconta os preços: uma subida pode reflectir preços mais altos e não só mais quantidades.", en = "The value of goods sold abroad each month, in € million at current prices, from INE's international trade statistics; services such as tourism are not included. The figure shown is the change on the same month a year earlier, in %. Values include price changes, so a rise can come from higher prices as well as larger quantities." }
 fetch = { source = "bpstat", series = 12587155 }
 
 [[series]]
@@ -1113,6 +1177,7 @@ freq = "M"
 lag = 48
 topics = ["importações", "comércio internacional", "comércio externo", "procura interna", "imports", "trade"]
 say = { pt = "as importações de bens", en = "goods imports" }
+explain = { pt = "O valor dos bens comprados ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. As importações sobem com a procura interna e com os materiais que os exportadores compram lá fora, e mexem-se com o preço da energia.", en = "The value of goods bought from abroad each month, in € million at current prices, from INE's international trade statistics. The figure shown is the change on the same month a year earlier, in %. Imports rise with domestic demand and with the inputs exporters buy abroad, and they move with energy prices." }
 fetch = { source = "bpstat", series = 12587161 }
 
 [[series]]
@@ -1127,6 +1192,7 @@ freq = "Q"
 lag = 57
 topics = ["dívida externa", "posição externa", "investimento internacional", "external debt", "IIP", "foreign investment"]
 say = { pt = "a posição de investimento internacional", en = "the net international investment position" }
+explain = { pt = "Os activos financeiros de Portugal sobre o exterior menos as suas responsabilidades perante o exterior, no fim do trimestre, em % do PIB. Um valor negativo significa que o país deve mais ao exterior do que lhe devem. Uma posição muito negativa deixa a economia mais exposta a mudanças na confiança dos investidores estrangeiros.", en = "Portugal's financial assets abroad minus its liabilities to the rest of the world, at the end of the quarter, as a % of GDP. A negative value means the country owes more abroad than it is owed. A strongly negative position leaves the economy more exposed to shifts in foreign investors' confidence." }
 fetch = { source = "bpstat", series = 12471597 }
 
 [[series]]
@@ -1142,6 +1208,7 @@ lag = 200
 compare = true
 topics = ["convergência", "PIB per capita", "nível de vida", "União Europeia", "convergence", "living standards"]
 say = { pt = "o PIB per capita em PPC", en = "GDP per head in PPS" }
+explain = { pt = "O PIB por habitante em padrões de poder de compra, uma moeda artificial que elimina as diferenças de preços entre países, com a média da UE igual a 100, por ano, segundo o Eurostat. Abaixo de 100, a produção por pessoa fica abaixo da média europeia. A evolução mostra se Portugal se está a aproximar do nível de vida europeu.", en = "GDP per head in purchasing power standards, an artificial currency that removes differences in price levels between countries, with the EU average at 100, yearly, from Eurostat. Below 100, output per person is below the EU average. Its path shows whether Portugal is catching up with European living standards." }
 fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" } }
 
 [[series]]
@@ -1157,6 +1224,7 @@ lag = 200
 compare = true
 topics = ["produtividade", "salários", "competitividade", "convergência", "productivity", "competitiveness"]
 say = { pt = "a produtividade por hora trabalhada", en = "labour productivity per hour worked" }
+explain = { pt = "O PIB por hora trabalhada em padrões de poder de compra, que eliminam as diferenças de preços entre países, com a média da UE igual a 100, por ano, segundo o Eurostat. Abaixo de 100, uma hora de trabalho produz menos do que a média europeia. A produtividade é o que permite aos salários subir de forma duradoura.", en = "GDP per hour worked in purchasing power standards, which remove differences in price levels between countries, with the EU average at 100, yearly, from Eurostat. Below 100, an hour of work produces less than the EU average. Productivity is what allows wages to rise lastingly." }
 fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
 
 # ---------------------------------------------------------------- events
