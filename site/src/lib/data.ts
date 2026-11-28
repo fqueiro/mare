@@ -169,8 +169,10 @@ function economic(title: string, words: string[]): boolean {
 
 export function newsFor(lang: Lang): NewsItem[] {
   const raw = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
+  // Banco de Portugal's own press releases, read daily on the owner's machine.
+  const local = readJSON<{ items: NewsItem[] }>("news_local.json")?.items ?? [];
   const words = [...ECONOMY, ...load().series.flatMap((s) => s.topics)];
-  const items = (Array.isArray(raw) ? raw : (raw?.items ?? [])).filter(
+  const items = [...(Array.isArray(raw) ? raw : (raw?.items ?? [])), ...local].filter(
     (n) => n.kind === "official" || economic(n.title, words),
   );
   const bilingual = new Set(

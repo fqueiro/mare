@@ -20,9 +20,11 @@ is then left as it was). This is a deliberate exception to the project's rule
 that a failure stops the work, approved by the owner: the feeds are independent
 of each other, and one site being down should not hide the news from the rest.
 
-Not covered, because no feed could be read (checked 28 Nov 2026): Banco de
-Portugal's own site, so its press releases other than the statistical ones
-(bportugal.pt answers every request with a Cloudflare challenge), the Government and the Finance Ministry
+Banco de Portugal's press releases other than the statistical ones come from
+its own site, which answers scripts with a Cloudflare check: mare/bdp_local.py
+reads them on the owner's machine in the daily task (news_local.json).
+
+Not covered, because no feed could be read (checked 28 Nov 2026): the Government and the Finance Ministry
 (portugal.gov.pt offers e-mail and WhatsApp alerts, no feed), the Conselho das
 Finanças Públicas (cfp.pt has no feed) and Dinheiro Vivo (its feed now
 redirects to the whole of Diário de Notícias).

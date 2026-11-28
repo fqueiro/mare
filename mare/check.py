@@ -40,7 +40,7 @@ def main() -> None:
     if new:
         path.write_text(json.dumps(status, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     feeds = []
-    for name in ("news.json", "calendar.json"):
+    for name in ("news.json", "calendar.json", "news_local.json"):
         p = a.data / name
         if p.exists():
             doc = json.loads(p.read_text(encoding="utf-8"))

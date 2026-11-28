@@ -18,7 +18,9 @@
 
 With --publish it first fetches the series marked runner = "local" in
 tracking.toml (sources that refuse GitHub's servers, such as Banco de Portugal's
-DEI workbook) and pushes their files; a failure there is reported at the end.
+DEI workbook), runs mare/bdp_local.py for the bank's press releases
+(news_local.json) and the DEI link, and pushes those files; a failure there is
+reported at the end.
 
 Exits non-zero when no valid briefing results, so the scheduled task reports it.
 """
@@ -42,6 +44,7 @@ PROMPT = ROOT / "briefing" / "prompt.md"
 OUT = Path.home() / ".local" / "share" / "mare"
 LISBON = ZoneInfo("Europe/Lisbon")
 REPO = "fqueiro/mare"
+UV_PINS = Path.home() / ".claude" / "skills" / "_shared" / "uv_pins.toml"
 TOOLS = "WebSearch,WebFetch"
 REPAIRS = 2
 
@@ -393,8 +396,17 @@ def main() -> None:
         local_ids = {s.id for s in tracking.series if s.fetch.get("runner") == "local"}
         st = fetch.run(a.data, None, runner="local")
         local_errors = [f"{k}: {st[k].get('message', '')}" for k in local_ids if st.get(k, {}).get("state") == "error"]
-        if git(a.data, "status", "--porcelain", "--", "series").strip():
-            git(a.data, "add", "series")
+        # Banco de Portugal's own site: its press releases and the DEI workbook's link.
+        dei = next((s for s in tracking.series if s.fetch["source"] == "dei"), None)
+        cmd = ["uv", "run", "--no-project", "--config-file", str(UV_PINS), "--with", "playwright", "--with", "lz4",
+               "python", "-I", str(ROOT / "mare" / "bdp_local.py"), "--data", str(a.data),
+               "--dei-file", dei.fetch["file"] if dei else ""]
+        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
+        print(r.stdout.strip())
+        if r.returncode:
+            local_errors.append(f"bdp_local: {(r.stderr or r.stdout).strip()[-600:]}")
+        if git(a.data, "status", "--porcelain", "--", "series", "news_local.json").strip():
+            git(a.data, "add", "series", "news_local.json")
             git(a.data, "commit", "-q", "-m", f"Local series {datetime.now(LISBON).date()}")
             git(a.data, "pull", "-q", "--rebase")
             git(a.data, "push", "-q")
