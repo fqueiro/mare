@@ -1,13 +1,15 @@
 ---
 import Base from "../layouts/Base.astro";
-import { latestBriefing, load, type Lang } from "../lib/data";
+import { latestBriefing, load, readTOML, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
 import Agenda from "./Agenda.astro";
 import Calcada from "./Calcada.astro";
 import Footer from "./Footer.astro";
 import Lead from "./Lead.astro";
 import Masthead from "./Masthead.astro";
+import Outlook from "./Outlook.astro";
 import Questions from "./Questions.astro";
+import Ratings from "./Ratings.astro";
 import Section from "./Section.astro";
 import Spotlight from "./Spotlight.astro";
 import Ticker from "./Ticker.astro";
@@ -20,11 +22,15 @@ const { lang } = Astro.props;
 const data = load();
 const built = new Date();
 const briefing = latestBriefing(built);
-const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s));
+const hasOutlook = !!readTOML("reference/forecasts.toml");
+const present = SECTIONS.filter(
+  (s) => data.series.some((x) => x.section === s && !x.hide) || (s === "outlook" && hasOutlook),
+);
+const chartSections = present.filter((s) => s !== "outlook");
 ---
 
 <Base lang={lang}>
-  <Masthead lang={lang} data={data} built={built} />
+  <Masthead lang={lang} data={data} built={built} sections={present} />
   <Ticker lang={lang} />
   <main>
     <Lead lang={lang} data={data} built={built} briefing={briefing} />
@@ -32,7 +38,14 @@ const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s))
     {briefing && <Spotlight lang={lang} data={data} briefing={briefing} />}
     <Tiles lang={lang} data={data} built={built} />
     <Questions lang={lang} data={data} />
-    {present.map((id, i) => <Section id={id} index={i + 1} lang={lang} data={data} built={built} />)}
+    {
+      chartSections.map((id, i) => (
+        <Section id={id} index={i + 1} lang={lang} data={data} built={built}>
+          {id === "markets" && <Ratings lang={lang} built={built} />}
+        </Section>
+      ))
+    }
+    {hasOutlook && <Outlook lang={lang} index={chartSections.length + 1} />}
     <Calcada id="c2" />
     <Agenda lang={lang} built={built} />
   </main>

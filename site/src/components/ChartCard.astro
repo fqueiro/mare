@@ -19,14 +19,15 @@ const tr = T[lang];
 const m = chartModel(s, data);
 const f = figure(s);
 const sto = story(s, lang);
-const groups = s.compare ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
+const hasPeers = s.compare || !!s.peers;
+const groups = hasPeers ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
 const step = m && m.yTicks.length > 1 ? Math.abs(m.yTicks[1].v - m.yTicks[0].v) : 1;
 const tickDigits = Math.max(0, Math.min(2, -Math.floor(Math.log10(step) + 1e-9)));
 const hover = m
   ? JSON.stringify({
       ...m.hover,
-      unit: s.unit,
-      digits: f?.digits ?? 1,
+      unit: s.show === "yoy" ? "pct" : s.unit,
+      digits: s.show === "yoy" ? 1 : (f?.digits ?? 1),
       freq: s.freq,
       lang,
       names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, COUNTRY[g]?.[lang] ?? g])),
@@ -106,7 +107,7 @@ const stateText =
   }
   <footer class="card-foot">
     {
-      s.compare && (
+      hasPeers && (
         <ul class="legend">
           <li data-g="pt">
             <i class="sw g-pt" />

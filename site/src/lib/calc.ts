@@ -1,7 +1,7 @@
 // The figures the page leads with, computed from a series' observations.
 import type { Freq, Obs, Series } from "./data";
 
-export type DeltaUnit = "pp" | "bp" | "pct";
+export type DeltaUnit = string; // "pp", "bp", "pct", or the series' own unit for year-to-date totals
 export interface Delta {
   value: number;
   unit: DeltaUnit;
@@ -40,12 +40,21 @@ export function yearBefore(obs: Obs[], freq: Freq, i: number): Obs | undefined {
     }
     return undefined;
   }
-  const target = t(p, freq) - 1;
+  // Daily: the last observation on or before 365 days back, within 10 days.
+  // Weekly: the observation nearest 52 weeks back, within 3 days (the same weekday).
+  const day = (q: string) => Date.parse(q + "T00:00:00Z") / 86400e3;
+  const target = day(p) - (freq === "W" ? 364 : 365);
+  let best: Obs | undefined;
   for (let j = i - 1; j >= 0; j--) {
-    const tj = t(obs[j][0], freq);
-    if (tj <= target) return target - tj < 10 / 365 ? obs[j] : undefined;
+    const dj = day(obs[j][0]);
+    if (freq === "W") {
+      if (Math.abs(dj - target) <= 3 && (!best || Math.abs(dj - target) < Math.abs(day(best[0]) - target))) best = obs[j];
+      if (dj < target - 3) break;
+    } else if (dj <= target) {
+      return target - dj < 10 ? obs[j] : undefined;
+    }
   }
-  return undefined;
+  return best;
 }
 
 export function yoy(obs: Obs[], freq: Freq): Obs[] {
@@ -58,8 +67,9 @@ export function yoy(obs: Obs[], freq: Freq): Obs[] {
 }
 
 export function digitsFor(s: Series): number {
-  if (s.unit === "pct" && (s.freq === "D" || s.freq === "W")) return 2;
-  if (RATE_UNITS.has(s.unit) || s.unit === "index") return 1;
+  if (s.unit === "pct" && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
+  if (s.unit === "eur_l") return 3;
+  if (RATE_UNITS.has(s.unit) || s.unit === "index" || s.unit === "eur_bn" || s.unit === "eur_mwh") return 1;
   return 0;
 }
 
@@ -88,8 +98,14 @@ export function figure(s: Series): Figure | null {
   const [p, v] = pt[last];
   const digits = digitsFor(s);
   const deltas: Delta[] = [];
-  if (RATE_UNITS.has(s.unit)) {
-    const daily = s.freq === "D" || s.freq === "W";
+  if (s.show === "ytd") {
+    // A running total for the year: only the same point a year earlier compares.
+    const b = yearBefore(pt, s.freq, last);
+    if (b) deltas.push({ value: v - b[1], unit: RATE_UNITS.has(s.unit) ? "pp" : s.unit, basis: "year" });
+  } else if (RATE_UNITS.has(s.unit)) {
+    // Market interest rates move in basis points and are judged against the
+    // start of the year; other daily rates (activity indicators) in points.
+    const daily = (s.freq === "D" || s.freq === "W") && s.section === "markets";
     const k = daily ? 100 : 1;
     const unit: DeltaUnit = daily ? "bp" : "pp";
     if (last > 0) deltas.push({ value: (v - pt[last - 1][1]) * k, unit, basis: "prev" });

@@ -19,7 +19,10 @@ const bl = briefing?.lead?.[lang];
 const tr = T[lang];
 
 const order = (s: Series) => data.series.indexOf(s);
-const candidates = data.series.filter((s) => s.status.state !== "missing" && (s.values.PT ?? []).length > 1);
+// The front page leads with the headline series released most recently.
+const candidates = data.series.filter(
+  (s) => s.headline && s.status.state === "ok" && (s.values.PT ?? []).length > 1,
+);
 const pick = [...candidates].sort((a, b) => {
   const ca = a.status.changed_at ?? "";
   const cb = b.status.changed_at ?? "";

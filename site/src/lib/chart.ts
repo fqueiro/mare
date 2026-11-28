@@ -5,9 +5,9 @@
 // a phone) while labels stay HTML, placed in percent, at their normal size.
 import { quantile } from "d3-array";
 import { scaleLinear } from "d3-scale";
-import { area, curveMonotoneX, line } from "d3-shape";
-import { t } from "./calc";
-import type { Data, Freq, Obs, Series } from "./data";
+import { area, curveLinear, curveMonotoneX, line } from "d3-shape";
+import { t, yoy } from "./calc";
+import { comparators, type Data, type Freq, type Obs, type Series } from "./data";
 
 export interface Line {
   geo: string;
@@ -25,8 +25,21 @@ export interface ChartModel {
   hover: { p: string[]; x: number[]; s: Record<string, (number | null)[]>; yd: [number, number] };
 }
 
-const WINDOW: Record<Freq, number> = { D: 5, W: 5, M: 10, Q: 15, A: 26 };
-const r1 = (v: number) => Math.round(v * 10) / 10;
+const WINDOW: Record<Freq, number> = { D: 3, W: 5, M: 10, Q: 15, A: 26 };
+// Coordinates in whole units of the 1000-wide box: a tenth of a percent of the
+// chart, finer than a pixel at any width the page uses.
+const r1 = (v: number) => Math.round(v);
+// At most this many points per line: more than a chart can show, and daily
+// series would otherwise put megabytes of path data in the page.
+const MAX_POINTS = 360;
+
+/** Every k-th observation, keeping the last, so a line has at most MAX_POINTS. */
+function thin(obs: Obs[]): Obs[] {
+  if (obs.length <= MAX_POINTS) return obs;
+  const k = Math.ceil(obs.length / MAX_POINTS);
+  const out = obs.filter((_, i) => (obs.length - 1 - i) % k === 0);
+  return out;
+}
 
 export function windowed(obs: Obs[], freq: Freq, years = WINDOW[freq]): Obs[] {
   if (!obs.length) return obs;
@@ -34,18 +47,23 @@ export function windowed(obs: Obs[], freq: Freq, years = WINDOW[freq]): Obs[] {
   return obs.filter(([p]) => t(p, freq) >= end - years);
 }
 
+/** What a chart draws: the change on a year earlier for series that lead with it
+ *  (it also removes seasonal swings, such as June and December bonuses), else the level. */
+export function charted(s: Series, obs: Obs[]): Obs[] {
+  return s.show === "yoy" ? yoy(obs, s.freq) : obs;
+}
+
 export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): ChartModel | null {
-  const ptAll = s.values.PT ?? [];
+  const ptAll = charted(s, s.values.PT ?? []);
   if (ptAll.length < 2) return null;
   const tEnd = t(ptAll[ptAll.length - 1][0], s.freq);
   const tStart = tEnd - years;
-  const win = (obs: Obs[]) => obs.filter(([p]) => t(p, s.freq) >= tStart && t(p, s.freq) <= tEnd + 1e-9);
+  const win = (obs: Obs[]) => thin(obs.filter(([p]) => t(p, s.freq) >= tStart && t(p, s.freq) <= tEnd + 1e-9));
   const pt = win(ptAll);
-  const others = s.compare
-    ? Object.entries(s.values)
-        .filter(([g]) => g !== "PT")
-        .map(([g, obs]) => [g, win(obs)] as [string, Obs[]])
-    : [];
+  const others = comparators(s, data)
+    .map(([g, obs]) => [g, win(charted(s, obs))] as [string, Obs[]])
+    .filter(([, obs]) => obs.length > 0);
+  const withPeers = others.length > 0;
 
   // y range: Portugal and the reference in full, other countries' central 90%.
   const firm = [...pt, ...others.filter(([g]) => data.groupOf[g] === "reference").flatMap(([, o]) => o)].map((o) => o[1]);
@@ -63,10 +81,13 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
   const clipped = loose.some((v) => v < dLo || v > dHi);
   const x = scaleLinear().domain([tStart, tEnd]).range([0, 1000]);
 
+  // Smooth curves for sparse lines; straight segments for dense ones, where a
+  // curve looks the same and its Bézier commands triple the path data.
+  const curve = pt.length > 150 ? curveLinear : curveMonotoneX;
   const gen = line<Obs>()
     .x((o) => r1(x(t(o[0], s.freq))))
     .y((o) => r1(y(o[1])))
-    .curve(curveMonotoneX);
+    .curve(curve);
   const mk = (geo: string, obs: Obs[]): Line => {
     const last = obs[obs.length - 1];
     return {
@@ -77,13 +98,14 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
     };
   };
   const lines = others.map(([g, obs]) => mk(g, obs));
-  const fill = s.compare
+  const fill = withPeers
     ? null
     : area<Obs>()
         .x((o) => r1(x(t(o[0], s.freq))))
-        .y0(1000)
+        // Fill to the zero line when the series crosses it, else to the bottom.
+        .y0(dLo < 0 && dHi > 0 ? r1(y(0)) : 1000)
         .y1((o) => r1(y(o[1])))
-        .curve(curveMonotoneX)(pt);
+        .curve(curve)(pt);
 
   const span = tEnd - tStart;
   const step = span <= 6 ? 1 : span <= 12 ? 2 : 5;
@@ -96,8 +118,10 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
   // Hover table: Portugal's periods, with every country's value on each.
   const periods = pt.map((o) => o[0]);
   const s2: Record<string, (number | null)[]> = { PT: pt.map((o) => o[1]) };
-  for (const [g, obs] of others) {
-    const m = new Map(obs);
+  for (const [g] of others) {
+    // Comparators may be thinned on other dates: look up the full window.
+    const full = charted(s, comparators(s, data).find(([c]) => c === g)![1]);
+    const m = new Map(full);
     s2[g] = periods.map((p) => m.get(p) ?? null);
   }
   return {

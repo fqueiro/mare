@@ -38,7 +38,13 @@ const spy = new IntersectionObserver(
       const a = links.get(e.target.id);
       if (a) {
         a.classList.add("on");
-        a.scrollIntoView({ block: "nearest", inline: "nearest" });
+        // Scroll only the bar's own row: scrollIntoView would also move the
+        // page back up to the sticky bar's place in the document.
+        const row = a.closest("nav");
+        if (row) {
+          const left = a.offsetLeft - row.clientWidth / 2 + a.clientWidth / 2;
+          row.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+        }
       }
     }
   },

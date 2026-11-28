@@ -10,12 +10,12 @@ interface Props {
   lang: Lang;
   data: Data;
   built: Date;
+  sections: readonly (typeof SECTIONS)[number][];
 }
-const { lang, data, built } = Astro.props;
+const { lang, built, sections: present } = Astro.props;
 const tr = T[lang];
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const other = lang === "pt" ? `${base}en/` : base;
-const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s));
 ---
 
 <header class="masthead">
@@ -166,13 +166,16 @@ const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s))
     text-decoration: none;
     font-variation-settings: "SOFT" 100, "WONK" 1;
     opacity: 0;
+    max-width: 0;
+    overflow: hidden;
     transform: translateY(6px);
-    transition: opacity 0.35s, transform 0.35s;
+    transition: opacity 0.35s, transform 0.35s, max-width 0.35s;
     pointer-events: none;
     flex: none;
   }
   :global(.secbar.stuck) .mini {
     opacity: 1;
+    max-width: 6rem;
     transform: none;
     pointer-events: auto;
   }

@@ -3,8 +3,9 @@
 // bear on it and a short note on how to read them. No verdicts: the reader judges.
 import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
-import type { Data, Lang } from "../lib/data";
+import type { Data, Lang, Series } from "../lib/data";
 import { period, withUnit } from "../lib/format";
+import { COUNTRY } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
@@ -12,12 +13,20 @@ interface Props {
 }
 const { lang, data } = Astro.props;
 const byId = new Map(data.series.map((s) => [s.id, s]));
+// "id:GEO" names one comparator country: the row shows that country's figure.
+const resolve = (ref: string): { s: Series; label: string; anchor: string } => {
+  const [id, geo] = ref.split(":");
+  const s = byId.get(id)!;
+  if (!geo) return { s, label: s.name[lang], anchor: s.id };
+  const view: Series = { ...s, values: { PT: s.values[geo] ?? [] } };
+  return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, anchor: s.id };
+};
 const qs = data.questions
   .map((q) => ({
     q,
     rows: q.series
-      .map((id) => byId.get(id)!)
-      .map((s) => ({ s, f: figure(s) }))
+      .map(resolve)
+      .map((r) => ({ ...r, f: figure(r.s) }))
       .filter((r) => r.f),
   }))
   .filter((x) => x.rows.length);
@@ -45,10 +54,10 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
               <span class="q-n">{String(i + 1).padStart(2, "0")}</span>
               <h3 class="q-ask display">{q.ask[lang]}</h3>
               <dl>
-                {rows.map(({ s, f }) => (
+                {rows.map(({ s, f, label, anchor }) => (
                   <div>
                     <dt>
-                      <a href={`#s-${s.id}`}>{s.name[lang]}</a>
+                      <a href={`#s-${anchor}`}>{label}</a>
                       <small>{period(f!.period, s.freq, lang, "short")}</small>
                     </dt>
                     <dd class="num">{withUnit(f!.value, f!.unit, lang, f!.digits)}</dd>

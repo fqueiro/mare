@@ -26,10 +26,12 @@ export interface Series {
   name: Record<Lang, string>;
   note: Record<Lang, string>;
   unit: string;
-  show: "level" | "yoy" | "change";
+  show: "level" | "yoy" | "change" | "ytd";
   freq: Freq;
   lag: number;
   topics: string[];
+  hide: boolean;
+  peers?: string;
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;
@@ -59,6 +61,8 @@ export interface Release {
   source: string;
   title_pt: string;
   title_en: string;
+  /** Set when the release is listed separately per language (INE). */
+  lang?: Lang;
 }
 
 /** briefings/<date>.json, written by the daily briefing and checked before publication. */
@@ -100,6 +104,7 @@ export function load(): Data {
       ...s,
       headline: Boolean(s.headline),
       compare: Boolean(s.compare),
+      hide: Boolean(s.hide),
       topics: s.topics ?? [],
       source: doc?.meta.source,
       values: doc?.values ?? {},
@@ -114,9 +119,43 @@ export function load(): Data {
   return cache;
 }
 
+/** The comparator lines a series' chart draws: its own, or those of its peers series. */
+export function comparators(s: Series, d: Data): [string, Obs[]][] {
+  const src = s.peers ? d.series.find((x) => x.id === s.peers) : s.compare ? s : null;
+  if (!src) return [];
+  return Object.entries(src.values).filter(([g]) => g !== "PT");
+}
+
+/** The series that get a card of their own. */
+export function shown(d: Data): Series[] {
+  return d.series.filter((s) => !s.hide);
+}
+
+export function readTOML<T>(rel: string): T | null {
+  const file = path.join(load().dir, rel);
+  return fs.existsSync(file) ? (parse(fs.readFileSync(file, "utf8")) as T) : null;
+}
+
 export function readJSON<T>(rel: string): T | null {
   const file = path.join(load().dir, rel);
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as T) : null;
+}
+
+/**
+ * Headlines for a page: the press as it is (Portuguese only), and official
+ * sources in the page's language where the source publishes in both.
+ */
+export function newsFor(lang: Lang): NewsItem[] {
+  const raw = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
+  const items = Array.isArray(raw) ? raw : (raw?.items ?? []);
+  const bilingual = new Set(
+    items.filter((n) => n.kind === "official" && n.lang !== "pt").map((n) => n.source).filter((src) =>
+      items.some((m) => m.source === src && m.lang === "pt"),
+    ),
+  );
+  return items
+    .filter((n) => !bilingual.has(n.source) || n.lang === lang)
+    .sort((a, b) => b.date.localeCompare(a.date));
 }
 
 /** The newest briefing, if it is no more than `maxDays` old at build time. */

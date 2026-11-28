@@ -1,0 +1,205 @@
+---
+// The outlook: each institution's latest forecasts for Portugal, this year and
+// next, with the change on its previous forecast for this year. From
+// reference/forecasts.toml on the data branch. Only figures read in the
+// institution's own document, or in an official document quoting it, are shown;
+// an institution whose figures could not be checked is left out.
+import { readTOML, type Lang } from "../lib/data";
+import { num, period } from "../lib/format";
+import { T as TR } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+  index: number;
+}
+const { lang, index } = Astro.props;
+type F = {
+  id: string;
+  institution: Record<Lang, string>;
+  document: string;
+  published?: string | Date;
+  url?: string;
+  gdp?: Record<string, number>;
+  inflation?: Record<string, number>;
+  unemployment?: Record<string, number>;
+  balance?: Record<string, number>;
+  verified: string[];
+  unverified: string[];
+  previous?: Record<string, any>;
+};
+const raw = readTOML<{ forecast: F[] }>("reference/forecasts.toml");
+// Shown: figures from the institution's own document or data; Banco de Portugal's,
+// whose site refuses automated reading, as quoted in the Government's OE2027 report.
+const QUOTED: Record<string, Record<Lang, string>> = {
+  bdp: { pt: "valores citados no relatório do OE2027", en: "figures as quoted in the 2027 budget report" },
+};
+const rows = (raw?.forecast ?? []).filter((f) => f.verified.length > 0 || QUOTED[f.id]);
+const VARS = ["gdp", "inflation", "unemployment", "balance"] as const;
+const years = ["2026", "2027"];
+const iso = (d?: string | Date) => (d instanceof Date ? d.toISOString().slice(0, 10) : d ? String(d) : "");
+const L = {
+  pt: {
+    gdp: "PIB",
+    inflation: "Inflação",
+    unemployment: "Desemprego",
+    balance: "Saldo orçamental",
+    unit: { gdp: "variação real, %", inflation: "IHPC, %", unemployment: "% da população activa", balance: "% do PIB" },
+    who: "Instituição",
+    rev: "face à previsão anterior para",
+  },
+  en: {
+    gdp: "GDP",
+    inflation: "Inflation",
+    unemployment: "Unemployment",
+    balance: "Budget balance",
+    unit: { gdp: "real change, %", inflation: "HICP, %", unemployment: "% of labour force", balance: "% of GDP" },
+    who: "Institution",
+    rev: "on the previous forecast for",
+  },
+}[lang];
+const tr = TR[lang];
+---
+
+{
+  rows.length > 0 && (
+    <section class="section wrap" id="outlook" data-section>
+      <header class="section-head">
+        <span class="idx" aria-hidden="true">{String(index).padStart(2, "0")}</span>
+        <h2 class="display liquid" data-split="section">{tr.sections.outlook}</h2>
+        <p class="dek" data-reveal="fade">{tr.deks.outlook}</p>
+      </header>
+      <div class="fc-wrap" data-reveal="fade">
+        <table class="fc">
+          <thead>
+            <tr>
+              <th rowspan="2" scope="col">{L.who}</th>
+              {VARS.map((v) => (
+                <th colspan="2" scope="colgroup">
+                  {L[v]}
+                  <small>{L.unit[v]}</small>
+                </th>
+              ))}
+            </tr>
+            <tr>
+              {VARS.map(() => years.map((y) => <th scope="col" class="yr">{y}</th>))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((f) => (
+              <tr>
+                <th scope="row">
+                  {f.url ? <a href={f.url} rel="noopener nofollow" target="_blank">{f.institution[lang]}</a> : f.institution[lang]}
+                  <small>
+                    {f.published ? period(iso(f.published), "D", lang, "short") : ""}
+                    {QUOTED[f.id] ? ` · ${QUOTED[f.id][lang]}` : ""}
+                  </small>
+                </th>
+                {VARS.map((v) =>
+                  years.map((y) => {
+                    const val = f[v]?.[y];
+                    const key = `${v}_2026`;
+                    const prev = y === "2026" && f.previous?.verified?.includes(key) ? f.previous[key] : undefined;
+                    const d = val !== undefined && prev !== undefined ? val - prev : null;
+                    return (
+                      <td class="num">
+                        {val === undefined ? "–" : num(val, lang, 1, v === "balance")}
+                        {d !== null && Math.abs(d) >= 0.05 && (
+                          <span class={d > 0 ? "up" : "down"} title={`${num(d, lang, 1, true)} ${L.rev} ${y} (${f.previous?.document})`}>
+                            {d > 0 ? "▲" : "▼"}
+                          </span>
+                        )}
+                      </td>
+                    );
+                  }),
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="fc-note">
+        {lang === "pt"
+          ? "As setas indicam a revisão face à previsão anterior da mesma instituição para 2026. Passe o cursor sobre a seta para ver a diferença e o documento anterior."
+          : "Arrows show the revision on the same institution's previous forecast for 2026. Hover over an arrow for the difference and the earlier document."}
+      </p>
+    </section>
+  )
+}
+
+<style>
+  .fc-wrap {
+    overflow-x: auto;
+    border-top: 2px solid var(--ink);
+  }
+  .fc {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  th,
+  td {
+    padding: 0.75rem 0.7rem;
+    border-bottom: 1px solid var(--rule);
+    text-align: right;
+    vertical-align: baseline;
+  }
+  thead th {
+    font: 600 0.7rem/1.3 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+  }
+  thead th small {
+    display: block;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--ink-3);
+  }
+  thead th:first-child,
+  tbody th {
+    text-align: left;
+  }
+  .yr {
+    color: var(--ink-3);
+  }
+  tbody th {
+    font-family: var(--f-display);
+    font-weight: 480;
+    font-size: 1.02rem;
+    font-variation-settings: "opsz" 24;
+  }
+  tbody th a {
+    text-decoration: none;
+  }
+  tbody th small {
+    display: block;
+    font: 0.68rem/1.4 var(--f-mono);
+    color: var(--ink-3);
+    margin-top: 0.2rem;
+  }
+  td {
+    font-size: 1.02rem;
+  }
+  td:nth-child(odd) {
+    background: color-mix(in oklab, var(--azul) 4%, transparent);
+  }
+  td span {
+    font-size: 0.6rem;
+    margin-left: 0.3rem;
+    vertical-align: 0.2em;
+    cursor: help;
+  }
+  .up {
+    color: var(--azul);
+  }
+  .down {
+    color: var(--coral);
+  }
+  .fc-note {
+    margin-top: 0.9rem;
+    font-size: 0.8rem;
+    color: var(--ink-3);
+  }
+</style>

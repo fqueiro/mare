@@ -12,7 +12,7 @@ interface Props {
 }
 const { id, index, lang, data, built } = Astro.props;
 const tr = T[lang];
-const list = data.series.filter((s) => s.section === id);
+const list = data.series.filter((s) => s.section === id && !s.hide);
 const key = id as keyof typeof tr.sections;
 ---
 
@@ -25,4 +25,5 @@ const key = id as keyof typeof tr.sections;
   <div class="cards">
     {list.map((s) => <ChartCard s={s} data={data} lang={lang} built={built} />)}
   </div>
+  <slot />
 </section>

@@ -52,7 +52,9 @@ export function story(s: Series, lang: Lang): Story | null {
   if (!f || pt.length < 2) return null;
   const subject = cap(say(s, lang));
   const when = period(f.period, s.freq, lang);
-  const daily = s.freq === "D" || s.freq === "W";
+  // Market rates read as closes with the change since January; other daily or
+  // weekly series (fuel, power, activity indicators) as rises and falls.
+  const daily = (s.freq === "D" || s.freq === "W") && s.section === "markets";
   const fig: Part = { n: f.value, unit: f.unit, digits: f.digits };
 
   if (s.show === "yoy") {
@@ -87,7 +89,7 @@ export function story(s: Series, lang: Lang): Story | null {
   const diff = f.value - pv;
   const ext = extreme(s, pt, lang, "value");
   const prev: Part = { n: pv, unit: s.unit, digits: f.digits };
-  if (Math.abs(diff) < 0.05) {
+  if (Math.abs(diff) < 0.5 * 10 ** -f.digits) {  // the same at the precision shown
     return lang === "pt"
       ? { head: [{ t: `${subject} manteve-se em ` }, fig], dek: [{ t: `${cap(when)}, o mesmo que em ${prevWhen}.${ext}` }] }
       : { head: [{ t: `${subject} held at ` }, fig], dek: [{ t: `${when}, the same as in ${prevWhen}.${ext}` }] };

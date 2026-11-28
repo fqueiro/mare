@@ -13,7 +13,7 @@ interface Props {
 }
 const { lang, data, built, n = 6 } = Astro.props;
 const rows = data.series
-  .filter((s) => s.status.changed_at && (s.values.PT ?? []).length)
+  .filter((s) => !s.hide && s.status.changed_at && (s.values.PT ?? []).length)
   .map((s) => ({ s, f: figure(s)! }))
   .filter((r) => r.f)
   .sort((a, b) => {

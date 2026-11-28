@@ -1,8 +1,7 @@
 ---
 // The tide table: releases due in the coming weeks, day by day, beside the
 // latest official releases and economy headlines. Headlines and links only.
-import type { Lang, NewsItem, Release } from "../lib/data";
-import { readJSON } from "../lib/data";
+import { newsFor, readJSON, type Lang, type Release } from "../lib/data";
 import { ago, MONTHS_SHORT } from "../lib/format";
 
 interface Props {
@@ -11,9 +10,10 @@ interface Props {
 }
 const { lang, built } = Astro.props;
 const cal = readJSON<{ items: Release[] } | Release[]>("calendar.json");
-const releases = (Array.isArray(cal) ? cal : (cal?.items ?? [])).filter((r) => r.date >= built.toISOString().slice(0, 10));
-const news = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
-const items = Array.isArray(news) ? news : (news?.items ?? []);
+const releases = (Array.isArray(cal) ? cal : (cal?.items ?? [])).filter(
+  (r) => r.date >= built.toISOString().slice(0, 10) && (!r.lang || r.lang === lang),
+);
+const items = newsFor(lang);
 const official = items.filter((n) => n.kind === "official").slice(0, 8);
 const press = items.filter((n) => n.kind === "press").slice(0, 8);
 
@@ -52,7 +52,7 @@ const T = {
                   <ul>
                     {rs.map((r) => (
                       <li>
-                        <span class="t num">{r.time ?? "—"}</span>
+                        <span class="t num">{r.time ?? ""}</span>
                         <span class="s">{r.source}</span>
                         <span class="ti">{lang === "pt" ? r.title_pt : r.title_en}</span>
                       </li>

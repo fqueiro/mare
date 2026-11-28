@@ -2,15 +2,13 @@
 // A band of the latest headlines under the nameplate, sliding like a news
 // ticker. Headlines and links only; the text is escaped and never trusted.
 // With reduced motion it becomes a row that scrolls by hand.
-import type { Lang, NewsItem } from "../lib/data";
-import { readJSON } from "../lib/data";
+import { newsFor, type Lang } from "../lib/data";
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
-const news = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
-const items = (Array.isArray(news) ? news : (news?.items ?? [])).slice(0, 14);
+const items = newsFor(lang).slice(0, 16);
 const label = lang === "pt" ? "Agora" : "Now";
 ---
 

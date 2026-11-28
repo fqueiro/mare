@@ -1,0 +1,135 @@
+---
+// Portugal's sovereign ratings from the four agencies the ECB recognises, with
+// each one's latest decision and its next scheduled review, from
+// reference/ratings.toml on the data branch.
+import { readTOML, type Lang } from "../lib/data";
+import { period } from "../lib/format";
+
+interface Props {
+  lang: Lang;
+  built: Date;
+}
+const { lang, built } = Astro.props;
+type Agency = {
+  agency: string;
+  rating: string;
+  outlook: string;
+  last_action: { date: string | Date; action: string };
+  source_url: string;
+  next_reviews: (string | Date)[];
+};
+const raw = readTOML<Record<string, any>>("reference/ratings.toml");
+const iso = (d: string | Date) => (d instanceof Date ? d.toISOString().slice(0, 10) : String(d));
+const today = built.toISOString().slice(0, 10);
+const agencies: Agency[] = raw ? ["sp", "moodys", "fitch", "dbrs"].filter((k) => raw[k]).map((k) => raw[k]) : [];
+const OUT: Record<string, Record<Lang, string>> = {
+  positive: { pt: "perspectiva positiva", en: "positive outlook" },
+  stable: { pt: "perspectiva estável", en: "stable outlook" },
+  negative: { pt: "perspectiva negativa", en: "negative outlook" },
+};
+const T = {
+  pt: { h: "Notação da dívida", last: "Última decisão", next: "Próxima revisão", none: "Calendário de 2027 por publicar" },
+  en: { h: "Sovereign ratings", last: "Latest decision", next: "Next review", none: "2027 calendar not yet published" },
+}[lang];
+---
+
+{
+  agencies.length > 0 && (
+    <div class="ratings" data-reveal="fade">
+      <h3 class="kicker">{T.h}</h3>
+      <ul>
+        {agencies.map((a) => {
+          const next = a.next_reviews.map(iso).filter((d) => d >= today).sort()[0];
+          return (
+            <li class={`o-${a.outlook}`}>
+              <p class="ag">{a.agency}</p>
+              <p class="rt display">{a.rating}</p>
+              <p class="ol">
+                <i aria-hidden="true">{a.outlook === "positive" ? "↗" : a.outlook === "negative" ? "↘" : "→"}</i>
+                {OUT[a.outlook]?.[lang] ?? a.outlook}
+              </p>
+              <p class="mt">
+                <span>{T.last}</span>
+                <a href={a.source_url} rel="noopener nofollow" target="_blank">
+                  {period(iso(a.last_action.date), "D", lang, "short")}
+                </a>
+              </p>
+              <p class="mt">
+                <span>{T.next}</span>
+                {next ? period(next, "D", lang, "short") : <em>{T.none}</em>}
+              </p>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  )
+}
+
+<style>
+  .ratings {
+    margin-top: clamp(24px, 3vw, 40px);
+    border-top: 2px solid var(--ink);
+    padding-top: 0.8rem;
+  }
+  ul {
+    list-style: none;
+    margin: 0.8rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+  li {
+    background: var(--paper);
+    padding: 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .ag {
+    font: 600 0.72rem/1.2 var(--f-mono);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+  }
+  .rt {
+    font-size: 2.6rem;
+    line-height: 1;
+    font-weight: 520;
+    color: var(--azul);
+    font-variation-settings: "SOFT" 60, "WONK" 1, "opsz" 96;
+  }
+  .ol {
+    font-size: 0.86rem;
+    color: var(--ink-2);
+  }
+  .ol i {
+    font-style: normal;
+    margin-right: 0.3rem;
+    color: var(--azul);
+  }
+  .o-negative .ol i {
+    color: var(--coral);
+  }
+  .mt {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    font: 0.72rem/1.5 var(--f-mono);
+    color: var(--ink-3);
+    border-top: 1px dashed var(--rule);
+    padding-top: 0.35rem;
+  }
+  .mt em {
+    font-style: normal;
+    text-align: right;
+  }
+  @media (max-width: 900px) {
+    ul {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

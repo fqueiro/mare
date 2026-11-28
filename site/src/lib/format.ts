@@ -40,6 +40,12 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} p.b.` : `${n} bp`;
     case "eur_m2":
       return lang === "pt" ? `${n} €/m²` : `€${n}/m²`;
+    case "eur_l":
+      return lang === "pt" ? `${n} €/l` : `€${n}/l`;
+    case "eur_mwh":
+      return lang === "pt" ? `${n} €/MWh` : `€${n}/MWh`;
+    case "gwh":
+      return `${n} GWh`;
     case "eur":
       return lang === "pt" ? `${n} €` : `€${n}`;
     case "eur_m":

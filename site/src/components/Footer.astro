@@ -8,13 +8,39 @@ interface Props {
 }
 const { lang } = Astro.props;
 const tr = T[lang];
+const about = {
+  pt: {
+    h: "Sobre e método",
+    p: [
+      "A Maré acompanha a economia portuguesa a partir das fontes oficiais: o INE, o Banco de Portugal, o Eurostat, o BCE e outras, citadas em cada gráfico. Os dados são recolhidos automaticamente várias vezes por dia e a página é refeita sempre que um valor muda.",
+      "Cada série mostra a data do último valor publicado. Quando uma fonte falha ou se atrasa, a série mantém o último valor conhecido e fica marcada como em atraso até voltar a estar em dia.",
+      "As frases sob os números são escritas por regras a partir dos dados. O comentário diário é escrito com apoio de um modelo de IA a partir das notícias e dos dados; antes de ser publicado, cada número que cita é confrontado com os dados do painel ou com as fontes que indica.",
+      "Os países de comparação estão agrupados em Sul (Espanha, Itália, Grécia), Norte (Alemanha, Países Baixos, Dinamarca, Suécia, Finlândia) e Leste (Polónia, Chéquia, Eslováquia, Eslovénia, Hungria, Roménia, Lituânia, Estónia), com a área do euro como referência.",
+    ],
+  },
+  en: {
+    h: "About and method",
+    p: [
+      "Maré follows the Portuguese economy from official sources: INE, Banco de Portugal, Eurostat, the ECB and others, credited on each chart. The data are collected automatically several times a day and the page is rebuilt whenever a value changes.",
+      "Each series shows the date of its latest published value. When a source fails or runs late, the series keeps its last known value and is marked overdue until it is current again.",
+      "The sentences under the figures are written by rule from the data. The daily commentary is written with the help of an AI model from the news and the data; before it is published, every figure it quotes is checked against the dashboard's data or the sources it cites.",
+      "Comparator countries are grouped into South (Spain, Italy, Greece), North (Germany, Netherlands, Denmark, Sweden, Finland) and East (Poland, Czechia, Slovakia, Slovenia, Hungary, Romania, Lithuania, Estonia), with the euro area as a reference.",
+    ],
+  },
+}[lang];
 ---
 
-<footer class="foot">
+<footer class="foot" id="sobre">
   <Calcada id="cf" />
   <div class="wrap foot-in">
-    <p class="foot-mark display">Maré</p>
-    <p class="foot-text">{tr.footer}</p>
+    <div class="foot-brand">
+      <p class="foot-mark display">Maré</p>
+      <p class="foot-tag">{tr.tagline}</p>
+    </div>
+    <div class="foot-about">
+      <h2 class="kicker">{about.h}</h2>
+      {about.p.map((p) => <p>{p}</p>)}
+    </div>
     <p class="foot-links">
       <a href="https://github.com/fqueiro/mare">{tr.code}</a>
     </p>
@@ -27,29 +53,38 @@ const tr = T[lang];
   }
   .foot-in {
     display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 2rem;
-    align-items: center;
-    padding-block: 2.4rem 3rem;
+    grid-template-columns: minmax(180px, 1fr) minmax(0, 2.2fr) auto;
+    gap: clamp(24px, 4vw, 64px);
+    align-items: start;
+    padding-block: 2.8rem 3.6rem;
   }
   .foot-mark {
-    font-size: 2.6rem;
+    font-size: 3.2rem;
     font-weight: 560;
+    line-height: 1;
     font-variation-settings: "SOFT" 100, "WONK" 1;
   }
-  .foot-text {
-    max-width: 70ch;
+  .foot-tag {
+    margin-top: 0.6rem;
+    font-family: var(--f-display);
+    font-style: italic;
+    color: var(--ink-2);
+    max-width: 22ch;
+  }
+  .foot-about p {
+    margin-top: 0.75rem;
+    max-width: 72ch;
     color: var(--ink-2);
     font-size: 0.9rem;
+    line-height: 1.6;
   }
   .foot-links {
     font-family: var(--f-mono);
     font-size: 0.8rem;
   }
-  @media (max-width: 760px) {
+  @media (max-width: 900px) {
     .foot-in {
       grid-template-columns: 1fr;
-      gap: 1rem;
     }
   }
 </style>
