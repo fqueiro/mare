@@ -53,6 +53,13 @@ const other = lang === "pt" ? `${base}en/` : base;
       </ul>
     </div>
     <div class="tools">
+      <a class="lang to-table" href={base + (lang === "en" ? "en/table/" : "tabela/")} title={tr.allSeries}>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <rect x="3.5" y="5" width="17" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
+          <path d="M3.5 10h17M3.5 14.5h17M9.5 5v14" fill="none" stroke="currentColor" stroke-width="1.6"></path>
+        </svg>
+        <span class="tt">{tr.table}</span>
+      </a>
       <a class="lang" href={other} hreflang={lang === "pt" ? "en" : "pt-PT"}>{lang === "pt" ? "EN" : "PT"}</a>
       <button class="theme" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -256,8 +263,22 @@ const other = lang === "pt" ? `${base}en/` : base;
     border-color: var(--azul);
     color: var(--azul);
   }
+  .to-table {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+  }
 
   @media (max-width: 760px) {
+    /* The word stays for screen readers; the icon shows. */
+    .to-table .tt {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
     .plate {
       grid-template-columns: 1fr;
       justify-items: center;
