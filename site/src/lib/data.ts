@@ -63,6 +63,8 @@ export interface Release {
   title_en: string;
   /** Set when the release is listed separately per language (INE). */
   lang?: Lang;
+  /** The language the source gives no title in; that title is a copy of the other (Eurostat: "pt"). */
+  lang_missing?: Lang;
 }
 
 /** briefings/<date>.json, written by the daily briefing and checked before publication. */

@@ -1,7 +1,10 @@
 ---
 // The nameplate, newspaper style: "Maré" across the page with the tide moving
 // inside the letters, the date and edition time in the ears, and below it the
-// section bar, which sticks to the top of the window.
+// section bar, which sticks to the top of the window. The bar is a sibling of
+// the header, not inside it: a sticky element sticks only within its parent's
+// box, and the header ends just below the bar. The whole bar is the navigation
+// landmark, so the small wordmark and the tools sit inside a landmark too.
 import type { Data, Lang } from "../lib/data";
 import { longDate, timeLisbon } from "../lib/format";
 import { SECTIONS, T } from "../lib/i18n";
@@ -31,35 +34,35 @@ const other = lang === "pt" ? `${base}en/` : base;
       <span class="tagline">{tr.tagline}</span>
     </p>
   </div>
-  <div class="secbar" data-secbar>
-    <div class="wrap secbar-in">
-      <a class="mini display" href={base + (lang === "en" ? "en/" : "")} aria-label="Maré">Maré</a>
-      <nav aria-label={tr.nav}>
-        <ul>
-          {
-            present.map((s, i) => (
-              <li>
-                <a href={`#${s}`} data-spy={s}>
-                  <span class="n">{String(i + 1).padStart(2, "0")}</span>
-                  {tr.sections[s]}
-                </a>
-              </li>
-            ))
-          }
-        </ul>
-      </nav>
-      <div class="tools">
-        <a class="lang" href={other} hreflang={lang === "pt" ? "en" : "pt-PT"}>{lang === "pt" ? "EN" : "PT"}</a>
-        <button class="theme" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-            <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-            <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
-          </svg>
-        </button>
-      </div>
+</header>
+<nav class="secbar" data-secbar aria-label={tr.nav}>
+  <div class="wrap secbar-in">
+    <a class="mini display" href={base + (lang === "en" ? "en/" : "")} aria-label="Maré">Maré</a>
+    <div class="secnav">
+      <ul>
+        {
+          present.map((s, i) => (
+            <li>
+              <a href={`#${s}`} data-spy={s}>
+                <span class="n">{String(i + 1).padStart(2, "0")}</span>
+                {tr.sections[s]}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <div class="tools">
+      <a class="lang" href={other} hreflang={lang === "pt" ? "en" : "pt-PT"}>{lang === "pt" ? "EN" : "PT"}</a>
+      <button class="theme" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+          <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
+        </svg>
+      </button>
     </div>
   </div>
-</header>
+</nav>
 
 <style>
   .masthead {
@@ -169,7 +172,9 @@ const other = lang === "pt" ? `${base}en/` : base;
     max-width: 0;
     overflow: hidden;
     transform: translateY(6px);
-    transition: opacity 0.35s, transform 0.35s, max-width 0.35s;
+    /* Hidden from the tab order until it shows; visibility switches after the fade. */
+    visibility: hidden;
+    transition: opacity 0.35s, transform 0.35s, max-width 0.35s, visibility 0s 0.35s;
     pointer-events: none;
     flex: none;
   }
@@ -178,18 +183,24 @@ const other = lang === "pt" ? `${base}en/` : base;
     max-width: 6rem;
     transform: none;
     pointer-events: auto;
+    visibility: visible;
+    transition-delay: 0s;
   }
-  nav {
+  .secnav {
     flex: 1;
     min-width: 0;
     overflow-x: auto;
     scrollbar-width: none;
+  }
+  /* The fade at the right edge says there is more; interact.ts sets "more"
+     while the row is not scrolled to its end. */
+  .secnav:global(.more) {
     mask-image: linear-gradient(90deg, #000 85%, transparent);
   }
-  nav::-webkit-scrollbar {
+  .secnav::-webkit-scrollbar {
     display: none;
   }
-  nav ul {
+  .secnav ul {
     display: flex;
     gap: 0.25rem;
     list-style: none;
@@ -197,7 +208,7 @@ const other = lang === "pt" ? `${base}en/` : base;
     padding: 0;
     white-space: nowrap;
   }
-  nav a {
+  .secnav a {
     display: inline-flex;
     align-items: baseline;
     gap: 0.4em;
@@ -208,13 +219,13 @@ const other = lang === "pt" ? `${base}en/` : base;
     color: var(--ink-2);
     transition: background 0.2s, color 0.2s;
   }
-  nav a .n {
+  .secnav a .n {
     font-family: var(--f-mono);
     font-size: 0.72rem;
     color: var(--ink-3);
   }
-  nav a:hover,
-  nav a:global(.on) {
+  .secnav a:hover,
+  .secnav a:global(.on) {
     background: var(--azul-wash);
     color: var(--azul);
   }

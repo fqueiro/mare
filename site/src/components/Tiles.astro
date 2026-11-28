@@ -5,7 +5,7 @@
 import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
 import type { Data, Lang } from "../lib/data";
-import { ago, num, period, unitTail, withUnit } from "../lib/format";
+import { ago, num, period, unitHead, unitTail, withUnit } from "../lib/format";
 import { T } from "../lib/i18n";
 
 interface Props {
@@ -31,6 +31,11 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
       tiles.map(({ s, f }) => {
         const sp = sparkPath(f!.spark, s.freq);
         const daily = s.freq === "D" || s.freq === "W";
+        // The unit of a change in the figure, as calc.ts writes the deltas: market
+        // rates in basis points, other rates in points, indices in points.
+        const rate = ["pct", "pct_gdp", "pp"].includes(f!.unit);
+        const dunit = rate ? (daily && s.section === "markets" ? "bp" : "pp") : f!.unit === "index" ? "pts" : f!.unit;
+        const head = unitHead(f!.unit, lang);
         return (
           <a class="tile" href={`#s-${s.id}`} data-state={s.status.state} data-reveal="tile" data-tile={s.id}>
             <div class="tile-top">
@@ -40,20 +45,26 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
               {s.status.state === "error" && <span class="late">{tr.error}</span>}
             </div>
             <p class="tile-fig">
-              <span class="num v" data-odo data-value={f!.value} data-digits={f!.digits} data-lang={lang} data-key={`mare-seen-${s.id}`}>
+              {head && <span class="u">{head}</span>}
+              <span class="num v" data-odo data-value={f!.value} data-digits={f!.digits} data-lang={lang} data-key={`mare-seen-${s.id}`} data-dunit={dunit}>
                 {num(f!.value, lang, f!.digits)}
               </span>
               <span class="u">{unitTail(f!.unit, lang)}</span>
             </p>
             {s.show === "yoy" && <p class="tile-sub">{tr.yoyNote}</p>}
             <ul class="deltas">
-              {f!.deltas.map((d) => (
-                <li class={d.value > 0 ? "up" : d.value < 0 ? "down" : "flat"}>
-                  <span class="arr" aria-hidden="true">{d.value > 0 ? "↗" : d.value < 0 ? "↘" : "→"}</span>
-                  {withUnit(d.value, d.unit, lang, ["pp", "pct", "pct_gdp", "pts"].includes(d.unit) ? 1 : 0, true)}{" "}
-                  <span class="muted">{daily && d.basis === "prev" ? tr.basisDaily.prev : tr.basisShort[d.basis]}</span>
-                </li>
-              ))}
+              {f!.deltas.map((d) => {
+                // Arrow and colour follow the change as shown, so 0,0 reads flat.
+                const dg = ["pp", "pct", "pct_gdp", "pts"].includes(d.unit) ? 1 : 0;
+                const r = +d.value.toFixed(dg) || 0;
+                return (
+                  <li class={r > 0 ? "up" : r < 0 ? "down" : "flat"}>
+                    <span class="arr" aria-hidden="true">{r > 0 ? "↗" : r < 0 ? "↘" : "→"}</span>
+                    {withUnit(r, d.unit, lang, dg, true)}{" "}
+                    <span class="muted">{daily && d.basis === "prev" ? tr.basisDaily.prev : tr.basisShort[d.basis]}</span>
+                  </li>
+                );
+              })}
             </ul>
             {sp && (
               <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
@@ -119,6 +130,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
   }
   .tile-top {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     gap: 0.5rem;
     align-items: start;
@@ -211,6 +223,15 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     color: var(--ink-3);
     padding-top: 0.45rem;
     border-top: 1px dashed var(--rule);
+  }
+  /* The date stays on one line; a long source name wraps on the right. */
+  .tile-meta span:first-child {
+    flex: none;
+    white-space: nowrap;
+  }
+  .tile-meta span:last-child {
+    text-align: right;
+    min-width: 0;
   }
   .tile[data-state="overdue"] .v,
   .tile[data-state="error"] .v {

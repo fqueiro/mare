@@ -66,6 +66,11 @@ export function unitTail(unit: string, lang: Lang): string {
   return withUnit(0, unit, lang, 0).replace(/^.*?0/, "").replace(/^€/, "");
 }
 
+/** The unit written before a figure, split from the number: "€" in English, else "". */
+export function unitHead(unit: string, lang: Lang): string {
+  return withUnit(0, unit, lang, 0).match(/^(.*?)0/)![1];
+}
+
 export function period(p: string, freq: Freq, lang: Lang, style: "long" | "short" = "long"): string {
   const y = p.slice(0, 4);
   if (freq === "A") return y;

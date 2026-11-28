@@ -4,7 +4,7 @@
 import { figure } from "../lib/calc";
 import { chartModel } from "../lib/chart";
 import type { Data, Lang, Series } from "../lib/data";
-import { ago, num, period, unitTail, withUnit } from "../lib/format";
+import { ago, num, period, unitHead, unitTail, withUnit } from "../lib/format";
 import { COUNTRY, T } from "../lib/i18n";
 import { partText, story } from "../lib/sentences";
 
@@ -53,10 +53,13 @@ const stateText =
   {
     f && (
       <p class="card-fig">
-        <span class="num big" data-odo data-value={f.value} data-digits={f.digits} data-lang={lang}>
-          {num(f.value, lang, f.digits)}
+        <span class="fig-n">
+          {unitHead(f.unit, lang) && <span class="tail">{unitHead(f.unit, lang)}</span>}
+          <span class="num big" data-odo data-value={f.value} data-digits={f.digits} data-lang={lang}>
+            {num(f.value, lang, f.digits)}
+          </span>
+          <span class="tail">{unitTail(f.unit, lang)}</span>
         </span>
-        <span class="tail">{unitTail(f.unit, lang)}</span>
         <span class="when">
           {period(f.period, s.freq, lang)}
           {s.show === "yoy" ? ` · ${tr.yoyNote}` : ""}
@@ -148,18 +151,25 @@ const stateText =
     font-size: var(--step-2);
     font-weight: 480;
     line-height: 1.08;
-    font-variation-settings: "SOFT" var(--soft), "WONK" 0, "opsz" 72;
+    font-variation-settings: "SOFT" 0, "WONK" 0, "opsz" 72;
   }
   .card-note {
     margin-top: 0.35rem;
     font-size: 0.86rem;
     color: var(--ink-3);
   }
+  /* The figure and its unit stay together; the period sits beside them, or
+     wraps under them flush left. */
   .card-fig {
     display: flex;
     align-items: baseline;
     flex-wrap: wrap;
-    gap: 0.1em 0.18em;
+    gap: 0.1em 0.6rem;
+  }
+  .fig-n {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.18em;
   }
   .big {
     font-size: clamp(2rem, 1.6rem + 1.2vw, 2.6rem);
@@ -183,7 +193,6 @@ const stateText =
     color: var(--ink);
   }
   .when {
-    margin-left: 0.6rem;
     font-family: var(--f-mono);
     font-size: 0.78rem;
     color: var(--ink-3);
@@ -205,6 +214,10 @@ const stateText =
     width: 100%;
     height: 100%;
     overflow: visible;
+    /* Lines that leave the scale stop at the plot's edge instead of running over
+       the text above; the 1% leaves room for a stroke on the edge. motion.ts
+       reveals the plot with the same inset. */
+    clip-path: inset(-1% 0 -1% 0);
   }
   .grid {
     stroke: var(--rule);
@@ -388,7 +401,9 @@ const stateText =
     color: var(--ink-3);
   }
   .card[data-state="overdue"] .big,
-  .card[data-state="error"] .big {
+  .card[data-state="error"] .big,
+  .card[data-state="overdue"] .tail,
+  .card[data-state="error"] .tail {
     color: var(--ink-3);
   }
 </style>

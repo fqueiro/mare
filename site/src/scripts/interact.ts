@@ -1,5 +1,6 @@
 // Interactions that work with or without motion: the theme switch, the sticky
-// section bar, the section highlight in the bar, chart tooltips and legend focus.
+// section bar (its wordmark and edge fade), the section highlight in the bar,
+// chart tooltips and legend focus.
 import type { Freq, Lang } from "../lib/data";
 import { period, withUnit } from "../lib/format";
 
@@ -27,22 +28,51 @@ if (bar && plate) {
   }).observe(plate);
 }
 
-// Highlight the section in view.
+// The bar's row of links fades at the right edge while there is more to scroll to.
+const row = document.querySelector<HTMLElement>(".secbar .secnav");
+if (row) {
+  const more = () => row.classList.toggle("more", row.scrollLeft + row.clientWidth < row.scrollWidth - 1);
+  row.addEventListener("scroll", more, { passive: true });
+  addEventListener("resize", more);
+  document.fonts.ready.then(more);
+  more();
+}
+
+// Tabbing through the ticker: its CSS stops the band and makes it a row of its
+// own; once that applies, the focused headline is centred in it, since the
+// browser's own focus scroll can leave it cut off at the edge. Only the row
+// scrolls: scrollIntoView would also move the page sideways on a phone.
+const rail = document.querySelector<HTMLElement>("[data-ticker]");
+rail?.addEventListener("focusin", (e) => {
+  const a = e.target as HTMLElement;
+  if (!a.matches(":focus-visible")) return;
+  requestAnimationFrame(() => {
+    const r = a.getBoundingClientRect();
+    const q = rail.getBoundingClientRect();
+    rail.scrollLeft += r.left + r.width / 2 - (q.left + q.width / 2);
+  });
+});
+
+// Highlight the section in view; none while the reader is above or between sections.
 const links = new Map<string, HTMLElement>();
 document.querySelectorAll<HTMLElement>("[data-spy]").forEach((a) => links.set(a.dataset.spy!, a));
 const spy = new IntersectionObserver(
   (entries) => {
     for (const e of entries) {
-      if (!e.isIntersecting) continue;
+      if (!e.isIntersecting) {
+        links.get(e.target.id)?.classList.remove("on");
+        continue;
+      }
       links.forEach((a) => a.classList.remove("on"));
       const a = links.get(e.target.id);
       if (a) {
         a.classList.add("on");
         // Scroll only the bar's own row: scrollIntoView would also move the
-        // page back up to the sticky bar's place in the document.
-        const row = a.closest("nav");
+        // page back up to the sticky bar's place in the document. Positions
+        // come from the boxes on screen, so the row's own scroll is counted.
         if (row) {
-          const left = a.offsetLeft - row.clientWidth / 2 + a.clientWidth / 2;
+          const at = a.getBoundingClientRect().left - row.getBoundingClientRect().left + row.scrollLeft;
+          const left = at - row.clientWidth / 2 + a.clientWidth / 2;
           row.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
         }
       }

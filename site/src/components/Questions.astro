@@ -14,12 +14,15 @@ interface Props {
 const { lang, data } = Astro.props;
 const byId = new Map(data.series.map((s) => [s.id, s]));
 // "id:GEO" names one comparator country: the row shows that country's figure.
+// A hidden series has no card; its row links to the card that draws its lines.
 const resolve = (ref: string): { s: Series; label: string; anchor: string } => {
   const [id, geo] = ref.split(":");
   const s = byId.get(id)!;
-  if (!geo) return { s, label: s.name[lang], anchor: s.id };
+  const card = s.hide ? data.series.find((x) => x.peers === s.id && !x.hide) : s;
+  if (!card) throw new Error(`question links hidden series ${s.id}, which no card draws`);
+  if (!geo) return { s, label: s.name[lang], anchor: card.id };
   const view: Series = { ...s, values: { PT: s.values[geo] ?? [] } };
-  return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, anchor: s.id };
+  return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, anchor: card.id };
 };
 const qs = data.questions
   .map((q) => ({
@@ -94,24 +97,34 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
     font-size: var(--step-1);
     max-width: 60ch;
   }
+  /* Columns with a rule in each gutter. The rule hangs off the left of every
+     card; the grid clips it where a card starts a row, so a wrapped row starts
+     flush left. Five questions fit in one row on a desk. */
   .q-grid {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    column-gap: 2.4rem;
     border-top: 2px solid var(--ink);
+    /* 8px either side leaves room for focus rings on the first column's links. */
+    clip-path: inset(-50vh -8px);
   }
   .q {
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 0.9rem;
-    padding: 1.4rem 1.4rem 1.6rem 0;
+    padding: 1.4rem 0 1.6rem;
     border-bottom: 1px solid var(--rule);
   }
-  .q + .q {
-    padding-left: 1.4rem;
+  .q::before {
+    content: "";
+    position: absolute;
+    left: -1.2rem;
+    top: 1.4rem;
+    bottom: 1.6rem;
     border-left: 1px solid var(--rule);
   }
   .q-n {
@@ -129,13 +142,19 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
   dl {
     margin: 0;
   }
+  /* A value sits beside its label, or under it, right-aligned, when the label's
+     longest word and the value do not fit on one line. */
   dl div {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    gap: 1rem;
+    gap: 0.1rem 1rem;
     padding: 0.45rem 0;
     border-bottom: 1px dashed var(--rule);
+  }
+  dt {
+    flex: 1 1 0;
   }
   dt a {
     text-decoration: none;
@@ -148,7 +167,7 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
     color: var(--ink-3);
   }
   dd {
-    margin: 0;
+    margin: 0 0 0 auto;
     font-size: 1.15rem;
     color: var(--azul);
     white-space: nowrap;
@@ -167,12 +186,5 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
     font-size: 0.86rem;
     line-height: 1.5;
     color: var(--ink-2);
-  }
-  @media (max-width: 700px) {
-    .q,
-    .q + .q {
-      padding-left: 0;
-      border-left: none;
-    }
   }
 </style>

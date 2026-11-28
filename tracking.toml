@@ -624,7 +624,7 @@ show = "level"
 freq = "Q"
 lag = 91
 topics = ["habitação", "casas", "preços das casas", "imobiliário", "housing", "house prices", "real estate"]
-say = { pt = "os preços da habitação", en = "house prices" }
+say = { pt = "o crescimento dos preços da habitação", en = "house price growth" }
 peers = "house_prices"
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H1" } }
 
@@ -656,7 +656,7 @@ show = "level"
 freq = "Q"
 lag = 91
 topics = ["habitação nova", "casas", "construção", "imobiliário", "new housing", "house prices"]
-say = { pt = "os preços da habitação nova", en = "new dwelling prices" }
+say = { pt = "o crescimento dos preços da habitação nova", en = "new dwelling price growth" }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H11" } }
 
 [[series]]
@@ -670,7 +670,7 @@ show = "level"
 freq = "Q"
 lag = 91
 topics = ["habitação usada", "casas", "imobiliário", "existing homes", "house prices", "real estate"]
-say = { pt = "os preços da habitação existente", en = "existing dwelling prices" }
+say = { pt = "o crescimento dos preços da habitação existente", en = "existing dwelling price growth" }
 fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H12" } }
 
 [[series]]
@@ -935,7 +935,7 @@ fetch = { source = "bpstat", series = 12504544 }
 id = "gg_balance"
 section = "public"
 headline = true
-name = { pt = "Saldo orçamental", en = "Budget balance" }
+name = { pt = "Saldo orçamental, últimos quatro trimestres", en = "Budget balance, last four quarters" }
 note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no ano terminado no trimestre, % do PIB", en = "General government net lending (+) or borrowing (−) in the year ending in the quarter, % of GDP" }
 unit = "pct_gdp"
 show = "level"
@@ -950,7 +950,7 @@ fetch = { source = "ine", code = "0009797", geo = "PT", since = "2001" }
 id = "gov_balance"
 section = "public"
 headline = false
-name = { pt = "Saldo orçamental", en = "Government balance" }
+name = { pt = "Saldo orçamental trimestral", en = "Quarterly budget balance" }
 note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no trimestre, % do PIB, ajustado de sazonalidade e de efeitos de calendário", en = "General government net lending (+) or borrowing (−) in the quarter, % of GDP, seasonally and calendar adjusted" }
 unit = "pct_gdp"
 show = "level"
@@ -996,7 +996,7 @@ fetch = { source = "eurostat", dataset = "gov_10q_ggdebt", filters = { unit = "P
 id = "gg_budget_balance"
 section = "public"
 headline = false
-name = { pt = "Saldo orçamental", en = "Budget balance" }
+name = { pt = "Saldo em contabilidade pública", en = "Budget balance, cash basis" }
 note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa), acumulado desde Janeiro, M€", en = "General government balance on a public-accounts (cash) basis, year to date, € million" }
 unit = "eur_m"
 show = "ytd"
@@ -1141,7 +1141,7 @@ note = { pt = "O objectivo do BCE é uma inflação de 2% no médio prazo, medid
 id = "housing"
 ask = { pt = "A habitação está a ficar menos acessível?", en = "Is housing getting less affordable?" }
 series = ["hpi", "earnings", "mortgage_rate"]
-note = { pt = "Quando os preços das casas sobem mais depressa do que os salários, e o crédito encarece, comprar casa fica mais difícil. Os preços e o ganho médio mensal são do INE; a taxa é a dos novos empréstimos à habitação.", en = "When house prices rise faster than wages, and borrowing costs more, buying a home gets harder. Prices and average monthly earnings are INE's; the rate is that on new mortgage loans." }
+note = { pt = "Quando os preços das casas sobem mais depressa do que os salários, e o crédito encarece, comprar casa fica mais difícil. Os preços e a remuneração média mensal são do INE; a taxa é a dos novos empréstimos à habitação.", en = "When house prices rise faster than wages, and borrowing costs more, buying a home gets harder. Prices and average monthly earnings are INE's; the rate is that on new mortgage loans." }
 
 [[question]]
 id = "public"

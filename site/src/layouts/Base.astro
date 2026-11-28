@@ -45,9 +45,12 @@ const enUrl = `${site}${base}en/`;
         } catch (e) {}
         if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
           d.dataset.motion = "on";
+          // The motion script starts after the whole page is parsed: about 0.6 s on
+          // a desk, several seconds on a slow phone, where waiting longer would
+          // leave the lead blank after the page has painted.
           setTimeout(function () {
             if (d.dataset.motion === "on") d.dataset.motion = "off";
-          }, 3000);
+          }, 1200);
         }
       })();
     </script>

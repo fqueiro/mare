@@ -1,6 +1,8 @@
 // Motion. Runs only when the head script set data-motion="on" (no reduced-motion
 // preference), and announces itself with "ready" so the head's failsafe stands
 // down. Every element it hides it also reveals; text is in the HTML throughout.
+// Elements wait with opacity 0, not visibility: hidden, so screen readers and the
+// keyboard reach them before they are scrolled into view; focus reveals them.
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
@@ -20,12 +22,26 @@ if (root.dataset.motion === "on") {
     } catch (err) {
       console.error(err);
       root.dataset.motion = "off";
-      gsap.set("[data-reveal], [data-split]", { clearProps: "all", visibility: "visible" });
+      gsap.set("[data-reveal], [data-split]", { clearProps: "all", opacity: 1 });
     }
+  });
+  // A keyboard user tabbing into an element that has not been revealed yet sees
+  // it at once, and its entrance, which the scroll to it would start, is skipped.
+  document.addEventListener("focusin", (e) => {
+    const r = e.target instanceof Element ? e.target.closest<HTMLElement>("[data-reveal], [data-split]") : null;
+    if (!r) return;
+    r.dataset.shown = "1";
+    gsap.killTweensOf(r);
+    gsap.set(r, { opacity: 1, y: 0 });
   });
 }
 
-const show = (el: Element | Element[] | NodeListOf<Element>) => gsap.set(el, { visibility: "visible" });
+const show = (el: Element | Element[] | NodeListOf<Element>) => gsap.set(el, { opacity: 1 });
+/** Play an entrance on the elements not already shown by focus. */
+function enter(els: Element[], from: gsap.TweenVars, to: gsap.TweenVars) {
+  const todo = els.filter((el) => (el as HTMLElement).dataset.shown !== "1");
+  if (todo.length) gsap.fromTo(todo, from, to);
+}
 
 function once(trigger: Element, fn: () => void, start = "top 88%") {
   ScrollTrigger.create({ trigger, start, once: true, onEnter: fn });
@@ -45,7 +61,6 @@ function odometer(el: HTMLElement, from: number | null, delay = 0, dur = 1.5) {
     const candidate = finalText.replace(f, s);
     if (candidate.length === finalText.length && candidate !== finalText) startText = candidate;
   }
-  el.setAttribute("aria-label", finalText);
   el.textContent = "";
   const cols: { strip: HTMLElement; d: HTMLElement; end: number; start: number }[] = [];
   [...finalText].forEach((ch, i) => {
@@ -78,6 +93,12 @@ function odometer(el: HTMLElement, from: number | null, delay = 0, dur = 1.5) {
     const end = sd === null ? 10 + target : target >= sd ? target : target + 10;
     cols.push({ strip, d, start, end });
   });
+  // The digits are hidden from assistive technology; the figure is read from
+  // this copy (an aria-label on a plain span is not exposed).
+  const sr = document.createElement("span");
+  sr.className = "sr-only";
+  sr.textContent = finalText;
+  el.append(sr);
   const n = cols.length;
   cols.forEach(({ strip, d, start, end }, j) => {
     if (start === end) {
@@ -149,9 +170,9 @@ function start() {
     const inLead = !!el.closest(".lead");
     if (inLead) {
       show(el);
-      gsap.from(el, { y: 14, autoAlpha: 0, duration: 0.9, delay: 0.5, ease: "power2.out" });
+      gsap.from(el, { y: 14, opacity: 0, duration: 0.9, delay: 0.5, ease: "power2.out" });
     } else {
-      once(el, () => gsap.fromTo(el, { y: 18, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: "power2.out" }));
+      once(el, () => enter([el], { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: "power2.out" }));
     }
   });
 
@@ -177,7 +198,7 @@ function start() {
   const tiles = [...document.querySelectorAll<HTMLElement>('[data-reveal="tile"]')];
   if (tiles.length) {
     once(tiles[0], () => {
-      gsap.fromTo(tiles, { y: 26, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: "power3.out", stagger: 0.07 });
+      enter(tiles, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: "power3.out", stagger: 0.07 });
       tiles.forEach((tile, i) => {
         const v = tile.querySelector<HTMLElement>("[data-odo]");
         if (v) {
@@ -237,7 +258,8 @@ function start() {
       const svg = plot.querySelector(".lines");
       const dot = plot.querySelector(".end-dot");
       const labels = plot.querySelectorAll(".yt span, .xt span");
-      gsap.fromTo(svg, { clipPath: "inset(-5% 100% -5% 0)" }, { clipPath: "inset(-5% 0% -5% 0)", duration: 1.8, ease: "power2.inOut", delay: 0.15 });
+      // Ends on the inset ChartCard.astro sets on .lines, which keeps lines off the text.
+      gsap.fromTo(svg, { clipPath: "inset(-1% 100% -1% 0%)" }, { clipPath: "inset(-1% 0% -1% 0%)", duration: 1.8, ease: "power2.inOut", delay: 0.15 });
       gsap.from(labels, { opacity: 0, duration: 0.6, stagger: 0.03, delay: 0.2 });
       if (dot) gsap.from(dot, { scale: 0, duration: 0.6, ease: "back.out(3)", delay: 1.7 });
     }, "top 85%");
@@ -247,33 +269,25 @@ function start() {
   ScrollTrigger.batch('[data-reveal="q"]', {
     start: "top 90%",
     once: true,
-    onEnter: (els) =>
-      gsap.fromTo(els, { y: 30, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: "power3.out", stagger: 0.1 }),
+    onEnter: (els) => enter(els, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: "power3.out", stagger: 0.1 }),
   });
 
   // Calçada bands slide with the scroll, two wave lengths across the screen.
   document.querySelectorAll<HTMLElement>("[data-calcada] svg").forEach((svg) => {
     gsap.fromTo(svg, { x: 0 }, { x: -240, ease: "none", scrollTrigger: { trigger: svg, start: "top bottom", end: "bottom top", scrub: 0.6 } });
   });
-
-  // Scrolling fast softens the big headings; they settle when the page stops.
-  const setSoft = gsap.quickTo(root, "--soft", { duration: 0.6, ease: "power2.out" });
-  ScrollTrigger.create({
-    onUpdate: (self) => {
-      const v = Math.min(100, Math.abs(self.getVelocity()) / 28);
-      setSoft(v);
-    },
-  });
-  ScrollTrigger.addEventListener("scrollEnd", () => setSoft(0));
 }
 
+/** "↗ +7 p.b. desde a sua última visita", in the unit of the tile's other changes (data-dunit). */
 function addSince(tile: HTMLElement, v: HTMLElement, prev: number, lang: Lang) {
   const now = +v.dataset.value!;
-  const digits = +(v.dataset.digits || 0);
-  const diff = now - prev;
+  const unit = v.dataset.dunit!;
+  const bp = unit === "bp";
+  const digits = bp ? 0 : +(v.dataset.digits || 0);
+  const diff = (now - prev) * (bp ? 100 : 1);
   const p = document.createElement("p");
   p.className = "since";
-  p.textContent = `${diff > 0 ? "↗" : "↘"} ${withUnit(diff, "", lang, digits, true)} ${T[lang].sinceVisit}`;
+  p.textContent = `${diff > 0 ? "↗" : "↘"} ${withUnit(diff, unit, lang, digits, true)} ${T[lang].sinceVisit}`;
   v.closest(".tile-fig")?.after(p);
-  gsap.from(p, { autoAlpha: 0, y: 6, delay: 1.6, duration: 0.6 });
+  gsap.from(p, { opacity: 0, y: 6, delay: 1.6, duration: 0.6 });
 }

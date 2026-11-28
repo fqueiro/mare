@@ -57,7 +57,8 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
   const ptAll = charted(s, s.values.PT ?? []);
   if (ptAll.length < 2) return null;
   const tEnd = t(ptAll[ptAll.length - 1][0], s.freq);
-  const tStart = tEnd - years;
+  // The window is a maximum: a shorter series fills the width from its first period.
+  const tStart = Math.max(tEnd - years, t(ptAll[0][0], s.freq));
   const win = (obs: Obs[]) => thin(obs.filter(([p]) => t(p, s.freq) >= tStart && t(p, s.freq) <= tEnd + 1e-9));
   const pt = win(ptAll);
   const others = comparators(s, data)
@@ -74,9 +75,13 @@ export function chartModel(s: Series, data: Data, years = WINDOW[s.freq]): Chart
     lo = Math.min(lo, quantile(loose, 0.05)!);
     hi = Math.max(hi, quantile(loose, 0.95)!);
   }
-  if (lo > 0 && lo < 0.25 * hi) lo = 0;
+  // Positive values near zero start the axis at zero, and padding never takes
+  // the axis below zero for values that are not negative.
+  const snapped = lo > 0 && lo < 0.25 * hi;
+  if (snapped) lo = 0;
   const pad = (hi - lo) * 0.08 || 1;
-  const y = scaleLinear().domain([lo - pad, hi + pad]).nice(5).range([1000, 0]);
+  const yLo = snapped || (lo >= 0 && lo - pad < 0) ? 0 : lo - pad;
+  const y = scaleLinear().domain([yLo, hi + pad]).nice(5).range([1000, 0]);
   const [dLo, dHi] = y.domain();
   const clipped = loose.some((v) => v < dLo || v > dHi);
   const x = scaleLinear().domain([tStart, tEnd]).range([0, 1000]);

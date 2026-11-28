@@ -8,14 +8,15 @@
   --paper-3: #e2dacb;
   --ink: #0b1626;
   --ink-2: #364256;
-  --ink-3: #6a7484;
+  /* --ink-3 and --coral carry small text: at least 4.5:1 on --paper-2, the cards. */
+  --ink-3: #566070;
   --rule: #cdc4b2;
   --rule-2: #ddd5c5;
   --azul: #2140c4;
   --azul-2: #4b66da;
   --azul-wash: rgba(33, 64, 196, 0.1);
   --sun: #e0a01b;
-  --coral: #c4462f;
+  --coral: #a8402a;
   --sea: #1d7a69;
   --south: #c8693c;
   --north: #2f7f8f;
@@ -40,7 +41,6 @@
   --gutter: clamp(16px, 4vw, 56px);
   --maxw: 1360px;
   --radius: 14px;
-  --soft: 0;
   color-scheme: light;
 }
 
@@ -181,7 +181,7 @@ body::before {
 .display {
   font-family: var(--f-display);
   font-optical-sizing: auto;
-  font-variation-settings: "SOFT" var(--soft), "WONK" 0;
+  font-variation-settings: "SOFT" 0, "WONK" 0;
   letter-spacing: -0.02em;
   line-height: 1.02;
 }
@@ -269,14 +269,15 @@ body::before {
 
 /* Motion: text is visible without JavaScript. An inline script in the head sets
    data-motion="on" when motion is allowed; the motion script then sets "ready"
-   and reveals each element itself (GSAP writes an inline visibility). If the
-   script has not started within three seconds, the head script sets "off" and
-   everything shows as it is. */
+   and reveals each element itself (GSAP writes an inline opacity). If the
+   script has not started within 1.2 seconds, the head script sets "off" and
+   everything shows as it is. Waiting elements are transparent, not hidden, so
+   screen readers and the keyboard still reach them. */
 html[data-motion="on"] [data-reveal],
 html[data-motion="ready"] [data-reveal],
 html[data-motion="on"] [data-split],
 html[data-motion="ready"] [data-split] {
-  visibility: hidden;
+  opacity: 0;
 }
 
 /* Odometer digits: the final digit keeps the layout; while rolling it hides

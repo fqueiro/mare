@@ -16,6 +16,12 @@ const releases = (Array.isArray(cal) ? cal : (cal?.items ?? [])).filter(
 const items = newsFor(lang);
 const official = items.filter((n) => n.kind === "official").slice(0, 8);
 const press = items.filter((n) => n.kind === "press").slice(0, 8);
+// Text in the other language is marked as such, so screen readers pronounce it
+// right: Portuguese headlines on the English page, Eurostat's English titles
+// (lang_missing = "pt") on the Portuguese one.
+const tag = (l: Lang) => (l === "pt" ? "pt-PT" : l);
+const hl = (n: { lang: Lang }) => (n.lang !== lang ? tag(n.lang) : undefined);
+const tl = (r: Release) => (r.lang_missing === lang ? tag(lang === "pt" ? "en" : "pt") : undefined);
 
 const WD = { pt: ["Dom.", "Seg.", "Ter.", "Qua.", "Qui.", "Sex.", "Sáb."], en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] };
 const days = new Map<string, Release[]>();
@@ -54,7 +60,7 @@ const T = {
                       <li>
                         <span class="t num">{r.time ?? ""}</span>
                         <span class="s">{r.source}</span>
-                        <span class="ti">{lang === "pt" ? r.title_pt : r.title_en}</span>
+                        <span class="ti" lang={tl(r)}>{lang === "pt" ? r.title_pt : r.title_en}</span>
                       </li>
                     ))}
                   </ul>
@@ -73,7 +79,7 @@ const T = {
                 <p class="meta">
                   <span class="s off">{n.source}</span> · {ago(n.date, built, lang)}
                 </p>
-                <a href={n.url} rel="noopener nofollow" target="_blank">{n.title}</a>
+                <a href={n.url} rel="noopener nofollow" target="_blank" lang={hl(n)}>{n.title}</a>
               </li>
             ))}
           </ul>
@@ -88,7 +94,7 @@ const T = {
                 <p class="meta">
                   <span class="s">{n.source}</span> · {ago(n.date, built, lang)}
                 </p>
-                <a href={n.url} rel="noopener nofollow" target="_blank">{n.title}</a>
+                <a href={n.url} rel="noopener nofollow" target="_blank" lang={hl(n)}>{n.title}</a>
               </li>
             ))}
           </ul>

@@ -1,7 +1,7 @@
 // The figures the page leads with, computed from a series' observations.
 import type { Freq, Obs, Series } from "./data";
 
-export type DeltaUnit = string; // "pp", "bp", "pct", or the series' own unit for year-to-date totals
+export type DeltaUnit = string; // "pp", "bp", "pct", "pts", or the series' own unit for year-to-date totals
 export interface Delta {
   value: number;
   unit: DeltaUnit;
@@ -67,7 +67,8 @@ export function yoy(obs: Obs[], freq: Freq): Obs[] {
 }
 
 export function digitsFor(s: Series): number {
-  if (s.unit === "pct" && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
+  // Market rates and spreads move in basis points, so they show two decimals.
+  if ((s.unit === "pct" || s.unit === "pp") && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
   if (s.unit === "eur_l") return 3;
   if (RATE_UNITS.has(s.unit) || s.unit === "index" || s.unit === "eur_bn" || s.unit === "eur_mwh") return 1;
   return 0;
@@ -119,10 +120,17 @@ export function figure(s: Series): Figure | null {
     }
   } else if (s.unit === "index") {
     // Indices such as EU27 = 100 move in points; for annual series the previous
-    // period is the year before, so one comparison is enough.
+    // period is the year before, so one comparison is enough. A daily market
+    // index (the PSI) is also judged by its change in % since the last close of
+    // the previous year.
     const b = yearBefore(pt, s.freq, last);
     if (last > 0 && s.freq !== "A") deltas.push({ value: v - pt[last - 1][1], unit: "pts", basis: "prev" });
     if (b) deltas.push({ value: v - b[1], unit: "pts", basis: "year" });
+    if ((s.freq === "D" || s.freq === "W") && s.section === "markets") {
+      const prevYear = String(+p.slice(0, 4) - 1);
+      const ref = [...pt].reverse().find(([q]) => q.startsWith(prevYear));
+      if (ref && ref[1] !== 0) deltas.push({ value: (v / ref[1] - 1) * 100, unit: "pct", basis: "ytd" });
+    }
   } else {
     if (last > 0 && pt[last - 1][1] !== 0 && s.freq !== "A")
       deltas.push({ value: (v / pt[last - 1][1] - 1) * 100, unit: "pct", basis: "prev" });

@@ -37,6 +37,8 @@ const rows = (raw?.forecast ?? []).filter((f) => f.verified.length > 0 || QUOTED
 const VARS = ["gdp", "inflation", "unemployment", "balance"] as const;
 const years = ["2026", "2027"];
 const iso = (d?: string | Date) => (d instanceof Date ? d.toISOString().slice(0, 10) : d ? String(d) : "");
+// Rows with a verified earlier forecast for 2026, whose arrows the note explains.
+const revised = rows.filter((f) => VARS.some((v) => f.previous?.verified?.includes(`${v}_2026`)));
 const L = {
   pt: {
     gdp: "PIB",
@@ -108,7 +110,8 @@ const tr = TR[lang];
                         {val === undefined ? "–" : num(val, lang, 1, v === "balance")}
                         {d !== null && Math.abs(d) >= 0.05 && (
                           <span class={d > 0 ? "up" : "down"} title={`${num(d, lang, 1, true)} ${L.rev} ${y} (${f.previous?.document})`}>
-                            {d > 0 ? "▲" : "▼"}
+                            <span aria-hidden="true">{d > 0 ? "▲" : "▼"}</span>
+                            <span class="sr-only">{`${num(d, lang, 1, true)} ${L.rev} ${y} (${f.previous?.document})`}</span>
                           </span>
                         )}
                       </td>
@@ -122,8 +125,15 @@ const tr = TR[lang];
       </div>
       <p class="fc-note">
         {lang === "pt"
-          ? "As setas indicam a revisão face à previsão anterior da mesma instituição para 2026. Passe o cursor sobre a seta para ver a diferença e o documento anterior."
-          : "Arrows show the revision on the same institution's previous forecast for 2026. Hover over an arrow for the difference and the earlier document."}
+          ? "As setas indicam a revisão face à previsão anterior da mesma instituição para 2026: ▲ em alta, ▼ em baixa; com o cursor sobre a seta vê-se a diferença."
+          : "Arrows show the revision on the same institution's previous forecast for 2026: ▲ up, ▼ down; hovering over an arrow shows the difference."}
+        {revised.length > 0 && (
+          <>
+            {" "}
+            {lang === "pt" ? "Previsões anteriores: " : "Earlier forecasts: "}
+            {revised.map((f, i) => `${i > 0 ? "; " : ""}${f.institution[lang]}, ${f.previous!.document}`)}.
+          </>
+        )}
       </p>
     </section>
   )
@@ -131,6 +141,10 @@ const tr = TR[lang];
 
 <style>
   .fc-wrap {
+    /* The containing block of the screen-reader text in the arrows, which is
+       absolutely positioned: without it, that text escapes the scroll box and
+       widens the page on a phone. */
+    position: relative;
     overflow-x: auto;
     border-top: 2px solid var(--ink);
   }
@@ -184,11 +198,12 @@ const tr = TR[lang];
   }
   td {
     font-size: 1.02rem;
+    white-space: nowrap;
   }
   td:nth-child(odd) {
     background: color-mix(in oklab, var(--azul) 4%, transparent);
   }
-  td span {
+  td > span {
     font-size: 0.6rem;
     margin-left: 0.3rem;
     vertical-align: 0.2em;

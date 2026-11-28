@@ -10,11 +10,13 @@ interface Props {
 const { lang } = Astro.props;
 const items = newsFor(lang).slice(0, 16);
 const label = lang === "pt" ? "Agora" : "Now";
+// A headline in the other language (the Portuguese press on the English page) says so.
+const hl = (n: { lang: Lang }) => (n.lang !== lang ? (n.lang === "pt" ? "pt-PT" : n.lang) : undefined);
 ---
 
 {
   items.length > 0 && (
-    <div class="ticker" aria-label={lang === "pt" ? "Últimas notícias" : "Latest news"}>
+    <section class="ticker" aria-label={lang === "pt" ? "Últimas notícias" : "Latest news"}>
       <span class="tag">
         <i aria-hidden="true" />
         {label}
@@ -24,7 +26,7 @@ const label = lang === "pt" ? "Agora" : "Now";
           {items.map((n) => (
             <li>
               <span class={`src ${n.kind}`}>{n.source}</span>
-              <a href={n.url} rel="noopener nofollow" target="_blank">{n.title}</a>
+              <a href={n.url} rel="noopener nofollow" target="_blank" lang={hl(n)}>{n.title}</a>
             </li>
           ))}
         </ul>
@@ -32,12 +34,12 @@ const label = lang === "pt" ? "Agora" : "Now";
           {items.map((n) => (
             <li>
               <span class={`src ${n.kind}`}>{n.source}</span>
-              <a href={n.url} rel="noopener nofollow" target="_blank" tabindex="-1">{n.title}</a>
+              <a href={n.url} rel="noopener nofollow" target="_blank" tabindex="-1" lang={hl(n)}>{n.title}</a>
             </li>
           ))}
         </ul>
       </div>
-    </div>
+    </section>
   )
 }
 
@@ -48,7 +50,8 @@ const label = lang === "pt" ? "Agora" : "Now";
     height: 40px;
     border-bottom: 1px solid var(--rule);
     background: var(--paper-2);
-    overflow: hidden;
+    /* clip, not hidden: the band itself never scrolls, so focus cannot push it blank. */
+    overflow: clip;
     font-size: 0.86rem;
   }
   .tag {
@@ -94,6 +97,20 @@ const label = lang === "pt" ? "Agora" : "Now";
   .rail:hover .run,
   .rail:focus-within .run {
     animation-play-state: paused;
+  }
+  /* Tabbing through the headlines: the band stops and becomes a row the browser
+     scrolls to each focused link. Keyed on keyboard focus, so a click on a moving
+     headline does not make the row jump under the pointer. */
+  .rail:has(a:focus-visible) {
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-padding-inline: 10%;
+  }
+  .rail:has(a:focus-visible) .run {
+    animation: none;
+  }
+  .rail:has(a:focus-visible) .run[aria-hidden] {
+    display: none;
   }
   @keyframes slide {
     to {
