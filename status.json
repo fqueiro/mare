@@ -4,23 +4,19 @@
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: INE answered 0012248 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:52Z",
   "notified": true
  },
  "bond10y_m": {
   "last_period": "2026-10",
   "due": "2026-12-20",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "ca_balance_q": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "ca_gdp": {
   "last_period": "2026-Q2",
@@ -59,7 +55,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: INE answered 0001173 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:42:11Z",
   "notified": true
  },
@@ -72,7 +68,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:56:34Z",
   "notified": true
  },
@@ -80,50 +76,54 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:45Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:45Z",
+  "notified": true
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:47Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:47Z",
+  "notified": true
  },
  "cpi_food_processed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:47Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:47Z",
+  "notified": true
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:47Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:47Z",
+  "notified": true
  },
  "cpi_goods": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:47Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:47Z",
+  "notified": true
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
-  "since": "2026-11-28T20:28:47Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:28:47Z",
+  "notified": true
  },
  "de10y": {
   "last_period": "2026-11-27",
   "due": "2026-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "dei": {
   "last_period": "2026-11-19",
@@ -140,7 +140,7 @@
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:55Z",
   "notified": true
  },
@@ -148,7 +148,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:54Z",
   "notified": true
  },
@@ -156,16 +156,14 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: INE answered 0011130 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:54:22Z",
   "notified": true
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
   "due": "2026-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "elec_consumption": {
   "changed_at": "2026-11-28T14:33:14Z",
@@ -182,30 +180,24 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: INE answered 0007978 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:52:43Z",
   "notified": true
  },
  "euribor_12m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "euribor_3m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "euribor_6m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gdp_growth": {
   "last_period": "2026-Q3",
@@ -215,16 +207,12 @@
  "gdp_nominal_q": {
   "last_period": "2026-Q2",
   "due": "2027-01-08",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gdp_pps": {
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gdp_qoq": {
   "last_period": "2026-Q3",
@@ -236,56 +224,46 @@
   "due": "2027-02-06",
   "state": "error",
   "message": "RuntimeError: INE answered 0013431 with an empty page (its API is down)",
-  "since": "2026-11-28T20:15:33Z"
+  "since": "2026-11-28T20:15:33Z",
+  "notified": true
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:34:37Z",
+  "notified": true
  },
  "gg_budget_balance": {
   "last_period": "2026-09",
   "due": "2026-12-11",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gg_debt_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "goods_exports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "goods_imports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gov_balance": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "gov_debt": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "hicp": {
   "changed_at": "2026-11-28T13:28:03Z",
@@ -302,7 +280,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:49Z",
   "notified": true
  },
@@ -310,7 +288,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: indicator 0014767 failed earlier in this run: RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:51Z",
   "notified": true
  },
@@ -318,7 +296,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: indicator 0014767 failed earlier in this run: RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:50Z",
   "notified": true
  },
@@ -326,23 +304,19 @@
   "last_period": "2026-09",
   "due": "2026-12-10",
   "state": "error",
-  "message": "RuntimeError: INE answered 0011889 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:42:48Z",
   "notified": true
  },
  "loans_households": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "loans_nfc": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "min_wage_median": {
   "last_period": "2026",
@@ -352,30 +326,22 @@
  "mortgage_new": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "mortgage_rate": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "niip_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "npl_ratio": {
   "last_period": "2026-Q2",
   "due": "2027-01-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "petrol95": {
   "changed_at": "2026-11-28T14:34:30Z",
@@ -393,7 +359,7 @@
   "last_period": "2026-10",
   "due": "2026-12-25",
   "state": "error",
-  "message": "RuntimeError: INE answered 0011996 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:11Z",
   "notified": true
  },
@@ -401,31 +367,25 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: INE answered 0014335 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:48Z",
   "notified": true
  },
  "productivity_hour": {
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "psi_daily": {
   "last_period": "2026-11-27",
   "due": "2026-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "pt10y": {
   "changed_at": "2026-11-28T13:28:12Z",
   "last_period": "2026-11-20",
   "due": "2026-12-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-11-28T20:34:37Z"
+  "state": "ok"
  },
  "registered_unemployment": {
   "last_period": "2026-09",
@@ -436,7 +396,7 @@
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T17:01:53Z",
   "notified": true
  },
@@ -444,8 +404,9 @@
   "last_period": "2026-10",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: INE answered 0012039 with an empty page (its API is down)",
-  "since": "2026-11-28T20:21:25Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:21:25Z",
+  "notified": true
  },
  "spread10y": {
   "last_period": "2026-11-20",
@@ -456,8 +417,9 @@
   "last_period": "2026-09",
   "due": "2026-12-08",
   "state": "error",
-  "message": "RuntimeError: indicator 0010415 failed earlier in this run: RuntimeError: INE answered 0010415 with an empty page (its API is down)",
-  "since": "2026-11-28T20:22:54Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:22:54Z",
+  "notified": true
  },
  "tourism_nonres_share": {
   "last_period": "2026-09",
@@ -468,14 +430,15 @@
   "last_period": "2026-09",
   "due": "2026-12-08",
   "state": "error",
-  "message": "RuntimeError: INE answered 0010415 with an empty page (its API is down)",
-  "since": "2026-11-28T20:22:54Z"
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-28T20:22:54Z",
+  "notified": true
  },
  "unemployment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: INE answered 0007984 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:47:41Z",
   "notified": true
  },
@@ -488,7 +451,7 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: indicator 0007984 failed earlier in this run: RuntimeError: INE answered 0007984 with an empty page (its API is down)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
   "since": "2026-11-28T16:50:20Z",
   "notified": true
  },
