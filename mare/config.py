@@ -8,11 +8,12 @@ ROOT = Path(__file__).resolve().parent.parent
 TRACKING = ROOT / "tracking.toml"
 
 SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "outlook")
-UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp")
-SHOWS = ("level", "yoy", "change")
+UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
+         "gwh", "eur_l", "eur_mwh")
+SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
-OPTIONAL = ("headline", "compare", "topics", "say")
+OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers")
 
 
 @dataclass(frozen=True)
@@ -30,6 +31,8 @@ class Series:
     compare: bool = False
     topics: list = field(default_factory=list)
     say: dict = field(default_factory=dict)
+    hide: bool = False
+    peers: str = ""
 
 
 @dataclass(frozen=True)
@@ -85,12 +88,27 @@ def load(path: Path = TRACKING) -> Tracking:
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:
         raise ValueError(f"{path.name}: duplicate series ids {sorted(dupes)}")
+    by_id = {s.id: s for s in series}
+    for s in series:
+        if s.peers:
+            p = by_id.get(s.peers)
+            if not p or not p.compare or p.freq != s.freq or s.compare:
+                raise ValueError(
+                    f"series {s.id}: peers must name a compare = true series of the same frequency, "
+                    f"and the series itself must not compare"
+                )
+        if s.hide and s.headline:
+            raise ValueError(f"series {s.id}: a hidden series cannot be a headline")
     questions = []
     for q in raw.get("question", []):
         if set(q) != {"id", "ask", "series", "note"}:
             raise ValueError(f"question {q.get('id', '?')}: needs exactly id, ask, series, note")
-        missing = [i for i in q["series"] if i not in ids]
+        # A series is an id, or "id:GEO" for one comparator country of a compare = true series.
+        missing = [i for i in q["series"] if i.split(":")[0] not in ids]
         if missing:
             raise ValueError(f"question {q['id']}: unknown series {missing}")
+        for i in q["series"]:
+            if ":" in i and not next(s for s in series if s.id == i.split(":")[0]).compare:
+                raise ValueError(f"question {q['id']}: {i} names a country of a series without comparators")
         questions.append(Question(**q))
     return Tracking(series=series, countries=raw["countries"], questions=questions)

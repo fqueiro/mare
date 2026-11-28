@@ -3,7 +3,9 @@ name = "mare"
 version = "0.1.0"
 description = "Data fetchers and daily briefing for Maré, a dashboard of the Portuguese economy"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "openpyxl>=3.1.5",
+]
 
 [tool.uv]
 package = false

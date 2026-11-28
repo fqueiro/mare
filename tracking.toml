@@ -10,15 +10,23 @@
 #   headline  true puts it in the strip of headline figures at the top
 #   name      label in Portuguese (pre-1990 spelling) and English
 #   note      one line under the label: definition and unit
-#   unit      how values are written: pct (a rate in %), pp (percentage points),
-#             eur_m2, index, eur_m (millions of euros), count, bp (basis points)
+#   unit      how values are written: pct (a rate in %), pct_gdp (% of GDP),
+#             pp (percentage points), bp (basis points), index, count,
+#             thousand, eur, eur_m and eur_bn (millions and billions of euros),
+#             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh
 #   show      the figure the page leads with: level, yoy (change on a year
 #             earlier, for indices and levels), change (difference from the
-#             previous period, for rates)
+#             previous period, for rates), ytd (a year-to-date total, compared
+#             with the same point a year earlier)
 #   freq      D daily, W weekly, M monthly, Q quarterly, A annual
 #   lag       days after the end of the next period by which its value should
 #             be out; past that date the series is marked overdue
 #   compare   true also fetches the comparator countries below
+#   peers     the id of a compare = true series whose comparator lines this
+#             series' chart borrows: Portugal from a national source (often a
+#             quarter more current), the others from Eurostat
+#   hide      true fetches the series without a card or tile of its own: an
+#             input to a computed series, or the peers of another
 #   topics    words that tie the series to news stories, for the briefing
 #   say       how a sentence names the series, with its article in Portuguese
 #             ("a inflação" / "inflation"); used by the sentences written from
@@ -33,7 +41,399 @@ north = ["DE", "NL", "DK", "SE", "FI"]
 east = ["PL", "CZ", "SK", "SI", "HU", "RO", "LT", "EE"]
 reference = ["EA"]
 
+# ---------------------------------------------------------------- activity
+
+[[series]]
+id = "gdp_yoy"
+section = "activity"
+headline = true
+name = { pt = "PIB real", en = "Real GDP" }
+note = { pt = "Variação homóloga do PIB em volume, dados encadeados e corrigidos de sazonalidade, %", en = "Change in GDP volume on a year earlier, chain-linked and seasonally adjusted, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 37
+topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
+say = { pt = "o crescimento homólogo do PIB", en = "year-on-year GDP growth" }
+peers = "gdp_growth"
+fetch = { source = "ine", code = "0013431", geo = "PT" }
+
+[[series]]
+id = "gdp_qoq"
+section = "activity"
+headline = false
+name = { pt = "PIB em cadeia", en = "GDP, quarter on quarter" }
+note = { pt = "PIB em volume, variação face ao trimestre anterior, %, ajustado de sazonalidade e de efeitos de calendário", en = "Real GDP, change on the previous quarter, %, seasonally and calendar adjusted" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 52
+compare = true
+topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
+say = { pt = "o crescimento em cadeia do PIB", en = "quarterly GDP growth" }
+fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_PRE", s_adj = "SCA", na_item = "B1GQ" } }
+
+[[series]]
+id = "gdp_growth"
+section = "activity"
+headline = false
+name = { pt = "Crescimento do PIB", en = "GDP growth" }
+note = { pt = "PIB em volume, variação homóloga, %, ajustado de sazonalidade e de efeitos de calendário", en = "Real GDP, change on a year earlier, %, seasonally and calendar adjusted" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 52
+compare = true
+topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
+say = { pt = "o crescimento do PIB", en = "GDP growth" }
+hide = true
+fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_SM", s_adj = "SCA", na_item = "B1GQ" } }
+
+[[series]]
+id = "coinc_activity"
+section = "activity"
+headline = false
+name = { pt = "Indicador coincidente da actividade", en = "Coincident indicator of activity" }
+note = { pt = "Indicador compósito do Banco de Portugal para a evolução subjacente da variação homóloga do PIB, %", en = "Banco de Portugal composite indicator of the underlying year-on-year change in GDP, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 26
+topics = ["actividade económica", "crescimento", "PIB", "conjuntura", "economic activity", "growth", "GDP"]
+say = { pt = "o indicador coincidente da actividade económica", en = "the coincident indicator of economic activity" }
+fetch = { source = "bpstat", series = 12099329 }
+
+[[series]]
+id = "coinc_consumption"
+section = "activity"
+headline = false
+name = { pt = "Indicador coincidente do consumo privado", en = "Coincident indicator of private consumption" }
+note = { pt = "Indicador compósito do Banco de Portugal para a evolução subjacente da variação homóloga do consumo privado, %", en = "Banco de Portugal composite indicator of the underlying year-on-year change in private consumption, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 26
+topics = ["consumo", "consumo privado", "famílias", "conjuntura", "consumption", "household spending"]
+say = { pt = "o indicador coincidente do consumo privado", en = "the coincident indicator of private consumption" }
+fetch = { source = "bpstat", series = 12099330 }
+
+[[series]]
+id = "dei"
+section = "activity"
+headline = false
+name = { pt = "Indicador diário de actividade", en = "Daily activity indicator" }
+note = { pt = "Indicador diário de actividade económica (DEI) do Banco de Portugal, média móvel centrada de 7 dias, variação homóloga, %", en = "Banco de Portugal's daily economic activity indicator (DEI), centred 7-day moving average, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 20
+topics = ["actividade económica", "economia", "conjuntura", "PIB", "economic activity", "economy", "GDP"]
+say = { pt = "o indicador diário de actividade económica", en = "the daily economic activity indicator" }
+fetch = { source = "dei", file = "documents/2026-10/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)" }
+
+[[series]]
+id = "climate"
+section = "activity"
+headline = false
+name = { pt = "Clima económico", en = "Economic climate" }
+note = { pt = "Indicador compósito dos inquéritos de conjuntura às empresas, calibrado pelo crescimento do PIB, valores mensais, %", en = "Composite of the business surveys, calibrated to GDP growth, monthly values, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 11
+topics = ["conjuntura", "clima económico", "empresas", "inquéritos", "business surveys", "economic climate", "sentiment"]
+say = { pt = "o indicador de clima económico", en = "the economic climate indicator" }
+fetch = { source = "ine", code = "0014334", geo = "PT" }
+
+[[series]]
+id = "consumer_conf"
+section = "activity"
+headline = false
+name = { pt = "Confiança dos consumidores", en = "Consumer confidence" }
+note = { pt = "Indicador de confiança do inquérito aos consumidores, saldo de respostas extremas, valores mensais, p.p.", en = "Confidence indicator of the consumer survey, balance of extreme responses, monthly values, pp" }
+unit = "pp"
+show = "level"
+freq = "M"
+lag = 11
+topics = ["confiança", "consumidores", "famílias", "consumo", "consumer confidence", "households", "sentiment"]
+say = { pt = "a confiança dos consumidores", en = "consumer confidence" }
+fetch = { source = "ine", code = "0001173", geo = "PT" }
+
+[[series]]
+id = "ipi"
+section = "activity"
+headline = false
+name = { pt = "Produção industrial", en = "Industrial production" }
+note = { pt = "Índice de produção industrial, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100", en = "Industrial production index, calendar and seasonally adjusted, 2021 = 100" }
+unit = "index"
+show = "yoy"
+freq = "M"
+lag = 40
+topics = ["indústria", "produção industrial", "fábricas", "industry", "manufacturing", "industrial output"]
+say = { pt = "a produção industrial", en = "industrial production" }
+fetch = { source = "ine", code = "0011889", geo = "PT", where = { dim_3 = "TOT" } }
+
+[[series]]
+id = "retail"
+section = "activity"
+headline = false
+name = { pt = "Vendas a retalho", en = "Retail sales" }
+note = { pt = "Índice de volume de negócios no comércio a retalho, deflacionado, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100", en = "Retail trade turnover index, deflated, calendar and seasonally adjusted, 2021 = 100" }
+unit = "index"
+show = "yoy"
+freq = "M"
+lag = 35
+topics = ["comércio", "retalho", "consumo", "vendas", "retail", "consumer spending", "shops"]
+say = { pt = "as vendas a retalho", en = "retail sales" }
+fetch = { source = "ine", code = "0012039", geo = "PT", where = { dim_3 = "47" } }
+
+[[series]]
+id = "card_purchases"
+section = "activity"
+headline = false
+name = { pt = "Pagamentos com cartões", en = "Card payments" }
+note = { pt = "Compras em terminais de pagamento em Portugal com cartões emitidos em Portugal (SICOI, rede SIBS), M€; sem ajustamento sazonal", en = "Purchases at point-of-sale terminals in Portugal with cards issued in Portugal (SICOI, SIBS network), € million; not seasonally adjusted" }
+unit = "eur_m"
+show = "yoy"
+freq = "M"
+lag = 31
+topics = ["cartões", "pagamentos", "consumo", "Multibanco", "SIBS", "card payments", "spending"]
+say = { pt = "o valor das compras com cartões", en = "the value of card purchases" }
+fetch = { source = "bpstat", series = 12500734 }
+
+[[series]]
+id = "car_registrations"
+section = "activity"
+headline = false
+name = { pt = "Venda de automóveis novos", en = "New car sales" }
+note = { pt = "Matrículas de veículos ligeiros de passageiros novos (ACAP), número; sem ajustamento sazonal", en = "Registrations of new passenger cars (ACAP), number; not seasonally adjusted" }
+unit = "count"
+show = "yoy"
+freq = "M"
+lag = 23
+topics = ["automóveis", "carros", "vendas de automóveis", "ACAP", "car sales", "cars"]
+say = { pt = "as vendas de automóveis novos", en = "new car sales" }
+fetch = { source = "bpstat", series = 12560926 }
+
+[[series]]
+id = "tourism_stays"
+section = "activity"
+headline = false
+name = { pt = "Dormidas turísticas", en = "Tourist overnight stays" }
+note = { pt = "Dormidas nos estabelecimentos de alojamento turístico (hotelaria, alojamento local e turismo no espaço rural), número", en = "Nights spent in tourist accommodation (hotels, short-term rentals and rural tourism), number" }
+unit = "count"
+show = "yoy"
+freq = "M"
+lag = 38
+topics = ["turismo", "dormidas", "hotelaria", "turistas", "tourism", "hotels", "tourists"]
+say = { pt = "as dormidas turísticas", en = "tourist overnight stays" }
+fetch = { source = "ine", code = "0010415", geo = "PT", where = { dim_3 = "T" } }
+
+[[series]]
+id = "tourism_nonres"
+section = "activity"
+headline = false
+name = { pt = "Dormidas de não residentes", en = "Overnight stays by non-residents" }
+note = { pt = "Dormidas de hóspedes residentes no estrangeiro nos estabelecimentos de alojamento turístico, número", en = "Nights spent in tourist accommodation by guests resident abroad, number" }
+unit = "count"
+show = "yoy"
+freq = "M"
+lag = 38
+topics = ["turismo", "turistas estrangeiros", "não residentes", "tourism", "foreign tourists", "non-residents"]
+say = { pt = "as dormidas de não residentes", en = "overnight stays by non-residents" }
+hide = true
+fetch = { source = "ine", code = "0010415", geo = "PT", where = { dim_3 = "E" } }
+
+[[series]]
+id = "tourism_nonres_share"
+section = "activity"
+headline = false
+name = { pt = "Peso dos não residentes nas dormidas", en = "Non-residents' share of overnight stays" }
+note = { pt = "Dormidas de não residentes em % do total de dormidas, calculado a partir dos dados do INE", en = "Stays by non-residents as a % of all overnight stays, computed from INE data" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 38
+topics = ["turismo", "turistas estrangeiros", "não residentes", "tourism", "foreign tourists", "non-residents"]
+say = { pt = "o peso dos não residentes nas dormidas", en = "the non-residents' share of overnight stays" }
+fetch = { source = "derived", op = "ratio", of = ["tourism_nonres", "tourism_stays"] }
+
+[[series]]
+id = "elec_consumption"
+section = "activity"
+headline = false
+name = { pt = "Consumo de electricidade", en = "Electricity consumption" }
+note = { pt = "Consumo de electricidade em Portugal continental nos últimos 28 dias, corrigido do efeito da temperatura, GWh", en = "Electricity consumption in mainland Portugal over the last 28 days, corrected for temperature, GWh" }
+unit = "gwh"
+show = "yoy"
+freq = "D"
+lag = 8
+topics = ["electricidade", "consumo de energia", "energia", "REN", "electricity", "energy demand"]
+say = { pt = "o consumo de electricidade", en = "electricity consumption" }
+fetch = { source = "ren", sum = ["CORRIGIDO_TEMPERATURA"], n = 28, since = "2024-01-01" }
+
+[[series]]
+id = "elec_renewables"
+section = "activity"
+headline = false
+name = { pt = "Electricidade renovável", en = "Renewable electricity" }
+note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nos últimos 28 dias, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 28 days, %" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 8
+topics = ["energias renováveis", "electricidade", "eólica", "solar", "renewables", "electricity", "energy"]
+say = { pt = "a parte renovável da electricidade consumida", en = "the renewable share of electricity consumed" }
+fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
+
+# ---------------------------------------------------------------- labour
+
+[[series]]
+id = "unemployment"
+section = "labour"
+headline = true
+name = { pt = "Taxa de desemprego", en = "Unemployment rate" }
+note = { pt = "Estimativa mensal, população activa dos 16 aos 74 anos, corrigida de sazonalidade, %", en = "Monthly estimate, labour force aged 16–74, seasonally adjusted, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 44
+topics = ["desemprego", "emprego", "mercado de trabalho", "unemployment", "jobs", "labour market"]
+say = { pt = "a taxa de desemprego", en = "the unemployment rate" }
+peers = "unemployment_eu"
+fetch = { source = "ine", code = "0007984", geo = "PT", where = { dim_3 = "T" } }
+
+[[series]]
+id = "unemployment_eu"
+section = "labour"
+headline = false
+name = { pt = "Taxa de desemprego", en = "Unemployment rate" }
+note = { pt = "% da população activa dos 15 aos 74 anos, mensal, ajustada de sazonalidade", en = "% of the labour force aged 15 to 74, monthly, seasonally adjusted" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 40
+compare = true
+topics = ["desemprego", "emprego", "mercado de trabalho", "unemployment", "jobs", "labour market"]
+say = { pt = "a taxa de desemprego", en = "the unemployment rate" }
+hide = true
+fetch = { source = "eurostat", dataset = "une_rt_m", filters = { unit = "PC_ACT", s_adj = "SA", age = "TOTAL", sex = "T" }, ea = "EA21" }
+
+[[series]]
+id = "unemployment_youth"
+section = "labour"
+headline = false
+name = { pt = "Desemprego jovem", en = "Youth unemployment" }
+note = { pt = "Taxa de desemprego dos menores de 25 anos, estimativa mensal corrigida de sazonalidade, %", en = "Unemployment rate of those under 25, monthly estimate, seasonally adjusted, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 44
+topics = ["desemprego jovem", "jovens", "emprego", "youth unemployment", "young people", "jobs"]
+say = { pt = "o desemprego jovem", en = "youth unemployment" }
+fetch = { source = "ine", code = "0007984", geo = "PT", where = { dim_3 = "1" } }
+
+[[series]]
+id = "employment"
+section = "labour"
+headline = false
+name = { pt = "Emprego", en = "Employment" }
+note = { pt = "População empregada dos 16 aos 74 anos, estimativa mensal corrigida de sazonalidade, milhares", en = "Employed population aged 16–74, monthly estimate, seasonally adjusted, thousands" }
+unit = "thousand"
+show = "yoy"
+freq = "M"
+lag = 44
+topics = ["emprego", "empregados", "mercado de trabalho", "employment", "jobs", "labour market"]
+say = { pt = "o emprego", en = "employment" }
+fetch = { source = "ine", code = "0007978", geo = "PT", where = { dim_3 = "T" } }
+
+[[series]]
+id = "registered_unemployment"
+section = "labour"
+headline = false
+name = { pt = "Desemprego registado", en = "Registered unemployment" }
+note = { pt = "Desempregados inscritos nos centros de emprego do IEFP no fim do mês, número de pessoas; sem ajustamento sazonal", en = "Unemployed people registered at IEFP job centres at the end of the month, number; not seasonally adjusted" }
+unit = "count"
+show = "yoy"
+freq = "M"
+lag = 37
+topics = ["desemprego", "desemprego registado", "IEFP", "centros de emprego", "unemployment", "jobs"]
+say = { pt = "o desemprego registado", en = "registered unemployment" }
+fetch = { source = "bpstat", series = 12586976 }
+
+[[series]]
+id = "earnings"
+section = "labour"
+headline = true
+name = { pt = "Remuneração média", en = "Average earnings" }
+note = { pt = "Remuneração bruta total mensal média por trabalhador no trimestre terminado no mês, Segurança Social e CGA, €", en = "Average gross monthly earnings per employee in the quarter ending in the month, Social Security and CGA records, €" }
+unit = "eur"
+show = "yoy"
+freq = "M"
+lag = 118
+topics = ["salários", "remunerações", "rendimentos", "poder de compra", "wages", "earnings", "pay"]
+say = { pt = "a remuneração média", en = "average earnings" }
+fetch = { source = "ine", code = "0011130", geo = "PT", where = { dim_3 = "T", dim_4 = "T", dim_5 = "TOT" } }
+
+[[series]]
+id = "vacancy_rate"
+section = "labour"
+headline = false
+name = { pt = "Taxa de vagas de emprego", en = "Job vacancy rate" }
+note = { pt = "Vagas em % dos postos de trabalho ocupados e vagos, indústria, construção e serviços, trimestral, sem ajustamento sazonal", en = "Vacancies as % of occupied and vacant posts, industry, construction and services, quarterly, not seasonally adjusted" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 86
+compare = true
+topics = ["vagas", "emprego", "mercado de trabalho", "falta de trabalhadores", "job vacancies", "labour shortages"]
+say = { pt = "a taxa de vagas de emprego", en = "the job vacancy rate" }
+fetch = { source = "eurostat", dataset = "jvs_q_r21", filters = { indic_em = "JVR", nace_r2_1 = "B-T", sizeclas = "TOTAL", s_adj = "NSA" }, ea = "EA21" }
+
+[[series]]
+id = "min_wage_median"
+section = "labour"
+headline = false
+name = { pt = "Salário mínimo face ao mediano", en = "Minimum wage relative to the median" }
+note = { pt = "Salário mínimo mensal em % do ganho bruto mensal mediano, indústria, construção e serviços", en = "Monthly minimum wage as % of median gross monthly earnings, industry, construction and services" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 38
+compare = false
+topics = ["salário mínimo", "salários", "rendimentos", "minimum wage", "wages", "earnings"]
+say = { pt = "o salário mínimo em percentagem do mediano", en = "the minimum wage as a share of the median wage" }
+fetch = { source = "eurostat", dataset = "earn_mw_avgr2", filters = { unit = "PC", nace_r2 = "B-S", indic_se = "MMW_MED_ME_PP" } }
+
 # ---------------------------------------------------------------- prices
+
+[[series]]
+id = "cpi"
+section = "prices"
+headline = true
+name = { pt = "Inflação (IPC)", en = "Inflation (CPI)" }
+note = { pt = "Índice de preços no consumidor, variação homóloga, %", en = "Consumer price index, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["inflação", "preços", "custo de vida", "IPC", "inflation", "prices", "cost of living"]
+say = { pt = "a inflação", en = "inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "T" } }
+
+[[series]]
+id = "cpi_core"
+section = "prices"
+headline = false
+name = { pt = "Inflação subjacente", en = "Core inflation" }
+note = { pt = "IPC excepto produtos alimentares não transformados e energéticos, variação homóloga, %", en = "CPI excluding unprocessed food and energy, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["inflação subjacente", "preços", "BCE", "core inflation", "prices", "ECB"]
+say = { pt = "a inflação subjacente", en = "core inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "002" } }
 
 [[series]]
 id = "hicp"
@@ -50,12 +450,228 @@ topics = ["inflação", "preços", "inflation", "prices", "BCE", "ECB"]
 say = { pt = "a inflação harmonizada", en = "harmonised inflation" }
 fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOTAL" } }
 
+[[series]]
+id = "core_hicp"
+section = "prices"
+headline = false
+name = { pt = "Inflação subjacente (IHPC)", en = "Core inflation (HICP)" }
+note = { pt = "IHPC sem energia, alimentação, bebidas alcoólicas e tabaco, variação homóloga, %", en = "HICP excluding energy, food, alcohol and tobacco, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 25
+compare = true
+topics = ["inflação subjacente", "preços", "BCE", "core inflation", "prices", "ECB"]
+say = { pt = "a inflação subjacente", en = "core inflation" }
+fetch = { source = "eurostat", dataset = "prc_hicp_minr", filters = { unit = "RCH_A", coicop18 = "TOT_X_NRG_FOOD" } }
+
+[[series]]
+id = "cpi_energy"
+section = "prices"
+headline = false
+name = { pt = "Preços da energia", en = "Energy prices" }
+note = { pt = "IPC, produtos energéticos, variação homóloga, %", en = "CPI, energy products, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["energia", "combustíveis", "electricidade", "gás", "energy", "fuel", "electricity"]
+say = { pt = "a inflação da energia", en = "energy inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "007" } }
+
+[[series]]
+id = "cpi_food_unprocessed"
+section = "prices"
+headline = false
+name = { pt = "Alimentos não transformados", en = "Unprocessed food" }
+note = { pt = "IPC, produtos alimentares não transformados, variação homóloga, %", en = "CPI, unprocessed food, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
+say = { pt = "a inflação dos alimentos não transformados", en = "unprocessed food inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "005" } }
+
+[[series]]
+id = "cpi_food_processed"
+section = "prices"
+headline = false
+name = { pt = "Alimentos transformados", en = "Processed food" }
+note = { pt = "IPC, produtos alimentares transformados, variação homóloga, %", en = "CPI, processed food, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
+say = { pt = "a inflação dos alimentos transformados", en = "processed food inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "006" } }
+
+[[series]]
+id = "cpi_goods"
+section = "prices"
+headline = false
+name = { pt = "Preços dos bens", en = "Goods prices" }
+note = { pt = "IPC, bens, variação homóloga, %", en = "CPI, goods, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["bens", "preços", "inflação", "goods", "prices", "inflation"]
+say = { pt = "a inflação dos bens", en = "goods inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "008" } }
+
+[[series]]
+id = "cpi_services"
+section = "prices"
+headline = false
+name = { pt = "Preços dos serviços", en = "Services prices" }
+note = { pt = "IPC, serviços, variação homóloga, %", en = "CPI, services, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 21
+topics = ["serviços", "preços", "inflação", "services", "prices", "inflation"]
+say = { pt = "a inflação dos serviços", en = "services inflation" }
+fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "009" } }
+
+[[series]]
+id = "power_price"
+section = "prices"
+headline = false
+name = { pt = "Preço grossista da electricidade", en = "Wholesale electricity price" }
+note = { pt = "Preço médio do mercado diário do OMIE para Portugal, por dia de entrega, €/MWh", en = "Average OMIE day-ahead price for Portugal, by delivery day, €/MWh" }
+unit = "eur_mwh"
+show = "level"
+freq = "D"
+lag = 7
+topics = ["electricidade", "preço da luz", "mercado grossista", "OMIE", "electricity prices", "energy prices"]
+say = { pt = "o preço grossista da electricidade", en = "the wholesale electricity price" }
+fetch = { source = "omie", file = "marginalpdbcpt", since = "2024-01-01" }
+
+[[series]]
+id = "diesel"
+section = "prices"
+headline = false
+name = { pt = "Gasóleo", en = "Diesel" }
+note = { pt = "Preço médio de venda ao público do gasóleo rodoviário, com impostos, à segunda-feira, €/litro", en = "Average pump price of road diesel, taxes included, on Mondays, €/litre" }
+unit = "eur_l"
+show = "level"
+freq = "W"
+lag = 10
+compare = true
+topics = ["combustíveis", "gasóleo", "preço dos combustíveis", "ISP", "fuel prices", "diesel"]
+say = { pt = "o preço do gasóleo", en = "the price of diesel" }
+fetch = { source = "wob", product = "diesel" }
+
+[[series]]
+id = "petrol95"
+section = "prices"
+headline = false
+name = { pt = "Gasolina 95", en = "Petrol 95" }
+note = { pt = "Preço médio de venda ao público da gasolina sem chumbo 95, com impostos, à segunda-feira, €/litro", en = "Average pump price of unleaded 95 petrol, taxes included, on Mondays, €/litre" }
+unit = "eur_l"
+show = "level"
+freq = "W"
+lag = 10
+compare = true
+topics = ["combustíveis", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "petrol"]
+say = { pt = "o preço da gasolina", en = "the price of petrol" }
+fetch = { source = "wob", product = "euro95" }
+
+[[series]]
+id = "ppi_domestic"
+section = "prices"
+headline = false
+name = { pt = "Preços na produção industrial", en = "Producer prices" }
+note = { pt = "Índice de preços na produção industrial, mercado interno, variação homóloga, %", en = "Industrial producer price index, domestic market, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 25
+topics = ["preços na produção", "indústria", "custos", "energia", "producer prices", "industry", "costs"]
+say = { pt = "os preços na produção industrial", en = "producer prices" }
+fetch = { source = "ine", code = "0011996", geo = "PT", where = { dim_3 = "TOT" } }
+
+[[series]]
+id = "price_expectations"
+section = "prices"
+headline = false
+name = { pt = "Expectativas de preços dos consumidores", en = "Consumers' price expectations" }
+note = { pt = "Perspectivas sobre a evolução dos preços nos próximos 12 meses, saldo de respostas extremas corrigido de sazonalidade, p.p.", en = "Expected price developments over the next 12 months, balance of extreme responses, seasonally adjusted, pp" }
+unit = "pp"
+show = "level"
+freq = "M"
+lag = 11
+topics = ["expectativas", "inflação", "consumidores", "preços", "price expectations", "inflation", "consumers"]
+say = { pt = "as expectativas de preços dos consumidores", en = "consumers' price expectations" }
+fetch = { source = "ine", code = "0014335", geo = "PT" }
+
 # ---------------------------------------------------------------- housing
+
+[[series]]
+id = "hpi"
+section = "housing"
+headline = true
+name = { pt = "Preços da habitação", en = "House prices" }
+note = { pt = "Índice de preços da habitação, total dos alojamentos, variação homóloga, %", en = "House price index, all dwellings, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 91
+topics = ["habitação", "casas", "preços das casas", "imobiliário", "housing", "house prices", "real estate"]
+say = { pt = "os preços da habitação", en = "house prices" }
+peers = "house_prices"
+fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H1" } }
+
+[[series]]
+id = "house_prices"
+section = "housing"
+headline = false
+name = { pt = "Preços da habitação", en = "House prices" }
+note = { pt = "Índice de preços da habitação, todas as aquisições, variação homóloga, %", en = "House price index, all purchases, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 100
+compare = true
+topics = ["habitação", "casas", "preços das casas", "imobiliário", "housing", "house prices"]
+say = { pt = "a variação dos preços da habitação", en = "house price growth" }
+hide = true
+fetch = { source = "eurostat", dataset = "prc_hpi_q", filters = { unit = "RCH_A", purchase = "TOTAL" }, missing = ["EL"] }
+
+[[series]]
+id = "hpi_new"
+section = "housing"
+headline = false
+name = { pt = "Preços da habitação nova", en = "New dwelling prices" }
+note = { pt = "Índice de preços da habitação, alojamentos novos, variação homóloga, %", en = "House price index, new dwellings, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 91
+topics = ["habitação nova", "casas", "construção", "imobiliário", "new housing", "house prices"]
+say = { pt = "os preços da habitação nova", en = "new dwelling prices" }
+fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H11" } }
+
+[[series]]
+id = "hpi_existing"
+section = "housing"
+headline = false
+name = { pt = "Preços da habitação existente", en = "Existing dwelling prices" }
+note = { pt = "Índice de preços da habitação, alojamentos existentes, variação homóloga, %", en = "House price index, existing dwellings, change on a year earlier, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 91
+topics = ["habitação usada", "casas", "imobiliário", "existing homes", "house prices", "real estate"]
+say = { pt = "os preços da habitação existente", en = "existing dwelling prices" }
+fetch = { source = "ine", code = "0014767", geo = "PT", where = { dim_3 = "H12" } }
 
 [[series]]
 id = "appraisal"
 section = "housing"
-headline = true
+headline = false
 name = { pt = "Avaliação bancária", en = "Bank appraisal" }
 note = { pt = "Valor mediano da avaliação de habitação pelos bancos, €/m²", en = "Median value of housing appraised by banks, €/m²" }
 unit = "eur_m2"
@@ -66,7 +682,77 @@ topics = ["habitação", "casas", "crédito à habitação", "housing", "house p
 say = { pt = "o valor mediano de avaliação bancária", en = "the median bank appraisal" }
 fetch = { source = "ine", code = "0012248", geo = "PT", where = { dim_3 = "T" } }
 
-# ---------------------------------------------------------------- markets
+[[series]]
+id = "rent"
+section = "housing"
+headline = false
+name = { pt = "Renda mediana", en = "Median rent" }
+note = { pt = "Valor mediano das rendas dos novos contratos de arrendamento nos últimos 12 meses, €/m²", en = "Median rent of new lease contracts over the last 12 months, €/m²" }
+unit = "eur_m2"
+show = "yoy"
+freq = "Q"
+lag = 107
+topics = ["rendas", "arrendamento", "habitação", "inquilinos", "rents", "renting", "housing"]
+say = { pt = "a renda mediana dos novos contratos", en = "the median rent on new leases" }
+fetch = { source = "ine", code = "0014696", geo = "PT" }
+
+[[series]]
+id = "dwellings_sold"
+section = "housing"
+headline = false
+name = { pt = "Casas vendidas", en = "Dwellings sold" }
+note = { pt = "Número de transacções de alojamentos familiares no trimestre", en = "Number of dwellings sold in the quarter" }
+unit = "count"
+show = "yoy"
+freq = "Q"
+lag = 91
+topics = ["habitação", "vendas de casas", "transacções", "imobiliário", "housing", "home sales", "real estate"]
+say = { pt = "as vendas de casas", en = "home sales" }
+fetch = { source = "ine", code = "0012785", geo = "PT", where = { dim_3 = "H1", dim_4 = "T", dim_5 = "T" } }
+
+[[series]]
+id = "dwelling_permits"
+section = "housing"
+headline = false
+name = { pt = "Fogos licenciados", en = "Dwelling permits" }
+note = { pt = "Fogos licenciados em construções novas para habitação familiar nos últimos três meses, número", en = "Dwellings licensed in new residential buildings over the last three months, number" }
+unit = "count"
+show = "yoy"
+freq = "M"
+lag = 108
+topics = ["construção", "licenciamento", "habitação nova", "oferta de habitação", "construction", "building permits", "housing supply"]
+say = { pt = "os fogos licenciados", en = "dwelling permits" }
+fetch = { source = "ine", code = "0012098", geo = "PT" }
+
+[[series]]
+id = "mortgage_new"
+section = "housing"
+headline = false
+name = { pt = "Novos empréstimos à habitação", en = "New mortgage loans" }
+note = { pt = "Montante dos novos empréstimos à habitação, excluindo renegociações, M€", en = "New loans for house purchase, excluding renegotiations, € million" }
+unit = "eur_m"
+show = "level"
+freq = "M"
+lag = 40
+topics = ["crédito à habitação", "empréstimos", "habitação", "bancos", "mortgages", "housing", "house purchase"]
+say = { pt = "o montante de novos empréstimos à habitação", en = "new mortgage lending" }
+fetch = { source = "bpstat", series = 12748357 }
+
+[[series]]
+id = "mortgage_rate"
+section = "housing"
+headline = true
+name = { pt = "Taxa de juro do crédito à habitação", en = "Mortgage interest rate" }
+note = { pt = "Taxa anualizada acordada nos novos empréstimos à habitação, excluindo renegociações, %", en = "Annualised agreed rate on new loans for house purchase, excluding renegotiations, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 40
+topics = ["taxa de juro", "crédito à habitação", "Euribor", "prestação", "mortgage rates", "interest rates"]
+say = { pt = "a taxa de juro dos novos créditos à habitação", en = "the interest rate on new mortgages" }
+fetch = { source = "bpstat", series = 12748362 }
+
+# ---------------------------------------------------------------- rates and markets
 
 [[series]]
 id = "pt10y"
@@ -81,3 +767,384 @@ lag = 12
 topics = ["dívida pública", "juros", "obrigações", "spread", "rating", "bond yields", "sovereign debt"]
 say = { pt = "o juro da dívida a 10 anos", en = "the 10-year government bond yield" }
 fetch = { source = "bpstat", series = 12099459 }
+
+[[series]]
+id = "de10y"
+section = "markets"
+headline = false
+name = { pt = "Juro alemão a 10 anos", en = "German 10-year yield" }
+note = { pt = "Títulos do Tesouro federal alemão cotados, prazo residual de 9 a 10 anos, média simples, %", en = "Listed German Federal securities, 9 to 10 years to maturity, simple average, %" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 8
+topics = ["Bund", "Alemanha", "juros", "spread", "bond yields", "Germany"]
+say = { pt = "o juro alemão a 10 anos", en = "the German 10-year yield" }
+hide = true
+fetch = { source = "bundesbank", flow = "BBSIS", key = "D.I.UMU.RD.EUR.S1311.B.A604.R0910.R.A.A._Z._Z.A" }
+
+[[series]]
+id = "spread10y"
+section = "markets"
+headline = true
+name = { pt = "Spread face à Alemanha", en = "Spread over Germany" }
+note = { pt = "Juro português a 10 anos menos o alemão, pontos percentuais", en = "Portuguese 10-year yield minus the German one, percentage points" }
+unit = "pp"
+show = "level"
+freq = "D"
+lag = 12
+topics = ["spread", "dívida pública", "juros", "rating", "sovereign spread", "bond yields"]
+say = { pt = "o spread da dívida portuguesa face à alemã", en = "the Portuguese spread over Germany" }
+fetch = { source = "derived", op = "sub", of = ["pt10y", "de10y"] }
+
+[[series]]
+id = "bond10y_m"
+section = "markets"
+headline = false
+name = { pt = "Juro a 10 anos (média mensal)", en = "10-year yield (monthly average)" }
+note = { pt = "Rendibilidade das obrigações do Estado a 10 anos, critério de convergência da UEM, média mensal, %", en = "10-year government bond yields, EMU convergence criterion, monthly average, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 20
+compare = true
+topics = ["juros", "dívida pública", "obrigações", "spread", "bond yields", "sovereign debt"]
+say = { pt = "o juro médio da dívida a 10 anos", en = "the average 10-year government bond yield" }
+fetch = { source = "eurostat", dataset = "irt_lt_mcby_m", filters = { int_rt = "MCBY" } }
+
+[[series]]
+id = "euribor_12m"
+section = "markets"
+headline = true
+name = { pt = "Euribor a 12 meses", en = "12-month Euribor" }
+note = { pt = "Média mensal, %", en = "Monthly average, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 10
+topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
+say = { pt = "a Euribor a 12 meses", en = "12-month Euribor" }
+fetch = { source = "bpstat", series = 13168437 }
+
+[[series]]
+id = "euribor_6m"
+section = "markets"
+headline = false
+name = { pt = "Euribor a 6 meses", en = "6-month Euribor" }
+note = { pt = "Média mensal, %", en = "Monthly average, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 10
+topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
+say = { pt = "a Euribor a 6 meses", en = "6-month Euribor" }
+fetch = { source = "bpstat", series = 13168438 }
+
+[[series]]
+id = "euribor_3m"
+section = "markets"
+headline = false
+name = { pt = "Euribor a 3 meses", en = "3-month Euribor" }
+note = { pt = "Média mensal, %", en = "Monthly average, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 10
+topics = ["Euribor", "taxas de juro", "crédito à habitação", "BCE", "interest rates", "ECB", "mortgages"]
+say = { pt = "a Euribor a 3 meses", en = "3-month Euribor" }
+fetch = { source = "bpstat", series = 13168436 }
+
+[[series]]
+id = "ecb_dfr"
+section = "markets"
+headline = false
+name = { pt = "Taxa de depósito do BCE", en = "ECB deposit facility rate" }
+note = { pt = "Taxa da facilidade permanente de depósito do Banco Central Europeu, %", en = "Rate on the European Central Bank's deposit facility, %" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 10
+topics = ["BCE", "taxas de juro", "política monetária", "Lagarde", "ECB", "interest rates", "monetary policy"]
+say = { pt = "a taxa de depósito do BCE", en = "the ECB deposit rate" }
+fetch = { source = "bpstat", series = 12504591 }
+
+[[series]]
+id = "psi_daily"
+section = "markets"
+headline = false
+name = { pt = "PSI, fecho diário", en = "PSI, daily close" }
+note = { pt = "Índice de referência da Euronext Lisboa, valor de fecho, pontos", en = "Euronext Lisbon's benchmark index, closing value, points" }
+unit = "index"
+show = "level"
+freq = "D"
+lag = 8
+topics = ["bolsa", "PSI", "acções", "Euronext Lisboa", "stock market", "shares"]
+say = { pt = "o PSI", en = "the PSI" }
+fetch = { source = "euronext", isin = "PTING0200002", mic = "XLIS" }
+
+[[series]]
+id = "loans_nfc"
+section = "markets"
+headline = false
+name = { pt = "Empréstimos bancários às empresas", en = "Bank loans to firms" }
+note = { pt = "Empréstimos dos bancos às sociedades não financeiras, taxa de variação anual, %; corrigida de titularizações", en = "Bank loans to non-financial corporations, annual rate of change, %; adjusted for securitisation" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 33
+topics = ["crédito", "empresas", "empréstimos", "bancos", "credit", "bank lending", "firms"]
+say = { pt = "o crédito bancário às empresas", en = "bank lending to firms" }
+fetch = { source = "bpstat", series = 12530279 }
+
+[[series]]
+id = "loans_households"
+section = "markets"
+headline = false
+name = { pt = "Empréstimos bancários às famílias", en = "Bank loans to households" }
+note = { pt = "Empréstimos dos bancos a particulares, taxa de variação anual, %; corrigida de titularizações", en = "Bank loans to households and non-profit institutions, annual rate of change, %; adjusted for securitisation" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 33
+topics = ["crédito", "famílias", "particulares", "crédito à habitação", "bancos", "credit", "household loans"]
+say = { pt = "o crédito bancário às famílias", en = "bank lending to households" }
+fetch = { source = "bpstat", series = 12558222 }
+
+[[series]]
+id = "npl_ratio"
+section = "markets"
+headline = false
+name = { pt = "Crédito malparado", en = "Non-performing loans" }
+note = { pt = "Rácio de empréstimos não produtivos bruto do sector bancário, %", en = "Gross non-performing loan ratio of the banking sector, %" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 95
+topics = ["crédito malparado", "NPL", "bancos", "sistema bancário", "bad loans", "banks"]
+say = { pt = "o rácio de crédito malparado", en = "the non-performing loan ratio" }
+fetch = { source = "bpstat", series = 12504544 }
+
+# ---------------------------------------------------------------- public finances
+
+[[series]]
+id = "gg_balance"
+section = "public"
+headline = true
+name = { pt = "Saldo orçamental", en = "Budget balance" }
+note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no ano terminado no trimestre, % do PIB", en = "General government net lending (+) or borrowing (−) in the year ending in the quarter, % of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 92
+topics = ["défice", "excedente", "contas públicas", "orçamento", "deficit", "surplus", "public finances"]
+say = { pt = "o saldo orçamental", en = "the budget balance" }
+fetch = { source = "ine", code = "0009797", geo = "PT", since = "2001" }
+
+[[series]]
+id = "gov_balance"
+section = "public"
+headline = false
+name = { pt = "Saldo orçamental", en = "Government balance" }
+note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no trimestre, % do PIB, ajustado de sazonalidade e de efeitos de calendário", en = "General government net lending (+) or borrowing (−) in the quarter, % of GDP, seasonally and calendar adjusted" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 121
+compare = true
+topics = ["défice", "excedente orçamental", "finanças públicas", "orçamento", "budget deficit", "public finances"]
+say = { pt = "o saldo orçamental", en = "the government balance" }
+fetch = { source = "eurostat", dataset = "gov_10q_ggnfa", filters = { unit = "PC_GDP", s_adj = "SCA", sector = "S13", na_item = "B9" }, ea = "EA21" }
+
+[[series]]
+id = "gg_debt_gdp"
+section = "public"
+headline = true
+name = { pt = "Dívida pública", en = "Government debt" }
+note = { pt = "Dívida das administrações públicas na óptica de Maastricht, % do PIB, fim do trimestre", en = "General government debt, Maastricht definition, % of GDP, end of quarter" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 40
+topics = ["dívida pública", "contas públicas", "défice", "Maastricht", "public debt", "fiscal"]
+say = { pt = "o rácio da dívida pública", en = "the government debt ratio" }
+peers = "gov_debt"
+fetch = { source = "bpstat", series = 12561507 }
+
+[[series]]
+id = "gov_debt"
+section = "public"
+headline = false
+name = { pt = "Dívida pública", en = "Government debt" }
+note = { pt = "Dívida bruta consolidada das administrações públicas (Maastricht), fim de trimestre, % do PIB", en = "General government consolidated gross debt (Maastricht), end of quarter, % of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 121
+compare = true
+topics = ["dívida pública", "finanças públicas", "Maastricht", "public debt", "public finances", "sovereign debt"]
+say = { pt = "a dívida pública", en = "government debt" }
+hide = true
+fetch = { source = "eurostat", dataset = "gov_10q_ggdebt", filters = { unit = "PC_GDP", sector = "S13", na_item = "GD" }, ea = "EA21" }
+
+[[series]]
+id = "gg_budget_balance"
+section = "public"
+headline = false
+name = { pt = "Saldo orçamental", en = "Budget balance" }
+note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa), acumulado desde Janeiro, M€", en = "General government balance on a public-accounts (cash) basis, year to date, € million" }
+unit = "eur_m"
+show = "ytd"
+freq = "M"
+lag = 41
+topics = ["execução orçamental", "saldo orçamental", "excedente", "défice", "contas públicas", "budget", "deficit"]
+say = { pt = "o saldo orçamental acumulado no ano", en = "the year-to-date budget balance" }
+fetch = { source = "bpstat", series = 12560943 }
+
+# ---------------------------------------------------------------- external and convergence
+
+[[series]]
+id = "ca_gdp"
+section = "external"
+headline = true
+name = { pt = "Balança corrente e de capital", en = "Current and capital account" }
+note = { pt = "Saldo dos últimos quatro trimestres, % do PIB", en = "Balance over the last four quarters, % of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 100
+topics = ["balança corrente", "exportações", "turismo", "contas externas", "current account", "external balance"]
+say = { pt = "o saldo da balança corrente e de capital", en = "the current and capital account balance" }
+fetch = { source = "derived", op = "rolling_ratio", of = ["ca_balance_q", "gdp_nominal_q"], n = 4 }
+
+[[series]]
+id = "ca_balance_q"
+section = "external"
+hide = true
+name = { pt = "Saldo da balança corrente e de capital", en = "Current and capital account balance" }
+note = { pt = "Saldo trimestral, M€", en = "Quarterly balance, € million" }
+unit = "eur_m"
+show = "level"
+freq = "Q"
+lag = 57
+fetch = { source = "bpstat", series = 12510642 }
+
+[[series]]
+id = "gdp_nominal_q"
+section = "external"
+hide = true
+name = { pt = "PIB nominal", en = "Nominal GDP" }
+note = { pt = "PIB a preços correntes, trimestral, M€", en = "GDP at current prices, quarterly, € million" }
+unit = "eur_m"
+show = "level"
+freq = "Q"
+lag = 100
+fetch = { source = "bpstat", series = 12518283 }
+
+[[series]]
+id = "goods_exports"
+section = "external"
+headline = false
+name = { pt = "Exportações de bens", en = "Exports of goods" }
+note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+unit = "eur_m"
+show = "yoy"
+freq = "M"
+lag = 48
+topics = ["exportações", "comércio internacional", "comércio externo", "tarifas", "exports", "trade", "tariffs"]
+say = { pt = "as exportações de bens", en = "goods exports" }
+fetch = { source = "bpstat", series = 12587155 }
+
+[[series]]
+id = "goods_imports"
+section = "external"
+headline = false
+name = { pt = "Importações de bens", en = "Imports of goods" }
+note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+unit = "eur_m"
+show = "yoy"
+freq = "M"
+lag = 48
+topics = ["importações", "comércio internacional", "comércio externo", "procura interna", "imports", "trade"]
+say = { pt = "as importações de bens", en = "goods imports" }
+fetch = { source = "bpstat", series = 12587161 }
+
+[[series]]
+id = "niip_gdp"
+section = "external"
+headline = false
+name = { pt = "Posição de investimento internacional", en = "International investment position" }
+note = { pt = "Posição líquida de investimento internacional, % do PIB, fim do trimestre", en = "Net international investment position, % of GDP, end of quarter" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 57
+topics = ["dívida externa", "posição externa", "investimento internacional", "external debt", "IIP", "foreign investment"]
+say = { pt = "a posição de investimento internacional", en = "the net international investment position" }
+fetch = { source = "bpstat", series = 12471597 }
+
+[[series]]
+id = "gdp_pps"
+section = "external"
+headline = true
+name = { pt = "PIB per capita em PPC", en = "GDP per head in PPS" }
+note = { pt = "PIB por habitante em padrões de poder de compra, UE27 = 100", en = "GDP per head in purchasing power standards, EU27 = 100" }
+unit = "index"
+show = "level"
+freq = "A"
+lag = 200
+compare = true
+topics = ["convergência", "PIB per capita", "nível de vida", "União Europeia", "convergence", "living standards"]
+say = { pt = "o PIB per capita em PPC", en = "GDP per head in PPS" }
+fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" } }
+
+[[series]]
+id = "productivity_hour"
+section = "external"
+headline = false
+name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
+note = { pt = "PIB por hora trabalhada em padrões de poder de compra, UE27 = 100", en = "GDP per hour worked in purchasing power standards, EU27 = 100" }
+unit = "index"
+show = "level"
+freq = "A"
+lag = 200
+compare = true
+topics = ["produtividade", "salários", "competitividade", "convergência", "productivity", "competitiveness"]
+say = { pt = "a produtividade por hora trabalhada", en = "labour productivity per hour worked" }
+fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
+
+# ---------------------------------------------------------------- questions
+#
+# The framing questions, each answered on the page with the latest figures of
+# its series and a note on how to read them; no verdicts. A series is named by
+# its id, or as "id:GEO" for one comparator country of a compare = true series
+# (gdp_growth:EA is the euro area's GDP growth).
+
+[[question]]
+id = "growth"
+ask = { pt = "Portugal ainda cresce mais do que a área do euro?", en = "Is Portugal still growing faster than the euro area?" }
+series = ["gdp_yoy", "gdp_growth:EA", "coinc_activity"]
+note = { pt = "Crescimento homólogo do PIB em Portugal e na área do euro, e o indicador coincidente do Banco de Portugal, que acompanha a actividade mês a mês.", en = "Year-on-year GDP growth in Portugal and the euro area, and Banco de Portugal's coincident indicator, which tracks activity month by month." }
+
+[[question]]
+id = "inflation"
+ask = { pt = "A inflação está de volta aos 2%?", en = "Is inflation back at 2%?" }
+series = ["cpi", "cpi_core", "hicp:EA"]
+note = { pt = "O objectivo do BCE é uma inflação de 2% no médio prazo, medida pelo IHPC da área do euro. A inflação subjacente exclui a energia e os alimentos não transformados, os preços mais voláteis.", en = "The ECB aims at 2% inflation over the medium term, measured by the euro-area HICP. Core inflation leaves out energy and unprocessed food, the most volatile prices." }
+
+[[question]]
+id = "housing"
+ask = { pt = "A habitação está a ficar menos acessível?", en = "Is housing getting less affordable?" }
+series = ["hpi", "earnings", "mortgage_rate"]
+note = { pt = "Quando os preços das casas sobem mais depressa do que os salários, e o crédito encarece, comprar casa fica mais difícil. Os preços e o ganho médio mensal são do INE; a taxa é a dos novos empréstimos à habitação.", en = "When house prices rise faster than wages, and borrowing costs more, buying a home gets harder. Prices and average monthly earnings are INE's; the rate is that on new mortgage loans." }
+
+[[question]]
+id = "public"
+ask = { pt = "As contas públicas estão no bom caminho?", en = "Are public finances on track?" }
+series = ["gg_balance", "gg_debt_gdp", "spread10y"]
+note = { pt = "O saldo é o das administrações públicas nos últimos quatro trimestres, em contas nacionais; a dívida segue a definição de Maastricht. O spread mede quanto mais os investidores pedem a Portugal do que à Alemanha.", en = "The balance is the general government's over the last four quarters, in national accounts; debt follows the Maastricht definition. The spread measures how much more investors ask of Portugal than of Germany." }
+
+[[question]]
+id = "convergence"
+ask = { pt = "Portugal está a aproximar-se da Europa?", en = "Is Portugal catching up with Europe?" }
+series = ["gdp_pps", "productivity_hour"]
+note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, com a média da União Europeia igual a 100. Os gráficos comparam Portugal com os países do Sul, do Norte e do Leste.", en = "GDP per head and productivity per hour in purchasing power standards, with the EU average at 100. The charts compare Portugal with southern, northern and eastern Europe." }

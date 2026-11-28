@@ -74,4 +74,5 @@ def fetch(series, geos):
         out = [(p, 100 * num[p] / den[p]) for p in sorted(num) if p in den and den[p]]
     for p, _ in out:
         periods.check(p, f)
-    return {"PT": sorted(out)}
+    # Round away binary noise (0.4500000000000002) so files and diffs stay clean.
+    return {"PT": sorted((p, round(v, 10)) for p, v in out)}

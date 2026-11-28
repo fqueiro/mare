@@ -9,7 +9,7 @@ from typing import Any
 
 # BPstat answers Python's default user agent with 403, so send a browser-like one.
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; mare-dashboard)", "Accept": "application/json"}
-WAITS = (3, 10)  # seconds before the second and third attempts
+WAITS = (5, 30)  # seconds before the second and third attempts
 
 
 def get_bytes(url: str, params: dict | list | None = None, timeout: int = 90) -> bytes:
@@ -21,7 +21,8 @@ def get_bytes(url: str, params: dict | list | None = None, timeout: int = 90) ->
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == len(WAITS):
+            # 429 (too many requests) and 5xx pass with time; other codes do not.
+            if (e.code < 500 and e.code != 429) or attempt == len(WAITS):
                 raise RuntimeError(f"HTTP {e.code} from {url}") from e
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if attempt == len(WAITS):

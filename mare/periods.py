@@ -48,13 +48,13 @@ def from_date(d: str, freq: str) -> str:
 
 
 def from_ine_label(label: str, freq: str) -> str:
-    """INE's Portuguese period labels: 'Outubro de 2026', '3º Trimestre de 2026', '2026'."""
+    """INE's Portuguese period labels: 'Outubro de 2026', '3.º Trimestre de 2026', '2026'."""
     s = label.strip().lower()
     if m := re.fullmatch(r"([a-zç]+) de (\d{4})", s):
         if m.group(1) not in PT_MONTHS:
             raise ValueError(f"unknown month in INE label {label!r}")
         p = f"{m.group(2)}-{PT_MONTHS[m.group(1)]:02d}"
-    elif m := re.fullmatch(r"([1-4])º trimestre de (\d{4})", s):
+    elif m := re.fullmatch(r"([1-4])\.?º trimestre de (\d{4})", s):
         p = f"{m.group(2)}-Q{m.group(1)}"
     elif re.fullmatch(r"\d{4}", s):
         p = s

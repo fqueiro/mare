@@ -99,6 +99,12 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
         status[s.id] = entry
     ids = {s.id for s in tracking.series}
     status = {k: status[k] for k in sorted(status) if k in ids}
+    # A series dropped from tracking.toml loses its file too (only on a full run).
+    if not only:
+        for f in (data / "series").glob("*.json"):
+            if f.stem not in ids:
+                f.unlink()
+                print(f"removed  {f.stem:16} (no longer in {tracking_path.name})")
     text = json.dumps(status, indent=1, ensure_ascii=False) + "\n"
     if not status_path.exists() or status_path.read_text(encoding="utf-8") != text:
         status_path.write_text(text, encoding="utf-8", newline="\n")
