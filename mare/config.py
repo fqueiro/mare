@@ -33,9 +33,18 @@ class Series:
 
 
 @dataclass(frozen=True)
+class Question:
+    id: str
+    ask: dict
+    series: list
+    note: dict
+
+
+@dataclass(frozen=True)
 class Tracking:
     series: list[Series]
     countries: dict[str, list[str]]
+    questions: list[Question] = field(default_factory=list)
 
     @property
     def comparators(self) -> list[str]:
@@ -68,7 +77,7 @@ def _series(raw: dict) -> Series:
 def load(path: Path = TRACKING) -> Tracking:
     with open(path, "rb") as f:
         raw = tomllib.load(f)
-    unknown = set(raw) - {"series", "countries"}
+    unknown = set(raw) - {"series", "countries", "question"}
     if unknown:
         raise ValueError(f"{path.name}: unknown top-level keys {sorted(unknown)}")
     series = [_series(s) for s in raw["series"]]
@@ -76,4 +85,12 @@ def load(path: Path = TRACKING) -> Tracking:
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:
         raise ValueError(f"{path.name}: duplicate series ids {sorted(dupes)}")
-    return Tracking(series=series, countries=raw["countries"])
+    questions = []
+    for q in raw.get("question", []):
+        if set(q) != {"id", "ask", "series", "note"}:
+            raise ValueError(f"question {q.get('id', '?')}: needs exactly id, ask, series, note")
+        missing = [i for i in q["series"] if i not in ids]
+        if missing:
+            raise ValueError(f"question {q['id']}: unknown series {missing}")
+        questions.append(Question(**q))
+    return Tracking(series=series, countries=raw["countries"], questions=questions)
