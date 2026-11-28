@@ -300,6 +300,12 @@
   "since": "2026-11-28T17:01:50Z",
   "notified": true
  },
+ "hpi_vs_earnings": {
+  "changed_at": "2026-11-28T22:06:25Z",
+  "last_period": "2026-Q2",
+  "due": "2027-01-26",
+  "state": "ok"
+ },
  "ipi": {
   "last_period": "2026-09",
   "due": "2026-12-10",
@@ -385,6 +391,12 @@
   "changed_at": "2026-11-28T13:28:12Z",
   "last_period": "2026-11-20",
   "due": "2026-12-03",
+  "state": "ok"
+ },
+ "real_earnings": {
+  "changed_at": "2026-11-28T22:06:25Z",
+  "last_period": "2026-09",
+  "due": "2027-02-26",
   "state": "ok"
  },
  "registered_unemployment": {
