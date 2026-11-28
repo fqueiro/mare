@@ -1,12 +1,52 @@
 {
  "items": [
   {
+   "date": "2026-11-28T19:29:34Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Isaltino promete apresentar em seis meses reformas em áreas essenciais",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/isaltino-promete-apresentar-em-seis-meses-reformas-em-areas-essenciais"
+  },
+  {
+   "date": "2026-11-28T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mais de 75% do azeite exportado é a granel e não chega às mesas como português. Casa do Azeite quer mudar isso",
+   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/mais-de-75-do-azeite-exportado-e-a-granel-e-nao-chega-as-mesas-como-portugues-casa-do-azeite-quer-mudar-isso"
+  },
+  {
+   "date": "2026-11-28T18:29:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Angola ganha primeira fábrica de fertilizantes no maior investimento não petrolífero",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/angola-ganha-primeira-fabrica-de-fertilizantes-no-maior-investimento-nao-petrolifero"
+  },
+  {
+   "date": "2026-11-28T18:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Explicador: Taxa de IRS das rendas moderadas",
+   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-taxa-de-irs-das-rendas-moderadas"
+  },
+  {
+   "date": "2026-11-28T17:13:50Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Banco Alimentar. Cada vez mais famílias pedem ajuda",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2347/"
+  },
+  {
    "date": "2026-11-28T17:01:12Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Açores: greve dos trabalhadores do ‘handling’ da SATA com adesão de 90%",
-   "url": "https://expresso.pt/economia/2026-11-28-acores-greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-b36a3d17-1"
+   "url": "https://expresso.pt/economia/2026-11-28-acores-greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-b36a3d17"
   },
   {
    "date": "2026-11-28T17:00:00Z",
@@ -41,30 +81,6 @@
    "url": "https://eco.sapo.pt/especiais/pablo-hernandez-de-cos-a-nova-coruja-que-vai-liderar-o-bce/"
   },
   {
-   "date": "2026-11-28T14:06:52Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos trabalhadores do \"handling\" da SATA com adesão de 90%, diz sindicato",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-diz-sindicato"
-  },
-  {
-   "date": "2026-11-28T14:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Startup Lampsy capta 1,1 milhões para monitorizar ataques epiléticos na Europa. EUA estão na lista",
-   "url": "https://www.jornaldenegocios.pt/empresas/pme/start-ups/detalhe/startup-lampsy-capta-1-1-milhoes-para-monitorizar-ataques-epileticos-na-europa-eua-estao-na-lista"
-  },
-  {
-   "date": "2026-11-28T13:48:56Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carneiro acusa primeiro-ministro de afrontar os portugueses",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/carneiro-acusa-primeiro-ministro-de-afrontar-os-portugueses"
-  },
-  {
    "date": "2026-11-28T13:46:24Z",
    "source": "Observador",
    "kind": "press",
@@ -97,28 +113,12 @@
    "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/"
   },
   {
-   "date": "2026-11-28T12:18:20Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "MBWay bate recorde de transações na Black Friday",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/mbway-bate-recorde-de-transacoes-na-black-friday"
-  },
-  {
    "date": "2026-11-28T12:14:17Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Mariana Leitão critica Governo por falta de liderança",
    "url": "https://observador.pt/2026/11/28/mariana-leitao-critica-governo-por-falta-de-lideranca-do-pais/"
-  },
-  {
-   "date": "2026-11-28T12:03:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "12h. IL critica Governo por falta de liderança",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2510/"
   },
   {
    "date": "2026-11-28T11:00:24Z",
@@ -217,60 +217,12 @@
    "url": "https://www.publico.pt/2026/11/27/economia/noticia/sap-planeia-dispensar-10-mil-trabalhadores-causa-inteligencia-artificial-2196528"
   },
   {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no comércio aumentaram 4,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover increased 4.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-27T10:12:02Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Um em cada oito portugueses já recorre regularmente ao “Compre Agora, Pague Depois”",
    "url": "https://expresso.pt/economia/2026-11-27-estudo-revela-que-cerca-de-45-dos-portugueses-estao-dispostos-a-fazer-compras-se-puder-comprar-e-pagar-depois-54b532cb"
-  },
-  {
-   "date": "2026-11-27T09:30:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Indicador de confiança dos Consumidores aumenta e indicador de clima económico estabiliza",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770299984&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T09:30:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Consumer confidence indicator increases and economic climate indicator stabilizes",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-27T08:06:04Z",
@@ -295,54 +247,6 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3217"
-  },
-  {
-   "date": "2026-11-25T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Avaliação da habitação aumentou 12,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296433&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-25T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank appraisals on housing increased 12.7% year-on-year",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Energy intensity decreased by 6.7% and energy dependency fell to 61.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771937086&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2024, forestry and logging industry GVA decreased by 3.7% in volume and 7.7% in value. Timber removals accounted for 86.8% of net increment of timber",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771936613&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-23T10:55:00Z",
@@ -473,5 +377,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-09112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "ValueError: no XML element in the answer"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "ValueError: no XML element in the answer"
+  }
+ ]
 }

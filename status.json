@@ -4,18 +4,23 @@
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012248&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:52Z"
+  "message": "RuntimeError: INE answered 0012248 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:52Z",
+  "notified": true
  },
  "bond10y_m": {
   "last_period": "2026-10",
   "due": "2026-12-20",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "ca_balance_q": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "ca_gdp": {
   "last_period": "2026-Q2",
@@ -36,8 +41,9 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:41:34Z"
+  "message": "RuntimeError: INE answered 0014334 with an empty page (its API is down)",
+  "since": "2026-11-28T16:41:34Z",
+  "notified": true
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -53,8 +59,9 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:42:11Z"
+  "message": "RuntimeError: INE answered 0001173 with an empty page (its API is down)",
+  "since": "2026-11-28T16:42:11Z",
+  "notified": true
  },
  "core_hicp": {
   "last_period": "2026-10",
@@ -65,43 +72,58 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:56:34Z"
+  "message": "RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T16:56:34Z",
+  "notified": true
  },
  "cpi_core": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:45Z"
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:47Z"
  },
  "cpi_food_processed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:47Z"
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:47Z"
  },
  "cpi_goods": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:47Z"
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: INE answered 0014648 with an empty page (its API is down)",
+  "since": "2026-11-28T20:28:47Z"
  },
  "de10y": {
   "last_period": "2026-11-27",
   "due": "2026-12-06",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "dei": {
   "last_period": "2026-11-19",
@@ -118,27 +140,32 @@
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012098&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:55Z"
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T17:01:55Z",
+  "notified": true
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012785&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:54Z"
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T17:01:54Z",
+  "notified": true
  },
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011130&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:54:22Z"
+  "message": "RuntimeError: INE answered 0011130 with an empty page (its API is down)",
+  "since": "2026-11-28T16:54:22Z",
+  "notified": true
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
   "due": "2026-12-06",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "elec_consumption": {
   "changed_at": "2026-11-28T14:33:14Z",
@@ -155,23 +182,30 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:52:43Z"
+  "message": "RuntimeError: INE answered 0007978 with an empty page (its API is down)",
+  "since": "2026-11-28T16:52:43Z",
+  "notified": true
  },
  "euribor_12m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "euribor_3m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "euribor_6m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gdp_growth": {
   "last_period": "2026-Q3",
@@ -181,12 +215,16 @@
  "gdp_nominal_q": {
   "last_period": "2026-Q2",
   "due": "2027-01-08",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gdp_pps": {
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gdp_qoq": {
   "last_period": "2026-Q3",
@@ -196,42 +234,58 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: INE answered 0013431 with an empty page (its API is down)",
+  "since": "2026-11-28T20:15:33Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gg_budget_balance": {
   "last_period": "2026-09",
   "due": "2026-12-11",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gg_debt_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-09",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "goods_exports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "goods_imports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gov_balance": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "gov_debt": {
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "hicp": {
   "changed_at": "2026-11-28T13:28:03Z",
@@ -248,39 +302,47 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:49Z"
+  "message": "RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:49Z",
+  "notified": true
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:51Z"
+  "message": "RuntimeError: indicator 0014767 failed earlier in this run: RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:51Z",
+  "notified": true
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:50Z"
+  "message": "RuntimeError: indicator 0014767 failed earlier in this run: RuntimeError: INE answered 0014767 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:50Z",
+  "notified": true
  },
  "ipi": {
   "last_period": "2026-09",
   "due": "2026-12-10",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:42:48Z"
+  "message": "RuntimeError: INE answered 0011889 with an empty page (its API is down)",
+  "since": "2026-11-28T16:42:48Z",
+  "notified": true
  },
  "loans_households": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "loans_nfc": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "min_wage_median": {
   "last_period": "2026",
@@ -290,22 +352,30 @@
  "mortgage_new": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "mortgage_rate": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "niip_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "npl_ratio": {
   "last_period": "2026-Q2",
   "due": "2027-01-03",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "petrol95": {
   "changed_at": "2026-11-28T14:34:30Z",
@@ -323,31 +393,39 @@
   "last_period": "2026-10",
   "due": "2026-12-25",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011996&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:11Z"
+  "message": "RuntimeError: INE answered 0011996 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:11Z",
+  "notified": true
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014335&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:48Z"
+  "message": "RuntimeError: INE answered 0014335 with an empty page (its API is down)",
+  "since": "2026-11-28T17:01:48Z",
+  "notified": true
  },
  "productivity_hour": {
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "psi_daily": {
   "last_period": "2026-11-27",
   "due": "2026-12-06",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "pt10y": {
   "changed_at": "2026-11-28T13:28:12Z",
   "last_period": "2026-11-20",
   "due": "2026-12-03",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T20:34:37Z"
  },
  "registered_unemployment": {
   "last_period": "2026-09",
@@ -358,13 +436,16 @@
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014696&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T17:01:53Z"
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-11-28T17:01:53Z",
+  "notified": true
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: INE answered 0012039 with an empty page (its API is down)",
+  "since": "2026-11-28T20:21:25Z"
  },
  "spread10y": {
   "last_period": "2026-11-20",
@@ -374,7 +455,9 @@
  "tourism_nonres": {
   "last_period": "2026-09",
   "due": "2026-12-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: indicator 0010415 failed earlier in this run: RuntimeError: INE answered 0010415 with an empty page (its API is down)",
+  "since": "2026-11-28T20:22:54Z"
  },
  "tourism_nonres_share": {
   "last_period": "2026-09",
@@ -384,14 +467,17 @@
  "tourism_stays": {
   "last_period": "2026-09",
   "due": "2026-12-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: INE answered 0010415 with an empty page (its API is down)",
+  "since": "2026-11-28T20:22:54Z"
  },
  "unemployment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:47:41Z"
+  "message": "RuntimeError: INE answered 0007984 with an empty page (its API is down)",
+  "since": "2026-11-28T16:47:41Z",
+  "notified": true
  },
  "unemployment_eu": {
   "last_period": "2026-09",
@@ -402,8 +488,9 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-28T16:50:20Z"
+  "message": "RuntimeError: indicator 0007984 failed earlier in this run: RuntimeError: INE answered 0007984 with an empty page (its API is down)",
+  "since": "2026-11-28T16:50:20Z",
+  "notified": true
  },
  "vacancy_rate": {
   "last_period": "2026-Q1",
