@@ -133,9 +133,12 @@ function start() {
       ease: "back.out(1.6)",
       stagger: { each: 0.016, ease: "sine.inOut" },
     });
-    leadFigs.forEach((f, i) => {
-      gsap.from(f, { yPercent: 60, opacity: 0, duration: 0.8, delay: 0.25 + i * 0.1, ease: "power3.out" });
-      odometer(f, null, 0.35 + i * 0.12, 1.8);
+    // Each figure arrives with the letters just before it, then rolls.
+    leadFigs.forEach((f) => {
+      const before = split.chars.filter((c) => c.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING).length;
+      const at = 0.25 + before * 0.016;
+      gsap.from(f, { yPercent: 70, opacity: 0, duration: 0.9, delay: at, ease: "power3.out" });
+      odometer(f, null, at + 0.1, 1.8);
     });
     // Undo the split once letters and figures have landed, so the headline
     // reflows normally on resize; the HTML it restores holds the final values.
@@ -152,28 +155,22 @@ function start() {
     }
   });
 
-  // Ridgeline: draw each wave from the back row to the front.
+  // Ridgeline: each wave rises from its own baseline, the back row first, like
+  // the tide coming in.
   const ridges = document.querySelector<HTMLElement>('[data-reveal="ridges"]');
   if (ridges) {
     show(ridges);
     const rows = [...ridges.querySelectorAll<SVGGElement>(".ridge")];
-    const tl = gsap.timeline({ delay: 0.3 });
+    const labels = [...ridges.querySelectorAll(".lbls span")];
+    const tl = gsap.timeline({ delay: 0.35 });
     rows.forEach((g, i) => {
-      const line = g.querySelector<SVGPathElement>(".line")!;
-      const fill = g.querySelector<SVGPathElement>(".fill")!;
-      const lbl = g.querySelector(".lbl");
-      const dashed = g.classList.contains("g-reference");
-      const at = i * 0.07;
-      if (dashed) {
-        tl.from(line, { opacity: 0, duration: 0.8 }, at);
-      } else {
-        tl.fromTo(line, { strokeDasharray: "1 1", strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.6, ease: "power2.inOut", clearProps: "strokeDasharray,strokeDashoffset" }, at);
-      }
-      tl.from(fill, { opacity: 0, duration: 1.2, ease: "power1.out" }, at + 0.2);
-      if (lbl) tl.from(lbl, { opacity: 0, x: -6, duration: 0.5 }, at + 0.1);
+      const at = i * 0.075;
+      tl.fromTo(g, { scaleY: 0, opacity: 0, svgOrigin: `0 ${g.dataset.base}` }, { scaleY: 1, opacity: 1, duration: 1.5, ease: "elastic.out(1, 0.75)", svgOrigin: `0 ${g.dataset.base}` }, at);
+      if (labels[i]) tl.from(labels[i], { opacity: 0, x: -8, duration: 0.5 }, at);
     });
+    tl.from(ridges.querySelectorAll(".years span"), { opacity: 0, duration: 0.6, stagger: 0.05 }, 0.4);
     const end = ridges.querySelector(".pt-end");
-    if (end) tl.from(end, { opacity: 0, y: 8, duration: 0.6, ease: "back.out(2)" }, ">-0.4");
+    if (end) tl.from(end, { opacity: 0, x: -10, duration: 0.7, ease: "back.out(2)" }, ">-0.6");
   }
 
   // Headline tiles: stagger in, then roll the figures (from the last visit's value when known).
@@ -244,6 +241,14 @@ function start() {
       gsap.from(labels, { opacity: 0, duration: 0.6, stagger: 0.03, delay: 0.2 });
       if (dot) gsap.from(dot, { scale: 0, duration: 0.6, ease: "back.out(3)", delay: 1.7 });
     }, "top 85%");
+  });
+
+  // Question and topic cards rise in turn as their row comes into view.
+  ScrollTrigger.batch('[data-reveal="q"]', {
+    start: "top 90%",
+    once: true,
+    onEnter: (els) =>
+      gsap.fromTo(els, { y: 30, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, ease: "power3.out", stagger: 0.1 }),
   });
 
   // Calçada bands slide with the scroll, two wave lengths across the screen.

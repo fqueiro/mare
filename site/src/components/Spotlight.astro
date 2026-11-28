@@ -1,0 +1,194 @@
+---
+// "In focus": the daily briefing's topics, each with short commentary, the
+// tracked series that bear on it and the sources behind it. The briefing is
+// written with an AI model and its figures are checked against the data before
+// it is published; the page says so.
+import { figure } from "../lib/calc";
+import { sparkPath } from "../lib/chart";
+import type { Briefing, Data, Lang } from "../lib/data";
+import { period, withUnit } from "../lib/format";
+
+interface Props {
+  lang: Lang;
+  data: Data;
+  briefing: Briefing;
+}
+const { lang, data, briefing } = Astro.props;
+const byId = new Map(data.series.map((s) => [s.id, s]));
+const d = new Date(briefing.date + "T12:00:00Z");
+const dateText = new Intl.DateTimeFormat(lang === "pt" ? "pt-PT" : "en-GB", { day: "numeric", month: "long", timeZone: "UTC" }).format(d);
+const T = {
+  pt: {
+    h: "Em foco",
+    dek: `Os temas do dia nas notícias e nos dados, a ${dateText}.`,
+    note: "Comentário escrito com apoio de um modelo de IA; os números foram verificados contra os dados do painel.",
+    src: "Fontes",
+  },
+  en: {
+    h: "In focus",
+    dek: `The day's topics in the news and the data, ${dateText}.`,
+    note: "Commentary written with the help of an AI model; its figures were checked against the dashboard's data.",
+    src: "Sources",
+  },
+}[lang];
+---
+
+<section class="spot wrap" id="foco" aria-labelledby="foco-h">
+  <header class="spot-head">
+    <h2 id="foco-h" class="display liquid" data-split="section">{T.h}</h2>
+    <p class="dek" data-reveal="fade">{T.dek}</p>
+  </header>
+  <div class="topics">
+    {
+      briefing.topics.map((tp, i) => (
+        <article class="topic" data-reveal="q">
+          <p class="n">{String(i + 1).padStart(2, "0")}</p>
+          <h3 class="display">{tp.title[lang]}</h3>
+          <div class="body">
+            {tp.body[lang].split(/\n\s*\n/).map((para) => <p>{para}</p>)}
+          </div>
+          <ul class="minis">
+            {tp.series
+              .map((id) => byId.get(id))
+              .filter((s) => s && figure(s))
+              .map((s) => {
+                const f = figure(s!)!;
+                const sp = sparkPath(f.spark, s!.freq);
+                return (
+                  <li>
+                    <a href={`#s-${s!.id}`}>
+                      <span class="mn">{s!.name[lang]}</span>
+                      <span class="mv num">{withUnit(f.value, f.unit, lang, f.digits)}</span>
+                      <span class="mp">{period(f.period, s!.freq, lang, "short")}</span>
+                      {sp && (
+                        <svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+                          <path d={sp.d} />
+                        </svg>
+                      )}
+                    </a>
+                  </li>
+                );
+              })}
+          </ul>
+          {tp.sources.length > 0 && (
+            <p class="srcs">
+              <span>{T.src}:</span>
+              {tp.sources.map((s, j) => (
+                <>
+                  {j > 0 && " · "}
+                  <a href={s.url} rel="noopener nofollow" target="_blank">{s.publisher}</a>
+                </>
+              ))}
+            </p>
+          )}
+        </article>
+      ))
+    }
+  </div>
+  <p class="ai">{T.note}</p>
+</section>
+
+<style>
+  .spot {
+    padding-block: clamp(48px, 7vw, 96px) clamp(16px, 3vw, 32px);
+  }
+  .spot-head h2 {
+    font-size: var(--step-4);
+  }
+  .dek {
+    margin-top: 0.6rem;
+    color: var(--ink-2);
+    font-size: var(--step-1);
+  }
+  .topics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: clamp(20px, 3vw, 40px);
+    margin-top: clamp(24px, 4vw, 44px);
+  }
+  .topic {
+    border-top: 2px solid var(--ink);
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .n {
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    color: var(--azul);
+  }
+  h3 {
+    font-size: var(--step-2);
+    line-height: 1.1;
+    font-weight: 460;
+    font-variation-settings: "SOFT" 30, "WONK" 1, "opsz" 72;
+    text-wrap: balance;
+  }
+  .body p {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--ink-2);
+  }
+  .body p + p {
+    margin-top: 0.7rem;
+  }
+  .minis {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .minis a {
+    display: grid;
+    grid-template-columns: 1fr auto 70px;
+    grid-template-rows: auto auto;
+    gap: 0 0.8rem;
+    align-items: center;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    text-decoration: none;
+    background: var(--paper-2);
+  }
+  .minis a:hover {
+    border-color: var(--azul);
+  }
+  .mn {
+    font-size: 0.86rem;
+  }
+  .mv {
+    color: var(--azul);
+    grid-row: span 2;
+  }
+  .mp {
+    font: 0.64rem var(--f-mono);
+    color: var(--ink-3);
+  }
+  .minis svg {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    width: 70px;
+    height: 26px;
+  }
+  .minis path {
+    fill: none;
+    stroke: var(--azul);
+    stroke-width: 1.4;
+    vector-effect: non-scaling-stroke;
+  }
+  .srcs {
+    font: 0.72rem/1.6 var(--f-mono);
+    color: var(--ink-3);
+  }
+  .srcs span {
+    margin-right: 0.4rem;
+  }
+  .ai {
+    margin-top: 1.6rem;
+    font-size: 0.78rem;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+</style>

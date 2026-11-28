@@ -2,16 +2,20 @@
 // The front-page story. Its headline is the rule-written sentence on the most
 // recent release among the headline series; the daily briefing, when there is
 // one, will take its place. The ridgeline below is Europe's inflation.
-import type { Data, Lang, Series } from "../lib/data";
+import type { Briefing, Data, Lang, Series } from "../lib/data";
 import { T } from "../lib/i18n";
-import { partText, story } from "../lib/sentences";
+import { figureRuns, partText, story } from "../lib/sentences";
+import Releases from "./Releases.astro";
 import Ridges from "./Ridges.astro";
 
 interface Props {
   lang: Lang;
   data: Data;
+  built: Date;
+  briefing: Briefing | null;
 }
-const { lang, data } = Astro.props;
+const { lang, data, built, briefing } = Astro.props;
+const bl = briefing?.lead?.[lang];
 const tr = T[lang];
 
 const order = (s: Series) => data.series.indexOf(s);
@@ -27,8 +31,31 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
 ---
 
 <section class="lead wrap" id="top">
+  <div class="lead-grid">
+  <div class="lead-story">
   {
-    pick && st && (
+    bl && (
+      <>
+        <p class="kicker lead-kicker" data-reveal="fade">
+          <span class="pulse" aria-hidden="true" />
+          {tr.inFocus}
+        </p>
+        <h2 class="lead-title display" data-split="lead">
+          {figureRuns(bl.head).map((r) =>
+            "t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>,
+          )}
+        </h2>
+        <p class="lead-dek" data-reveal="fade">
+          {figureRuns(bl.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}
+        </p>
+        <p class="lead-more" data-reveal="fade">
+          <a href="#foco">{lang === "pt" ? "Ler o comentário" : "Read the commentary"} ↓</a>
+        </p>
+      </>
+    )
+  }
+  {
+    !bl && pick && st && (
       <>
         <p class="kicker lead-kicker" data-reveal="fade">
           <span class="pulse" aria-hidden="true" />
@@ -54,6 +81,9 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
       </>
     )
   }
+  </div>
+  <Releases lang={lang} data={data} built={built} />
+  </div>
   {ridge && <div class="lead-art" data-reveal="ridges"><Ridges s={ridge} data={data} lang={lang} /></div>}
 </section>
 
@@ -61,6 +91,17 @@ const ridge = data.series.find((s) => s.compare && s.id === "hicp") ?? data.seri
   .lead {
     padding-top: clamp(36px, 6vw, 84px);
     padding-bottom: clamp(24px, 4vw, 48px);
+  }
+  .lead-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+    gap: clamp(28px, 5vw, 80px);
+    align-items: start;
+  }
+  @media (max-width: 980px) {
+    .lead-grid {
+      grid-template-columns: 1fr;
+    }
   }
   .lead-kicker {
     display: flex;

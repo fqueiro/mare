@@ -108,6 +108,27 @@ export function partText(p: Part, lang: Lang): string {
   return "t" in p ? p.t : withUnit(p.n, p.unit, lang, p.digits, p.sign);
 }
 
+/**
+ * Split briefing text into plain runs and figures, so figures can be animated.
+ * A figure is a number with a decimal part or a unit (%, p.p., pp, p.b., bp, €);
+ * bare integers such as years stay text.
+ */
+export function figureRuns(text: string): ({ t: string } | { fig: string })[] {
+  const re = /[+−-]?(?:€\s?)?\d+(?:[.,  ]\d{3})*(?:[.,]\d+)?(?:\s?(?:%|p\.p\.|pp|p\.b\.|bp|€))?/g;
+  const out: ({ t: string } | { fig: string })[] = [];
+  let last = 0;
+  for (const m of text.matchAll(re)) {
+    const s = m[0];
+    const isFig = /[%€]|p\.p\.|pp|p\.b\.|bp|\d[.,]\d/.test(s);
+    if (!isFig) continue;
+    if (m.index! > last) out.push({ t: text.slice(last, m.index) });
+    out.push({ fig: s });
+    last = m.index! + s.length;
+  }
+  if (last < text.length) out.push({ t: text.slice(last) });
+  return out;
+}
+
 export function storyText(st: Story, lang: Lang): string {
   return [...st.head.map((p) => partText(p, lang)), ". ", ...st.dek.map((p) => partText(p, lang))].join("");
 }

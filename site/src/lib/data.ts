@@ -35,10 +35,50 @@ export interface Series {
   status: Status;
 }
 
+export interface Question {
+  id: string;
+  ask: Record<Lang, string>;
+  series: string[];
+  note: Record<Lang, string>;
+}
+
+/** news.json, written by mare.news: headlines and links only. */
+export interface NewsItem {
+  date: string;
+  source: string;
+  kind: "official" | "press";
+  lang: Lang;
+  title: string;
+  url: string;
+}
+
+/** calendar.json, written by mare.calendar: releases in the coming weeks. */
+export interface Release {
+  date: string;
+  time: string | null;
+  source: string;
+  title_pt: string;
+  title_en: string;
+}
+
+/** briefings/<date>.json, written by the daily briefing and checked before publication. */
+export interface Briefing {
+  date: string;
+  lead?: Record<Lang, { head: string; dek: string }> & { series?: string[] };
+  topics: {
+    id: string;
+    title: Record<Lang, string>;
+    body: Record<Lang, string>;
+    series: string[];
+    sources: { title: string; publisher: string; url: string }[];
+  }[];
+}
+
 export interface Data {
   series: Series[];
   countries: Record<string, string[]>;
   groupOf: Record<string, string>;
+  questions: Question[];
   dir: string;
 }
 
@@ -70,11 +110,22 @@ export function load(): Data {
   for (const [g, list] of Object.entries(raw.countries as Record<string, string[]>)) {
     for (const c of list) groupOf[c] = g;
   }
-  cache = { series, countries: raw.countries, groupOf, dir };
+  cache = { series, countries: raw.countries, groupOf, questions: raw.question ?? [], dir };
   return cache;
 }
 
 export function readJSON<T>(rel: string): T | null {
   const file = path.join(load().dir, rel);
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as T) : null;
+}
+
+/** The newest briefing, if it is no more than `maxDays` old at build time. */
+export function latestBriefing(now: Date, maxDays = 3): Briefing | null {
+  const dir = path.join(load().dir, "briefings");
+  if (!fs.existsSync(dir)) return null;
+  const files = fs.readdirSync(dir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+  if (!files.length) return null;
+  const b = JSON.parse(fs.readFileSync(path.join(dir, files[files.length - 1]), "utf8")) as Briefing;
+  const age = (now.getTime() - Date.parse(b.date + "T12:00:00Z")) / 86400e3;
+  return age <= maxDays ? b : null;
 }

@@ -6,6 +6,7 @@ import { chartModel } from "../lib/chart";
 import type { Data, Lang, Series } from "../lib/data";
 import { ago, num, period, unitTail, withUnit } from "../lib/format";
 import { COUNTRY, T } from "../lib/i18n";
+import { partText, story } from "../lib/sentences";
 
 interface Props {
   s: Series;
@@ -17,6 +18,7 @@ const { s, data, lang, built } = Astro.props;
 const tr = T[lang];
 const m = chartModel(s, data);
 const f = figure(s);
+const sto = story(s, lang);
 const groups = s.compare ? (["south", "north", "east", "reference"] as const).filter((g) => data.countries[g]?.length) : [];
 const step = m && m.yTicks.length > 1 ? Math.abs(m.yTicks[1].v - m.yTicks[0].v) : 1;
 const tickDigits = Math.max(0, Math.min(2, -Math.floor(Math.log10(step) + 1e-9)));
@@ -61,6 +63,7 @@ const stateText =
       </p>
     )
   }
+  {sto && <p class="card-say">{sto.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}</p>}
   {
     m ? (
       <div class="plot" data-plot data-reveal="plot">
@@ -166,6 +169,17 @@ const stateText =
   .tail {
     font-family: var(--f-mono);
     color: var(--azul);
+  }
+  .card-say {
+    margin-top: -0.4rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--ink-2);
+    max-width: 60ch;
+  }
+  .card-say b {
+    font-weight: 600;
+    color: var(--ink);
   }
   .when {
     margin-left: 0.6rem;

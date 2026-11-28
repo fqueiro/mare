@@ -1,0 +1,169 @@
+---
+// The framing questions from tracking.toml, each answered with the numbers that
+// bear on it and a short note on how to read them. No verdicts: the reader judges.
+import { figure } from "../lib/calc";
+import { sparkPath } from "../lib/chart";
+import type { Data, Lang } from "../lib/data";
+import { period, withUnit } from "../lib/format";
+
+interface Props {
+  lang: Lang;
+  data: Data;
+}
+const { lang, data } = Astro.props;
+const byId = new Map(data.series.map((s) => [s.id, s]));
+const qs = data.questions
+  .map((q) => ({
+    q,
+    rows: q.series
+      .map((id) => byId.get(id)!)
+      .map((s) => ({ s, f: figure(s) }))
+      .filter((r) => r.f),
+  }))
+  .filter((x) => x.rows.length);
+const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} perguntas` : `${qs.length === 5 ? "Five" : qs.length} questions`;
+---
+
+{
+  qs.length > 0 && (
+    <section class="questions wrap" id="perguntas" aria-labelledby="q-h">
+      <header class="q-head">
+        <h2 id="q-h" class="display liquid" data-split="section">
+          {title}
+        </h2>
+        <p class="dek" data-reveal="fade">
+          {lang === "pt"
+            ? "O que os números dizem sobre as perguntas que mais se fazem à economia portuguesa."
+            : "What the numbers say about the questions most asked of the Portuguese economy."}
+        </p>
+      </header>
+      <ol class="q-grid">
+        {qs.map(({ q, rows }, i) => {
+          const sp = sparkPath(rows[0].f!.spark, rows[0].s.freq);
+          return (
+            <li class="q" data-reveal="q">
+              <span class="q-n">{String(i + 1).padStart(2, "0")}</span>
+              <h3 class="q-ask display">{q.ask[lang]}</h3>
+              <dl>
+                {rows.map(({ s, f }) => (
+                  <div>
+                    <dt>
+                      <a href={`#s-${s.id}`}>{s.name[lang]}</a>
+                      <small>{period(f!.period, s.freq, lang, "short")}</small>
+                    </dt>
+                    <dd class="num">{withUnit(f!.value, f!.unit, lang, f!.digits)}</dd>
+                  </div>
+                ))}
+              </dl>
+              {sp && (
+                <svg class="q-spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+                  <path d={sp.d} />
+                </svg>
+              )}
+              <p class="q-note">{q.note[lang]}</p>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  )
+}
+
+<style>
+  .questions {
+    padding-block: clamp(56px, 8vw, 110px) clamp(24px, 4vw, 48px);
+  }
+  .q-head {
+    margin-bottom: clamp(24px, 4vw, 44px);
+  }
+  .q-head h2 {
+    font-size: var(--step-4);
+  }
+  .dek {
+    margin-top: 0.6rem;
+    color: var(--ink-2);
+    font-size: var(--step-1);
+    max-width: 60ch;
+  }
+  .q-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    border-top: 2px solid var(--ink);
+  }
+  .q {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 1.4rem 1.4rem 1.6rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .q + .q {
+    padding-left: 1.4rem;
+    border-left: 1px solid var(--rule);
+  }
+  .q-n {
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    color: var(--azul);
+  }
+  .q-ask {
+    font-size: var(--step-2);
+    line-height: 1.1;
+    font-weight: 440;
+    font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 72;
+    text-wrap: balance;
+  }
+  dl {
+    margin: 0;
+  }
+  dl div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px dashed var(--rule);
+  }
+  dt a {
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  dt small {
+    display: block;
+    font-family: var(--f-mono);
+    font-size: 0.66rem;
+    color: var(--ink-3);
+  }
+  dd {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--azul);
+    white-space: nowrap;
+  }
+  .q-spark {
+    width: 100%;
+    height: 38px;
+  }
+  .q-spark path {
+    fill: none;
+    stroke: var(--azul);
+    stroke-width: 1.6;
+    vector-effect: non-scaling-stroke;
+  }
+  .q-note {
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: var(--ink-2);
+  }
+  @media (max-width: 700px) {
+    .q,
+    .q + .q {
+      padding-left: 0;
+      border-left: none;
+    }
+  }
+</style>

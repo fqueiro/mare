@@ -1,0 +1,200 @@
+---
+// The tide table: releases due in the coming weeks, day by day, beside the
+// latest official releases and economy headlines. Headlines and links only.
+import type { Lang, NewsItem, Release } from "../lib/data";
+import { readJSON } from "../lib/data";
+import { ago, MONTHS_SHORT } from "../lib/format";
+
+interface Props {
+  lang: Lang;
+  built: Date;
+}
+const { lang, built } = Astro.props;
+const cal = readJSON<{ items: Release[] } | Release[]>("calendar.json");
+const releases = (Array.isArray(cal) ? cal : (cal?.items ?? [])).filter((r) => r.date >= built.toISOString().slice(0, 10));
+const news = readJSON<{ items: NewsItem[] } | NewsItem[]>("news.json");
+const items = Array.isArray(news) ? news : (news?.items ?? []);
+const official = items.filter((n) => n.kind === "official").slice(0, 8);
+const press = items.filter((n) => n.kind === "press").slice(0, 8);
+
+const WD = { pt: ["Dom.", "Seg.", "Ter.", "Qua.", "Qui.", "Sex.", "Sáb."], en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] };
+const days = new Map<string, Release[]>();
+for (const r of releases.slice(0, 40)) {
+  if (!days.has(r.date)) days.set(r.date, []);
+  days.get(r.date)!.push(r);
+}
+const dayLabel = (d: string) => {
+  const dt = new Date(d + "T12:00:00Z");
+  return { wd: WD[lang][dt.getUTCDay()], day: dt.getUTCDate(), mon: MONTHS_SHORT[lang][dt.getUTCMonth()] };
+};
+const T = {
+  pt: { cal: "Próximas publicações", off: "Comunicados oficiais", press: "Na imprensa" },
+  en: { cal: "Coming up", off: "Official releases", press: "In the press" },
+}[lang];
+---
+
+{
+  (releases.length > 0 || items.length > 0) && (
+    <section class="agenda wrap" id="agenda">
+      {releases.length > 0 && (
+        <div class="col cal" data-reveal="fade">
+          <h2 class="kicker">{T.cal}</h2>
+          <ol class="days">
+            {[...days.entries()].map(([d, rs]) => {
+              const l = dayLabel(d);
+              return (
+                <li class="day">
+                  <p class="date">
+                    <span class="wd">{l.wd}</span>
+                    <span class="dn num">{l.day}</span>
+                    <span class="mo">{l.mon}</span>
+                  </p>
+                  <ul>
+                    {rs.map((r) => (
+                      <li>
+                        <span class="t num">{r.time ?? "—"}</span>
+                        <span class="s">{r.source}</span>
+                        <span class="ti">{lang === "pt" ? r.title_pt : r.title_en}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      )}
+      {official.length > 0 && (
+        <div class="col" data-reveal="fade">
+          <h2 class="kicker">{T.off}</h2>
+          <ul class="news">
+            {official.map((n) => (
+              <li>
+                <p class="meta">
+                  <span class="s off">{n.source}</span> · {ago(n.date, built, lang)}
+                </p>
+                <a href={n.url} rel="noopener nofollow" target="_blank">{n.title}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {press.length > 0 && (
+        <div class="col" data-reveal="fade">
+          <h2 class="kicker">{T.press}</h2>
+          <ul class="news">
+            {press.map((n) => (
+              <li>
+                <p class="meta">
+                  <span class="s">{n.source}</span> · {ago(n.date, built, lang)}
+                </p>
+                <a href={n.url} rel="noopener nofollow" target="_blank">{n.title}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  )
+}
+
+<style>
+  .agenda {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: clamp(24px, 4vw, 56px);
+    padding-block: clamp(48px, 7vw, 96px) clamp(16px, 3vw, 32px);
+  }
+  @media (max-width: 1000px) {
+    .agenda {
+      grid-template-columns: 1fr;
+    }
+  }
+  .col {
+    border-top: 2px solid var(--ink);
+    padding-top: 0.8rem;
+    min-width: 0;
+  }
+  .days,
+  .days ul,
+  .news {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .day {
+    display: grid;
+    grid-template-columns: 3.4rem 1fr;
+    gap: 0.8rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1;
+  }
+  .wd,
+  .mo {
+    font: 0.64rem/1.2 var(--f-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-3);
+  }
+  .dn {
+    font-size: 1.6rem;
+    color: var(--azul);
+    margin: 0.15rem 0;
+  }
+  .day ul li {
+    display: grid;
+    grid-template-columns: 3rem 1fr;
+    gap: 0.1rem 0.6rem;
+    padding: 0.2rem 0;
+    font-size: 0.88rem;
+  }
+  .t {
+    font-size: 0.74rem;
+    color: var(--ink-3);
+    padding-top: 0.15rem;
+  }
+  .day .s {
+    grid-column: 2;
+    font: 600 0.62rem/1.2 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+  .ti {
+    grid-column: 2;
+  }
+  .news li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .meta {
+    font: 0.66rem/1.4 var(--f-mono);
+    letter-spacing: 0.06em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+  }
+  .meta .s {
+    font-weight: 600;
+  }
+  .meta .off {
+    color: var(--azul);
+  }
+  .news a {
+    font-family: var(--f-display);
+    font-size: 1.02rem;
+    line-height: 1.3;
+    text-decoration: none;
+    font-variation-settings: "opsz" 24;
+  }
+  .news a:hover {
+    color: var(--azul);
+    text-decoration: underline;
+  }
+</style>

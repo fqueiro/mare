@@ -1,12 +1,16 @@
 ---
 import Base from "../layouts/Base.astro";
-import { load, type Lang } from "../lib/data";
+import { latestBriefing, load, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
+import Agenda from "./Agenda.astro";
 import Calcada from "./Calcada.astro";
 import Footer from "./Footer.astro";
 import Lead from "./Lead.astro";
 import Masthead from "./Masthead.astro";
+import Questions from "./Questions.astro";
 import Section from "./Section.astro";
+import Spotlight from "./Spotlight.astro";
+import Ticker from "./Ticker.astro";
 import Tiles from "./Tiles.astro";
 
 interface Props {
@@ -15,16 +19,22 @@ interface Props {
 const { lang } = Astro.props;
 const data = load();
 const built = new Date();
+const briefing = latestBriefing(built);
 const present = SECTIONS.filter((s) => data.series.some((x) => x.section === s));
 ---
 
 <Base lang={lang}>
   <Masthead lang={lang} data={data} built={built} />
+  <Ticker lang={lang} />
   <main>
-    <Lead lang={lang} data={data} />
+    <Lead lang={lang} data={data} built={built} briefing={briefing} />
     <Calcada id="c1" />
+    {briefing && <Spotlight lang={lang} data={data} briefing={briefing} />}
     <Tiles lang={lang} data={data} built={built} />
+    <Questions lang={lang} data={data} />
     {present.map((id, i) => <Section id={id} index={i + 1} lang={lang} data={data} built={built} />)}
+    <Calcada id="c2" />
+    <Agenda lang={lang} built={built} />
   </main>
   <Footer lang={lang} />
 </Base>
