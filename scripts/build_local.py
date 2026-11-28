@@ -56,13 +56,16 @@ def run(cmd: str, cwd: Path, env: dict | None = None) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", type=Path, default=OUT / "data")
+    ap.add_argument("--build", type=Path, default=BUILD,
+                    help="the build folder; give each concurrent builder its own (default %(default)s)")
     a = ap.parse_args()
     if not (a.data / "status.json").exists():
         sys.exit(f"{a.data} has no status.json: fetch first (uv run python -m mare.fetch --data {a.data})")
-    BUILD.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(ROOT / "tracking.toml", BUILD / "tracking.toml")
-    mirror(ROOT / "site", BUILD / "site")
-    site = BUILD / "site"
+    build = a.build
+    build.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ROOT / "tracking.toml", build / "tracking.toml")
+    mirror(ROOT / "site", build / "site")
+    site = build / "site"
     lock = hashlib.sha256((site / "package-lock.json").read_bytes()).hexdigest()
     stamp = site / "node_modules" / ".lock-sha256"
     if not stamp.exists() or stamp.read_text() != lock:
