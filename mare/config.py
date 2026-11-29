@@ -1,5 +1,6 @@
 """Read and validate tracking.toml, the file that says what the dashboard tracks."""
 
+import re
 import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -9,13 +10,19 @@ from . import periods
 ROOT = Path(__file__).resolve().parent.parent
 TRACKING = ROOT / "tracking.toml"
 
-SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "outlook")
+SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration",
+            "outlook")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
-         "pct_eu", "gwh", "eur_l", "eur_mwh")
+         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn")
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
+# The sub-headings of a long section, in page order; their labels are in the site's i18n.
+GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade", "outcomes")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
-OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure")
+OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
+            "group", "aside")
+# {id} in an aside is that series' latest value; {id.period} its latest period.
+ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period)?\}")
 
 
 @dataclass(frozen=True)
@@ -38,6 +45,9 @@ class Series:
     refs: list = field(default_factory=list)
     explain: dict = field(default_factory=dict)
     measure: dict = field(default_factory=dict)
+    digits: int | None = None
+    group: str = ""
+    aside: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -54,9 +64,12 @@ class Tracking:
     countries: dict[str, list[str]]
     questions: list[Question] = field(default_factory=list)
 
-    @property
-    def comparators(self) -> list[str]:
-        return [c for group in self.countries.values() for c in group]
+    def comparators(self, s: Series) -> list[str]:
+        """The countries a compare = true series fetches: the European ones and
+        its reference line, the euro area unless its fetch names another
+        (ref = "EU", "OECD") or none (ref = "none")."""
+        ref = s.fetch.get("ref", "EA")
+        return list(self.countries["europe"]) + ([] if ref == "none" else [ref])
 
     def get(self, sid: str) -> Series:
         for s in self.series:
@@ -84,6 +97,12 @@ def _series(raw: dict) -> Series:
             raise ValueError(f"series {sid}: each ref needs a numeric value and a label in pt and en")
     if "explain" in raw and set(raw["explain"]) != {"pt", "en"}:
         raise ValueError(f"series {sid}: explain needs exactly pt and en")
+    if "aside" in raw and set(raw["aside"]) != {"pt", "en"}:
+        raise ValueError(f"series {sid}: aside needs exactly pt and en")
+    if "digits" in raw and (not isinstance(raw["digits"], int) or not 0 <= raw["digits"] <= 3):
+        raise ValueError(f"series {sid}: digits must be a whole number from 0 to 3")
+    if "group" in raw and raw["group"] not in GROUPS:
+        raise ValueError(f"series {sid}: group = {raw['group']!r}, expected one of {GROUPS}")
     # What a number shown away from its chart is ("variação homóloga", "% do PIB"):
     # every series with a card has one.
     if not raw.get("hide") and ("measure" not in raw or set(raw["measure"]) != {"pt", "en"}):
@@ -109,7 +128,15 @@ def load(path: Path = TRACKING) -> Tracking:
     if dupes:
         raise ValueError(f"{path.name}: duplicate series ids {sorted(dupes)}")
     by_id = {s.id: s for s in series}
+    refs = raw["countries"].get("reference", [])
     for s in series:
+        ref = s.fetch.get("ref", "EA")
+        if s.compare and ref != "none" and ref not in refs:
+            raise ValueError(f"series {s.id}: ref = {ref!r} is not in [countries] reference {refs}")
+        for text in s.aside.values():
+            unknown = [m.group(1) for m in ASIDE_FIELD.finditer(text) if m.group(1) not in by_id]
+            if unknown:
+                raise ValueError(f"series {s.id}: aside names unknown series {unknown}")
         if s.peers:
             p = by_id.get(s.peers)
             if not p or not p.compare or p.freq != s.freq or s.compare:

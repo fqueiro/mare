@@ -7,6 +7,8 @@ Each module defines
     fetch(series, geos) -> {geo: [(period, value), ...]}
 
 with periods in the canonical form of `mare.periods`, sorted, Portugal under "PT".
+A module whose credit depends on the spec (a reference file names its source)
+also defines credit(spec) -> str, which the page shows instead of NAME.
 `geos` lists the comparator countries when the series has `compare = true`, else
 it is empty. A source that cannot deliver what the spec asks for raises.
 

@@ -6,7 +6,9 @@ A series' problem (an error or an overdue value) fails the run once it has
 lasted into a second run, so a passing outage at a source (INE answers 502 a
 few times a day) does not send an email; this grace of one run is an exception
 to the no-fallback rule that the owner approved. It fails only once: the problem is then
-marked notified in status.json, and later runs pass while it lasts. Run this
+marked notified in status.json, and later runs pass while it lasts. A series
+entered by hand (fetch manual = true) is listed in the issue but never fails
+the run. Run this
 before the data are committed, so the mark is saved with them; the workflow
 fails at its end, after the site is deployed, when this exits 1.
 
@@ -31,10 +33,16 @@ def main() -> None:
     a = ap.parse_args()
     path = a.data / "status.json"
     status = json.loads(path.read_text(encoding="utf-8"))
-    names = {s.id: s.name["en"] for s in config.load().series}
+    tracked = config.load().series
+    names = {s.id: s.name["en"] for s in tracked}
+    # Values the owner enters by hand (fetch manual = true) are a reminder in the
+    # issue when late, never a failed run: no fetch can bring them in.
+    manual = {s.id for s in tracked if s.fetch.get("manual")}
     problems = {k: v for k, v in status.items() if v["state"] != "ok"}
     # Lasted into a second run (began before this one) and not yet reported.
-    new = [k for k, v in problems.items() if v.get("since", "") < a.since and not v.get("notified")]
+    new = [
+        k for k, v in problems.items() if v.get("since", "") < a.since and not v.get("notified") and k not in manual
+    ]
     for k in new:
         status[k]["notified"] = True
     if new:
@@ -52,6 +60,8 @@ def main() -> None:
             lines += ["| Series | State | Since | Latest period | Detail |", "|---|---|---|---|---|"]
             for k, v in problems.items():
                 detail = v.get("message", "").replace("|", "/")
+                if k in manual:
+                    detail = f"entered by hand: update the reference file. {detail}"
                 lines.append(
                     f"| {names.get(k, k)} (`{k}`) | {v['state']} | {v.get('since', '')[:16]} "
                     f"| {v.get('last_period', '-')} | {detail} |"

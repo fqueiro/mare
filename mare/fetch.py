@@ -138,9 +138,10 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
         try:
             old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
             src = module(s.fetch["source"])
-            values = src.fetch(s, tracking.comparators if s.compare else [])
+            values = src.fetch(s, tracking.comparators(s) if s.compare else [])
             validate(s.id, values, old)
-            source = {"name": src.NAME, "url": src.page(s.fetch)}
+            name = src.credit(s.fetch) if hasattr(src, "credit") else src.NAME
+            source = {"name": name, "url": src.page(s.fetch)}
             if src is derived:
                 names = sorted({module(tracking.get(i).fetch["source"]).NAME for i in derived.inputs(s.fetch)})
                 source = {"name": " + ".join(names), "url": source["url"], "derived": True}
