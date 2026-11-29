@@ -12,6 +12,7 @@ import {
   allBriefings,
   ARCHIVE,
   base,
+  cardOf,
   detailPath,
   other,
   paragraphs,
@@ -87,7 +88,7 @@ const built = new Date();
         b.topics.map((tp, i) => {
           // The first series with data are charted under the text; the rest are links.
           const charts = topicCharts(tp.series);
-          const links = seriesLinks(tp.series.filter((id) => !charts.some((s) => s.id === id)), lang);
+          const links = seriesLinks(tp.series.filter((id) => !charts.some((s) => s.id === cardOf(id)?.id)), lang);
           const anchor = `${S.topicAnchor}-${i + 1}`;
           return (
             <article class="b-topic" id={anchor} aria-labelledby={`${anchor}-h`}>

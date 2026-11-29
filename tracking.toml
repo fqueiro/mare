@@ -516,6 +516,8 @@ fetch = { source = "eurostat", dataset = "earn_mw_avgr2", filters = { unit = "PC
 id = "cpi"
 section = "prices"
 headline = true
+# The other countries' lines are the harmonised index (hicp), which ranks Portugal on its own HICP.
+peers = "hicp"
 name = { pt = "Inflação (IPC)", en = "Inflation (CPI)" }
 note = { pt = "Índice de preços no consumidor, variação homóloga, %", en = "Consumer price index, change on a year earlier, %" }
 measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
@@ -526,13 +528,15 @@ lag = 21
 topics = ["inflação", "preços", "custo de vida", "IPC", "inflation", "prices", "cost of living"]
 say = { pt = "a inflação", en = "inflation" }
 refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
-explain = { pt = "O índice de preços no consumidor do INE mede o custo de um cabaz de bens e serviços típico das famílias; aqui mostra-se a sua variação homóloga, face ao mesmo mês do ano anterior, em %. Uma taxa positiva significa preços mais altos do que há um ano. A inflação reduz o que salários, pensões e poupanças compram.", en = "INE's consumer price index measures the cost of a basket of goods and services typical of household spending; this is its change on the same month a year earlier, in %. A positive rate means prices are higher than a year before. Inflation erodes what wages, pensions and savings can buy." }
+explain = { pt = "O índice de preços no consumidor do INE mede o custo de um cabaz de bens e serviços típico das famílias; aqui mostra-se a sua variação homóloga, face ao mesmo mês do ano anterior, em %. Uma taxa positiva significa preços mais altos do que há um ano, o que reduz o que salários, pensões e poupanças compram. As linhas dos outros países e da área do euro são o índice harmonizado (IHPC), com regras comuns na UE e o objectivo de 2% do BCE; difere do IPC em poucas décimas, e a posição de Portugal mede-se no seu IHPC.", en = "INE's consumer price index measures the cost of a basket of goods and services typical of household spending; this is its change on the same month a year earlier, in %. A positive rate means prices are higher than a year before, which erodes what wages, pensions and savings can buy. The other countries' and the euro area's lines are the harmonised index (HICP), with rules common across the EU and the ECB's 2% target; it differs from the CPI by a few tenths, and Portugal's place is measured on its HICP." }
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "T" } }
 
 [[series]]
 id = "cpi_core"
 section = "prices"
 headline = false
+# Hidden: the core card is the harmonised measure (core_hicp), defined alike in every country.
+hide = true
 name = { pt = "Inflação subjacente", en = "Core inflation" }
 note = { pt = "IPC excepto produtos alimentares não transformados e energéticos, variação homóloga, %", en = "CPI excluding unprocessed food and energy, change on a year earlier, %" }
 measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
@@ -549,6 +553,8 @@ fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "002" 
 id = "hicp"
 section = "prices"
 headline = false
+# Hidden: its comparator lines are drawn on the CPI card (cpi peers = "hicp").
+hide = true
 name = { pt = "Inflação harmonizada (IHPC)", en = "Harmonised inflation (HICP)" }
 note = { pt = "Variação homóloga, %", en = "Change on a year earlier, %" }
 measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
@@ -613,38 +619,6 @@ explain = { pt = "A variação homóloga dos preços no consumidor dos alimentos
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "005" } }
 
 [[series]]
-id = "cpi_food_processed"
-section = "prices"
-headline = false
-name = { pt = "Alimentos transformados", en = "Processed food" }
-note = { pt = "IPC, produtos alimentares transformados, variação homóloga, %", en = "CPI, processed food, change on a year earlier, %" }
-measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
-unit = "pct"
-show = "level"
-freq = "M"
-lag = 21
-topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
-say = { pt = "a inflação dos alimentos transformados", en = "processed food inflation" }
-explain = { pt = "A variação homóloga dos preços no consumidor dos alimentos transformados, como o pão, os lacticínios e outros alimentos preparados pela indústria, em %, no IPC do INE. Mexem-se mais devagar do que os alimentos frescos, porque reflectem com atraso os custos das matérias-primas, da energia e dos salários. A alimentação é uma despesa essencial de todas as famílias.", en = "The change in consumer prices of processed food, such as bread, dairy products and other foods prepared by industry, on the same month a year earlier, in %, from INE's CPI. They move more slowly than fresh food, passing on the costs of ingredients, energy and wages with a delay. Food is an essential expense for every household." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "006" } }
-
-[[series]]
-id = "cpi_goods"
-section = "prices"
-headline = false
-name = { pt = "Preços dos bens", en = "Goods prices" }
-note = { pt = "IPC, bens, variação homóloga, %", en = "CPI, goods, change on a year earlier, %" }
-measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
-unit = "pct"
-show = "level"
-freq = "M"
-lag = 21
-topics = ["bens", "preços", "inflação", "goods", "prices", "inflation"]
-say = { pt = "a inflação dos bens", en = "goods inflation" }
-explain = { pt = "A variação homóloga dos preços no consumidor dos bens, da alimentação e dos combustíveis ao vestuário e aos automóveis, em %, no IPC do INE. Muitos bens são transaccionados entre países, e os seus preços seguem as matérias-primas, a taxa de câmbio do euro e os custos de importação. A comparação com os serviços mostra de onde vem a inflação.", en = "The change in consumer prices of goods, from food and fuel to clothes and cars, on the same month a year earlier, in %, from INE's CPI. Many goods are traded across borders, so their prices follow commodity prices, the euro's exchange rate and import costs. Comparing them with services shows where inflation comes from." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "008" } }
-
-[[series]]
 id = "cpi_services"
 section = "prices"
 headline = false
@@ -688,27 +662,10 @@ show = "level"
 freq = "W"
 lag = 10
 compare = true
-topics = ["combustíveis", "gasóleo", "preço dos combustíveis", "ISP", "fuel prices", "diesel"]
+topics = ["combustíveis", "gasóleo", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "diesel", "petrol"]
 say = { pt = "o preço do gasóleo", en = "the price of diesel" }
 explain = { pt = "O preço médio de venda ao público do gasóleo rodoviário em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. Como combustível dos camiões e de muitos automóveis, pesa nos custos de transporte.", en = "The average pump price of road diesel in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. As the fuel of lorries and many cars, it feeds into transport costs." }
 fetch = { source = "wob", product = "diesel" }
-
-[[series]]
-id = "petrol95"
-section = "prices"
-headline = false
-name = { pt = "Gasolina 95", en = "Petrol 95" }
-note = { pt = "Preço médio de venda ao público da gasolina sem chumbo 95, com impostos, à segunda-feira, €/litro", en = "Average pump price of unleaded 95 petrol, taxes included, on Mondays, €/litre" }
-measure = { pt = "preço final, com impostos", en = "pump price, with taxes" }
-unit = "eur_l"
-show = "level"
-freq = "W"
-lag = 10
-compare = true
-topics = ["combustíveis", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "petrol"]
-say = { pt = "o preço da gasolina", en = "the price of petrol" }
-explain = { pt = "O preço médio de venda ao público da gasolina sem chumbo 95 em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. O boletim usa o mesmo método em toda a UE.", en = "The average pump price of unleaded 95 petrol in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. The bulletin uses the same method in every EU country." }
-fetch = { source = "wob", product = "euro95" }
 
 [[series]]
 id = "ppi_domestic"
@@ -2067,8 +2024,8 @@ note = { pt = "Crescimento homólogo do PIB em Portugal e na área do euro, e o 
 [[question]]
 id = "inflation"
 ask = { pt = "A inflação está de volta aos 2%?", en = "Is inflation back at 2%?" }
-series = ["cpi", "cpi_core", "hicp:EA"]
-note = { pt = "O objectivo do BCE é uma inflação de 2% no médio prazo, medida pelo IHPC da área do euro. A inflação subjacente exclui a energia e os alimentos não transformados, os preços mais voláteis.", en = "The ECB aims at 2% inflation over the medium term, measured by the euro-area HICP. Core inflation leaves out energy and unprocessed food, the most volatile prices." }
+series = ["cpi", "core_hicp", "hicp:EA"]
+note = { pt = "O objectivo do BCE é uma inflação de 2% no médio prazo, medida pelo IHPC da área do euro. A inflação subjacente exclui a energia, a alimentação, as bebidas alcoólicas e o tabaco, os preços mais voláteis.", en = "The ECB aims at 2% inflation over the medium term, measured by the euro-area HICP. Core inflation leaves out energy, food, alcohol and tobacco, the most volatile prices." }
 
 [[question]]
 id = "housing"

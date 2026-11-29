@@ -176,29 +176,35 @@ export function paragraphs(text: string): string[] {
     .filter(Boolean);
 }
 
+/** The card that shows a series: its own, or for a hidden series the card that
+ *  borrows its lines (peers), as the HICP's are drawn on the CPI card. */
+export function cardOf(id: string): Series | undefined {
+  const all = load().series;
+  const s = all.find((x) => x.id === id);
+  if (!s || !s.hide) return s;
+  return all.find((x) => x.peers === id && !x.hide);
+}
+
 /**
- * The tracked series a topic names that have a card on the front page, with
- * links to it. Hidden series have no card, and an old briefing may name a
+ * The cards on the front page for the tracked series a topic names, with
+ * links to them. A hidden series links to the card that draws its lines, if
+ * any; other hidden series have no card, and an old briefing may name a
  * series since removed from tracking.toml; those are left out rather than
  * stopping the build, since a briefing, once published, is not rewritten.
  */
 export function seriesLinks(ids: string[], lang: Lang): { id: string; name: string; href: string }[] {
-  const byId = new Map(load().series.map((s) => [s.id, s]));
   const sections: readonly string[] = SECTIONS;
-  return [...new Set(ids)].flatMap((id) => {
-    const s = byId.get(id);
+  return [...new Set(ids.map(cardOf))].flatMap((s) => {
     if (!s || s.hide || !sections.includes(s.section)) return [];
-    return [{ id, name: s.name[lang], href: `${base}${PATHS.home[lang]}#s-${id}` }];
+    return [{ id: s.id, name: s.name[lang], href: `${base}${PATHS.home[lang]}#s-${s.id}` }];
   });
 }
 
-/** The series whose charts a topic shows under its text: the first two it names that have a card and data. */
+/** The cards whose charts a topic shows under its text: the first two it names that have a card and data. */
 export const TOPIC_CHARTS = 2;
 export function topicCharts(ids: string[]): Series[] {
-  const byId = new Map(load().series.map((s) => [s.id, s]));
   const sections: readonly string[] = SECTIONS;
-  return [...new Set(ids)]
-    .map((id) => byId.get(id))
+  return [...new Set(ids.map(cardOf))]
     .filter((s): s is Series => !!s && !s.hide && sections.includes(s.section) && (s.values.PT ?? []).length > 1)
     .slice(0, TOPIC_CHARTS);
 }
