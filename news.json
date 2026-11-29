@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-29T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Setor segurador vai ter que responder aos riscos de ciberataques\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/setor-segurador-vai-ter-que-responder-aos-riscos-de-ciberataques"
+  },
+  {
    "date": "2026-11-29T11:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -143,14 +151,6 @@
    "lang": "pt",
    "title": "Governo \"perde liberdade\" no desconto do ISP após alterações ao OE",
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-perde-liberdade-no-desconto-do-isp-apos-alteracoes-ao-oe"
-  },
-  {
-   "date": "2026-11-28T19:29:34Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Isaltino promete apresentar em seis meses reformas em áreas essenciais",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/isaltino-promete-apresentar-em-seis-meses-reformas-em-areas-essenciais"
   },
   {
    "date": "2026-11-28T17:01:12Z",
@@ -382,13 +382,13 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "ValueError: no XML element in the answer"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "ValueError: no XML element in the answer"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
   }
  ]
 }
