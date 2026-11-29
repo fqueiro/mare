@@ -1,11 +1,13 @@
 // Where Portugal stands among the comparator countries, in words, for the cards
-// that draw them: its rank from the highest value down and its gap to the euro
-// area. Ranked on the comparator source's own Portuguese value (Eurostat's, for a
-// card whose Portuguese line comes from a national source), at the latest period
-// that most countries have published, which the sentence names.
+// that draw them: its rank from the highest value down and its gap to the chart's
+// reference line (the euro area, the EU or the OECD average). Ranked on the
+// comparator source's own Portuguese value (Eurostat's, for a card whose
+// Portuguese line comes from a national source), at the latest period that most
+// countries have published, which the sentence names.
 import { charted } from "./chart";
 import type { Data, Lang, Series } from "./data";
 import { num, period, withUnit } from "./format";
+import { REF_PHRASE } from "./i18n";
 
 // The period used is the latest at which at least this share of the countries
 // have a value; the newest month often has only a few.
@@ -57,14 +59,13 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
           ? `${num(Math.abs(d), lang, digits)} p.p.`
           : `${num(Math.abs(d), lang, digits)} pp`
         : withUnit(Math.abs(d), unit === "index" ? "pts" : unit, lang, digits);
+      const ph = REF_PHRASE[ref!][lang];
       gap =
         Math.abs(d) < 0.5 * 10 ** -digits
-          ? lang === "pt"
-            ? ", igual ao da área do euro"
-            : ", level with the euro area"
+          ? `, ${ph.level}`
           : lang === "pt"
-            ? `, ${size} ${d > 0 ? "acima" : "abaixo"} da área do euro`
-            : `, ${size} ${d > 0 ? "above" : "below"} the euro area`;
+            ? `, ${size} ${d > 0 ? "acima" : "abaixo"} ${ph.of}`
+            : `, ${size} ${d > 0 ? "above" : "below"} ${ph.of}`;
     }
     const by = s.peers && src.source ? (lang === "pt" ? ` (dados do ${src.source.name})` : ` (${src.source.name} data)`) : "";
     return lang === "pt"

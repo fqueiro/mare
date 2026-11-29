@@ -9,7 +9,7 @@ import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
 import { comparators, type Data, type Lang, type Series } from "../lib/data";
 import { axisLabel, num, period, unitHead, unitTail } from "../lib/format";
-import { COUNTRY, T } from "../lib/i18n";
+import { COUNTRY, REF_PHRASE, T } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
@@ -29,13 +29,19 @@ const resolve = (ref: string): { s: Series; label: string; card: Series } => {
   return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, card };
 };
 const tr = T[lang];
-// The legend of an opened chart: the euro area and the band, when it has them.
+// The legend of an opened chart: its reference line and the band, when it has them.
 const legend = (card: Series) => {
-  const n = comparators(card, data).filter(([g]) => !(data.countries.reference ?? []).includes(g)).length;
+  const refs = data.countries.reference ?? [];
+  const all = comparators(card, data);
+  const n = all.filter(([g]) => !refs.includes(g)).length;
   if (!n) return "";
+  const ref = all.find(([g]) => refs.includes(g))?.[0];
+  const band = tr.band.replace("{n}", String(n));
+  if (!ref) return lang === "pt" ? `Portugal a azul; a faixa: ${band}.` : `Portugal in blue; the band: ${band}.`;
+  const the = REF_PHRASE[ref][lang].the;
   return lang === "pt"
-    ? `Portugal a azul, área do euro a tracejado; a faixa: ${tr.band.replace("{n}", String(n))}.`
-    : `Portugal in blue, the euro area dashed; the band: ${tr.band.replace("{n}", String(n))}.`;
+    ? `Portugal a azul, ${the} a tracejado; a faixa: ${band}.`
+    : `Portugal in blue, ${the} dashed; the band: ${band}.`;
 };
 const qs = data.questions
   .map((q) => ({

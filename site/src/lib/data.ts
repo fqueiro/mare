@@ -50,6 +50,12 @@ export interface Series {
   explain?: Record<Lang, string>;
   /** What a number shown away from its chart is ("variação homóloga"); every series with a card has one. */
   measure: Record<Lang, string>;
+  /** Decimals shown, where the unit's default does not suit. */
+  digits?: number;
+  /** The sub-heading the card sits under in a long section (tracking.toml `group`). */
+  group?: string;
+  /** A sentence under the chart, {id} filled with that series' latest value (lib/aside.ts). */
+  aside?: Record<Lang, string>;
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;

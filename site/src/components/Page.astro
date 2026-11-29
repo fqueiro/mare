@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import Accounting from "./Accounting.astro";
 import { latestBriefing, load, readTOML, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
 import Agenda from "./Agenda.astro";
@@ -48,6 +49,11 @@ const wave = ridgeData("hicp", data);
           {id === "prices" && wave && (
             <div slot="top" data-reveal="ridges">
               <Ridges r={wave} data={data} lang={lang} title={lang === "pt" ? "A onda da inflação na Europa" : "Europe's inflation wave"} />
+            </div>
+          )}
+          {id === "longrun" && (
+            <div slot="top">
+              <Accounting data={data} lang={lang} />
             </div>
           )}
           {id === "markets" && <Ratings lang={lang} built={built} />}

@@ -68,6 +68,7 @@ export function yoy(obs: Obs[], freq: Freq): Obs[] {
 }
 
 export function digitsFor(s: Series): number {
+  if (s.digits !== undefined) return s.digits;
   // Market rates and spreads move in basis points, so they show two decimals.
   if ((s.unit === "pct" || s.unit === "pp") && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
   if (s.unit === "eur_l") return 3;
@@ -132,6 +133,15 @@ export function figure(s: Series): Figure | null {
       const prevYear = String(+p.slice(0, 4) - 1);
       const ref = [...pt].reverse().find(([q]) => q.startsWith(prevYear));
       if (ref && ref[1] !== 0) deltas.push({ value: (v / ref[1] - 1) * 100, unit: "pct", basis: "ytd" });
+    }
+  } else if (s.unit === "days" || s.unit === "score") {
+    // Court times and test scores move by their own unit. PISA's rounds are
+    // three or four years apart, so a score is compared with the round before.
+    if (s.unit === "score") {
+      if (last > 0) deltas.push({ value: v - pt[last - 1][1], unit: s.unit, basis: "prev" });
+    } else {
+      const b = yearBefore(pt, s.freq, last);
+      if (b) deltas.push({ value: v - b[1], unit: s.unit, basis: "year" });
     }
   } else {
     if (last > 0 && pt[last - 1][1] !== 0 && s.freq !== "A")

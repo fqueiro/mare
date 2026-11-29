@@ -13,12 +13,15 @@ export interface PlotMeta {
   /** The unit and decimals of the values as charted, for the tooltip. */
   unit: string;
   digits: number;
+  /** Names for lines that are not countries (the long-run section's factors); else COUNTRY. */
+  names?: Record<string, string>;
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
 export function plotHTML(m: ChartModel, meta: PlotMeta): string {
   const { id, lang } = meta;
+  const name = (g: string) => meta.names?.[g] ?? COUNTRY[g]?.[lang] ?? g;
   const step = m.yTicks.length > 1 ? Math.abs(m.yTicks[1].v - m.yTicks[0].v) : 1;
   const tickDigits = Math.max(0, Math.min(2, -Math.floor(Math.log10(step) + 1e-9)));
   const hover = {
@@ -27,7 +30,7 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
     digits: meta.digits,
     freq: meta.freq,
     lang,
-    names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, COUNTRY[g]?.[lang] ?? g])),
+    names: Object.fromEntries(Object.keys(m.hover.s).map((g) => [g, name(g)])),
   };
   // Named countries are labelled at the end of their lines, nudged apart (and
   // away from Portugal's end) so that labels never overlap.
@@ -40,7 +43,7 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
       let y = l.end!.y;
       while (taken.some((u) => Math.abs(u - y) < GAP)) y += 1;
       taken.push(y);
-      return `<span class="nl" style="left:${l.end!.x.toFixed(1)}%;top:${y.toFixed(1)}%">${esc(COUNTRY[l.geo]?.[lang] ?? l.geo)}</span>`;
+      return `<span class="nl" style="left:${l.end!.x.toFixed(1)}%;top:${y.toFixed(1)}%">${esc(name(l.geo))}</span>`;
     })
     .join("");
   // "<" never appears raw inside the script element.

@@ -2,7 +2,9 @@
 // perspectivas, sector), as the owner chose for the site.
 import type { Lang } from "./data";
 
-export const SECTIONS = ["activity", "labour", "prices", "housing", "markets", "public", "external", "outlook"] as const;
+export const SECTIONS = [
+  "activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration", "outlook",
+] as const;
 
 export const T = {
   pt: {
@@ -19,10 +21,12 @@ export const T = {
       housing: "Habitação",
       markets: "Juros e mercados",
       public: "Contas públicas",
-      external: "Exterior e convergência",
+      external: "Contas com o exterior",
+      longrun: "Crescimento de longo prazo",
+      migration: "Migrações",
       outlook: "Perspectivas",
     },
-    // The section bar's labels, short enough for all eight to fit on a desk.
+    // The section bar's labels, short enough for all of them to fit on a wide desk.
     sectionsShort: {
       activity: "Actividade",
       labour: "Emprego",
@@ -31,6 +35,8 @@ export const T = {
       markets: "Mercados",
       public: "Contas públicas",
       external: "Exterior",
+      longrun: "Longo prazo",
+      migration: "Migrações",
       outlook: "Perspectivas",
     },
     deks: {
@@ -40,13 +46,24 @@ export const T = {
       housing: "Preços, rendas e o custo do crédito à habitação.",
       markets: "O custo da dívida, a Euribor e a bolsa.",
       public: "Saldo orçamental e dívida pública.",
-      external: "Contas com o exterior e a distância à média europeia.",
+      external: "Comércio, balança corrente e o que o país deve ao exterior.",
+      longrun: "De onde vem a distância à média europeia: produtividade, capital, educação, empresas e instituições.",
+      migration: "Quem chega, quem parte e com que escolaridade.",
       outlook: "O que esperam o Governo, o Banco de Portugal e as instituições internacionais.",
+    },
+    // Sub-headings of the long-run section (tracking.toml `group`).
+    groups: {
+      capital: "Capital",
+      skills: "Educação",
+      firms: "Empresas e empresários",
+      institutions: "Instituições",
+      people: "Demografia",
+      trade: "Abertura ao exterior",
+      outcomes: "Rendimento e desigualdade",
     },
     basis: { prev: "face ao período anterior", year: "num ano", ytd: "desde o início do ano" },
     basisShort: { prev: "no período", year: "num ano", ytd: "no ano" },
     basisDaily: { prev: "no dia" },
-    euroArea: "Área do euro",
     band: "{n} economias europeias, 80% centrais",
     namedKey: "País que trocou de lugar com Portugal",
     namedAbove: "Abaixo de Portugal em {year}, acima no último ano: {list}.",
@@ -63,7 +80,7 @@ export const T = {
     languageHref: "en/",
     theme: "Mudar tema",
     footer:
-      "Dados do INE, do Banco de Portugal, do Eurostat e do BCE, recolhidos automaticamente várias vezes por dia. Cada série mostra a data do último valor publicado.",
+      "Dados do INE, do Banco de Portugal, do Eurostat, do BCE, da OCDE e do Instituto Europeu de Patentes, recolhidos automaticamente várias vezes por dia; os tempos da justiça são actualizados à mão, uma vez por ano. Cada série mostra a data do último valor publicado.",
     code: "Código e dados",
     nav: "Secções",
     calendar: "Calendário",
@@ -97,7 +114,9 @@ export const T = {
       housing: "Housing",
       markets: "Rates and markets",
       public: "Public finances",
-      external: "External and convergence",
+      external: "External accounts",
+      longrun: "Long-run growth",
+      migration: "Migration",
       outlook: "Outlook",
     },
     sectionsShort: {
@@ -108,6 +127,8 @@ export const T = {
       markets: "Markets",
       public: "Public finances",
       external: "External",
+      longrun: "Long run",
+      migration: "Migration",
       outlook: "Outlook",
     },
     deks: {
@@ -117,13 +138,23 @@ export const T = {
       housing: "Prices, rents and the cost of a mortgage.",
       markets: "The cost of public debt, Euribor and the stock market.",
       public: "The budget balance and public debt.",
-      external: "External accounts and the distance to the European average.",
+      external: "Trade, the current account and what the country owes abroad.",
+      longrun: "Where the gap to the European average comes from: productivity, capital, schooling, firms and institutions.",
+      migration: "Who arrives, who leaves, and with what schooling.",
       outlook: "What the Government, Banco de Portugal and international institutions expect.",
+    },
+    groups: {
+      capital: "Capital",
+      skills: "Education",
+      firms: "Firms and employers",
+      institutions: "Institutions",
+      people: "Demography",
+      trade: "Openness",
+      outcomes: "Income and inequality",
     },
     basis: { prev: "on the previous period", year: "on a year earlier", ytd: "since the start of the year" },
     basisShort: { prev: "on the period", year: "in a year", ytd: "this year" },
     basisDaily: { prev: "on the day" },
-    euroArea: "Euro area",
     band: "{n} European economies, middle 80%",
     namedKey: "A country that changed places with Portugal",
     namedAbove: "Below Portugal in {year}, above it in the latest year: {list}.",
@@ -140,7 +171,7 @@ export const T = {
     languageHref: "",
     theme: "Switch theme",
     footer:
-      "Data from INE, Banco de Portugal, Eurostat and the ECB, collected automatically several times a day. Each series shows the date of its latest published value.",
+      "Data from INE, Banco de Portugal, Eurostat, the ECB, the OECD and the European Patent Office, collected automatically several times a day; court times are updated by hand once a year. Each series shows the date of its latest published value.",
     code: "Code and data",
     nav: "Sections",
     calendar: "Calendar",
@@ -181,5 +212,23 @@ export const COUNTRY: Record<string, Record<Lang, string>> = {
   LT: { pt: "Lituânia", en: "Lithuania" },
   EE: { pt: "Estónia", en: "Estonia" },
   EA: { pt: "Área do euro", en: "Euro area" },
+  EU: { pt: "União Europeia", en: "European Union" },
+  OECD: { pt: "Média da OCDE", en: "OECD average" },
   EU27_2020: { pt: "União Europeia", en: "European Union" },
+};
+
+/** The reference line in a sentence: "a área do euro a tracejado", "abaixo da área do euro", "below the OECD average". */
+export const REF_PHRASE: Record<string, Record<Lang, { the: string; of: string; level: string }>> = {
+  EA: {
+    pt: { the: "a área do euro", of: "da área do euro", level: "igual ao da área do euro" },
+    en: { the: "the euro area", of: "the euro area", level: "level with the euro area" },
+  },
+  EU: {
+    pt: { the: "a UE", of: "da UE", level: "igual ao da UE" },
+    en: { the: "the EU", of: "the EU", level: "level with the EU" },
+  },
+  OECD: {
+    pt: { the: "a média da OCDE", of: "da média da OCDE", level: "igual à média da OCDE" },
+    en: { the: "the OECD average", of: "the OECD average", level: "level with the OECD average" },
+  },
 };

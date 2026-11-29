@@ -14,6 +14,11 @@ const { id, index, lang, data, built } = Astro.props;
 const tr = T[lang];
 const list = data.series.filter((s) => s.section === id && !s.hide);
 const key = id as keyof typeof tr.sections;
+// A sub-heading opens each new group (tracking.toml `group`), in the file's order.
+const items = list.map((s, i) => ({
+  s,
+  head: s.group && s.group !== list[i - 1]?.group ? (s.group as keyof typeof tr.groups) : null,
+}));
 ---
 
 <section class="section wrap" id={id} data-section>
@@ -23,8 +28,40 @@ const key = id as keyof typeof tr.sections;
     <p class="dek" data-reveal="fade">{tr.deks[key]}</p>
   </header>
   <slot name="top" />
-  <div class="cards">
-    {list.map((s) => <ChartCard s={s} data={data} lang={lang} built={built} />)}
+  <div class:list={["cards", { grouped: items.some((x) => x.head) }]}>
+    {
+      items.map(({ s, head }) => (
+        <>
+          {head && <h3 class="group-head">{tr.groups[head]}</h3>}
+          <ChartCard s={s} data={data} lang={lang} built={built} />
+        </>
+      ))
+    }
   </div>
   <slot />
 </section>
+
+<style>
+  /* A section with sub-headings opens with its own feature (the long-run
+     section's split), so its first card takes one column like the others. */
+  @media (min-width: 900px) {
+    .cards.grouped > :global(.card:first-child) {
+      grid-column: auto;
+    }
+    .cards.grouped > :global(.card:first-child .plot) {
+      aspect-ratio: 16 / 9;
+    }
+  }
+  .group-head {
+    grid-column: 1 / -1;
+    margin-top: clamp(12px, 2vw, 28px);
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+  }
+</style>

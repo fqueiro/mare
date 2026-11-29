@@ -1,6 +1,7 @@
 ---
-// One series: its latest figure, a chart of Portugal (cobalt) against the euro
-// area and the band of European economies, with any country lib/named.ts
+// One series: its latest figure, a chart of Portugal (cobalt) against its
+// reference line (the euro area, else the EU or the OECD average) and the band
+// of European economies, with any country lib/named.ts
 // names, Portugal's place among them, what the series measures, and its
 // source, status and data. The chart's markup comes from lib/plot.ts, which the
 // browser reuses to redraw it for another time range (scripts/ranges.ts).
@@ -17,6 +18,7 @@ import { ago, axisLabel, num, period, unitHead, unitTail } from "../lib/format";
 import { COUNTRY, T } from "../lib/i18n";
 import { plotHTML } from "../lib/plot";
 import { rankLine } from "../lib/rank";
+import { asideText } from "../lib/aside";
 import { partText, story } from "../lib/sentences";
 
 interface Props {
@@ -35,6 +37,7 @@ const m = chartCore(input, lang);
 const f = figure(s);
 const sto = story(s, lang);
 const rank = rankLine(s, data, lang, meta.digits);
+const aside = asideText(s, data, lang);
 const hasPeers = input.others.length > 0;
 const packSize = input.others.filter(([g]) => g !== input.reference).length;
 // The countries the chart names, grouped by where they now stand against Portugal.
@@ -127,7 +130,7 @@ const stateText =
           {input.reference && (
             <li>
               <i class="sw g-reference" />
-              {tr.euroArea}
+              {COUNTRY[input.reference]?.[lang] ?? input.reference}
             </li>
           )}
           <li>
@@ -144,6 +147,7 @@ const stateText =
       )
     }
     {namedText.map((t) => <p class="named">{t}</p>)}
+    {aside && <p class="aside">{aside}</p>}
     {
       !compact && s.explain && (
         <details class="explain">
@@ -329,7 +333,8 @@ const stateText =
     background: var(--ink-2);
     opacity: 0.8;
   }
-  .named {
+  .named,
+  .aside {
     font-size: 0.8rem;
     color: var(--ink-2);
     max-width: 62ch;

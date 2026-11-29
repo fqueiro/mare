@@ -46,10 +46,9 @@ const other = lang === "pt" ? `${base}en/` : base;
     <div class="secnav">
       <ul>
         {
-          present.map((s, i) => (
+          present.map((s) => (
             <li>
               <a href={`#${s}`} data-spy={s}>
-                <span class="n">{String(i + 1).padStart(2, "0")}</span>
                 {tr.sectionsShort[s]}
               </a>
             </li>
@@ -323,8 +322,9 @@ const other = lang === "pt" ? `${base}en/` : base;
     text-decoration: none;
     border-bottom: 1px solid var(--rule);
   }
-  /* All eight short labels need about 840 px in Portuguese with the wordmark
-     showing, which a 1281 px window still gives. */
+  /* The ten short labels need about 960 px in Portuguese with the wordmark
+     showing, which a 1281 px window still gives (the bar is never wider than
+     about 1030 px, so they carry no numbers; the menu below keeps them). */
   @media (max-width: 1280px) {
     .secbar .secnav,
     .secbar .to-table {
@@ -352,11 +352,6 @@ const other = lang === "pt" ? `${base}en/` : base;
     font-size: 0.9rem;
     color: var(--ink-2);
     transition: background 0.2s, color 0.2s;
-  }
-  .secnav a .n {
-    font-family: var(--f-mono);
-    font-size: 0.72rem;
-    color: var(--ink-3);
   }
   .secnav a:hover,
   .secnav a:global(.on) {

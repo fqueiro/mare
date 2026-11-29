@@ -31,6 +31,8 @@ export interface ChartInput {
   named: string[];
   refs: Ref[];
   events: ChartEvent[];
+  /** True when `others` are not countries (the long-run section's factors): no band. */
+  noBand?: boolean;
 }
 
 export interface ChartModel {
@@ -135,7 +137,7 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   const withPeers = input.others.length > 0;
 
   // The band, at Portugal's periods: the middle 80% of the countries that have published.
-  const pack = input.others.filter(([g]) => g !== input.reference).map(([, obs]) => new Map(obs));
+  const pack = input.noBand ? [] : input.others.filter(([g]) => g !== input.reference).map(([, obs]) => new Map(obs));
   const bandAt = pt.map(([p]) => {
     const vs = pack.filter((m) => m.has(p)).map((m) => m.get(p)!).sort((a, b) => a - b);
     return vs.length >= BAND_COVERAGE * pack.length && vs.length > 2 ? ([quantile(vs, BAND[0])!, quantile(vs, BAND[1])!] as [number, number]) : null;
