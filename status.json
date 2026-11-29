@@ -3,7 +3,9 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "bond10y_m": {
   "changed_at": "2026-11-28T23:21:41Z",
@@ -40,7 +42,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: INE answered 0014334 with an empty page (its API is down)",
+  "since": "2026-11-29T22:32:53Z"
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -55,7 +59,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:53Z"
  },
  "core_hicp": {
   "changed_at": "2026-11-28T23:21:25Z",
@@ -78,37 +84,37 @@
  "cpi": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:57Z"
  },
  "cpi_core": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:57Z"
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
- },
- "cpi_food_processed": {
-  "last_period": "2026-10",
-  "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
- },
- "cpi_goods": {
-  "last_period": "2026-10",
-  "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "de10y": {
   "last_period": "2026-11-27",
@@ -135,12 +141,16 @@
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
@@ -151,7 +161,9 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:56Z"
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
@@ -251,7 +263,9 @@
  "employment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:55Z"
  },
  "euribor_12m": {
   "last_period": "2026-10",
@@ -336,12 +350,16 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: INE answered 0013431 with an empty page (its API is down)",
+  "since": "2026-11-29T22:29:11Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:33:10Z"
  },
  "gg_budget_balance": {
   "last_period": "2026-09",
@@ -402,17 +420,23 @@
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "hpi_vs_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -435,7 +459,9 @@
  "ipi": {
   "last_period": "2026-09",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:53Z"
  },
  "loans_households": {
   "last_period": "2026-10",
@@ -508,12 +534,6 @@
   "due": "2027-03-31",
   "state": "ok"
  },
- "petrol95": {
-  "changed_at": "2026-11-28T14:34:30Z",
-  "last_period": "2026-11-23",
-  "due": "2026-12-10",
-  "state": "ok"
- },
  "pisa_math": {
   "changed_at": "2026-11-29T19:03:43Z",
   "last_period": "2025",
@@ -541,12 +561,16 @@
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:58Z"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -585,12 +609,16 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:59Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:53Z"
  },
  "s80s20": {
   "changed_at": "2026-11-29T19:03:53Z",
@@ -618,7 +646,9 @@
  "tourism_nonres": {
   "last_period": "2026-09",
   "due": "2026-12-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:54Z"
  },
  "tourism_nonres_share": {
   "last_period": "2026-09",
@@ -628,12 +658,16 @@
  "tourism_stays": {
   "last_period": "2026-09",
   "due": "2026-12-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:54Z"
  },
  "unemployment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:54Z"
  },
  "unemployment_eu": {
   "changed_at": "2026-11-28T23:21:07Z",
@@ -644,7 +678,9 @@
  "unemployment_youth": {
   "last_period": "2026-09",
   "due": "2026-12-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "since": "2026-11-29T22:32:55Z"
  },
  "vacancy_rate": {
   "changed_at": "2026-11-28T23:21:10Z",
