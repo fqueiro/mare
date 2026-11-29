@@ -1,28 +1,100 @@
 {
  "items": [
   {
+   "date": "2026-11-29T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quanto dinheiro deve ter em casa no caso de ciberataque? No Reino Unido já há uma corrida aos bancos",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/quanto-dinheiro-deve-ter-em-casa-no-caso-de-ciberataque-no-reino-unido-ja-ha-uma-corrida-aos-bancos"
+  },
+  {
+   "date": "2026-11-29T09:57:20Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo vai verificar todas as normas orçamentais aprovadas por Chega e PS",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/governo-vai-verificar-todas-as-normas-orcamentais-aprovadas-por-chega-e-ps"
+  },
+  {
+   "date": "2026-11-29T08:28:36Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "S&P revê outlook da França para negativo",
+   "url": "https://eco.sapo.pt/2026/11/29/sp-reve-outlook-da-franca-para-negativo/"
+  },
+  {
+   "date": "2026-11-29T07:35:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Protestos pela habitação alargaram-se a proprietários e pessoas mais velhas",
+   "url": "https://www.publico.pt/2026/11/29/economia/noticia/protestos-habitacao-alargaramse-proprietarios-pessoas-velhas-2196520"
+  },
+  {
+   "date": "2026-11-29T07:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Criticadas pelo poder político, acampadas são “laboratório democrático” de novas lutas",
+   "url": "https://www.publico.pt/2026/11/29/economia/noticia/criticadas-politico-acampadas-sao-laboratorio-democratico-novas-lutas-2196630"
+  },
+  {
+   "date": "2026-11-29T07:15:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "7h. Governo vai verificar normas aprovadas por Chega e PS",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2578/"
+  },
+  {
+   "date": "2026-11-29T02:15:34Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2h. PM acusa oposição de ser \"caprichosa\"",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2483/"
+  },
+  {
+   "date": "2026-11-29T00:24:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A crise política continua",
+   "url": "https://observador.pt/opiniao/a-crise-politica-continua/"
+  },
+  {
+   "date": "2026-11-29T00:08:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A fábrica não é a política industrial",
+   "url": "https://observador.pt/opiniao/a-fabrica-nao-e-a-politica-industrial/"
+  },
+  {
+   "date": "2026-11-29T00:06:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Regressar reformado: quanto vale a equidade?",
+   "url": "https://observador.pt/opiniao/regressar-reformado-quanto-vale-a-equidade/"
+  },
+  {
+   "date": "2026-11-29T00:02:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo vai avaliar todas as normas aprovadas por Chega e PS",
+   "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/"
+  },
+  {
    "date": "2026-11-28T22:43:06Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Assembleia Municipal de Ferreira do Zêzere rejeita prospeção de ouro em nome da proteção da água",
    "url": "https://expresso.pt/economia/2026-11-28-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-em-nome-da-protecao-da-agua-0f1cee01"
-  },
-  {
-   "date": "2026-11-28T22:23:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prospeção de ouro chumbada em Ferreira do Zêzere",
-   "url": "https://observador.pt/2026/11/28/a-agua-e-o-ouro-do-seculo-xxi-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-devido-a-riscos-ambientais/"
-  },
-  {
-   "date": "2026-11-28T22:14:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "22h. PCP diz que problema do OE está na exequibilidade",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1907/"
   },
   {
    "date": "2026-11-28T22:12:00Z",
@@ -81,22 +153,6 @@
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/angola-ganha-primeira-fabrica-de-fertilizantes-no-maior-investimento-nao-petrolifero"
   },
   {
-   "date": "2026-11-28T18:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Explicador: Taxa de IRS das rendas moderadas",
-   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-taxa-de-irs-das-rendas-moderadas"
-  },
-  {
-   "date": "2026-11-28T17:13:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Banco Alimentar. Cada vez mais famílias pedem ajuda",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2347/"
-  },
-  {
    "date": "2026-11-28T17:01:12Z",
    "source": "Expresso",
    "kind": "press",
@@ -105,44 +161,12 @@
    "url": "https://expresso.pt/economia/2026-11-28-acores-greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-b36a3d17"
   },
   {
-   "date": "2026-11-28T17:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresas portuguesas querem faturar e crescer em Espanha",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/empresas-portuguesas-querem-faturar-e-crescer-em-espanha"
-  },
-  {
-   "date": "2026-11-28T15:14:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. PS acusa Primeiro-Ministro de afrontar os portugueses",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2530/"
-  },
-  {
    "date": "2026-11-28T14:34:21Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Pablo Hernández de Cos, a nova “coruja” que vai liderar o BCE",
    "url": "https://eco.sapo.pt/especiais/pablo-hernandez-de-cos-a-nova-coruja-que-vai-liderar-o-bce/"
-  },
-  {
-   "date": "2026-11-28T13:46:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chris Smalls: \"A Amazon criou o mostro ao despedir-me\"",
-   "url": "https://observador.pt/especiais/a-amazon-criou-o-mostro-ao-despedir-me-diz-chris-smalls-que-fundou-o-primeiro-sindicato-de-trabalhadores-da-gigante-das-compras-online/"
-  },
-  {
-   "date": "2026-11-28T13:29:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Natal. Sindicatos ameaçam com greve nos aeroportos de Paris",
-   "url": "https://observador.pt/2026/11/28/sindicatos-ameacam-com-greve-nos-aeroportos-de-paris-junto-ao-natal/"
   },
   {
    "date": "2026-11-28T13:01:27Z",
@@ -201,36 +225,12 @@
    "url": "https://expresso.pt/economia/2026-11-27-tap-com-receitas-recorde-mas-sob-pressao-do-aumento-dos-custos-com-os-combustivel-e-com-os-trabalhadores-bda1b0eb"
   },
   {
-   "date": "2026-11-27T19:17:30Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entrega das automotoras Stadler à CP derrapa para finais de 2027",
-   "url": "https://www.publico.pt/2026/11/27/economia/noticia/entrega-automotoras-stadler-cp-derrapa-finais-2027-2196570"
-  },
-  {
-   "date": "2026-11-27T18:47:06Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasil repudia fala de Macron sobre carne brasileira “dopada” e cita desinformação",
-   "url": "https://www.publico.pt/2026/11/27/publico-brasil/noticia/brasil-repudia-fala-macron-carne-brasileira-dopada-cita-desinformacao-2196614"
-  },
-  {
    "date": "2026-11-27T18:25:08Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "“Betclic contribuiu com 48 milhões para o desporto em Portugal”",
    "url": "https://eco.sapo.pt/2026/11/27/betclic-contribuiu-com-48-milhoes-para-o-desporto-em-portugal/"
-  },
-  {
-   "date": "2026-11-27T13:00:40Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aguiar-Branco desvaloriza “divergência” entre Governo e Parlamento",
-   "url": "https://eco.sapo.pt/2026/11/27/aguiar-branco-desvaloriza-divergencia-entre-governo-e-parlamento/"
   },
   {
    "date": "2026-11-27T10:12:02Z",
