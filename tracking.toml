@@ -1423,6 +1423,148 @@ say = { pt = "o investimento das empresas", en = "business investment" }
 explain = { pt = "O investimento das empresas não financeiras em percentagem do valor que elas próprias geram, por ano, segundo o Eurostat. Exclui o Estado e as famílias, cujo investimento é sobretudo em habitação. Mede quanto do rendimento das empresas volta a ser aplicado em capital produtivo.", en = "Investment by non-financial corporations as a percentage of the value they themselves generate, yearly, from Eurostat. It excludes government and households, whose investment is mostly in housing. It measures how much of firms' income goes back into productive capital." }
 fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", sector = "S11", na_item = "IRG_S11" }, ea = "EA21" }
 
+# Schooling by age group, Portugal against the EU, for the card that opens the
+# education group (site/src/components/EducationAge.astro); hidden.
+[[series]]
+id = "edu_tert_2534"
+section = "longrun"
+hide = true
+name = { pt = "Ensino superior, 25–34 anos", en = "Tertiary education, 25–34" }
+note = { pt = "População dos 25 aos 34 anos com ensino superior, em %", en = "Population aged 25–34 with tertiary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED5-8" }, ref = "EU" }
+
+[[series]]
+id = "edu_tert_3544"
+section = "longrun"
+hide = true
+name = { pt = "Ensino superior, 35–44 anos", en = "Tertiary education, 35–44" }
+note = { pt = "População dos 35 aos 44 anos com ensino superior, em %", en = "Population aged 35–44 with tertiary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED5-8" }, ref = "EU" }
+
+[[series]]
+id = "edu_tert_4554"
+section = "longrun"
+hide = true
+name = { pt = "Ensino superior, 45–54 anos", en = "Tertiary education, 45–54" }
+note = { pt = "População dos 45 aos 54 anos com ensino superior, em %", en = "Population aged 45–54 with tertiary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED5-8" }, ref = "EU" }
+
+[[series]]
+id = "edu_tert_5564"
+section = "longrun"
+hide = true
+name = { pt = "Ensino superior, 55–64 anos", en = "Tertiary education, 55–64" }
+note = { pt = "População dos 55 aos 64 anos com ensino superior, em %", en = "Population aged 55–64 with tertiary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED5-8" }, ref = "EU" }
+
+[[series]]
+id = "edu_low_2534"
+section = "longrun"
+hide = true
+name = { pt = "Sem o secundário, 25–34 anos", en = "Without upper secondary, 25–34" }
+note = { pt = "População dos 25 aos 34 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 25–34 with at most lower secondary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED0-2" }, ref = "EU" }
+
+[[series]]
+id = "edu_low_3544"
+section = "longrun"
+hide = true
+name = { pt = "Sem o secundário, 35–44 anos", en = "Without upper secondary, 35–44" }
+note = { pt = "População dos 35 aos 44 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 35–44 with at most lower secondary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED0-2" }, ref = "EU" }
+
+[[series]]
+id = "edu_low_4554"
+section = "longrun"
+hide = true
+name = { pt = "Sem o secundário, 45–54 anos", en = "Without upper secondary, 45–54" }
+note = { pt = "População dos 45 aos 54 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 45–54 with at most lower secondary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED0-2" }, ref = "EU" }
+
+[[series]]
+id = "edu_low_5564"
+section = "longrun"
+hide = true
+name = { pt = "Sem o secundário, 55–64 anos", en = "Without upper secondary, 55–64" }
+note = { pt = "População dos 55 aos 64 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 55–64 with at most lower secondary education, %" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED0-2" }, ref = "EU" }
+
+# The working-age population first (25-64: younger people are still studying
+# in some countries and already working in others), then the young.
+[[series]]
+id = "tertiary_adults"
+section = "longrun"
+group = "skills"
+name = { pt = "Ensino superior, 25–64 anos", en = "Tertiary education, 25–64" }
+note = { pt = "População dos 25 aos 64 anos com ensino superior, em %", en = "Population aged 25–64 with tertiary education, %" }
+measure = { pt = "% dos 25 aos 64 anos", en = "% of those aged 25–64" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+topics = ["ensino superior", "licenciados", "qualificações"]
+say = { pt = "a população adulta com ensino superior", en = "adults with tertiary education" }
+explain = { pt = "A percentagem dos adultos dos 25 aos 64 anos que concluíram o ensino superior, por ano, segundo o inquérito ao emprego. Mede a escolaridade de quem está em idade de trabalhar, incluindo as gerações mais velhas, e não só de quem está a entrar no mercado de trabalho. Começa aos 25 anos porque, antes, muitos ainda estudam nuns países e já trabalham noutros.", en = "The percentage of adults aged 25–64 who have completed tertiary education, yearly, from the labour force survey. It measures the schooling of everyone of working age, older generations included, not only of those entering the labour market. It starts at 25 because, before that, many are still studying in some countries and already working in others." }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED5-8" }, ea = "EA21" }
+
+[[series]]
+id = "low_education"
+section = "longrun"
+group = "skills"
+name = { pt = "Adultos sem o secundário", en = "Adults without upper secondary" }
+note = { pt = "População dos 25 aos 64 anos com, no máximo, o 3.º ciclo do ensino básico, em %", en = "Population aged 25–64 with at most lower secondary education, %" }
+measure = { pt = "% dos 25 aos 64 anos", en = "% of those aged 25–64" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+topics = ["escolaridade", "qualificações"]
+say = { pt = "a população adulta sem o secundário", en = "adults without upper secondary education" }
+explain = { pt = "A percentagem dos adultos dos 25 aos 64 anos que não concluíram o ensino secundário, por ano, segundo o inquérito ao emprego. Mede a escolaridade de toda a população em idade activa, incluindo as gerações mais velhas. Desce à medida que gerações mais escolarizadas substituem as anteriores.", en = "The percentage of adults aged 25–64 who did not complete upper secondary education, yearly, from the labour force survey. It measures the schooling of the whole working-age population, older generations included. It falls as better-schooled generations replace earlier ones." }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED0-2" }, ea = "EA21" }
+
 [[series]]
 id = "tertiary_young"
 section = "longrun"
@@ -1441,23 +1583,6 @@ say = { pt = "a população jovem com ensino superior", en = "young people with 
 refs = [{ value = 47, label = { pt = "Meta da UE para 2030", en = "EU target for 2030" } }]
 explain = { pt = "A percentagem das pessoas dos 25 aos 34 anos que concluíram o ensino superior (licenciatura, mestrado, doutoramento ou cursos superiores curtos), por ano, segundo o inquérito ao emprego. Mostra a escolaridade das gerações que estão a entrar no mercado de trabalho. A meta da UE para 2030, revista em 2026, é de pelo menos 47%.", en = "The percentage of people aged 25–34 who have completed tertiary education (bachelor's, master's, doctoral or short-cycle tertiary courses), yearly, from the labour force survey. It shows the schooling of the generations now entering the labour market. The EU's target for 2030, revised in 2026, is at least 47%." }
 fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED5-8" }, ea = "EA21" }
-
-[[series]]
-id = "low_education"
-section = "longrun"
-group = "skills"
-name = { pt = "Adultos sem o secundário", en = "Adults without upper secondary" }
-note = { pt = "População dos 25 aos 64 anos com, no máximo, o 3.º ciclo do ensino básico, em %", en = "Population aged 25–64 with at most lower secondary education, %" }
-measure = { pt = "% dos 25 aos 64 anos", en = "% of those aged 25–64" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 150
-compare = true
-topics = ["escolaridade", "qualificações"]
-say = { pt = "a população adulta sem o secundário", en = "adults without upper secondary education" }
-explain = { pt = "A percentagem dos adultos dos 25 aos 64 anos que não concluíram o ensino secundário, por ano, segundo o inquérito ao emprego. Mede a escolaridade de toda a população em idade activa, incluindo as gerações mais velhas. Desce à medida que gerações mais escolarizadas substituem as anteriores.", en = "The percentage of adults aged 25–64 who did not complete upper secondary education, yearly, from the labour force survey. It measures the schooling of the whole working-age population, older generations included. It falls as better-schooled generations replace earlier ones." }
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED0-2" }, ea = "EA21" }
 
 [[series]]
 id = "early_leavers"

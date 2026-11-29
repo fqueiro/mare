@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Accounting from "./Accounting.astro";
+import EducationAge from "./EducationAge.astro";
 import { latestBriefing, load, readTOML, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
 import Agenda from "./Agenda.astro";
@@ -56,6 +57,7 @@ const wave = ridgeData("hicp", data);
               <Accounting data={data} lang={lang} />
             </div>
           )}
+          {id === "longrun" && <EducationAge slot="g-skills" data={data} lang={lang} />}
           {id === "markets" && <Ratings lang={lang} built={built} />}
         </Section>
       ))

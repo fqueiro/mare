@@ -1,0 +1,220 @@
+---
+// Schooling by age group, Portugal against the EU, in the latest year: the card
+// that opens the growth section's education group. The young have nearly
+// caught up; the workforce, with its older generations, has not. From the
+// hidden series edu_tert_* and edu_low_* in tracking.toml (Eurostat edat_lfse_03).
+import type { Data, Lang } from "../lib/data";
+import { num } from "../lib/format";
+
+interface Props {
+  data: Data;
+  lang: Lang;
+}
+const { data, lang } = Astro.props;
+const pt = lang === "pt";
+const AGES = [
+  ["2534", "25–34"],
+  ["3544", "35–44"],
+  ["4554", "45–54"],
+  ["5564", "55–64"],
+] as const;
+const LEVELS = [
+  { key: "tert", title: pt ? "Com ensino superior" : "With tertiary education" },
+  { key: "low", title: pt ? "Sem o secundário (no máximo, o 3.º ciclo)" : "Without upper secondary (at most lower secondary)" },
+] as const;
+const maps = Object.fromEntries(
+  LEVELS.flatMap(({ key }) =>
+    AGES.map(([a]) => {
+      const id = `edu_${key}_${a}`;
+      const s = data.series.find((x) => x.id === id);
+      if (!s) throw new Error(`the education card needs series ${id} in tracking.toml`);
+      return [id, { PT: new Map(s.values.PT ?? []), EU: new Map(s.values.EU ?? []) }];
+    }),
+  ),
+);
+// The latest year every age group has for Portugal and the EU.
+const years = [...maps.edu_tert_2534.PT.keys()].filter((p) => Object.values(maps).every((m) => m.PT.has(p) && m.EU.has(p)));
+const L = years.at(-1);
+const n1 = (v: number) => num(v, lang, 1);
+const view = L
+  ? (() => {
+      const val = (key: string, a: string, g: "PT" | "EU") => maps[`edu_${key}_${a}`][g].get(L)!;
+      const all = LEVELS.flatMap(({ key }) => AGES.flatMap(([a]) => [val(key, a, "PT"), val(key, a, "EU")]));
+      const max = Math.ceil(Math.max(...all) / 10) * 10 + 10;
+      const x = (v: number) => (100 * v) / max;
+      const panels = LEVELS.map(({ key, title }) => ({
+        title,
+        rows: AGES.map(([a, label]) => ({ label, pt: val(key, a, "PT"), eu: val(key, a, "EU") })),
+      }));
+      const [t, l] = panels;
+      const say = pt
+        ? `Em ${L}, ${n1(t.rows[0].pt)}% das pessoas dos 25 aos 34 anos em Portugal tinham o ensino superior, contra ${n1(t.rows[0].eu)}% na UE; dos 55 aos 64 anos, ${n1(t.rows[3].pt)}% contra ${n1(t.rows[3].eu)}%. Nessa idade, ${n1(l.rows[3].pt)}% não tinham o secundário, contra ${n1(l.rows[3].eu)}% na UE.`
+        : `In ${L}, ${n1(t.rows[0].pt)}% of people aged 25–34 in Portugal had tertiary education, against ${n1(t.rows[0].eu)}% in the EU; at 55–64, ${n1(t.rows[3].pt)}% against ${n1(t.rows[3].eu)}%. At that age, ${n1(l.rows[3].pt)}% lacked upper secondary education, against ${n1(l.rows[3].eu)}% in the EU.`;
+      return { panels, x, say };
+    })()
+  : null;
+---
+
+{
+  view && (
+    <figure class="edu" aria-labelledby="edu-h">
+      <h4 class="edu-title display" id="edu-h">
+        {pt ? "Escolaridade por idade" : "Schooling by age"}
+      </h4>
+      <p class="edu-say">{view.say}</p>
+      <div class="panels">
+        {view.panels.map((p) => (
+          <div class="panel" role="img" aria-label={`${p.title}: ${p.rows.map((r) => `${r.label}, Portugal ${n1(r.pt)}%, ${pt ? "UE" : "EU"} ${n1(r.eu)}%`).join("; ")}`}>
+            <p class="ptitle">{p.title}</p>
+            {p.rows.map((r) => (
+              <div class="row" aria-hidden="true">
+                <span class="age">{r.label}</span>
+                <span class="track">
+                  <i class="bar" style={`width:${view.x(r.pt)}%`} />
+                  <i class="eu" style={`left:${view.x(r.eu)}%`} />
+                </span>
+                <span class="vals">
+                  <b>{n1(r.pt)}%</b> · {pt ? "UE" : "EU"} {n1(r.eu)}%
+                </span>
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+      <ul class="legend">
+        <li>
+          <i class="sw pt" />
+          Portugal
+        </li>
+        <li>
+          <i class="sw eu" />
+          {pt ? "União Europeia" : "European Union"}
+        </li>
+      </ul>
+      <p class="src">
+        {pt
+          ? `Percentagem de cada grupo etário, ${L}. Fonte: Eurostat, inquérito ao emprego.`
+          : `Percentage of each age group, ${L}. Source: Eurostat, labour force survey.`}
+      </p>
+    </figure>
+  )
+}
+
+<style>
+  .edu {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0;
+    padding: clamp(18px, 2.4vw, 28px);
+    background: var(--paper-2);
+    border: 1px solid var(--rule-2);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .edu-title {
+    font-size: var(--step-1);
+    font-weight: 480;
+    line-height: 1.15;
+  }
+  .edu-say {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 75ch;
+  }
+  .panels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 1.2rem 2.4rem;
+  }
+  .ptitle {
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: var(--ink-2);
+    margin-bottom: 0.5rem;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 3.2rem 1fr auto;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.28rem 0;
+  }
+  .age {
+    font-family: var(--f-mono);
+    font-size: 0.74rem;
+    color: var(--ink-2);
+  }
+  .track {
+    position: relative;
+    height: 1.1rem;
+    background: color-mix(in oklab, var(--ink) 5%, transparent);
+    border-radius: 2px;
+  }
+  .bar {
+    position: absolute;
+    left: 0;
+    top: 0.15rem;
+    bottom: 0.15rem;
+    background: var(--azul);
+    border-radius: 2px;
+  }
+  .track .eu {
+    position: absolute;
+    top: -0.2rem;
+    bottom: -0.2rem;
+    border-left: 2px solid var(--ink);
+  }
+  .vals {
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    color: var(--ink-3);
+    white-space: nowrap;
+    min-width: 9.5rem;
+    text-align: right;
+  }
+  .vals b {
+    color: var(--azul);
+    font-weight: 600;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.9rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8rem;
+    color: var(--ink-2);
+  }
+  .legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .sw {
+    display: inline-block;
+  }
+  .sw.pt {
+    width: 16px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--azul);
+  }
+  .sw.eu {
+    width: 2px;
+    height: 12px;
+    background: var(--ink);
+  }
+  .src {
+    font-size: 0.74rem;
+    color: var(--ink-3);
+  }
+  @media (max-width: 520px) {
+    .vals {
+      min-width: 0;
+    }
+  }
+</style>
