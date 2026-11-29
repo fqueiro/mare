@@ -176,26 +176,6 @@ function start() {
     }
   });
 
-  // Ridgeline (Prices section): when it scrolls into view, each wave rises from
-  // its own baseline, the back row first, like the tide coming in.
-  const ridges = document.querySelector<HTMLElement>('[data-reveal="ridges"]');
-  if (ridges) {
-    once(ridges, () => {
-      show(ridges);
-      const rows = [...ridges.querySelectorAll<SVGGElement>(".ridge")];
-      const labels = [...ridges.querySelectorAll(".lbls span")];
-      const tl = gsap.timeline({ delay: 0.1 });
-      rows.forEach((g, i) => {
-        const at = i * 0.075;
-        tl.fromTo(g, { scaleY: 0, opacity: 0, svgOrigin: `0 ${g.dataset.base}` }, { scaleY: 1, opacity: 1, duration: 1.5, ease: "elastic.out(1, 0.75)", svgOrigin: `0 ${g.dataset.base}` }, at);
-        if (labels[i]) tl.from(labels[i], { opacity: 0, x: -8, duration: 0.5 }, at);
-      });
-      tl.from(ridges.querySelectorAll(".years span"), { opacity: 0, duration: 0.6, stagger: 0.05 }, 0.4);
-      const end = ridges.querySelector(".pt-end");
-      if (end) tl.from(end, { opacity: 0, x: -10, duration: 0.7, ease: "back.out(2)" }, ">-0.6");
-    }, "top 80%");
-  }
-
   // Headline tiles: stagger in, then roll the figures (from the last visit's value when known).
   const tiles = [...document.querySelectorAll<HTMLElement>('[data-reveal="tile"]')];
   if (tiles.length) {
