@@ -1,0 +1,11 @@
+{
+"meta": {"id": "emigration", "freq": "A", "unit": "thousand", "source": {"name": "Eurostat", "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_emi2/default/table"}},
+"values": {
+"PT": [
+  ["2021", 120.806],
+  ["2022", 128.536],
+  ["2023", 164.08700000000002],
+  ["2024", 188.871]
+]
+}
+}

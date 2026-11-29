@@ -14,6 +14,12 @@
   "due": "2026-12-20",
   "state": "ok"
  },
+ "business_investment": {
+  "changed_at": "2026-11-29T16:39:16Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
  "ca_balance_q": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
@@ -64,6 +70,18 @@
   "changed_at": "2026-11-28T23:21:25Z",
   "last_period": "2026-10",
   "due": "2026-12-25",
+  "state": "ok"
+ },
+ "courts_admin": {
+  "changed_at": "2026-11-29T16:39:27Z",
+  "last_period": "2024",
+  "due": "2027-07-14",
+  "state": "ok"
+ },
+ "courts_civil": {
+  "changed_at": "2026-11-29T16:39:27Z",
+  "last_period": "2024",
+  "due": "2027-07-14",
   "state": "ok"
  },
  "cpi": {
@@ -154,6 +172,12 @@
   "since": "2026-11-28T17:01:54Z",
   "notified": true
  },
+ "early_leavers": {
+  "changed_at": "2026-11-29T16:39:17Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
@@ -179,6 +203,30 @@
   "due": "2026-12-07",
   "state": "ok"
  },
+ "emigrants_tertiary": {
+  "changed_at": "2026-11-29T16:39:32Z",
+  "last_period": "2024",
+  "due": "2027-02-24",
+  "state": "ok"
+ },
+ "emigration": {
+  "changed_at": "2026-11-29T16:39:33Z",
+  "last_period": "2024",
+  "due": "2027-12-01",
+  "state": "ok"
+ },
+ "employers_55": {
+  "changed_at": "2026-11-29T16:39:21Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
+ "employers_tertiary": {
+  "changed_at": "2026-11-29T16:39:20Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
  "employment": {
   "last_period": "2026-09",
   "due": "2026-12-14",
@@ -202,6 +250,30 @@
   "due": "2026-12-10",
   "state": "ok"
  },
+ "exports_gdp": {
+  "changed_at": "2026-11-29T16:39:28Z",
+  "last_period": "2025",
+  "due": "2027-04-30",
+  "state": "ok"
+ },
+ "firms_50": {
+  "changed_at": "2026-11-29T16:39:21Z",
+  "last_period": "2024",
+  "due": "2027-10-12",
+  "state": "ok"
+ },
+ "foreign_born_share": {
+  "changed_at": "2026-11-29T16:39:30Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
+ },
+ "foreign_born_tertiary": {
+  "changed_at": "2026-11-29T16:39:31Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
  "gdp_growth": {
   "changed_at": "2026-11-28T23:19:32Z",
   "last_period": "2026-Q3",
@@ -217,6 +289,12 @@
   "changed_at": "2026-11-29T13:29:27Z",
   "last_period": "2025",
   "due": "2027-07-19",
+  "state": "ok"
+ },
+ "gdp_pps_demo": {
+  "changed_at": "2026-11-29T16:39:14Z",
+  "last_period": "2024",
+  "due": "2027-08-23",
   "state": "ok"
  },
  "gdp_qoq": {
@@ -251,6 +329,12 @@
   "due": "2027-02-09",
   "state": "ok"
  },
+ "gini": {
+  "changed_at": "2026-11-29T16:39:29Z",
+  "last_period": "2024",
+  "due": "2027-07-04",
+  "state": "ok"
+ },
  "goods_exports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
@@ -277,6 +361,12 @@
   "changed_at": "2026-11-28T23:21:23Z",
   "last_period": "2026-10",
   "due": "2026-12-20",
+  "state": "ok"
+ },
+ "hours_wa": {
+  "changed_at": "2026-11-29T16:39:12Z",
+  "last_period": "2025",
+  "due": "2027-07-19",
   "state": "ok"
  },
  "house_prices": {
@@ -315,6 +405,18 @@
   "due": "2027-01-26",
   "state": "ok"
  },
+ "immigration": {
+  "changed_at": "2026-11-29T16:39:33Z",
+  "last_period": "2024",
+  "due": "2027-12-01",
+  "state": "ok"
+ },
+ "investment": {
+  "changed_at": "2026-11-29T16:39:16Z",
+  "last_period": "2025",
+  "due": "2027-04-30",
+  "state": "ok"
+ },
  "ipi": {
   "last_period": "2026-09",
   "due": "2026-12-10",
@@ -333,6 +435,24 @@
   "due": "2027-01-02",
   "state": "ok"
  },
+ "low_education": {
+  "changed_at": "2026-11-29T16:39:17Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "manuf_250": {
+  "changed_at": "2026-11-29T16:39:22Z",
+  "last_period": "2024",
+  "due": "2027-10-12",
+  "state": "ok"
+ },
+ "median_income": {
+  "changed_at": "2026-11-29T16:39:28Z",
+  "last_period": "2024",
+  "due": "2027-07-04",
+  "state": "ok"
+ },
  "min_wage_median": {
   "last_period": "2026",
   "due": "2028-02-07",
@@ -348,6 +468,12 @@
   "due": "2026-12-10",
   "state": "ok"
  },
+ "native_born_tertiary": {
+  "changed_at": "2026-11-29T16:39:31Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
  "niip_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
@@ -358,10 +484,34 @@
   "due": "2027-01-03",
   "state": "ok"
  },
+ "old_age_dependency": {
+  "changed_at": "2026-11-29T16:39:27Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
+ },
+ "patents": {
+  "changed_at": "2026-11-29T16:39:27Z",
+  "last_period": "2025",
+  "due": "2027-03-31",
+  "state": "ok"
+ },
  "petrol95": {
   "changed_at": "2026-11-28T14:34:30Z",
   "last_period": "2026-11-23",
   "due": "2026-12-10",
+  "state": "ok"
+ },
+ "pisa_math": {
+  "changed_at": "2026-11-29T16:39:19Z",
+  "last_period": "2025",
+  "due": "2031-02-08",
+  "state": "ok"
+ },
+ "pop_gap": {
+  "changed_at": "2026-11-29T16:39:15Z",
+  "last_period": "2024",
+  "due": "2027-08-23",
   "state": "ok"
  },
  "power_price": {
@@ -435,6 +585,12 @@
   "due": "2026-12-03",
   "state": "ok"
  },
+ "tertiary_young": {
+  "changed_at": "2026-11-29T16:39:17Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
  "tourism_nonres": {
   "last_period": "2026-09",
   "due": "2026-12-08",
@@ -486,5 +642,17 @@
   "message": "next value was due by 2026-09-24, latest is 2026-Q1",
   "since": "2026-11-28T14:33:56Z",
   "notified": true
+ },
+ "vc_gdp": {
+  "changed_at": "2026-11-29T16:39:24Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
+ },
+ "wa_share": {
+  "changed_at": "2026-11-29T16:39:13Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
  }
 }
