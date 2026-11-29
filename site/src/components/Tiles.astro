@@ -105,10 +105,22 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     padding-bottom: 0.6rem;
     margin-bottom: 0;
   }
+  /* Twelve headline figures: column counts that divide twelve, so no row is
+     left short (six on a wide desk, four, three, two on a phone). */
   .tiles {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     border-left: 1px solid var(--rule);
+  }
+  @media (max-width: 1280px) {
+    .tiles {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 860px) {
+    .tiles {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
   .tile {
     position: relative;
@@ -174,10 +186,12 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     color: var(--coral);
     border: 1px solid color-mix(in oklab, var(--coral) 50%, transparent);
   }
+  /* A unit stays on one line: beside the number when it fits, else under it. */
   .tile-fig {
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
-    gap: 0.12em;
+    gap: 0 0.12em;
     margin-top: 0.2rem;
   }
   .v {
@@ -190,6 +204,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     font-family: var(--f-mono);
     font-size: 1rem;
     color: var(--ink-2);
+    white-space: nowrap;
   }
   .tile-sub {
     font-size: 0.78rem;

@@ -832,7 +832,7 @@ fetch = { source = "bpstat", series = 12748357 }
 [[series]]
 id = "mortgage_rate"
 section = "housing"
-headline = true
+headline = false
 name = { pt = "Taxa de juro do crédito à habitação", en = "Mortgage interest rate" }
 note = { pt = "Taxa anualizada acordada nos novos empréstimos à habitação, excluindo renegociações, %", en = "Annualised agreed rate on new loans for house purchase, excluding renegotiations, %" }
 unit = "pct"
@@ -910,7 +910,7 @@ fetch = { source = "eurostat", dataset = "irt_lt_mcby_m", filters = { int_rt = "
 [[series]]
 id = "euribor_12m"
 section = "markets"
-headline = true
+headline = false
 name = { pt = "Euribor a 12 meses", en = "12-month Euribor" }
 note = { pt = "Média mensal, %", en = "Monthly average, %" }
 unit = "pct"
@@ -1215,7 +1215,7 @@ fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU
 [[series]]
 id = "productivity_hour"
 section = "external"
-headline = false
+headline = true
 name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
 note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % da média da UE27", en = "GDP per hour worked in purchasing power standards, as % of the EU27 average" }
 unit = "pct_eu"
