@@ -257,16 +257,22 @@
   "due": "2026-12-07",
   "state": "ok"
  },
- "emigrants_tertiary": {
-  "changed_at": "2026-11-29T19:03:58Z",
-  "last_period": "2024",
-  "due": "2027-02-24",
-  "state": "ok"
- },
  "emigration": {
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
+  "state": "ok"
+ },
+ "emigration_all": {
+  "changed_at": "2026-11-29T19:39:14Z",
+  "last_period": "2024",
+  "due": "2027-02-24",
+  "state": "ok"
+ },
+ "emigration_graduates": {
+  "changed_at": "2026-11-29T19:39:16Z",
+  "last_period": "2024",
+  "due": "2027-02-24",
   "state": "ok"
  },
  "employers_55": {
