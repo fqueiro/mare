@@ -285,6 +285,11 @@ html[data-motion="ready"] [data-split] {
 .odo-d.rolling .odo-f {
   visibility: hidden;
 }
+/* The drawn digits and separators stay out of a text selection, so copying a
+   figure takes only its hidden copy (scripts/motion.ts) and not "19,619,6". */
+[data-odo] > [aria-hidden="true"] {
+  user-select: none;
+}
 .odo-s {
   position: absolute;
   left: 0;
