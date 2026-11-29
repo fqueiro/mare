@@ -191,6 +191,54 @@
   "due": "2026-12-06",
   "state": "ok"
  },
+ "edu_low_2534": {
+  "changed_at": "2026-11-29T17:48:57Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_low_3544": {
+  "changed_at": "2026-11-29T17:48:57Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_low_4554": {
+  "changed_at": "2026-11-29T17:48:58Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_low_5564": {
+  "changed_at": "2026-11-29T17:48:58Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_tert_2534": {
+  "changed_at": "2026-11-29T17:48:55Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_tert_3544": {
+  "changed_at": "2026-11-29T17:48:55Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_tert_4554": {
+  "changed_at": "2026-11-29T17:48:56Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
+ "edu_tert_5564": {
+  "changed_at": "2026-11-29T17:48:56Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
+  "state": "ok"
+ },
  "elec_consumption": {
   "changed_at": "2026-11-29T10:28:04Z",
   "last_period": "2026-11-28",
@@ -589,6 +637,12 @@
  "spread10y": {
   "last_period": "2026-11-20",
   "due": "2026-12-03",
+  "state": "ok"
+ },
+ "tertiary_adults": {
+  "changed_at": "2026-11-29T17:48:59Z",
+  "last_period": "2025",
+  "due": "2027-05-30",
   "state": "ok"
  },
  "tertiary_young": {
