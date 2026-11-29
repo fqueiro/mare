@@ -15,7 +15,7 @@ UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "tho
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
-OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain")
+OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure")
 
 
 @dataclass(frozen=True)
@@ -37,6 +37,7 @@ class Series:
     peers: str = ""
     refs: list = field(default_factory=list)
     explain: dict = field(default_factory=dict)
+    measure: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -83,6 +84,10 @@ def _series(raw: dict) -> Series:
             raise ValueError(f"series {sid}: each ref needs a numeric value and a label in pt and en")
     if "explain" in raw and set(raw["explain"]) != {"pt", "en"}:
         raise ValueError(f"series {sid}: explain needs exactly pt and en")
+    # What a number shown away from its chart is ("variação homóloga", "% do PIB"):
+    # every series with a card has one.
+    if not raw.get("hide") and ("measure" not in raw or set(raw["measure"]) != {"pt", "en"}):
+        raise ValueError(f"series {sid}: a series with a card needs measure = {{ pt, en }}")
     return Series(**raw)
 
 

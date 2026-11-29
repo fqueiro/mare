@@ -136,7 +136,7 @@ function change(d: Delta) {
                   <tr data-state={state} data-st-row data-st-text={text}>
                     <th scope="row" class="c-name">
                       <a href={`${home}#s-${s.id}`}>{s.name[lang]}</a>
-                      {s.show === "yoy" && <span class="sub">{tr.yoyNote}</span>}
+                      <span class="sub">{s.measure[lang]}</span>
                     </th>
                     <td class="c-v">
                       {f ? (

@@ -57,7 +57,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
               </span>
               <span class="u">{unitTail(f!.unit, lang)}</span>
             </p>
-            {s.show === "yoy" && <p class="tile-sub">{tr.yoyNote}</p>}
+            <p class="tile-sub">{s.measure[lang]}</p>
             <ul class="deltas">
               {f!.deltas.map((d) => {
                 // Arrow and colour follow the change as shown, so 0,0 reads flat.

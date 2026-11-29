@@ -48,6 +48,8 @@ export interface Series {
   peers?: string;
   refs: Ref[];
   explain?: Record<Lang, string>;
+  /** What a number shown away from its chart is ("variação homóloga"); every series with a card has one. */
+  measure: Record<Lang, string>;
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;
@@ -119,6 +121,7 @@ export function load(): Data {
   const series: Series[] = raw.series.map((s: any) => {
     const file = path.join(dir, "series", `${s.id}.json`);
     const doc = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+    if (!s.hide && !(s.measure?.pt && s.measure?.en)) throw new Error(`series ${s.id} has a card but no measure in tracking.toml`);
     return {
       ...s,
       headline: Boolean(s.headline),

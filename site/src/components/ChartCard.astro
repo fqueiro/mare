@@ -86,7 +86,7 @@ const stateText =
         </span>
         <span class="when">
           {period(f.period, s.freq, lang)}
-          {s.show === "yoy" ? ` · ${tr.yoyNote}` : ""}
+          {` · ${s.measure[lang]}`}
         </span>
       </p>
     )

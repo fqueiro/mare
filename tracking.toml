@@ -34,6 +34,9 @@
 #             the numbers
 #   refs      fixed reference values drawn as lines on the chart, each with a
 #             label: the ECB's 2% target, the 60% debt and −3% deficit references
+#   measure   what the number is, in a few words ("variação homóloga dos
+#             preços", "% da população activa"), shown under it wherever it
+#             appears away from its chart; required for a series with a card
 #   explain   two or three plain sentences per language on what the series
 #             measures and how to read it, shown on its card
 #   fetch     where the data comes from (source, code and filters); runner =
@@ -61,6 +64,7 @@ section = "activity"
 headline = true
 name = { pt = "PIB real", en = "Real GDP" }
 note = { pt = "Variação homóloga do PIB em volume, dados encadeados e corrigidos de sazonalidade, %", en = "Change in GDP volume on a year earlier, chain-linked and seasonally adjusted, %" }
+measure = { pt = "crescimento homólogo, volume", en = "year-on-year growth, volume" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -77,6 +81,7 @@ section = "activity"
 headline = false
 name = { pt = "PIB em cadeia", en = "GDP, quarter on quarter" }
 note = { pt = "PIB em volume, variação face ao trimestre anterior, %, ajustado de sazonalidade e de efeitos de calendário", en = "Real GDP, change on the previous quarter, %, seasonally and calendar adjusted" }
+measure = { pt = "crescimento em cadeia", en = "quarter-on-quarter growth" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -109,6 +114,7 @@ section = "activity"
 headline = false
 name = { pt = "Indicador coincidente da actividade", en = "Coincident indicator of activity" }
 note = { pt = "Indicador compósito do Banco de Portugal para a evolução subjacente da variação homóloga do PIB, %", en = "Banco de Portugal composite indicator of the underlying year-on-year change in GDP, %" }
+measure = { pt = "crescimento homólogo estimado", en = "estimated year-on-year growth" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -124,6 +130,7 @@ section = "activity"
 headline = false
 name = { pt = "Indicador coincidente do consumo privado", en = "Coincident indicator of private consumption" }
 note = { pt = "Indicador compósito do Banco de Portugal para a evolução subjacente da variação homóloga do consumo privado, %", en = "Banco de Portugal composite indicator of the underlying year-on-year change in private consumption, %" }
+measure = { pt = "crescimento homólogo estimado", en = "estimated year-on-year growth" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -139,6 +146,7 @@ section = "activity"
 headline = false
 name = { pt = "Indicador diário de actividade", en = "Daily activity indicator" }
 note = { pt = "Indicador diário de actividade económica (DEI) do Banco de Portugal, média móvel centrada de 7 dias, variação homóloga, %", en = "Banco de Portugal's daily economic activity indicator (DEI), centred 7-day moving average, change on a year earlier, %" }
+measure = { pt = "crescimento homólogo estimado", en = "estimated year-on-year growth" }
 unit = "pct"
 show = "level"
 freq = "D"
@@ -156,6 +164,7 @@ section = "activity"
 headline = false
 name = { pt = "Clima económico", en = "Economic climate" }
 note = { pt = "Indicador compósito dos inquéritos de conjuntura às empresas, calibrado pelo crescimento do PIB, valores mensais, %", en = "Composite of the business surveys, calibrated to GDP growth, monthly values, %" }
+measure = { pt = "em crescimento do PIB", en = "in GDP growth terms" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -171,6 +180,7 @@ section = "activity"
 headline = false
 name = { pt = "Confiança dos consumidores", en = "Consumer confidence" }
 note = { pt = "Indicador de confiança do inquérito aos consumidores, saldo de respostas extremas, valores mensais, p.p.", en = "Confidence indicator of the consumer survey, balance of extreme responses, monthly values, pp" }
+measure = { pt = "saldo de respostas", en = "balance of answers" }
 unit = "pp"
 show = "level"
 freq = "M"
@@ -186,6 +196,7 @@ section = "activity"
 headline = false
 name = { pt = "Produção industrial", en = "Industrial production" }
 note = { pt = "Índice de produção industrial, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100", en = "Industrial production index, calendar and seasonally adjusted, 2021 = 100" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "index"
 show = "yoy"
 freq = "M"
@@ -201,6 +212,7 @@ section = "activity"
 headline = false
 name = { pt = "Vendas a retalho", en = "Retail sales" }
 note = { pt = "Índice de volume de negócios no comércio a retalho, deflacionado, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100", en = "Retail trade turnover index, deflated, calendar and seasonally adjusted, 2021 = 100" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "index"
 show = "yoy"
 freq = "M"
@@ -216,6 +228,7 @@ section = "activity"
 headline = false
 name = { pt = "Pagamentos com cartões", en = "Card payments" }
 note = { pt = "Compras em terminais de pagamento em Portugal com cartões emitidos em Portugal (SICOI, rede SIBS), M€; sem ajustamento sazonal", en = "Purchases at point-of-sale terminals in Portugal with cards issued in Portugal (SICOI, SIBS network), € million; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur_m"
 show = "yoy"
 freq = "M"
@@ -231,6 +244,7 @@ section = "activity"
 headline = false
 name = { pt = "Venda de automóveis novos", en = "New car sales" }
 note = { pt = "Matrículas de veículos ligeiros de passageiros novos (ACAP), número; sem ajustamento sazonal", en = "Registrations of new passenger cars (ACAP), number; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "count"
 show = "yoy"
 freq = "M"
@@ -246,6 +260,7 @@ section = "activity"
 headline = false
 name = { pt = "Dormidas turísticas", en = "Tourist overnight stays" }
 note = { pt = "Dormidas nos estabelecimentos de alojamento turístico (hotelaria, alojamento local e turismo no espaço rural), número", en = "Nights spent in tourist accommodation (hotels, short-term rentals and rural tourism), number" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "count"
 show = "yoy"
 freq = "M"
@@ -276,6 +291,7 @@ section = "activity"
 headline = false
 name = { pt = "Peso dos não residentes nas dormidas", en = "Non-residents' share of overnight stays" }
 note = { pt = "Dormidas de não residentes em % do total de dormidas, calculado a partir dos dados do INE", en = "Stays by non-residents as a % of all overnight stays, computed from INE data" }
+measure = { pt = "% das dormidas", en = "% of overnight stays" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -291,6 +307,7 @@ section = "activity"
 headline = false
 name = { pt = "Consumo de electricidade", en = "Electricity consumption" }
 note = { pt = "Consumo de electricidade em Portugal continental nos últimos 28 dias, corrigido do efeito da temperatura, GWh", en = "Electricity consumption in mainland Portugal over the last 28 days, corrected for temperature, GWh" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "gwh"
 show = "yoy"
 freq = "D"
@@ -306,6 +323,7 @@ section = "activity"
 headline = false
 name = { pt = "Electricidade renovável", en = "Renewable electricity" }
 note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nos últimos 28 dias, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 28 days, %" }
+measure = { pt = "% do consumo", en = "% of consumption" }
 unit = "pct"
 show = "level"
 freq = "D"
@@ -323,6 +341,7 @@ section = "labour"
 headline = true
 name = { pt = "Taxa de desemprego", en = "Unemployment rate" }
 note = { pt = "Estimativa mensal, população activa dos 16 aos 74 anos, corrigida de sazonalidade, %", en = "Monthly estimate, labour force aged 16–74, seasonally adjusted, %" }
+measure = { pt = "% da população activa", en = "% of labour force" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -355,6 +374,7 @@ section = "labour"
 headline = false
 name = { pt = "Desemprego jovem", en = "Youth unemployment" }
 note = { pt = "Taxa de desemprego dos menores de 25 anos, estimativa mensal corrigida de sazonalidade, %", en = "Unemployment rate of those under 25, monthly estimate, seasonally adjusted, %" }
+measure = { pt = "% dos activos jovens", en = "% of active under-25s" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -370,6 +390,7 @@ section = "labour"
 headline = false
 name = { pt = "Emprego", en = "Employment" }
 note = { pt = "População empregada dos 16 aos 74 anos, estimativa mensal corrigida de sazonalidade, milhares", en = "Employed population aged 16–74, monthly estimate, seasonally adjusted, thousands" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "thousand"
 show = "yoy"
 freq = "M"
@@ -385,6 +406,7 @@ section = "labour"
 headline = false
 name = { pt = "Desemprego registado", en = "Registered unemployment" }
 note = { pt = "Desempregados inscritos nos centros de emprego do IEFP no fim do mês, número de pessoas; sem ajustamento sazonal", en = "Unemployed people registered at IEFP job centres at the end of the month, number; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "count"
 show = "yoy"
 freq = "M"
@@ -400,6 +422,7 @@ section = "labour"
 headline = true
 name = { pt = "Remuneração média", en = "Average earnings" }
 note = { pt = "Remuneração bruta total mensal média por trabalhador no trimestre terminado no mês, Segurança Social e CGA, €", en = "Average gross monthly earnings per employee in the quarter ending in the month, Social Security and CGA records, €" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur"
 show = "yoy"
 freq = "M"
@@ -415,6 +438,7 @@ section = "labour"
 headline = false
 name = { pt = "Remuneração média real", en = "Real average earnings" }
 note = { pt = "Variação homóloga da remuneração média descontada a inflação (IPC) dos mesmos três meses, %; cálculo da Maré", en = "Change on a year earlier in average earnings deflated by inflation (CPI) over the same three months, %; Maré's calculation" }
+measure = { pt = "variação homóloga real", en = "real year-on-year change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -430,6 +454,7 @@ section = "labour"
 headline = false
 name = { pt = "Taxa de vagas de emprego", en = "Job vacancy rate" }
 note = { pt = "Vagas em % dos postos de trabalho ocupados e vagos, indústria, construção e serviços, trimestral, sem ajustamento sazonal", en = "Vacancies as % of occupied and vacant posts, industry, construction and services, quarterly, not seasonally adjusted" }
+measure = { pt = "% dos postos de trabalho", en = "% of jobs" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -446,6 +471,7 @@ section = "labour"
 headline = false
 name = { pt = "Salário mínimo face ao mediano", en = "Minimum wage relative to the median" }
 note = { pt = "Salário mínimo mensal em % do ganho bruto mensal mediano, indústria, construção e serviços", en = "Monthly minimum wage as % of median gross monthly earnings, industry, construction and services" }
+measure = { pt = "% do salário mediano", en = "% of median wage" }
 unit = "pct"
 show = "level"
 freq = "A"
@@ -464,6 +490,7 @@ section = "prices"
 headline = true
 name = { pt = "Inflação (IPC)", en = "Inflation (CPI)" }
 note = { pt = "Índice de preços no consumidor, variação homóloga, %", en = "Consumer price index, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -480,6 +507,7 @@ section = "prices"
 headline = false
 name = { pt = "Inflação subjacente", en = "Core inflation" }
 note = { pt = "IPC excepto produtos alimentares não transformados e energéticos, variação homóloga, %", en = "CPI excluding unprocessed food and energy, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -495,6 +523,7 @@ section = "prices"
 headline = false
 name = { pt = "Inflação harmonizada (IHPC)", en = "Harmonised inflation (HICP)" }
 note = { pt = "Variação homóloga, %", en = "Change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -512,6 +541,7 @@ section = "prices"
 headline = false
 name = { pt = "Inflação subjacente (IHPC)", en = "Core inflation (HICP)" }
 note = { pt = "IHPC sem energia, alimentação, bebidas alcoólicas e tabaco, variação homóloga, %", en = "HICP excluding energy, food, alcohol and tobacco, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -528,6 +558,7 @@ section = "prices"
 headline = false
 name = { pt = "Preços da energia", en = "Energy prices" }
 note = { pt = "IPC, produtos energéticos, variação homóloga, %", en = "CPI, energy products, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -543,6 +574,7 @@ section = "prices"
 headline = false
 name = { pt = "Alimentos não transformados", en = "Unprocessed food" }
 note = { pt = "IPC, produtos alimentares não transformados, variação homóloga, %", en = "CPI, unprocessed food, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -558,6 +590,7 @@ section = "prices"
 headline = false
 name = { pt = "Alimentos transformados", en = "Processed food" }
 note = { pt = "IPC, produtos alimentares transformados, variação homóloga, %", en = "CPI, processed food, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -573,6 +606,7 @@ section = "prices"
 headline = false
 name = { pt = "Preços dos bens", en = "Goods prices" }
 note = { pt = "IPC, bens, variação homóloga, %", en = "CPI, goods, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -588,6 +622,7 @@ section = "prices"
 headline = false
 name = { pt = "Preços dos serviços", en = "Services prices" }
 note = { pt = "IPC, serviços, variação homóloga, %", en = "CPI, services, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -603,6 +638,7 @@ section = "prices"
 headline = false
 name = { pt = "Preço grossista da electricidade", en = "Wholesale electricity price" }
 note = { pt = "Preço médio do mercado diário do OMIE para Portugal, por dia de entrega, €/MWh", en = "Average OMIE day-ahead price for Portugal, by delivery day, €/MWh" }
+measure = { pt = "mercado diário, sem impostos", en = "day-ahead market, before taxes" }
 unit = "eur_mwh"
 show = "level"
 freq = "D"
@@ -618,6 +654,7 @@ section = "prices"
 headline = false
 name = { pt = "Gasóleo", en = "Diesel" }
 note = { pt = "Preço médio de venda ao público do gasóleo rodoviário, com impostos, à segunda-feira, €/litro", en = "Average pump price of road diesel, taxes included, on Mondays, €/litre" }
+measure = { pt = "preço final, com impostos", en = "pump price, with taxes" }
 unit = "eur_l"
 show = "level"
 freq = "W"
@@ -634,6 +671,7 @@ section = "prices"
 headline = false
 name = { pt = "Gasolina 95", en = "Petrol 95" }
 note = { pt = "Preço médio de venda ao público da gasolina sem chumbo 95, com impostos, à segunda-feira, €/litro", en = "Average pump price of unleaded 95 petrol, taxes included, on Mondays, €/litre" }
+measure = { pt = "preço final, com impostos", en = "pump price, with taxes" }
 unit = "eur_l"
 show = "level"
 freq = "W"
@@ -650,6 +688,7 @@ section = "prices"
 headline = false
 name = { pt = "Preços na produção industrial", en = "Producer prices" }
 note = { pt = "Índice de preços na produção industrial, mercado interno, variação homóloga, %", en = "Industrial producer price index, domestic market, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -665,6 +704,7 @@ section = "prices"
 headline = false
 name = { pt = "Expectativas de preços dos consumidores", en = "Consumers' price expectations" }
 note = { pt = "Perspectivas sobre a evolução dos preços nos próximos 12 meses, saldo de respostas extremas corrigido de sazonalidade, p.p.", en = "Expected price developments over the next 12 months, balance of extreme responses, seasonally adjusted, pp" }
+measure = { pt = "saldo de respostas", en = "balance of answers" }
 unit = "pp"
 show = "level"
 freq = "M"
@@ -682,6 +722,7 @@ section = "housing"
 headline = true
 name = { pt = "Preços da habitação", en = "House prices" }
 note = { pt = "Índice de preços da habitação, total dos alojamentos, variação homóloga, %", en = "House price index, all dwellings, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -715,6 +756,7 @@ section = "housing"
 headline = false
 name = { pt = "Preços da habitação nova", en = "New dwelling prices" }
 note = { pt = "Índice de preços da habitação, alojamentos novos, variação homóloga, %", en = "House price index, new dwellings, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -730,6 +772,7 @@ section = "housing"
 headline = false
 name = { pt = "Preços da habitação existente", en = "Existing dwelling prices" }
 note = { pt = "Índice de preços da habitação, alojamentos existentes, variação homóloga, %", en = "House price index, existing dwellings, change on a year earlier, %" }
+measure = { pt = "variação homóloga dos preços", en = "year-on-year price change" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -745,6 +788,7 @@ section = "housing"
 headline = false
 name = { pt = "Preços da habitação face aos salários", en = "House prices relative to earnings" }
 note = { pt = "Crescimento homólogo dos preços da habitação descontado o da remuneração média, %; positivo: as casas encarecem face aos salários; cálculo da Maré", en = "Year-on-year house price growth net of average earnings growth, %; positive: homes are getting dearer relative to wages; Maré's calculation" }
+measure = { pt = "crescimento acima dos salários", en = "growth above wage growth" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -760,6 +804,7 @@ section = "housing"
 headline = false
 name = { pt = "Avaliação bancária", en = "Bank appraisal" }
 note = { pt = "Valor mediano da avaliação de habitação pelos bancos, €/m²", en = "Median value of housing appraised by banks, €/m²" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur_m2"
 show = "yoy"
 freq = "M"
@@ -775,6 +820,7 @@ section = "housing"
 headline = false
 name = { pt = "Renda mediana", en = "Median rent" }
 note = { pt = "Valor mediano das rendas dos novos contratos de arrendamento nos últimos 12 meses, €/m²", en = "Median rent of new lease contracts over the last 12 months, €/m²" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur_m2"
 show = "yoy"
 freq = "Q"
@@ -790,6 +836,7 @@ section = "housing"
 headline = false
 name = { pt = "Casas vendidas", en = "Dwellings sold" }
 note = { pt = "Número de transacções de alojamentos familiares no trimestre", en = "Number of dwellings sold in the quarter" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "count"
 show = "yoy"
 freq = "Q"
@@ -805,6 +852,7 @@ section = "housing"
 headline = false
 name = { pt = "Fogos licenciados", en = "Dwelling permits" }
 note = { pt = "Fogos licenciados em construções novas para habitação familiar nos últimos três meses, número", en = "Dwellings licensed in new residential buildings over the last three months, number" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "count"
 show = "yoy"
 freq = "M"
@@ -820,6 +868,7 @@ section = "housing"
 headline = false
 name = { pt = "Novos empréstimos à habitação", en = "New mortgage loans" }
 note = { pt = "Montante dos novos empréstimos à habitação, excluindo renegociações, M€", en = "New loans for house purchase, excluding renegotiations, € million" }
+measure = { pt = "montante emprestado no mês", en = "lent in the month" }
 unit = "eur_m"
 show = "level"
 freq = "M"
@@ -835,6 +884,7 @@ section = "housing"
 headline = false
 name = { pt = "Taxa de juro do crédito à habitação", en = "Mortgage interest rate" }
 note = { pt = "Taxa anualizada acordada nos novos empréstimos à habitação, excluindo renegociações, %", en = "Annualised agreed rate on new loans for house purchase, excluding renegotiations, %" }
+measure = { pt = "taxa anual, novos empréstimos", en = "annual rate, new loans" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -852,6 +902,7 @@ section = "markets"
 headline = true
 name = { pt = "Juro a 10 anos", en = "10-year yield" }
 note = { pt = "Obrigações do Tesouro, taxa fixa, prazo residual de 10 anos, %", en = "Portuguese Treasury bonds, fixed rate, 10 years to maturity, %" }
+measure = { pt = "taxa anual", en = "annual yield" }
 unit = "pct"
 show = "level"
 freq = "D"
@@ -882,6 +933,7 @@ section = "markets"
 headline = true
 name = { pt = "Spread face à Alemanha", en = "Spread over Germany" }
 note = { pt = "Juro português a 10 anos menos o alemão, pontos percentuais", en = "Portuguese 10-year yield minus the German one, percentage points" }
+measure = { pt = "diferença de juros", en = "yield gap" }
 unit = "pp"
 show = "level"
 freq = "D"
@@ -897,6 +949,7 @@ section = "markets"
 headline = false
 name = { pt = "Juro a 10 anos (média mensal)", en = "10-year yield (monthly average)" }
 note = { pt = "Rendibilidade das obrigações do Estado a 10 anos, critério de convergência da UEM, média mensal, %", en = "10-year government bond yields, EMU convergence criterion, monthly average, %" }
+measure = { pt = "taxa anual, média mensal", en = "annual yield, monthly average" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -913,6 +966,7 @@ section = "markets"
 headline = false
 name = { pt = "Euribor a 12 meses", en = "12-month Euribor" }
 note = { pt = "Média mensal, %", en = "Monthly average, %" }
+measure = { pt = "taxa anual, média mensal", en = "annual rate, monthly average" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -928,6 +982,7 @@ section = "markets"
 headline = false
 name = { pt = "Euribor a 6 meses", en = "6-month Euribor" }
 note = { pt = "Média mensal, %", en = "Monthly average, %" }
+measure = { pt = "taxa anual, média mensal", en = "annual rate, monthly average" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -943,6 +998,7 @@ section = "markets"
 headline = false
 name = { pt = "Euribor a 3 meses", en = "3-month Euribor" }
 note = { pt = "Média mensal, %", en = "Monthly average, %" }
+measure = { pt = "taxa anual, média mensal", en = "annual rate, monthly average" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -958,6 +1014,7 @@ section = "markets"
 headline = false
 name = { pt = "Taxa de depósito do BCE", en = "ECB deposit facility rate" }
 note = { pt = "Taxa da facilidade permanente de depósito do Banco Central Europeu, %", en = "Rate on the European Central Bank's deposit facility, %" }
+measure = { pt = "taxa anual", en = "annual rate" }
 unit = "pct"
 show = "level"
 freq = "D"
@@ -973,6 +1030,7 @@ section = "markets"
 headline = false
 name = { pt = "PSI, fecho diário", en = "PSI, daily close" }
 note = { pt = "Índice de referência da Euronext Lisboa, valor de fecho, pontos", en = "Euronext Lisbon's benchmark index, closing value, points" }
+measure = { pt = "pontos do índice", en = "index points" }
 unit = "index"
 show = "level"
 freq = "D"
@@ -988,6 +1046,7 @@ section = "markets"
 headline = false
 name = { pt = "Empréstimos bancários às empresas", en = "Bank loans to firms" }
 note = { pt = "Empréstimos dos bancos às sociedades não financeiras, taxa de variação anual, %; corrigida de titularizações", en = "Bank loans to non-financial corporations, annual rate of change, %; adjusted for securitisation" }
+measure = { pt = "crescimento anual do crédito", en = "annual growth of lending" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -1003,6 +1062,7 @@ section = "markets"
 headline = false
 name = { pt = "Empréstimos bancários às famílias", en = "Bank loans to households" }
 note = { pt = "Empréstimos dos bancos a particulares, taxa de variação anual, %; corrigida de titularizações", en = "Bank loans to households and non-profit institutions, annual rate of change, %; adjusted for securitisation" }
+measure = { pt = "crescimento anual do crédito", en = "annual growth of lending" }
 unit = "pct"
 show = "level"
 freq = "M"
@@ -1018,6 +1078,7 @@ section = "markets"
 headline = false
 name = { pt = "Crédito malparado", en = "Non-performing loans" }
 note = { pt = "Rácio de empréstimos não produtivos bruto do sector bancário, %", en = "Gross non-performing loan ratio of the banking sector, %" }
+measure = { pt = "% dos empréstimos", en = "% of loans" }
 unit = "pct"
 show = "level"
 freq = "Q"
@@ -1035,6 +1096,7 @@ section = "public"
 headline = true
 name = { pt = "Saldo orçamental, últimos quatro trimestres", en = "Budget balance, last four quarters" }
 note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no ano terminado no trimestre, % do PIB", en = "General government net lending (+) or borrowing (−) in the year ending in the quarter, % of GDP" }
+measure = { pt = "últimos quatro trimestres", en = "last four quarters" }
 unit = "pct_gdp"
 show = "level"
 freq = "Q"
@@ -1052,6 +1114,7 @@ section = "public"
 headline = false
 name = { pt = "Saldo orçamental trimestral", en = "Quarterly budget balance" }
 note = { pt = "Capacidade (+) ou necessidade (−) de financiamento das administrações públicas no trimestre, % do PIB, ajustado de sazonalidade e de efeitos de calendário", en = "General government net lending (+) or borrowing (−) in the quarter, % of GDP, seasonally and calendar adjusted" }
+measure = { pt = "saldo do trimestre", en = "balance in the quarter" }
 unit = "pct_gdp"
 show = "level"
 freq = "Q"
@@ -1068,6 +1131,7 @@ section = "public"
 headline = true
 name = { pt = "Dívida pública", en = "Government debt" }
 note = { pt = "Dívida das administrações públicas na óptica de Maastricht, % do PIB, fim do trimestre", en = "General government debt, Maastricht definition, % of GDP, end of quarter" }
+measure = { pt = "fim do trimestre", en = "end of quarter" }
 unit = "pct_gdp"
 show = "level"
 freq = "Q"
@@ -1101,6 +1165,7 @@ section = "public"
 headline = false
 name = { pt = "Saldo em contabilidade pública", en = "Budget balance, cash basis" }
 note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa), acumulado desde Janeiro, M€", en = "General government balance on a public-accounts (cash) basis, year to date, € million" }
+measure = { pt = "acumulado desde Janeiro", en = "since January" }
 unit = "eur_m"
 show = "ytd"
 freq = "M"
@@ -1118,6 +1183,7 @@ section = "external"
 headline = true
 name = { pt = "Balança corrente e de capital", en = "Current and capital account" }
 note = { pt = "Saldo dos últimos quatro trimestres, % do PIB", en = "Balance over the last four quarters, % of GDP" }
+measure = { pt = "últimos quatro trimestres", en = "last four quarters" }
 unit = "pct_gdp"
 show = "level"
 freq = "Q"
@@ -1157,6 +1223,7 @@ section = "external"
 headline = false
 name = { pt = "Exportações de bens", en = "Exports of goods" }
 note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur_m"
 show = "yoy"
 freq = "M"
@@ -1172,6 +1239,7 @@ section = "external"
 headline = false
 name = { pt = "Importações de bens", en = "Imports of goods" }
 note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
 unit = "eur_m"
 show = "yoy"
 freq = "M"
@@ -1187,6 +1255,7 @@ section = "external"
 headline = false
 name = { pt = "Posição de investimento internacional", en = "International investment position" }
 note = { pt = "Posição líquida de investimento internacional, % do PIB, fim do trimestre", en = "Net international investment position, % of GDP, end of quarter" }
+measure = { pt = "fim do trimestre", en = "end of quarter" }
 unit = "pct_gdp"
 show = "level"
 freq = "Q"
@@ -1202,6 +1271,7 @@ section = "external"
 headline = true
 name = { pt = "PIB per capita em PPC", en = "GDP per head in PPS" }
 note = { pt = "PIB por habitante em padrões de poder de compra, em % da média da UE27", en = "GDP per head in purchasing power standards, as % of the EU27 average" }
+measure = { pt = "por habitante, poder de compra", en = "per head, purchasing power" }
 unit = "pct_eu"
 show = "level"
 freq = "A"
@@ -1218,6 +1288,7 @@ section = "external"
 headline = true
 name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
 note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % da média da UE27", en = "GDP per hour worked in purchasing power standards, as % of the EU27 average" }
+measure = { pt = "por hora, poder de compra", en = "per hour, purchasing power" }
 unit = "pct_eu"
 show = "level"
 freq = "A"
