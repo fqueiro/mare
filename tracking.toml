@@ -1965,22 +1965,36 @@ say = { pt = "a parte dos nascidos no país com ensino superior", en = "the shar
 explain = { pt = "Entre os residentes dos 25 aos 64 anos nascidos no país, a percentagem com ensino superior, por ano, segundo o inquérito ao emprego. Serve de termo de comparação para a escolaridade dos imigrantes, no gráfico anterior. Quando os imigrantes têm mais escolaridade do que os nascidos no país, a imigração eleva a escolaridade média.", en = "Among residents aged 25–64 born in the country, the percentage with tertiary education, yearly, from the labour force survey. It is the benchmark for the schooling of immigrants, in the previous chart. When immigrants have more schooling than the native-born, immigration raises average schooling." }
 fetch = { source = "eurostat", dataset = "edat_lfs_9912", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED5-8", c_birth = "NAT" }, ea = "EA21" }
 
+# The emigration rate for every level of schooling, for the sentence under the graduates' card (hidden).
 [[series]]
-id = "emigrants_tertiary"
+id = "emigration_all"
 section = "migration"
-name = { pt = "Emigrantes na Europa com ensino superior", en = "Emigrants in Europe with tertiary education" }
-note = { pt = "Cidadãos de cada país a viver noutro país da UE ou da EFTA, dos 20 aos 64 anos, com ensino superior, em %", en = "Citizens of each country living in another EU or EFTA country, aged 20–64, with tertiary education, %" }
-measure = { pt = "% dos emigrantes, 20–64", en = "% of emigrants, 20–64" }
+hide = true
+name = { pt = "Emigração para a Europa, todos os níveis", en = "Emigration to Europe, all levels" }
+note = { pt = "Cidadãos a viver noutro país da UE ou da EFTA, em % de todos os cidadãos, dos 15 aos 64 anos", en = "Citizens living in another EU or EFTA country, as % of all citizens, aged 15–64" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 420
+fetch = { source = "emigration", level = "all" }
+
+[[series]]
+id = "emigration_graduates"
+section = "migration"
+name = { pt = "Emigração de diplomados", en = "Graduate emigration" }
+note = { pt = "Cidadãos com ensino superior a viver noutro país da UE ou da EFTA, em % de todos os cidadãos com ensino superior, dos 15 aos 64 anos", en = "Citizens with tertiary education living in another EU or EFTA country, as % of all citizens with tertiary education, aged 15–64" }
+measure = { pt = "% dos diplomados, 15–64", en = "% of graduates, 15–64" }
 unit = "pct"
 show = "level"
 freq = "A"
 # Eurostat fills in the year's countries of residence over its second autumn.
 lag = 420
 compare = true
-topics = ["emigração", "emigrantes", "fuga de cérebros", "qualificações", "emigration", "brain drain"]
-say = { pt = "a parte dos emigrantes com ensino superior", en = "the share of emigrants with tertiary education" }
-explain = { pt = "Entre os cidadãos de cada país que vivem noutro país da UE ou da EFTA, a percentagem com ensino superior, por ano, segundo os inquéritos ao emprego desses países. Para Portugal, pesam sobretudo as comunidades em França, na Suíça e no Luxemburgo, e o Reino Unido deixou de contar quando saiu da UE. Não mede a escolaridade de quem parte em cada ano, que as estatísticas de migrações não registam. A linha da área do euro soma os emigrantes dos países membros.", en = "Among the citizens of each country who live in another EU or EFTA country, the percentage with tertiary education, yearly, from those countries' labour force surveys. For Portugal, the communities in France, Switzerland and Luxembourg weigh most, and the United Kingdom dropped out when it left the EU. It does not measure the schooling of those who leave in each year, which migration statistics do not record. The euro-area line adds up the member countries' emigrants." }
-fetch = { source = "eurostat", dataset = "lfst_lmbpcited", filters = { unit = "THS_PER", age = "Y20-64", c_resid = "EU27_2020_EFTA" }, country = "citizen", share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ea = "members", drop_flags = ["u"], complete = 0.5 }
+topics = ["emigração", "emigrantes", "fuga de cérebros", "emigration", "brain drain"]
+say = { pt = "a emigração de diplomados", en = "graduate emigration" }
+aside = { pt = "Para todos os níveis de escolaridade, {emigration_all}% dos cidadãos portugueses dos 15 aos 64 anos viviam noutro país da UE ou da EFTA em {emigration_all.period}.", en = "Across all levels of schooling, {emigration_all}% of Portuguese citizens aged 15–64 lived in another EU or EFTA country in {emigration_all.period}." }
+explain = { pt = "Dos cidadãos de cada país com ensino superior, a percentagem que vive noutro país da UE ou da EFTA, segundo os inquéritos ao emprego dos países onde vivem e do seu próprio. Mede a propensão dos diplomados para viverem fora, que não depende de quão escolarizada é a população de cada país; a frase abaixo dá a mesma taxa para todos os níveis de escolaridade. Conta só a Europa, sem o Reino Unido, os Estados Unidos, o Brasil ou Angola, e conta pela nacionalidade, por isso subestima a emigração portuguesa. A linha da área do euro soma os emigrantes e os residentes dos países membros.", en = "Of each country's citizens with tertiary education, the percentage who live in another EU or EFTA country, from the labour force surveys of the countries where they live and of their own. It measures how likely graduates are to live abroad, which does not depend on how educated each country's population is; the sentence below gives the same rate for every level of schooling. It counts only Europe, without the United Kingdom, the United States, Brazil or Angola, and it counts by citizenship, so it understates Portuguese emigration. The euro-area line adds up the member countries' emigrants and residents." }
+fetch = { source = "emigration", level = "graduates" }
 
 [[series]]
 id = "immigration"
