@@ -266,13 +266,19 @@ const other = lang === "pt" ? `${base}en/` : base;
   .menu-btn[aria-expanded="true"] svg {
     transform: rotate(180deg);
   }
+  /* While the menu is open the page holds still (scripts/interact.ts); a list
+     taller than the screen scrolls on its own, without moving the page. */
+  :global(html.menu-open) {
+    overflow: hidden;
+  }
   .secmenu {
     position: absolute;
     top: 100%;
     left: 0;
     right: 0;
-    max-height: calc(100vh - 60px);
+    max-height: calc(100dvh - 60px);
     overflow-y: auto;
+    overscroll-behavior: contain;
     background: var(--paper);
     border-bottom: 1px solid var(--rule);
     box-shadow: var(--shadow);

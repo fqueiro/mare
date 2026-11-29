@@ -52,15 +52,16 @@ if (bar && plate) {
 }
 
 // The sections menu (narrower than a desk): the button opens the list under the
-// bar; a choice, Escape, a tap outside or a scroll of the page closes it.
+// bar; a choice, Escape, a tap outside or the button again closes it. While it
+// is open the page behind holds still (html.menu-open), so a swipe on the list
+// neither moves the page nor closes the list.
 const menuBtn = document.querySelector<HTMLButtonElement>("[data-menu]");
 const menu = document.getElementById("secmenu");
 if (menuBtn && menu) {
-  let openedAt = 0;
   const setOpen = (open: boolean) => {
     menu.hidden = !open;
     menuBtn.setAttribute("aria-expanded", String(open));
-    if (open) openedAt = scrollY;
+    document.documentElement.classList.toggle("menu-open", open);
   };
   menuBtn.addEventListener("click", () => setOpen(menu.hidden));
   menu.addEventListener("click", (e) => {
@@ -75,8 +76,6 @@ if (menuBtn && menu) {
   document.addEventListener("pointerdown", (e) => {
     if (!menu.hidden && !menu.contains(e.target as Node) && !menuBtn.contains(e.target as Node)) setOpen(false);
   });
-  // A small scroll (the list itself, a nudge) leaves it open.
-  addEventListener("scroll", () => !menu.hidden && Math.abs(scrollY - openedAt) > 120 && setOpen(false), { passive: true });
 }
 
 // Tabbing through the ticker: its CSS stops the band and makes it a row of its
