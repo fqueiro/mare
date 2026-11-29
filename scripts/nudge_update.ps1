@@ -20,7 +20,8 @@ $ErrorActionPreference = 'Stop'
 $repo = 'fqueiro/mare'
 $limit = [TimeSpan]::FromMinutes(225)
 
-$lines = & gh run list -R $repo --workflow update.yml -L 5 --json status,createdAt --jq '.[] | "\(.status) \(.createdAt)"'
+# No double quotes in the query: Windows PowerShell 5.1 passes them to gh unescaped.
+$lines = & gh run list -R $repo --workflow update.yml -L 5 --json status,createdAt --jq '.[] | [.status, .createdAt] | @tsv'
 if ($LASTEXITCODE) {
     Write-Output "FATAL: gh run list exited $LASTEXITCODE"
     exit 1
@@ -30,7 +31,7 @@ if (-not $lines) {
     exit 1
 }
 $runs = @($lines) | ForEach-Object {
-    $status, $created = $_ -split ' ', 2
+    $status, $created = $_ -split "`t", 2
     [pscustomobject]@{
         Status  = $status
         Created = [DateTimeOffset]::Parse($created, [Globalization.CultureInfo]::InvariantCulture).UtcDateTime
