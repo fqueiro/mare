@@ -1,0 +1,116 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T12:33:09+00:00",
+ "lead": {
+  "pt": {
+   "head": "Governo vai rever as normas do Orçamento aprovadas pela oposição",
+   "dek": "O primeiro-ministro diz que algumas medidas aprovadas por Chega e PS invadem as competências do Executivo. As Finanças já prevêem um défice em 2027."
+  },
+  "en": {
+   "head": "Government to review budget measures passed by the opposition",
+   "dek": "The Prime Minister says some measures passed by Chega and the PS encroach on the executive's powers. The Finance Ministry now expects a deficit in 2027."
+  },
+  "series": [
+   "gg_balance"
+  ]
+ },
+ "topics": [
+  {
+   "id": "oe2027-normas-oposicao",
+   "title": {
+    "pt": "Governo vai verificar as normas do OE2027 aprovadas por Chega e PS",
+    "en": "Government to vet the 2027 budget measures passed by Chega and the PS"
+   },
+   "body": {
+    "pt": "O primeiro-ministro, Luís Montenegro, anunciou que o Governo vai verificar todas as normas do Orçamento do Estado para 2027 aprovadas por Chega e PS, para separar as legítimas das que, no seu entender, violam a separação de poderes. O Orçamento passou na votação final global a 24 de Novembro, com a abstenção do PS.\n\nSegundo o ECO, as Finanças prevêem agora um défice de 0,2% do PIB em 2027, em vez do excedente de 0,1% proposto, e atribuem às alterações uma perda de 800 milhões de euros no saldo. Nos dados do painel, o saldo dos quatro trimestres até Junho de 2026 era um excedente de 0,5% do PIB. A ministra do Ambiente e Energia disse ao Negócios que o desconto semanal no ISP terá de passar pelo Parlamento a partir de Janeiro.",
+    "en": "The Prime Minister, Luís Montenegro, said the Government will vet every 2027 State Budget measure passed by Chega and the PS, to separate the legitimate ones from those it considers a breach of the separation of powers. The budget passed its final vote on 24 November, with the PS abstaining.\n\nAccording to ECO, the Finance Ministry now expects a deficit of 0.2% of GDP in 2027, instead of the 0.1% surplus it had proposed, and puts the cost of the amendments to the balance at 800 million euros. On the dashboard's figures, the balance over the four quarters to June 2026 was a surplus of 0.5% of GDP. The Environment and Energy Minister told Negócios that from January the weekly fuel tax (ISP) discount will have to go through Parliament."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Governo vai avaliar todas as normas aprovadas por Chega e PS",
+     "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS",
+     "url": "https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Governo \"perde liberdade\" no desconto do ISP após alterações ao OE",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-perde-liberdade-no-desconto-do-isp-apos-alteracoes-ao-oe"
+    }
+   ]
+  },
+  {
+   "id": "pib-3t-contas-completas",
+   "title": {
+    "pt": "INE publica na segunda-feira as contas completas do terceiro trimestre",
+    "en": "INE releases full third-quarter accounts on Monday"
+   },
+   "body": {
+    "pt": "O INE divulga na segunda-feira, 30 de Novembro, as contas nacionais trimestrais completas do terceiro trimestre. A estimativa rápida, de Outubro, deu um crescimento do PIB de 2,4% em termos homólogos, depois de 2,6% no segundo trimestre, e de 0,2% em cadeia, depois de 0,9%. Segundo a RTP, o consumo privado abrandou e o investimento voltou a crescer face ao trimestre anterior.\n\nNa comparação europeia do painel, a área do euro cresceu 0,4% em cadeia e a Espanha 0,6%. O indicador coincidente de actividade desceu para 1,9% em Outubro. O Governo prevê um crescimento de 2,3% em 2026, segundo a RTP. A divulgação de segunda-feira trará a decomposição da despesa e eventuais revisões.",
+    "en": "On Monday, 30 November, INE releases the full quarterly national accounts for the third quarter. The flash estimate, published in October, put GDP growth at 2.4% year on year, after 2.6% in the second quarter, and at 0.2% quarter on quarter, after 0.9%. According to RTP, private consumption slowed and investment returned to growth on the previous quarter.\n\nIn the dashboard's European comparison, the euro area grew 0.4% on the quarter and Spain 0.6%. The coincident indicator of activity fell to 1.9% in October. The Government expects growth of 2.3% in 2026, RTP reports. Monday's release will bring the breakdown by expenditure and any revisions."
+   },
+   "series": [
+    "gdp_yoy",
+    "gdp_qoq",
+    "coinc_activity"
+   ],
+   "sources": [
+    {
+     "publisher": "RTP",
+     "title": "Economia portuguesa cresce 2,4% no terceiro trimestre",
+     "url": "https://www.rtp.pt/noticias/economia/economia-portuguesa-cresce-24-no-terceiro-trimestre_n1775560"
+    }
+   ]
+  },
+  {
+   "id": "defice-comercial-espanha",
+   "title": {
+    "pt": "Défice comercial com Espanha duplicou em dez anos",
+    "en": "Trade deficit with Spain has doubled in ten years"
+   },
+   "body": {
+    "pt": "Segundo o Público, que cita indicadores oficiais, o défice da balança de bens de Portugal com Espanha aumentou 8,2% em 2025 e é o dobro do registado em 2015. O jornal nota que o défice de 2015 estava em linha com os de 2005 e 2010.\n\nNos dados do painel, as importações de bens continuam a crescer mais depressa do que as exportações: em Setembro, as exportações subiram 5,7% face ao mesmo mês do ano anterior e as importações 7,2%. Os dados do comércio internacional de Outubro, do INE, são o próximo ponto a acompanhar.",
+    "en": "According to Público, citing official indicators, Portugal's goods trade deficit with Spain grew 8.2% in 2025 and is double its 2015 level. The paper notes that the 2015 deficit was in line with those of 2005 and 2010.\n\nOn the dashboard's figures, imports of goods are still growing faster than exports. In September, exports rose 5.7% on the same month a year earlier and imports 7.2%. INE's international trade figures for October are the next release to watch."
+   },
+   "series": [
+    "goods_exports",
+    "goods_imports"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Défice comercial com Espanha duplicou em dez anos",
+     "url": "https://www.publico.pt/2026/11/28/economia/noticia/defice-comercial-espanha-duplicou-dez-anos-2196593"
+    }
+   ]
+  },
+  {
+   "id": "cheques-electricos",
+   "title": {
+    "pt": "Novos cheques para carros eléctricos até Junho",
+    "en": "New electric car vouchers by June"
+   },
+   "body": {
+    "pt": "Segundo o Jornal de Negócios, a ministra do Ambiente e Energia, Maria da Graça Carvalho, indicou que os novos cheques para a compra de veículos eléctricos serão lançados mais perto do fim do primeiro semestre, mais tarde do que o Governo tinha sugerido. As rondas anteriores esgotaram em poucas horas. O Governo anunciou mais 50 milhões de euros, alargados a famílias vulneráveis, e os apoios poderão vir a incluir carros usados.\n\nNos dados do painel, venderam-se 16 595 carros novos em Outubro, mais 2,8% do que um ano antes. O regulamento dos novos cheques é o próximo passo a acompanhar.",
+    "en": "According to Jornal de Negócios, the Environment and Energy Minister, Maria da Graça Carvalho, said the new vouchers for buying electric vehicles will be launched towards the end of the first half of the year, later than the Government had suggested. Earlier rounds ran out within hours. The Government announced a further 50 million euros, extended to vulnerable households, and the scheme may come to include used cars.\n\nOn the dashboard's figures, 16,595 new cars were sold in October, 2.8% more than a year earlier. The rules for the new vouchers are the next step to watch."
+   },
+   "series": [
+    "car_registrations"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Novos \"cheques\" para elétricos até junho. Podem incluir usados",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/novos-cheques-para-eletricos-ate-junho-podem-incluir-usados"
+    }
+   ]
+  }
+ ]
+}
