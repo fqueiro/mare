@@ -285,6 +285,33 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
   );
 });
 
+// Question rows: a row opens its chart in place, drawn on first opening by
+// scripts/ranges.ts. Its plot box was bound to the tooltips above while empty,
+// and the tooltips read its data once it is drawn.
+document.querySelectorAll<HTMLButtonElement>("[data-qrow]").forEach((btn) =>
+  btn.addEventListener("click", async () => {
+    const panel = document.getElementById(btn.getAttribute("aria-controls")!)!;
+    const open = btn.getAttribute("aria-expanded") !== "true";
+    btn.setAttribute("aria-expanded", String(open));
+    panel.hidden = !open;
+    const plot = panel.querySelector<HTMLElement>("[data-plot]")!;
+    if (!open || plot.dataset.drawn) return;
+    plot.classList.add("loading");
+    try {
+      const { redraw } = await import("./ranges");
+      await redraw(plot);
+      parts.delete(plot);
+      plot.dataset.drawn = "1";
+    } catch (e) {
+      // The row says so rather than leaving an empty box.
+      console.error(e);
+      panel.querySelector<HTMLElement>(".fail")!.hidden = false;
+    } finally {
+      plot.classList.remove("loading");
+    }
+  }),
+);
+
 // Card actions: copy a link to the card, copy a citation. The CSV is a plain link.
 document.querySelectorAll<HTMLElement>(".card .actions").forEach((bar) => {
   const card = bar.closest<HTMLElement>(".card")!;

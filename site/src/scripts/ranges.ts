@@ -1,6 +1,7 @@
-// Redraws a card's chart for another time range. Loaded only when a reader
-// first picks a range: it fetches the series' chart input (chart/<id>.json,
-// written at build time) and draws it with the same code the build used.
+// Draws a chart in the browser: a card's chart for another time range, or a
+// question row's chart when it is first opened. Loaded on first use: it
+// fetches the series' chart input (chart/<id>.json, written at build time) and
+// draws it with the same code the build used.
 import { chartCore, type ChartInput } from "../lib/chart";
 import type { Lang } from "../lib/data";
 import { plotHTML, type PlotMeta } from "../lib/plot";
@@ -27,8 +28,9 @@ function file(id: string): Promise<ChartFile> {
   return f;
 }
 
-/** Draw `plot` over the last `years` (Infinity: the whole series). */
-export async function redraw(plot: HTMLElement, years: number): Promise<void> {
+/** Draw `plot` over the last `years` (Infinity: the whole series; left out: the
+ *  default window, as the build draws it). */
+export async function redraw(plot: HTMLElement, years?: number): Promise<void> {
   const id = plot.dataset.series!;
   const lang = plot.dataset.lang as Lang;
   const f = await file(id);

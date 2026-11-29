@@ -1,11 +1,15 @@
 ---
 // The framing questions from tracking.toml, each answered with the numbers that
 // bear on it and a short note on how to read them. No verdicts: the reader judges.
+// Each number carries what it measures and a small line of its recent path; a
+// click opens its full chart in the card, drawn in the browser from
+// chart/<id>.json on first opening (scripts/interact.ts, scripts/ranges.ts).
+import "../styles/plot.css";
 import { figure } from "../lib/calc";
 import { sparkPath } from "../lib/chart";
-import type { Data, Lang, Series } from "../lib/data";
-import { period, withUnit } from "../lib/format";
-import { COUNTRY } from "../lib/i18n";
+import { comparators, type Data, type Lang, type Series } from "../lib/data";
+import { axisLabel, num, period, unitHead, unitTail } from "../lib/format";
+import { COUNTRY, T } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
@@ -15,14 +19,23 @@ const { lang, data } = Astro.props;
 const byId = new Map(data.series.map((s) => [s.id, s]));
 // "id:GEO" names one comparator country: the row shows that country's figure.
 // A hidden series has no card; its row links to the card that draws its lines.
-const resolve = (ref: string): { s: Series; label: string; anchor: string } => {
+const resolve = (ref: string): { s: Series; label: string; card: Series } => {
   const [id, geo] = ref.split(":");
   const s = byId.get(id)!;
   const card = s.hide ? data.series.find((x) => x.peers === s.id && !x.hide) : s;
   if (!card) throw new Error(`question links hidden series ${s.id}, which no card draws`);
-  if (!geo) return { s, label: s.name[lang], anchor: card.id };
+  if (!geo) return { s, label: s.name[lang], card };
   const view: Series = { ...s, values: { PT: s.values[geo] ?? [] } };
-  return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, anchor: card.id };
+  return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, card };
+};
+const tr = T[lang];
+// The legend of an opened chart: the euro area and the band, when it has them.
+const legend = (card: Series) => {
+  const n = comparators(card, data).filter(([g]) => !(data.countries.reference ?? []).includes(g)).length;
+  if (!n) return "";
+  return lang === "pt"
+    ? `Portugal a azul, área do euro a tracejado; a faixa: ${tr.band.replace("{n}", String(n))}.`
+    : `Portugal in blue, the euro area dashed; the band: ${tr.band.replace("{n}", String(n))}.`;
 };
 const qs = data.questions
   .map((q) => ({
@@ -50,32 +63,54 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
         </p>
       </header>
       <ol class="q-grid">
-        {qs.map(({ q, rows }, i) => {
-          const sp = sparkPath(rows[0].f!.spark, rows[0].s.freq);
-          return (
-            <li class="q" data-reveal="q">
-              <span class="q-n">{String(i + 1).padStart(2, "0")}</span>
-              <h3 class="q-ask display">{q.ask[lang]}</h3>
-              <dl>
-                {rows.map(({ s, f, label, anchor }) => (
-                  <div>
-                    <dt>
-                      <a href={`#s-${anchor}`}>{label}</a>
-                      <small>{period(f!.period, s.freq, lang, "short")}</small>
-                    </dt>
-                    <dd class="num">{withUnit(f!.value, f!.unit, lang, f!.digits)}</dd>
-                  </div>
-                ))}
-              </dl>
-              {sp && (
-                <svg class="q-spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
-                  <path d={sp.d} />
-                </svg>
-              )}
-              <p class="q-note">{q.note[lang]}</p>
-            </li>
-          );
-        })}
+        {qs.map(({ q, rows }, i) => (
+          <li class="q" data-reveal="q">
+            <span class="q-n">{String(i + 1).padStart(2, "0")}</span>
+            <h3 class="q-ask display">{q.ask[lang]}</h3>
+            <ul class="q-rows">
+              {rows.map(({ s, f, label, card }, j) => {
+                const sp = sparkPath(f!.spark, s.freq);
+                const id = `qc-${i + 1}-${j + 1}`;
+                const lg = legend(card);
+                return (
+                  <li>
+                    <button class="q-row" type="button" aria-expanded="false" aria-controls={id} data-qrow>
+                      <span class="lab">
+                        {label}
+                        <small>
+                          {card.measure[lang]} · {period(f!.period, s.freq, lang, "short")}
+                        </small>
+                      </span>
+                      {sp && (
+                        <svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+                          <path d={sp.d} />
+                        </svg>
+                      )}
+                      <span class="val">
+                        <span class="num">
+                          {unitHead(f!.unit, lang)}
+                          {num(f!.value, lang, f!.digits)}
+                        </span>
+                        <span class="u">{unitTail(f!.unit, lang)}</span>
+                      </span>
+                      <svg class="chev" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" />
+                      </svg>
+                    </button>
+                    <div class="q-chart" id={id} hidden>
+                      <p class="axis">{axisLabel(card.unit, card.show, lang)}</p>
+                      <div class="plot" data-plot data-series={card.id} data-lang={lang} />
+                      {lg && <p class="lg">{lg}</p>}
+                      <p class="fail" hidden>{lang === "pt" ? "Não foi possível abrir o gráfico." : "The chart could not be opened."}</p>
+                      <a class="to-card" href={`#s-${card.id}`}>{tr.onDashboard} ↓</a>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+            <p class="q-note">{q.note[lang]}</p>
+          </li>
+        ))}
       </ol>
     </section>
   )
@@ -99,13 +134,14 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
   }
   /* Columns with a rule in each gutter. The rule hangs off the left of every
      card; the grid clips it where a card starts a row, so a wrapped row starts
-     flush left. Five questions fit in one row on a desk. */
+     flush left. Cards are at least 340 px wide, three to a row on a desk, so a
+     row's line and value fit beside each other and an opened chart reads. */
   .q-grid {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
     column-gap: 2.4rem;
     border-top: 2px solid var(--ink);
     /* 8px either side leaves room for focus rings on the first column's links. */
@@ -139,48 +175,111 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
     font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 72;
     text-wrap: balance;
   }
-  dl {
+  .q-rows {
+    list-style: none;
     margin: 0;
+    padding: 0;
   }
-  /* A value sits beside its label, or under it, right-aligned, when the label's
-     longest word and the value do not fit on one line. */
-  dl div {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 0.1rem 1rem;
-    padding: 0.45rem 0;
+  .q-rows > li {
     border-bottom: 1px dashed var(--rule);
   }
-  dt {
-    flex: 1 1 0;
+  /* A row: the label and what it measures, a small line of its recent path, the
+     value; the whole row opens the chart. The value goes under the label when
+     they do not fit on one line. */
+  .q-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: "lab lab chev" "spark val val";
+    align-items: center;
+    gap: 0.2rem 0.6rem;
+    width: 100%;
+    padding: 0.5rem 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
   }
-  dt a {
-    text-decoration: none;
+  .q-row .lab {
+    grid-area: lab;
     font-size: 0.9rem;
+    line-height: 1.3;
   }
-  dt small {
+  .q-row .lab small {
     display: block;
+    margin-top: 0.1rem;
     font-family: var(--f-mono);
-    font-size: 0.66rem;
+    font-size: 0.64rem;
+    line-height: 1.35;
     color: var(--ink-3);
   }
-  dd {
-    margin: 0 0 0 auto;
-    font-size: 1.15rem;
-    color: var(--azul);
-    white-space: nowrap;
-  }
-  .q-spark {
+  .q-row .spark {
+    grid-area: spark;
     width: 100%;
-    height: 38px;
+    max-width: 120px;
+    height: 22px;
   }
-  .q-spark path {
+  .q-row .spark path {
     fill: none;
     stroke: var(--azul);
-    stroke-width: 1.6;
+    stroke-width: 1.4;
     vector-effect: non-scaling-stroke;
+  }
+  /* The number and its unit; a long unit goes under the number, whole. */
+  .q-row .val {
+    grid-area: val;
+    justify-self: end;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: baseline;
+    column-gap: 0.15em;
+    color: var(--azul);
+    text-align: right;
+  }
+  .q-row .val .num {
+    font-size: 1.1rem;
+    white-space: nowrap;
+  }
+  .q-row .val .u {
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+  .q-row .chev {
+    grid-area: chev;
+    justify-self: end;
+    color: var(--ink-3);
+    transition: transform 0.2s;
+  }
+  .q-row:hover .lab {
+    color: var(--azul);
+  }
+  .q-row[aria-expanded="true"] .chev {
+    transform: rotate(180deg);
+  }
+  .q-chart {
+    padding: 0.3rem 0 0.9rem;
+  }
+  .q-chart .axis,
+  .q-chart .lg,
+  .q-chart .fail {
+    font-family: var(--f-mono);
+    font-size: 0.64rem;
+    line-height: 1.4;
+    color: var(--ink-3);
+  }
+  .q-chart .plot {
+    margin-top: 0.4rem;
+    margin-bottom: 1.5rem;
+  }
+  .q-chart .to-card {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-family: var(--f-mono);
+    font-size: 0.68rem;
+    color: var(--ink-2);
   }
   .q-note {
     font-size: 0.86rem;
