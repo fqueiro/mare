@@ -8,3 +8,6 @@ __pycache__/
 
 # A local checkout of the data branch, when one is made inside the project
 /data/
+
+# Claude Code's runtime locks
+.claude/*.lock
