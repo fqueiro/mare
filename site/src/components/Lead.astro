@@ -1,16 +1,14 @@
 ---
-// The front-page story. Its headline is the rule-written sentence on the most
-// recent release among the headline series; the daily briefing, when there is
-// one, takes its place. The chart beside it is the lead's first series with a
-// card, drawn large as on its card.
-import "../styles/plot.css";
-import { chartCore } from "../lib/chart";
-import { chartInput, plotMeta } from "../lib/chartdata";
+// The front-page story, kept short so the headline figures follow within a
+// screen or so on a phone. With a daily commentary: its headline, standfirst
+// and topics, each topic a link into the commentary's own page. Without one:
+// the rule-written sentence on the most recent release among the headline
+// series, with a link to its chart.
+import { ARCHIVE, base, detailPath } from "../lib/briefings";
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
+import { ago } from "../lib/format";
 import { T } from "../lib/i18n";
-import { plotHTML } from "../lib/plot";
 import { figureRuns, partText, story } from "../lib/sentences";
-import Releases from "./Releases.astro";
 
 interface Props {
   lang: Lang;
@@ -21,9 +19,11 @@ interface Props {
 const { lang, data, built, briefing } = Astro.props;
 const bl = briefing?.lead?.[lang];
 const tr = T[lang];
+const A = ARCHIVE[lang];
+const page = briefing ? `${base}${detailPath(lang, briefing.date)}` : "";
 
 const order = (s: Series) => data.series.indexOf(s);
-// The front page leads with the headline series released most recently.
+// Without a commentary the front page leads with the headline series released most recently.
 const candidates = data.series.filter(
   (s) => s.headline && shownState(s, built) === "ok" && (s.values.PT ?? []).length > 1,
 );
@@ -34,108 +34,92 @@ const pick = [...candidates].sort((a, b) => {
   return (b.compare ? 1 : 0) - (a.compare ? 1 : 0) || order(a) - order(b);
 })[0];
 const st = pick ? story(pick, lang) : null;
-let hero: { s: Series; html: string; pack: number } | null = null;
-// The lead's series in order; one without a card or data passes to the next.
-// With no usable lead at all (no briefing, no current headline series), inflation.
-for (const id of [...(bl ? (briefing?.lead?.series ?? []) : []), ...(pick ? [pick.id] : []), "hicp"]) {
-  const s = data.series.find((x) => x.id === id && !x.hide);
-  if (!s) continue;
-  const input = chartInput(s, data);
-  const m = chartCore(input, lang);
-  if (m) {
-    hero = { s, html: plotHTML(m, plotMeta(s, lang)), pack: input.others.filter(([g]) => g !== input.reference).length };
-    break;
-  }
-}
-const heroCaption = !hero
-  ? ""
-  : hero.pack
-    ? lang === "pt"
-      ? `${hero.s.name.pt}: Portugal a azul, a área do euro a tracejado e, a cinzento, o intervalo dos 80% centrais de ${hero.pack} economias europeias.`
-      : `${hero.s.name.en}: Portugal in blue, the euro area dashed and, in grey, the range of the middle 80% of ${hero.pack} European economies.`
-    : `${hero.s.name[lang]}, Portugal.`;
 ---
 
-<section class="lead wrap" id="top">
-  <div class="lead-grid">
+<section class:list={["lead wrap", { split: bl && briefing!.topics.length }]} id="top">
   <div class="lead-story">
-  {
-    bl && (
-      <>
-        <p class="kicker lead-kicker" data-reveal="fade">
-          <span class="pulse" aria-hidden="true" />
-          {tr.inFocus}
-        </p>
-        <h2 class:list={["lead-title display", { long: bl.head.length > 48 }]} data-split="lead">
-          {figureRuns(bl.head).map((r) =>
-            "t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>,
-          )}
-        </h2>
-        <p class="lead-dek" data-reveal="fade">
-          {figureRuns(bl.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}
-        </p>
-        <p class="lead-more" data-reveal="fade">
-          <a href="#foco">{lang === "pt" ? "Ler o comentário" : "Read the commentary"} ↓</a>
-        </p>
-      </>
-    )
-  }
-  {
-    !bl && pick && st && (
-      <>
-        <p class="kicker lead-kicker" data-reveal="fade">
-          <span class="pulse" aria-hidden="true" />
-          {tr.inFocus} · {tr.sections[pick.section as keyof typeof tr.sections]}
-        </p>
-        <h2 class="lead-title display" data-split="lead">
-          {st.head.map((p) =>
-            "t" in p ? (
-              p.t
-            ) : (
-              <span class="fig" data-odo data-value={p.n} data-digits={p.digits} data-lang={lang} data-sign={p.sign ? "1" : null}>
-                {partText(p, lang)}
-              </span>
-            ),
-          )}
-        </h2>
-        <p class="lead-dek" data-reveal="fade">
-          {st.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}
-        </p>
-        <p class="lead-more" data-reveal="fade">
-          <a href={`#s-${pick.id}`}>{lang === "pt" ? "Ver o gráfico" : "See the chart"} ↓</a>
-        </p>
-      </>
-    )
-  }
-  </div>
-  <Releases lang={lang} data={data} built={built} />
+    {
+      bl && (
+        <>
+          <p class="kicker lead-kicker" data-reveal="fade">
+            <span class="pulse" aria-hidden="true" />
+            {tr.inFocus} · <time data-ago datetime={`${briefing!.date}T12:00:00Z`}>{ago(`${briefing!.date}T12:00:00Z`, built, lang)}</time>
+          </p>
+          <h2 class:list={["lead-title display", { long: bl.head.length > 48 }]} data-split="lead">
+            {figureRuns(bl.head).map((r) => ("t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>))}
+          </h2>
+          <p class="lead-dek" data-reveal="fade">
+            {figureRuns(bl.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}
+          </p>
+        </>
+      )
+    }
+    {
+      !bl && pick && st && (
+        <>
+          <p class="kicker lead-kicker" data-reveal="fade">
+            <span class="pulse" aria-hidden="true" />
+            {tr.inFocus} · {tr.sections[pick.section as keyof typeof tr.sections]}
+          </p>
+          <h2 class="lead-title display" data-split="lead">
+            {st.head.map((p) =>
+              "t" in p ? (
+                p.t
+              ) : (
+                <span class="fig" data-odo data-value={p.n} data-digits={p.digits} data-lang={lang} data-sign={p.sign ? "1" : null}>
+                  {partText(p, lang)}
+                </span>
+              ),
+            )}
+          </h2>
+          <p class="lead-dek" data-reveal="fade">
+            {st.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}
+          </p>
+          <p class="lead-more" data-reveal="fade">
+            <a href={`#s-${pick.id}`}>{tr.seeChart} ↓</a>
+          </p>
+        </>
+      )
+    }
   </div>
   {
-    hero && (
-      <figure class="lead-art lead-chart" data-reveal="fade">
-        <div class="plot" data-plot data-series={hero.s.id} data-lang={lang} set:html={hero.html} />
-        <figcaption class="kicker">
-          {heroCaption} <a href={`#s-${hero.s.id}`}>{tr.seeChart} ↓</a>
-        </figcaption>
-      </figure>
+    bl && briefing!.topics.length > 0 && (
+      <nav class="lead-topics" aria-label={A.topics} data-reveal="fade">
+        <h3 class="kicker">{A.topics}</h3>
+        <ol>
+          {briefing!.topics.map((tp, i) => (
+            <li>
+              <a href={`${page}#${A.topicAnchor}-${i + 1}`}>
+                <span class="n num">{String(i + 1).padStart(2, "0")}</span>
+                <span class="t">{tp.title[lang]}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <p class="lead-more">
+          <a href={page}>{lang === "pt" ? "Ler o comentário" : "Read the commentary"} →</a>
+        </p>
+        <p class="ai">{A.note}</p>
+      </nav>
     )
   }
 </section>
 
 <style>
   .lead {
-    padding-top: clamp(36px, 6vw, 84px);
-    padding-bottom: clamp(24px, 4vw, 48px);
+    padding-top: clamp(32px, 5vw, 72px);
+    padding-bottom: clamp(8px, 2vw, 24px);
   }
-  .lead-grid {
+  .lead.split {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
     gap: clamp(28px, 5vw, 80px);
     align-items: start;
   }
   @media (max-width: 980px) {
-    .lead-grid {
+    .lead.split {
       grid-template-columns: 1fr;
+      gap: 1.6rem;
     }
   }
   .lead-kicker {
@@ -189,6 +173,15 @@ const heroCaption = !hero
     font-size: var(--step-4);
     max-width: 18ch;
   }
+  @media (max-width: 520px) {
+    .lead-title,
+    .lead-title.long {
+      font-size: var(--step-3);
+    }
+    .lead-dek {
+      font-size: var(--step-1);
+    }
+  }
   .fig {
     font-family: var(--f-display);
     font-weight: 620;
@@ -196,8 +189,40 @@ const heroCaption = !hero
     font-variant-numeric: lining-nums tabular-nums;
     white-space: nowrap;
   }
+  .lead-topics {
+    border-top: 2px solid var(--ink);
+    padding-top: 0.8rem;
+  }
+  .lead-topics ol {
+    list-style: none;
+    margin: 0.4rem 0 0;
+    padding: 0;
+  }
+  .lead-topics li a {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    gap: 0.5rem;
+    align-items: baseline;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .lead-topics .n {
+    font-size: 0.72rem;
+    color: var(--ink-3);
+  }
+  .lead-topics .t {
+    font-family: var(--f-display);
+    font-size: 1.05rem;
+    line-height: 1.25;
+    font-variation-settings: "opsz" 24;
+    transition: color 0.2s;
+  }
+  .lead-topics li a:hover .t {
+    color: var(--azul);
+  }
   .lead-more {
-    margin-top: 1.6rem;
+    margin-top: 1.2rem;
     font-family: var(--f-mono);
     font-size: var(--step--1);
     letter-spacing: 0.1em;
@@ -208,26 +233,10 @@ const heroCaption = !hero
     border-bottom: 1px solid var(--rule);
     padding-bottom: 2px;
   }
-  .lead-art {
-    margin-top: clamp(28px, 5vw, 64px);
-  }
-  /* The lead's own chart: about the ridgeline's footprint. */
-  .lead-chart {
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .lead-chart .plot {
-    aspect-ratio: 16 / 7;
-    margin-top: 0.8rem;
-  }
-  @media (max-width: 700px) {
-    .lead-chart .plot {
-      aspect-ratio: 0.95;
-    }
-  }
-  .lead-chart figcaption {
-    margin-top: 2.2rem;
-    letter-spacing: 0.06em;
-    text-transform: none;
+  .ai {
+    margin-top: 0.9rem;
+    font-size: 0.74rem;
+    line-height: 1.45;
+    color: var(--ink-3);
   }
 </style>

@@ -1,10 +1,33 @@
-// Interactions that work with or without motion: the theme switch, the sticky
-// section bar (its wordmark and edge fade), the section highlight in the bar,
-// chart tooltips, time ranges and the cards' link and citation.
+// Interactions that work with or without motion: dates against the reader's
+// clock, the theme switch, the sticky section bar and its menu, the section
+// highlight in the bar, chart tooltips, time ranges and the cards' link and
+// citation.
 import type { Freq, Lang } from "../lib/data";
-import { period, withUnit } from "../lib/format";
+import { ago, lisbonDay, longDate, period, updatedText, withUnit } from "../lib/format";
 
 const root = document.documentElement;
+const pageLang: Lang = root.lang.startsWith("pt") ? "pt" : "en";
+
+// Dates: the page is built every few hours, so what it says about "today" is
+// rewritten against the reader's clock. The masthead gives the reader's date
+// and when the page was built ("Actualizado ontem às 23:32"); relative dates
+// ("hoje", "há 2 dias") are recomputed; "new" marks older than a day go; days
+// of the calendar already past go.
+{
+  const now = new Date();
+  const today = lisbonDay(now);
+  document.querySelectorAll<HTMLElement>("[data-today]").forEach((e) => (e.textContent = longDate(now, pageLang)));
+  document.querySelectorAll<HTMLTimeElement>("time[data-updated]").forEach((e) => {
+    e.textContent = updatedText(new Date(e.dateTime), now, pageLang);
+  });
+  document.querySelectorAll<HTMLTimeElement>("time[data-ago]").forEach((e) => (e.textContent = ago(e.dateTime, now, pageLang)));
+  document.querySelectorAll<HTMLElement>("[data-new]").forEach((e) => {
+    e.hidden = now.getTime() - new Date(e.dataset.new!).getTime() >= 86400e3;
+  });
+  document.querySelectorAll<HTMLElement>("[data-day]").forEach((e) => {
+    if (e.dataset.day! < today) e.hidden = true;
+  });
+}
 
 // Theme: follow the system until the reader picks one; remember the pick.
 document.querySelectorAll<HTMLButtonElement>("[data-theme-toggle]").forEach((b) =>
@@ -28,14 +51,32 @@ if (bar && plate) {
   }).observe(plate);
 }
 
-// The bar's row of links fades at the right edge while there is more to scroll to.
-const row = document.querySelector<HTMLElement>(".secbar .secnav");
-if (row) {
-  const more = () => row.classList.toggle("more", row.scrollLeft + row.clientWidth < row.scrollWidth - 1);
-  row.addEventListener("scroll", more, { passive: true });
-  addEventListener("resize", more);
-  document.fonts.ready.then(more);
-  more();
+// The sections menu (narrower than a desk): the button opens the list under the
+// bar; a choice, Escape, a tap outside or a scroll of the page closes it.
+const menuBtn = document.querySelector<HTMLButtonElement>("[data-menu]");
+const menu = document.getElementById("secmenu");
+if (menuBtn && menu) {
+  let openedAt = 0;
+  const setOpen = (open: boolean) => {
+    menu.hidden = !open;
+    menuBtn.setAttribute("aria-expanded", String(open));
+    if (open) openedAt = scrollY;
+  };
+  menuBtn.addEventListener("click", () => setOpen(menu.hidden));
+  menu.addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !menu.hidden) {
+      setOpen(false);
+      menuBtn.focus();
+    }
+  });
+  document.addEventListener("pointerdown", (e) => {
+    if (!menu.hidden && !menu.contains(e.target as Node) && !menuBtn.contains(e.target as Node)) setOpen(false);
+  });
+  // A small scroll (the list itself, a nudge) leaves it open.
+  addEventListener("scroll", () => !menu.hidden && Math.abs(scrollY - openedAt) > 120 && setOpen(false), { passive: true });
 }
 
 // Tabbing through the ticker: its CSS stops the band and makes it a row of its
@@ -53,29 +94,25 @@ rail?.addEventListener("focusin", (e) => {
   });
 });
 
-// Highlight the section in view; none while the reader is above or between sections.
-const links = new Map<string, HTMLElement>();
-document.querySelectorAll<HTMLElement>("[data-spy]").forEach((a) => links.set(a.dataset.spy!, a));
+// Highlight the section in view, in the row and the menu, and name it on the
+// menu button; none while the reader is above or between sections.
+const spyLinks = [...document.querySelectorAll<HTMLElement>("[data-spy]")];
+const current = document.querySelector<HTMLElement>("[data-current]");
+const rowLink = (id: string) => document.querySelector<HTMLElement>(`.secnav [data-spy="${id}"]`);
 const spy = new IntersectionObserver(
   (entries) => {
     for (const e of entries) {
+      const mine = spyLinks.filter((a) => a.dataset.spy === e.target.id);
       if (!e.isIntersecting) {
-        links.get(e.target.id)?.classList.remove("on");
+        mine.forEach((a) => a.classList.remove("on"));
+        if (current && !spyLinks.some((a) => a.classList.contains("on"))) current.textContent = current.dataset.default!;
         continue;
       }
-      links.forEach((a) => a.classList.remove("on"));
-      const a = links.get(e.target.id);
-      if (a) {
-        a.classList.add("on");
-        // Scroll only the bar's own row: scrollIntoView would also move the
-        // page back up to the sticky bar's place in the document. Positions
-        // come from the boxes on screen, so the row's own scroll is counted.
-        if (row) {
-          const at = a.getBoundingClientRect().left - row.getBoundingClientRect().left + row.scrollLeft;
-          const left = at - row.clientWidth / 2 + a.clientWidth / 2;
-          row.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
-        }
-      }
+      spyLinks.forEach((a) => a.classList.remove("on"));
+      mine.forEach((a) => a.classList.add("on"));
+      // The row's short label, with its number: "03 Preços".
+      const label = rowLink(e.target.id)?.textContent?.replace(/\s+/g, " ").trim();
+      if (current && label) current.textContent = label;
     }
   },
   { rootMargin: "-45% 0px -50% 0px" },

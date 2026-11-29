@@ -1,0 +1,98 @@
+---
+// One line under the headline figures: the next releases that feed a card,
+// for the next two days that have any, each a link to its card, and a link to
+// the full calendar at the foot of the page. The browser hides a day already
+// past when the page is older than the reader's day (scripts/interact.ts).
+import { load, type Lang, type Series } from "../lib/data";
+import { MONTHS_SHORT } from "../lib/format";
+import { cardFor, upcoming } from "../lib/releases";
+
+interface Props {
+  lang: Lang;
+  built: Date;
+}
+const { lang, built } = Astro.props;
+const data = load();
+const DAYS = 2;
+const days = new Map<string, Series[]>();
+for (const r of upcoming(built, lang)) {
+  const id = cardFor(r, data);
+  if (!id) continue;
+  if (!days.has(r.date)) {
+    if (days.size === DAYS) break;
+    days.set(r.date, []);
+  }
+  const list = days.get(r.date)!;
+  if (!list.some((s) => s.id === id)) list.push(data.series.find((s) => s.id === id)!);
+}
+const WD = { pt: ["Dom.", "Seg.", "Ter.", "Qua.", "Qui.", "Sex.", "Sáb."], en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] }[lang];
+const label = (d: string) => {
+  const dt = new Date(d + "T12:00:00Z");
+  return `${WD[dt.getUTCDay()]} ${dt.getUTCDate()} ${MONTHS_SHORT[lang][dt.getUTCMonth()]}`;
+};
+const T = {
+  pt: { h: "Próximas publicações", all: "Calendário completo" },
+  en: { h: "Coming up", all: "Full calendar" },
+}[lang];
+---
+
+{
+  days.size > 0 && (
+    <section class="next wrap" aria-label={T.h}>
+      <p>
+        <span class="kicker">{T.h}</span>
+        {[...days.entries()].map(([d, ss]) => (
+          <span class="day" data-day={d}>
+            <b>{label(d)}</b>{" "}
+            {ss.map((s, i) => (
+              <>
+                {i > 0 && ", "}
+                <a href={`#s-${s.id}`}>{s.name[lang]}</a>
+              </>
+            ))}
+          </span>
+        ))}
+        <a class="all" href="#agenda">{T.all} ↓</a>
+      </p>
+    </section>
+  )
+}
+
+<style>
+  .next p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 1.4rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.9rem;
+    color: var(--ink-2);
+  }
+  .day b {
+    font-family: var(--f-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .day a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--rule);
+    text-underline-offset: 3px;
+  }
+  .day a:hover {
+    color: var(--azul);
+  }
+  .all {
+    margin-left: auto;
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+</style>

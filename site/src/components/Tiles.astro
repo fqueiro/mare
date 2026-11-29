@@ -19,7 +19,9 @@ const tiles = data.series
   .filter((s) => s.headline)
   .map((s) => ({ s, f: figure(s) }))
   .filter((x) => x.f);
-const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime() < 7 * 86400e3;
+// "New": the value changed in the last 24 hours. The browser checks again
+// against its own clock (interact.ts), as the page may be hours old.
+const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime() < 86400e3;
 ---
 
 <section class="strip wrap" id="hoje" aria-labelledby="hoje-h">
@@ -41,7 +43,11 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
           <a class="tile" href={`#s-${s.id}`} data-state={state} data-reveal="tile" data-tile={s.id}>
             <div class="tile-top">
               <h3 class="tile-name">{s.name[lang]}</h3>
-              {state === "ok" && fresh(s.status.changed_at) && <span class="new">{tr.newRelease}</span>}
+              {state === "ok" && s.status.changed_at && (
+                <span class="new" data-new={s.status.changed_at} hidden={!fresh(s.status.changed_at)}>
+                  {tr.newRelease}
+                </span>
+              )}
               {state === "overdue" && <span class="late">{tr.overdue}</span>}
             </div>
             <p class="tile-fig">
@@ -75,7 +81,11 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
               <span>{period(f!.period, s.freq, lang, "short")}</span>
               <span>{s.source?.name}</span>
             </p>
-            <p class="sr-only">{s.status.changed_at ? ago(s.status.changed_at, built, lang) : ""}</p>
+            {s.status.changed_at && (
+              <p class="sr-only">
+                <time data-ago datetime={s.status.changed_at}>{ago(s.status.changed_at, built, lang)}</time>
+              </p>
+            )}
           </a>
         );
       })
@@ -157,6 +167,9 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
     color: var(--azul);
     background: var(--azul-wash);
   }
+  .new[hidden] {
+    display: none;
+  }
   .late {
     color: var(--coral);
     border: 1px solid color-mix(in oklab, var(--coral) 50%, transparent);
@@ -235,5 +248,32 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
   }
   .tile[data-state="overdue"] .v {
     color: var(--ink-3);
+  }
+  /* On a phone the tiles sit two abreast, smaller, so the strip takes about
+     half the scrolling of one column. */
+  @media (max-width: 560px) {
+    .tiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tile {
+      padding: 0.8rem 0.7rem 0.7rem;
+      gap: 0.25rem;
+    }
+    .tile-name {
+      font-size: 0.64rem;
+    }
+    .v {
+      font-size: 1.8rem;
+    }
+    .u {
+      font-size: 0.8rem;
+    }
+    .tile-sub,
+    .deltas {
+      font-size: 0.68rem;
+    }
+    .tile-meta {
+      font-size: 0.6rem;
+    }
   }
 </style>

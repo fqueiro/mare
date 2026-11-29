@@ -4,6 +4,7 @@ import { latestBriefing, load, readTOML, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
 import Agenda from "./Agenda.astro";
 import Calcada from "./Calcada.astro";
+import ComingUp from "./ComingUp.astro";
 import Footer from "./Footer.astro";
 import Lead from "./Lead.astro";
 import Masthead from "./Masthead.astro";
@@ -13,7 +14,6 @@ import Ratings from "./Ratings.astro";
 import Ridges from "./Ridges.astro";
 import Section from "./Section.astro";
 import { ridgeData } from "../lib/ridge";
-import Spotlight from "./Spotlight.astro";
 import Ticker from "./Ticker.astro";
 import Tiles from "./Tiles.astro";
 
@@ -38,9 +38,9 @@ const wave = ridgeData("hicp", data);
   <Ticker lang={lang} />
   <main>
     <Lead lang={lang} data={data} built={built} briefing={briefing} />
-    <Calcada id="c1" />
-    {briefing && <Spotlight lang={lang} data={data} briefing={briefing} />}
     <Tiles lang={lang} data={data} built={built} />
+    <ComingUp lang={lang} built={built} />
+    <Calcada id="c1" />
     <Questions lang={lang} data={data} />
     {
       chartSections.map((id, i) => (

@@ -10,7 +10,6 @@ export const T = {
     tagline: "A economia portuguesa, à medida que os números saem.",
     description:
       "Um painel da economia portuguesa: crescimento, emprego, preços, habitação, juros, contas públicas e convergência com a Europa, actualizado quando os dados são publicados.",
-    updated: "Actualizado às",
     headline: "Os números de hoje",
     inFocus: "Em foco",
     sections: {
@@ -21,6 +20,17 @@ export const T = {
       markets: "Juros e mercados",
       public: "Contas públicas",
       external: "Exterior e convergência",
+      outlook: "Perspectivas",
+    },
+    // The section bar's labels, short enough for all eight to fit on a desk.
+    sectionsShort: {
+      activity: "Actividade",
+      labour: "Emprego",
+      prices: "Preços",
+      housing: "Habitação",
+      markets: "Mercados",
+      public: "Contas públicas",
+      external: "Exterior",
       outlook: "Perspectivas",
     },
     deks: {
@@ -57,6 +67,7 @@ export const T = {
       "Dados do INE, do Banco de Portugal, do Eurostat e do BCE, recolhidos automaticamente várias vezes por dia. Cada série mostra a data do último valor publicado.",
     code: "Código e dados",
     nav: "Secções",
+    calendar: "Calendário",
     allSeries: "Todas as séries",
     table: "Tabela",
     range: "Período do gráfico",
@@ -78,7 +89,6 @@ export const T = {
     tagline: "The Portuguese economy, as the numbers come in.",
     description:
       "A dashboard of the Portuguese economy: growth, jobs, prices, housing, interest rates, public finances and convergence with Europe, updated as the data are published.",
-    updated: "Updated at",
     headline: "Today's numbers",
     inFocus: "In focus",
     sections: {
@@ -89,6 +99,16 @@ export const T = {
       markets: "Rates and markets",
       public: "Public finances",
       external: "External and convergence",
+      outlook: "Outlook",
+    },
+    sectionsShort: {
+      activity: "Activity",
+      labour: "Jobs",
+      prices: "Prices",
+      housing: "Housing",
+      markets: "Markets",
+      public: "Public finances",
+      external: "External",
       outlook: "Outlook",
     },
     deks: {
@@ -125,6 +145,7 @@ export const T = {
       "Data from INE, Banco de Portugal, Eurostat and the ECB, collected automatically several times a day. Each series shows the date of its latest published value.",
     code: "Code and data",
     nav: "Sections",
+    calendar: "Calendar",
     allSeries: "All series",
     table: "Table",
     range: "Chart period",
