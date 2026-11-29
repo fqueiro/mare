@@ -4,7 +4,7 @@
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:52Z",
   "notified": true
  },
@@ -44,7 +44,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: INE answered 0014334 with an empty page (its API is down)",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
   "since": "2026-11-28T16:41:34Z",
   "notified": true
  },
@@ -62,7 +62,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:42:11Z",
   "notified": true
  },
@@ -88,7 +88,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:56:34Z",
   "notified": true
  },
@@ -96,7 +96,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:45Z",
   "notified": true
  },
@@ -104,7 +104,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:47Z",
   "notified": true
  },
@@ -112,7 +112,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:47Z",
   "notified": true
  },
@@ -120,7 +120,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:47Z",
   "notified": true
  },
@@ -128,7 +128,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:47Z",
   "notified": true
  },
@@ -136,7 +136,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:28:47Z",
   "notified": true
  },
@@ -160,7 +160,7 @@
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:55Z",
   "notified": true
  },
@@ -168,7 +168,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:54Z",
   "notified": true
  },
@@ -182,7 +182,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:54:22Z",
   "notified": true
  },
@@ -204,7 +204,7 @@
   "state": "ok"
  },
  "emigrants_tertiary": {
-  "changed_at": "2026-11-29T16:39:32Z",
+  "changed_at": "2026-11-29T17:02:00Z",
   "last_period": "2024",
   "due": "2027-02-24",
   "state": "ok"
@@ -231,7 +231,7 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:52:43Z",
   "notified": true
  },
@@ -297,6 +297,12 @@
   "due": "2027-08-23",
   "state": "ok"
  },
+ "gdp_pps_na": {
+  "changed_at": "2026-11-29T17:01:48Z",
+  "last_period": "2024",
+  "due": "2027-08-23",
+  "state": "ok"
+ },
  "gdp_qoq": {
   "changed_at": "2026-11-28T23:19:31Z",
   "last_period": "2026-Q3",
@@ -307,7 +313,7 @@
   "last_period": "2026-Q3",
   "due": "2027-02-06",
   "state": "error",
-  "message": "RuntimeError: INE answered 0013431 with an empty page (its API is down)",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
   "since": "2026-11-28T20:15:33Z",
   "notified": true
  },
@@ -315,7 +321,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:34:37Z",
   "notified": true
  },
@@ -379,7 +385,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:49Z",
   "notified": true
  },
@@ -387,7 +393,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:51Z",
   "notified": true
  },
@@ -395,7 +401,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:50Z",
   "notified": true
  },
@@ -421,7 +427,7 @@
   "last_period": "2026-09",
   "due": "2026-12-10",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:42:48Z",
   "notified": true
  },
@@ -524,7 +530,7 @@
   "last_period": "2026-10",
   "due": "2026-12-25",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:11Z",
   "notified": true
  },
@@ -532,7 +538,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:48Z",
   "notified": true
  },
@@ -568,7 +574,7 @@
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T17:01:53Z",
   "notified": true
  },
@@ -576,7 +582,7 @@
   "last_period": "2026-10",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:21:25Z",
   "notified": true
  },
@@ -595,7 +601,7 @@
   "last_period": "2026-09",
   "due": "2026-12-08",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:22:54Z",
   "notified": true
  },
@@ -608,7 +614,7 @@
   "last_period": "2026-09",
   "due": "2026-12-08",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T20:22:54Z",
   "notified": true
  },
@@ -616,7 +622,7 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:47:41Z",
   "notified": true
  },
@@ -630,7 +636,7 @@
   "last_period": "2026-09",
   "due": "2026-12-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (INE answered 0014334 with an empty page (its API is down))",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-11-28T16:50:20Z",
   "notified": true
  },
