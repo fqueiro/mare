@@ -10,12 +10,15 @@ table that stopped.
 
 Optional keys:
     ref       the reference line the chart draws: "EA" (the default), "EU" (the
-              EU27, for tables without a euro area), or "none"
+              EU27), or "none"
     ea        the euro-area code to request when the table lacks the moving-
               composition "EA" (tables rebuilt in 2026 often carry only "EA21");
-              its values are stored under "EA" all the same
-    ref_code  the code to request for the reference when it is neither of those
-              ("EU27_2020_FOR", all EU citizens living in another member state);
+              its values are stored under "EA" all the same. ea = "members"
+              builds the euro area from its members (Eurostat's EA21) for a
+              table that has none, which only a share allows: the members'
+              numerators added up over their denominators added up, in the
+              periods that cover at least MEMBERS_SHARE of the members
+    ref_code  the code to request for the reference when it is neither of those;
               stored under the ref's key
     missing   comparator countries the table does not publish; they are not
               requested and the chart lacks their lines. Listing them here keeps
@@ -46,13 +49,14 @@ Optional keys:
               of the population
 """
 
-from .. import net, periods
+from .. import geo, net, periods
 from . import START
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 SINCE = {"D": START[:10], "W": START[:10], "M": START[:7], "Q": START[:4] + "-Q1", "A": START[:4]}
 NAME = "Eurostat"
 REF_CODES = {"EU": "EU27_2020"}
+MEMBERS_SHARE = 0.75
 
 
 def page(spec: dict) -> str:
@@ -61,9 +65,10 @@ def page(spec: dict) -> str:
 
 
 def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict | None = None,
-          country: str = "geo", drop_flags: tuple = (), complete: float = 0) -> dict:
+          country: str = "geo", drop_flags: tuple = (), complete: float = 0, parts: bool = False) -> dict:
     """{code: {period: value}} for the requested codes, one value per country and
-    period. Other sources use it for Eurostat's population."""
+    period; with a share and parts = True, {code: {period: (numerator,
+    denominator)}}. Other sources use it for Eurostat's population."""
     params = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", SINCE[freq])]
     params += [(k, v) for k, v in filters.items()]
     params += [(country, g) for g in wanted]
@@ -118,7 +123,9 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
                 den = sum(w * got[c] for c, w in share["den"].items())
                 partial = complete and prev_den and den < complete * prev_den
                 prev_den = den
-                v = 100 * num / den if den and not partial else None
+                if not den or partial:
+                    continue
+                v = (num, den) if parts else 100 * num / den
             if v is not None:
                 obs[periods.check(t, freq)] = v
         out[g] = obs
@@ -132,24 +139,39 @@ def fetch(series, geos):
     if unknown:
         raise ValueError(f"{series.id}: missing lists {sorted(unknown)}, which are not comparators")
     ref = spec.get("ref", "EA")
+    parts = spec.get("parts") or [{k: spec[k] for k in ("dataset", "filters", "share") if k in spec}]
+    members = ref == "EA" and spec.get("ea") == "members" and "EA" in geos
+    if members and not all("share" in p for p in parts):
+        raise ValueError(f"{series.id}: ea = \"members\" builds the euro area for shares only")
     # The codes requested, and the key each is stored under.
     stored = {}
     for g in ["PT", *(g for g in geos if g not in skip)]:
+        if g == ref and members:
+            continue
         if g == ref:
             code = spec.get("ref_code") or (spec.get("ea", "EA") if ref == "EA" else REF_CODES[ref])
         else:
             code = g
         stored[code] = g
     relative = spec.get("relative")
-    wanted = list(stored) + ([relative] if relative and relative not in stored else [])
+    extra = [m for m in geo.EA21 if m not in stored] if members else []
+    wanted = list(stored) + ([relative] if relative and relative not in stored else []) + extra
     country = spec.get("country", "geo")
-    parts = spec.get("parts") or [{k: spec[k] for k in ("dataset", "filters", "share") if k in spec}]
     merged: dict[str, dict] = {code: {} for code in wanted}
     for part in parts:
         got = table(part["dataset"], part.get("filters", {}), wanted, series.freq, part.get("share"), country,
-                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0))
+                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0), parts=members)
         for code, obs in got.items():
             merged[code].update(obs)
+    if members:
+        ea = {}
+        for p in sorted({p for m in geo.EA21 for p in merged[m]}):
+            have = [m for m in geo.EA21 if p in merged[m]]
+            if len(have) >= MEMBERS_SHARE * len(geo.EA21):
+                ea[p] = 100 * sum(merged[m][p][0] for m in have) / sum(merged[m][p][1] for m in have)
+        merged = {c: {p: 100 * n / d for p, (n, d) in obs.items()} for c, obs in merged.items()}
+        merged["EA (members)"] = ea
+        stored["EA (members)"] = "EA"
     if relative:
         base = merged[relative]
         merged = {c: {p: 100 * v / base[p] for p, v in obs.items() if base.get(p)} for c, obs in merged.items()}

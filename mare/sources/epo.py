@@ -1,15 +1,17 @@
 """European patent applications per million inhabitants, by the country of
 residence of the first applicant, from the European Patent Office.
 
-fetch = { source = "epo", ref = "EU" }
+fetch = { source = "epo", ref = "EA" }
 
 Each March the EPO publishes, on its data-download page, a workbook of the last
 ten years' applications per country, named after the edition and its years
 ("european-patent-applications-2016-2025-per-country-of-residence-of-the-
 applicant-epo-technology-dashboard-2025.xlsx"); the newest is read. Counts are
 divided by the population the national accounts use (Eurostat nama_10_pe), the
-one GDP per head divides by. The EU line is the sum of its 27 members over their
-population. Years that leave the ten-year window are kept from the previous file.
+one GDP per head divides by. The reference line, the euro area (EA, its 21
+members of 2026) or the EU (its 27), is the members' applications added up over
+their population added up. Years that leave the ten-year window are kept from
+the previous file.
 """
 
 import io
@@ -67,22 +69,24 @@ def fetch(series, geos):
     spec = series.fetch
     if series.freq != "A":
         raise ValueError(f"{series.id}: EPO series are annual")
-    ref = spec.get("ref", "EU")
-    if ref not in ("EU", "none"):
-        raise ValueError(f"{series.id}: the EPO source can draw the EU line or none, not {ref!r}")
+    ref = spec.get("ref", "EA")
+    groups = {"EA": geo.EA21, "EU": geo.EU27}
+    if ref not in (*groups, "none"):
+        raise ValueError(f"{series.id}: the EPO source can draw the euro area, the EU or none, not {ref!r}")
     counts = _counts(_workbook())
-    wanted = ["PT", *(g for g in geos if g != "EU")]
-    missing = [g for g in [*wanted, *(geo.EU27 if "EU" in geos else ())] if g not in counts]
+    wanted = ["PT", *(g for g in geos if g != ref)]
+    members = groups.get(ref, ()) if ref in geos else ()
+    missing = [g for g in [*wanted, *members] if g not in counts]
     if missing:
         raise ValueError(f"EPO workbook: no applications for {missing}")
-    codes = wanted + (["EU27_2020", *(g for g in geo.EU27 if g not in wanted)] if "EU" in geos else [])
+    codes = list(dict.fromkeys([*wanted, *members]))
     pop = eurostat.table("nama_10_pe", {"unit": "THS_PER", "na_item": "POP_NC"}, codes, "A")
     out = {}
     for g in wanted:
         out[g] = {p: n / pop[g][p] * 1000 for p, n in counts[g].items() if pop[g].get(p)}
-    if "EU" in geos:
-        years = [p for p in pop["EU27_2020"] if all(p in counts[c] for c in geo.EU27)]
-        out["EU"] = {p: sum(counts[c][p] for c in geo.EU27) / pop["EU27_2020"][p] * 1000 for p in years}
+    if members:
+        years = [p for p in counts["PT"] if all(p in counts[c] and pop[c].get(p) for c in members)]
+        out[ref] = {p: sum(counts[c][p] for c in members) / sum(pop[c][p] for c in members) * 1000 for p in years}
     # Keep the years the ten-year window has dropped.
     path = sources.DATA / "series" / f"{series.id}.json" if sources.DATA else None
     if path and path.exists():

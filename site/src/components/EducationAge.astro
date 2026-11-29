@@ -1,5 +1,5 @@
 ---
-// Schooling by age group, Portugal against the EU, in the latest year: the card
+// Schooling by age group, Portugal against the euro area, in the latest year: the card
 // that opens the growth section's education group. The young have nearly
 // caught up; the workforce, with its older generations, has not. From the
 // hidden series edu_tert_* and edu_low_* in tracking.toml (Eurostat edat_lfse_03).
@@ -28,28 +28,29 @@ const maps = Object.fromEntries(
       const id = `edu_${key}_${a}`;
       const s = data.series.find((x) => x.id === id);
       if (!s) throw new Error(`the education card needs series ${id} in tracking.toml`);
-      return [id, { PT: new Map(s.values.PT ?? []), EU: new Map(s.values.EU ?? []) }];
+      return [id, { PT: new Map(s.values.PT ?? []), EA: new Map(s.values.EA ?? []) }];
     }),
   ),
 );
-// The latest year every age group has for Portugal and the EU.
-const years = [...maps.edu_tert_2534.PT.keys()].filter((p) => Object.values(maps).every((m) => m.PT.has(p) && m.EU.has(p)));
+// The latest year every age group has for Portugal and the euro area.
+const years = [...maps.edu_tert_2534.PT.keys()].filter((p) => Object.values(maps).every((m) => m.PT.has(p) && m.EA.has(p)));
+const ea = pt ? "AE" : "EA";
 const L = years.at(-1);
 const n1 = (v: number) => num(v, lang, 1);
 const view = L
   ? (() => {
-      const val = (key: string, a: string, g: "PT" | "EU") => maps[`edu_${key}_${a}`][g].get(L)!;
-      const all = LEVELS.flatMap(({ key }) => AGES.flatMap(([a]) => [val(key, a, "PT"), val(key, a, "EU")]));
+      const val = (key: string, a: string, g: "PT" | "EA") => maps[`edu_${key}_${a}`][g].get(L)!;
+      const all = LEVELS.flatMap(({ key }) => AGES.flatMap(([a]) => [val(key, a, "PT"), val(key, a, "EA")]));
       const max = Math.ceil(Math.max(...all) / 10) * 10 + 10;
       const x = (v: number) => (100 * v) / max;
       const panels = LEVELS.map(({ key, title }) => ({
         title,
-        rows: AGES.map(([a, label]) => ({ label, pt: val(key, a, "PT"), eu: val(key, a, "EU") })),
+        rows: AGES.map(([a, label]) => ({ label, pt: val(key, a, "PT"), eu: val(key, a, "EA") })),
       }));
       const [t, l] = panels;
       const say = pt
-        ? `Em ${L}, ${n1(t.rows[0].pt)}% das pessoas dos 25 aos 34 anos em Portugal tinham o ensino superior, contra ${n1(t.rows[0].eu)}% na UE; dos 55 aos 64 anos, ${n1(t.rows[3].pt)}% contra ${n1(t.rows[3].eu)}%. Nessa idade, ${n1(l.rows[3].pt)}% não tinham o secundário, contra ${n1(l.rows[3].eu)}% na UE.`
-        : `In ${L}, ${n1(t.rows[0].pt)}% of people aged 25–34 in Portugal had tertiary education, against ${n1(t.rows[0].eu)}% in the EU; at 55–64, ${n1(t.rows[3].pt)}% against ${n1(t.rows[3].eu)}%. At that age, ${n1(l.rows[3].pt)}% lacked upper secondary education, against ${n1(l.rows[3].eu)}% in the EU.`;
+        ? `Em ${L}, ${n1(t.rows[0].pt)}% das pessoas dos 25 aos 34 anos em Portugal tinham o ensino superior, contra ${n1(t.rows[0].eu)}% na área do euro; dos 55 aos 64 anos, ${n1(t.rows[3].pt)}% contra ${n1(t.rows[3].eu)}%. Nessa idade, ${n1(l.rows[3].pt)}% não tinham o secundário, contra ${n1(l.rows[3].eu)}% na área do euro.`
+        : `In ${L}, ${n1(t.rows[0].pt)}% of people aged 25–34 in Portugal had tertiary education, against ${n1(t.rows[0].eu)}% in the euro area; at 55–64, ${n1(t.rows[3].pt)}% against ${n1(t.rows[3].eu)}%. At that age, ${n1(l.rows[3].pt)}% lacked upper secondary education, against ${n1(l.rows[3].eu)}% in the euro area.`;
       return { panels, x, say };
     })()
   : null;
@@ -64,7 +65,7 @@ const view = L
       <p class="edu-say">{view.say}</p>
       <div class="panels">
         {view.panels.map((p) => (
-          <div class="panel" role="img" aria-label={`${p.title}: ${p.rows.map((r) => `${r.label}, Portugal ${n1(r.pt)}%, ${pt ? "UE" : "EU"} ${n1(r.eu)}%`).join("; ")}`}>
+          <div class="panel" role="img" aria-label={`${p.title}: ${p.rows.map((r) => `${r.label}, Portugal ${n1(r.pt)}%, ${pt ? "área do euro" : "euro area"} ${n1(r.eu)}%`).join("; ")}`}>
             <p class="ptitle">{p.title}</p>
             {p.rows.map((r) => (
               <div class="row" aria-hidden="true">
@@ -74,7 +75,7 @@ const view = L
                   <i class="eu" style={`left:${view.x(r.eu)}%`} />
                 </span>
                 <span class="vals">
-                  <b>{n1(r.pt)}%</b> · {pt ? "UE" : "EU"} {n1(r.eu)}%
+                  <b>{n1(r.pt)}%</b> · {ea} {n1(r.eu)}%
                 </span>
               </div>
             ))}
@@ -88,7 +89,7 @@ const view = L
         </li>
         <li>
           <i class="sw eu" />
-          {pt ? "União Europeia" : "European Union"}
+          {pt ? "Área do euro (AE)" : "Euro area (EA)"}
         </li>
       </ul>
       <p class="src">

@@ -3,7 +3,8 @@
 import type { Lang } from "./data";
 
 export const SECTIONS = [
-  "activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration", "outlook",
+  "activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration", "inequality",
+  "outlook",
 ] as const;
 
 export const T = {
@@ -24,6 +25,7 @@ export const T = {
       external: "Contas com o exterior",
       longrun: "Crescimento",
       migration: "Migrações",
+      inequality: "Desigualdade",
       outlook: "Perspectivas",
     },
     // The section bar's labels, short enough for all of them to fit on a wide desk.
@@ -37,6 +39,7 @@ export const T = {
       external: "Exterior",
       longrun: "Crescimento",
       migration: "Migrações",
+      inequality: "Desigualdade",
       outlook: "Perspectivas",
     },
     deks: {
@@ -49,6 +52,7 @@ export const T = {
       external: "Comércio, balança corrente e o que o país deve ao exterior.",
       longrun: "De onde vem a distância à média europeia: produtividade, capital, educação, empresas e instituições.",
       migration: "Quem chega, quem parte e com que escolaridade.",
+      inequality: "Como se reparte o rendimento, e quem fica para trás.",
       outlook: "O que esperam o Governo, o Banco de Portugal e as instituições internacionais.",
     },
     // Sub-headings of the growth section (tracking.toml `group`).
@@ -59,7 +63,6 @@ export const T = {
       institutions: "Instituições",
       people: "Demografia",
       trade: "Abertura ao exterior",
-      outcomes: "Rendimento e desigualdade",
     },
     basis: { prev: "face ao período anterior", year: "num ano", ytd: "desde o início do ano" },
     basisShort: { prev: "no período", year: "num ano", ytd: "no ano" },
@@ -119,6 +122,7 @@ export const T = {
       external: "External accounts",
       longrun: "Growth",
       migration: "Migration",
+      inequality: "Inequality",
       outlook: "Outlook",
     },
     sectionsShort: {
@@ -131,6 +135,7 @@ export const T = {
       external: "External",
       longrun: "Growth",
       migration: "Migration",
+      inequality: "Inequality",
       outlook: "Outlook",
     },
     deks: {
@@ -143,6 +148,7 @@ export const T = {
       external: "Trade, the current account and what the country owes abroad.",
       longrun: "Where the gap to the European average comes from: productivity, capital, schooling, firms and institutions.",
       migration: "Who arrives, who leaves, and with what schooling.",
+      inequality: "How income is shared, and who is left behind.",
       outlook: "What the Government, Banco de Portugal and international institutions expect.",
     },
     groups: {
@@ -152,7 +158,6 @@ export const T = {
       institutions: "Institutions",
       people: "Demography",
       trade: "Openness",
-      outcomes: "Income and inequality",
     },
     basis: { prev: "on the previous period", year: "on a year earlier", ytd: "since the start of the year" },
     basisShort: { prev: "on the period", year: "in a year", ytd: "this year" },
@@ -218,6 +223,7 @@ export const COUNTRY: Record<string, Record<Lang, string>> = {
   EA: { pt: "Área do euro", en: "Euro area" },
   EU: { pt: "União Europeia", en: "European Union" },
   OECD: { pt: "Média da OCDE", en: "OECD average" },
+  EAMED: { pt: "Mediana da área do euro", en: "Euro-area median" },
   EU27_2020: { pt: "União Europeia", en: "European Union" },
 };
 
@@ -234,5 +240,9 @@ export const REF_PHRASE: Record<string, Record<Lang, { the: string; of: string; 
   OECD: {
     pt: { the: "a média da OCDE", of: "da média da OCDE", level: "igual à média da OCDE" },
     en: { the: "the OECD average", of: "the OECD average", level: "level with the OECD average" },
+  },
+  EAMED: {
+    pt: { the: "a mediana da área do euro", of: "da mediana da área do euro", level: "igual à mediana da área do euro" },
+    en: { the: "the euro-area median", of: "the euro-area median", level: "level with the euro-area median" },
   },
 };

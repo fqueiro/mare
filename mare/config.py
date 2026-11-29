@@ -11,18 +11,19 @@ ROOT = Path(__file__).resolve().parent.parent
 TRACKING = ROOT / "tracking.toml"
 
 SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration",
-            "outlook")
+            "inequality", "outlook")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
-         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn")
+         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times")
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
 # The sub-headings of a long section, in page order; their labels are in the site's i18n.
-GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade", "outcomes")
+GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
             "group", "aside", "crossings")
-# {id} in an aside is that series' latest value; {id.period} its latest period.
-ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period)?\}")
+# {id} in an aside is that series' latest value, {id.period} its latest period,
+# {id@2000} its value in that period.
+ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period|@[0-9]{4}(?:-[0-9Q]{1,2})?)?\}")
 
 
 @dataclass(frozen=True)
@@ -69,7 +70,7 @@ class Tracking:
     def comparators(self, s: Series) -> list[str]:
         """The countries a compare = true series fetches: the European ones and
         its reference line, the euro area unless its fetch names another
-        (ref = "EU", "OECD") or none (ref = "none")."""
+        listed in [countries] reference (EAMED) or none (ref = "none")."""
         ref = s.fetch.get("ref", "EA")
         return list(self.countries["europe"]) + ([] if ref == "none" else [ref])
 

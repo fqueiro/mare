@@ -6,10 +6,11 @@
 # Each [[series]] is one time series. Its fields:
 #   id        short name, used in file names and by the briefing
 #   section   where it appears on the page: activity, labour, prices, housing,
-#             markets, public, external, longrun, migration, outlook
+#             markets, public, external, longrun (growth), migration,
+#             inequality, outlook
 #   group     a sub-heading inside a long section (longrun): capital, skills,
-#             firms, institutions, people, trade, outcomes; cards follow the
-#             file's order, a heading opening each new group
+#             firms, institutions, people, trade; cards follow the file's
+#             order, a heading opening each new group
 #   headline  true puts it in the strip of headline figures at the top
 #   name      label in Portuguese (pre-1990 spelling) and English
 #   note      one line under the label: definition and unit
@@ -18,7 +19,8 @@
 #             pp (percentage points), bp (basis points), index, count,
 #             thousand, eur, eur_m and eur_bn (millions and billions of euros),
 #             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh, days,
-#             score (test points), per_mn (per million inhabitants)
+#             score (test points), per_mn (per million inhabitants), times
+#             (a ratio, "4,9 vezes")
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
@@ -69,10 +71,14 @@
 # fits the scale to all. A country is named only on series with crossings = true.
 # Codes are Eurostat's (Greece is EL).
 europe = ["CZ", "DE", "DK", "EE", "EL", "ES", "FI", "HU", "IT", "LT", "NL", "PL", "RO", "SE", "SI", "SK"]
-# A chart draws one reference line, the one its fetch names in `ref`: the euro
-# area by default, the EU where a table has no euro area, the OECD average for
-# PISA, or none.
-reference = ["EA", "EU", "OECD"]
+# Every chart with comparators draws the euro area as its reference line, the
+# closer peer group (the EU's average moves with the East's fast convergence).
+# Where a source publishes none, it is built from the members (the 21 of 2026):
+# a total over a total for shares, patents and venture capital, the mean of
+# members' scores for PISA, and the members' median for court times (EAMED),
+# which come with no weights. Charts measured against the EU (EU = 100) draw
+# the EU as a line at 100 (`refs`).
+reference = ["EA", "EAMED"]
 
 # ---------------------------------------------------------------- activity
 
@@ -1305,9 +1311,10 @@ lag = 200
 compare = true
 topics = ["convergência", "PIB per capita", "nível de vida", "União Europeia", "convergence", "living standards"]
 say = { pt = "o PIB per capita em PPC", en = "GDP per head in PPS" }
+refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
 explain = { pt = "O PIB por habitante em padrões de poder de compra, uma moeda artificial que elimina as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, a produção por pessoa fica abaixo da média europeia. A evolução mostra se Portugal se está a aproximar do nível de vida europeu.", en = "GDP per head in purchasing power standards, an artificial currency that removes differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, output per person is below the EU average. Its path shows whether Portugal is catching up with European living standards." }
 # Portugal's demographic statistics were revised up for immigration from 2022; the national accounts, which GDP per head divides by, were not.
-aside = { pt = "Em {pop_gap.period}, as estatísticas demográficas do Eurostat punham a população de Portugal {pop_gap}% acima da que as contas nacionais usam. Com essa população, o PIB per capita desse ano seria {gdp_pps_demo}% da média da UE, e não {gdp_pps_na}%.", en = "In {pop_gap.period}, Eurostat's demographic statistics put Portugal's population {pop_gap}% above the figure the national accounts use. On that population, GDP per head that year would be {gdp_pps_demo}% of the EU average, not {gdp_pps_na}%." }
+aside = { pt = "Em percentagem da área do euro, o PIB per capita passou de {gdp_pps_ea@2000}% em 2000 para {gdp_pps_ea}% em {gdp_pps_ea.period}. Em {pop_gap.period}, as estatísticas demográficas do Eurostat punham a população de Portugal {pop_gap}% acima da que as contas nacionais usam. Com essa população, o PIB per capita desse ano seria {gdp_pps_demo}% da média da UE, e não {gdp_pps_na}%.", en = "As a percentage of the euro area, GDP per head went from {gdp_pps_ea@2000}% in 2000 to {gdp_pps_ea}% in {gdp_pps_ea.period}. In {pop_gap.period}, Eurostat's demographic statistics put Portugal's population {pop_gap}% above the figure the national accounts use. On that population, GDP per head that year would be {gdp_pps_demo}% of the EU average, not {gdp_pps_na}%." }
 fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" } }
 
 [[series]]
@@ -1325,8 +1332,53 @@ lag = 200
 compare = true
 topics = ["produtividade", "salários", "competitividade", "convergência", "productivity", "competitiveness"]
 say = { pt = "a produtividade por hora trabalhada", en = "labour productivity per hour worked" }
+refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
+aside = { pt = "Em percentagem da área do euro, a produtividade por hora passou de {productivity_ea@2000}% em 2000 para {productivity_ea}% em {productivity_ea.period}.", en = "As a percentage of the euro area, productivity per hour went from {productivity_ea@2000}% in 2000 to {productivity_ea}% in {productivity_ea.period}." }
 explain = { pt = "O PIB por hora trabalhada em padrões de poder de compra, que eliminam as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, uma hora de trabalho produz menos do que a média europeia. A produtividade é o que permite aos salários subir de forma duradoura.", en = "GDP per hour worked in purchasing power standards, which remove differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, an hour of work produces less than the EU average. Productivity is what allows wages to rise lastingly." }
 fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
+
+[[series]]
+id = "median_income"
+section = "longrun"
+name = { pt = "Rendimento mediano das famílias", en = "Median household income" }
+note = { pt = "Rendimento disponível mediano por adulto equivalente, em padrões de poder de compra, em % do da UE27", en = "Median equivalised disposable income in purchasing power standards, as % of the EU27's" }
+measure = { pt = "% da UE, poder de compra", en = "% of EU, purchasing power" }
+unit = "pct_eu"
+show = "level"
+freq = "A"
+# Dated by income year: the survey of year t, out about a year later, records the income of t - 1.
+lag = 550
+compare = true
+topics = ["rendimento", "nível de vida", "living standards"]
+say = { pt = "o rendimento mediano das famílias", en = "median household income" }
+refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
+explain = { pt = "O rendimento disponível da família típica, a meio da distribuição, ajustado à sua dimensão e às diferenças de preços entre países, em percentagem do valor da UE, segundo o inquérito às condições de vida do Eurostat. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Ao contrário do PIB per capita, mede o que chega às famílias depois de impostos e transferências.", en = "The disposable income of the typical household, at the middle of the distribution, adjusted for household size and for price differences between countries, as a percentage of the EU's, from Eurostat's survey of living conditions. Each year's survey records the previous year's income, and the chart dates it by that year. Unlike GDP per head, it measures what reaches households after taxes and transfers." }
+fetch = { source = "eurostat", dataset = "ilc_di03", filters = { age = "TOTAL", sex = "T", statinfo = "MED_EI", unit = "PPS" }, relative = "EU27_2020", shift = -1 }
+
+# Portugal as a percentage of the euro area, for the cards' sentences on convergence with it (hidden).
+[[series]]
+id = "gdp_pps_ea"
+section = "longrun"
+hide = true
+name = { pt = "PIB per capita em % da área do euro", en = "GDP per head as % of the euro area" }
+note = { pt = "PIB por habitante em padrões de poder de compra, em % do da área do euro", en = "GDP per head in purchasing power standards, as % of the euro area's" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 200
+fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" }, relative = "EA" }
+
+[[series]]
+id = "productivity_ea"
+section = "longrun"
+hide = true
+name = { pt = "Produtividade por hora em % da área do euro", en = "Productivity per hour as % of the euro area" }
+note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % do da área do euro", en = "GDP per hour worked in purchasing power standards, as % of the euro area's" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 200
+fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" }, relative = "EA" }
 
 # The other two factors of GDP per head, and what the population revision does to it (hidden; mare/sources/accounts.py).
 [[series]]
@@ -1436,7 +1488,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED5-8" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED5-8" }, ea = "EA21" }
 
 [[series]]
 id = "edu_tert_3544"
@@ -1449,7 +1501,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED5-8" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED5-8" }, ea = "EA21" }
 
 [[series]]
 id = "edu_tert_4554"
@@ -1462,7 +1514,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED5-8" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED5-8" }, ea = "EA21" }
 
 [[series]]
 id = "edu_tert_5564"
@@ -1475,7 +1527,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED5-8" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED5-8" }, ea = "EA21" }
 
 [[series]]
 id = "edu_low_2534"
@@ -1488,7 +1540,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED0-2" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED0-2" }, ea = "EA21" }
 
 [[series]]
 id = "edu_low_3544"
@@ -1501,7 +1553,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED0-2" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y35-44", isced11 = "ED0-2" }, ea = "EA21" }
 
 [[series]]
 id = "edu_low_4554"
@@ -1514,7 +1566,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED0-2" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y45-54", isced11 = "ED0-2" }, ea = "EA21" }
 
 [[series]]
 id = "edu_low_5564"
@@ -1527,7 +1579,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED0-2" }, ref = "EU" }
+fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y55-64", isced11 = "ED0-2" }, ea = "EA21" }
 
 # The working-age population first (25-64: younger people are still studying
 # in some countries and already working in others), then the young.
@@ -1618,8 +1670,8 @@ lag = 1500
 compare = true
 topics = ["PISA"]
 say = { pt = "a pontuação do PISA em matemática", en = "the PISA mathematics score" }
-explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matemática do PISA, o programa de avaliação da OCDE, realizado a cada três ou quatro anos. A escala foi fixada em 2003 com uma média de 500 pontos nos países da OCDE. Diferenças de poucos pontos entre países ou entre edições estão dentro da margem de erro da amostra. Dados da OCDE, republicados pelo Our World in Data.", en = "The mean score of 15-year-old students in the mathematics tests of PISA, the OECD's assessment programme, run every three or four years. The scale was set in 2003 with a mean of 500 points across OECD countries. Differences of a few points between countries or rounds are within the sample's margin of error. OECD data, republished by Our World in Data." }
-fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "OECD" }
+explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matemática do PISA, o programa de avaliação da OCDE, realizado a cada três ou quatro anos. A escala foi fixada em 2003 com uma média de 500 pontos nos países da OCDE. Diferenças de poucos pontos entre países ou entre edições estão dentro da margem de erro da amostra. Dados da OCDE, republicados pelo Our World in Data; a linha da área do euro é a média dos países membros, como a OCDE calcula a sua.", en = "The mean score of 15-year-old students in the mathematics tests of PISA, the OECD's assessment programme, run every three or four years. The scale was set in 2003 with a mean of 500 points across OECD countries. Differences of a few points between countries or rounds are within the sample's margin of error. OECD data, republished by Our World in Data; the euro-area line is the mean of the member countries, the way the OECD computes its own." }
+fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "EA" }
 
 [[series]]
 id = "employers_tertiary"
@@ -1669,8 +1721,8 @@ lag = 650
 compare = true
 topics = ["dimensão das empresas", "PME", "grandes empresas", "firm size", "SMEs"]
 say = { pt = "o emprego em empresas com 50 ou mais pessoas", en = "employment in firms of 50 or more" }
-explain = { pt = "A percentagem das pessoas que trabalham em empresas com 50 ou mais pessoas ao serviço, no total da economia empresarial (sem a administração pública), por ano, segundo as estatísticas das empresas do Eurostat. As empresas maiores tendem a ser mais produtivas e a pagar salários mais altos. A série começa em 2021, com as regras actuais destas estatísticas.", en = "The percentage of people working in firms with 50 or more persons employed, across the business economy (public administration excluded), yearly, from Eurostat's business statistics. Larger firms tend to be more productive and to pay higher wages. The series starts in 2021, under the current rules for these statistics." }
-fetch = { source = "eurostat", dataset = "sbs_sc_ovw", filters = { indic_sbs = "EMP_NR", nace_r2 = "B-S_X_O_S94" }, share = { dim = "size_emp", num = { TOTAL = 1, "0-9" = -1, "10-19" = -1, "20-49" = -1 }, den = { TOTAL = 1 } }, ref = "EU" }
+explain = { pt = "A percentagem das pessoas que trabalham em empresas com 50 ou mais pessoas ao serviço, no total da economia empresarial (sem a administração pública), por ano, segundo as estatísticas das empresas do Eurostat. As empresas maiores tendem a ser mais produtivas e a pagar salários mais altos. A série começa em 2021, com as regras actuais destas estatísticas. O Eurostat não publica a área do euro: a linha é calculada pelo Maré a partir dos países membros.", en = "The percentage of people working in firms with 50 or more persons employed, across the business economy (public administration excluded), yearly, from Eurostat's business statistics. Larger firms tend to be more productive and to pay higher wages. The series starts in 2021, under the current rules for these statistics. Eurostat publishes no euro-area figure: Maré computes the line from the member countries." }
+fetch = { source = "eurostat", dataset = "sbs_sc_ovw", filters = { indic_sbs = "EMP_NR", nace_r2 = "B-S_X_O_S94" }, share = { dim = "size_emp", num = { TOTAL = 1, "0-9" = -1, "10-19" = -1, "20-49" = -1 }, den = { TOTAL = 1 } }, ea = "members" }
 
 [[series]]
 id = "manuf_250"
@@ -1686,8 +1738,8 @@ lag = 650
 compare = true
 topics = ["indústria", "dimensão das empresas", "grandes empresas", "manufacturing", "firm size"]
 say = { pt = "o emprego industrial em grandes empresas", en = "manufacturing employment in large firms" }
-explain = { pt = "A percentagem das pessoas que trabalham na indústria transformadora em empresas com 250 ou mais pessoas ao serviço, por ano, segundo as estatísticas das empresas do Eurostat. Na indústria, a dimensão das empresas pesa muito na produtividade, e esta medida depende menos da forma como cada país conta as empresas muito pequenas. Junta duas tabelas do Eurostat: uma até 2020 e, com as regras actuais, outra desde 2021.", en = "The percentage of manufacturing workers employed in firms with 250 or more persons, yearly, from Eurostat's business statistics. In manufacturing, firm size weighs heavily on productivity, and this measure depends less on how each country counts very small firms. It joins two Eurostat tables: one to 2020 and, under the current rules, one from 2021." }
-fetch = { source = "eurostat", parts = [{ dataset = "sbs_sc_sca_r2", filters = { nace_r2 = "C", indic_sb = "V16110" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }, { dataset = "sbs_sc_ovw", filters = { indic_sbs = "EMP_NR", nace_r2 = "C" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }], ref = "EU" }
+explain = { pt = "A percentagem das pessoas que trabalham na indústria transformadora em empresas com 250 ou mais pessoas ao serviço, por ano, segundo as estatísticas das empresas do Eurostat. Na indústria, a dimensão das empresas pesa muito na produtividade, e esta medida depende menos da forma como cada país conta as empresas muito pequenas. Junta duas tabelas do Eurostat: uma até 2020 e, com as regras actuais, outra desde 2021. A linha da área do euro é calculada pelo Maré a partir dos países membros.", en = "The percentage of manufacturing workers employed in firms with 250 or more persons, yearly, from Eurostat's business statistics. In manufacturing, firm size weighs heavily on productivity, and this measure depends less on how each country counts very small firms. It joins two Eurostat tables: one to 2020 and, under the current rules, one from 2021. Maré computes the euro-area line from the member countries." }
+fetch = { source = "eurostat", parts = [{ dataset = "sbs_sc_sca_r2", filters = { nace_r2 = "C", indic_sb = "V16110" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }, { dataset = "sbs_sc_ovw", filters = { indic_sbs = "EMP_NR", nace_r2 = "C" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }], ea = "members" }
 
 [[series]]
 id = "vc_gdp"
@@ -1704,8 +1756,8 @@ lag = 330
 compare = true
 topics = ["capital de risco", "startups", "start-ups", "venture capital", "unicórnios"]
 say = { pt = "o capital de risco", en = "venture capital" }
-explain = { pt = "O capital de risco investido em todas as fases (sementeira, arranque e fases posteriores) em empresas localizadas no país, em percentagem do PIB, por ano, segundo a OCDE. Conta pela localização da empresa, por isso uma start-up fundada em Portugal que mudou a sede para o estrangeiro deixa de contar. Os valores são pequenos, e uma única ronda grande pode alterar muito um ano.", en = "Venture capital invested at every stage (seed, start-up and later) in companies located in the country, as a percentage of GDP, yearly, from the OECD. It counts by the company's location, so a start-up founded in Portugal that moved its headquarters abroad no longer counts. The amounts are small, and a single large round can move a year's figure a long way." }
-fetch = { source = "oecd", flow = "OECD.SDD.TPS,DSD_VC@DF_VC_INV,", filters = { MEASURE = "VC_INV_MKT", BUSINESS_DEVELOPMENT_STAGE = "_T", UNIT_MEASURE = "PT_B1GQ" }, ref = "none" }
+explain = { pt = "O capital de risco investido em todas as fases (sementeira, arranque e fases posteriores) em empresas localizadas no país, em percentagem do PIB, por ano, segundo a OCDE. Conta pela localização da empresa, por isso uma start-up fundada em Portugal que mudou a sede para o estrangeiro deixa de contar. Os valores são pequenos, e uma única ronda grande pode alterar muito um ano. A linha da área do euro é calculada pelo Maré: o capital de risco dos países membros que a OCDE cobre, somado, a dividir pelo seu PIB somado.", en = "Venture capital invested at every stage (seed, start-up and later) in companies located in the country, as a percentage of GDP, yearly, from the OECD. It counts by the company's location, so a start-up founded in Portugal that moved its headquarters abroad no longer counts. The amounts are small, and a single large round can move a year's figure a long way. The euro-area line is Maré's own: the venture capital of the member countries the OECD covers, added up, over their combined GDP." }
+fetch = { source = "oecd", flow = "OECD.SDD.TPS,DSD_VC@DF_VC_INV,", filters = { MEASURE = "VC_INV_MKT", BUSINESS_DEVELOPMENT_STAGE = "_T", UNIT_MEASURE = "PT_B1GQ" }, ref = "EA", aggregate = { UNIT_MEASURE = "USD_EXC" } }
 
 [[series]]
 id = "patents"
@@ -1721,8 +1773,8 @@ lag = 90
 compare = true
 topics = ["patentes", "patents"]
 say = { pt = "os pedidos de patente europeia", en = "European patent applications" }
-explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Patentes por requerentes residentes em cada país, por milhão de habitantes, por ano. Mede invenções a que os requerentes atribuem valor comercial, porque um pedido europeu é caro. Uma única grande empresa ou universidade pode pesar muito no total de um país pequeno.", en = "Patent applications filed with the European Patent Office by applicants resident in each country, per million inhabitants, yearly. It measures inventions to which the applicants attach commercial value, since a European application is costly. A single large firm or university can weigh heavily in a small country's total." }
-fetch = { source = "epo", ref = "EU" }
+explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Patentes por requerentes residentes em cada país, por milhão de habitantes, por ano. Mede invenções a que os requerentes atribuem valor comercial, porque um pedido europeu é caro. Uma única grande empresa ou universidade pode pesar muito no total de um país pequeno. A linha da área do euro soma os pedidos e a população dos países membros.", en = "Patent applications filed with the European Patent Office by applicants resident in each country, per million inhabitants, yearly. It measures inventions to which the applicants attach commercial value, since a European application is costly. A single large firm or university can weigh heavily in a small country's total. The euro-area line adds up the member countries' applications and population." }
+fetch = { source = "epo", ref = "EA" }
 
 [[series]]
 id = "courts_civil"
@@ -1739,8 +1791,8 @@ lag = 560
 compare = true
 topics = ["morosidade", "pendências", "processos pendentes"]
 say = { pt = "o tempo de resolução dos processos cíveis", en = "the time to resolve civil cases" }
-explain = { pt = "Quanto tempo os tribunais de primeira instância levariam a resolver os processos cíveis e comerciais pendentes, ao ritmo a que os resolvem, em dias: processos pendentes no fim do ano a dividir pelos resolvidos no ano, vezes 365. Os dados são do estudo da CEPEJ, a comissão do Conselho da Europa para a eficácia da justiça, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Até 2019 há valores só de dois em dois anos.", en = "How long first-instance courts would take to clear their pending civil and commercial cases at the pace they resolve them, in days: cases pending at the end of the year divided by cases resolved in it, times 365. The data come from the CEPEJ, the Council of Europe's commission on the efficiency of justice, as published in the EU Justice Scoreboard two years later. Before 2019 there are values only every two years." }
-fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "none", manual = true }
+explain = { pt = "Quanto tempo os tribunais de primeira instância levariam a resolver os processos cíveis e comerciais pendentes, ao ritmo a que os resolvem, em dias: processos pendentes no fim do ano a dividir pelos resolvidos no ano, vezes 365. Os dados são do estudo da CEPEJ, a comissão do Conselho da Europa para a eficácia da justiça, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Até 2019 há valores só de dois em dois anos. A fonte não publica uma média europeia; a linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré: metade demora mais, metade menos.", en = "How long first-instance courts would take to clear their pending civil and commercial cases at the pace they resolve them, in days: cases pending at the end of the year divided by cases resolved in it, times 365. The data come from the CEPEJ, the Council of Europe's commission on the efficiency of justice, as published in the EU Justice Scoreboard two years later. Before 2019 there are values only every two years. The source publishes no European average; the dashed line is the median of the euro-area countries with data, computed by Maré: half take longer, half less." }
+fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "EAMED", manual = true }
 
 [[series]]
 id = "courts_admin"
@@ -1756,8 +1808,8 @@ lag = 560
 compare = true
 topics = ["morosidade", "pendências", "tribunais administrativos"]
 say = { pt = "o tempo de resolução dos processos administrativos", en = "the time to resolve administrative cases" }
-explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear." }
-fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "none", manual = true, missing = ["DK"] }
+explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem. A linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear. The dashed line is the median of the euro-area countries with data, computed by Maré." }
+fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "EAMED", manual = true, missing = ["DK"] }
 
 [[series]]
 id = "old_age_dependency"
@@ -1793,28 +1845,15 @@ say = { pt = "as exportações", en = "exports" }
 explain = { pt = "As vendas de bens e serviços ao estrangeiro, turismo incluído, em percentagem do PIB, por ano, segundo o Eurostat. Mede quanto da economia vende a mercados maiores do que o interno. Os países pequenos exportam naturalmente uma parte maior do que produzem, por isso a comparação mais justa é com economias de dimensão parecida.", en = "Sales of goods and services abroad, tourism included, as a percentage of GDP, yearly, from Eurostat. It measures how much of the economy sells to markets larger than the domestic one. Small countries naturally export a larger share of what they produce, so the fairest comparison is with economies of similar size." }
 fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P6" } }
 
-[[series]]
-id = "median_income"
-section = "longrun"
-group = "outcomes"
-name = { pt = "Rendimento mediano das famílias", en = "Median household income" }
-note = { pt = "Rendimento disponível mediano por adulto equivalente, em padrões de poder de compra, em % do da UE27", en = "Median equivalised disposable income in purchasing power standards, as % of the EU27's" }
-measure = { pt = "% da UE, poder de compra", en = "% of EU, purchasing power" }
-unit = "pct_eu"
-show = "level"
-freq = "A"
-# Dated by income year: the survey of year t, out about a year later, records the income of t - 1.
-lag = 550
-compare = true
-topics = ["rendimento", "nível de vida", "living standards"]
-say = { pt = "o rendimento mediano das famílias", en = "median household income" }
-explain = { pt = "O rendimento disponível da família típica, a meio da distribuição, ajustado à sua dimensão e às diferenças de preços entre países, em percentagem do valor da UE, segundo o inquérito às condições de vida do Eurostat. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Ao contrário do PIB per capita, mede o que chega às famílias depois de impostos e transferências.", en = "The disposable income of the typical household, at the middle of the distribution, adjusted for household size and for price differences between countries, as a percentage of the EU's, from Eurostat's survey of living conditions. Each year's survey records the previous year's income, and the chart dates it by that year. Unlike GDP per head, it measures what reaches households after taxes and transfers." }
-fetch = { source = "eurostat", dataset = "ilc_di03", filters = { age = "TOTAL", sex = "T", statinfo = "MED_EI", unit = "PPS" }, relative = "EU27_2020", shift = -1 }
+# ---------------------------------------------------------------- inequality
+
+# From Eurostat's survey of living conditions (EU-SILC). The income measures are
+# dated by income year: the survey of year t, out about a year later, records
+# the income of t - 1. Deprivation is measured in the survey year itself.
 
 [[series]]
 id = "gini"
-section = "longrun"
-group = "outcomes"
+section = "inequality"
 name = { pt = "Desigualdade de rendimento", en = "Income inequality" }
 note = { pt = "Coeficiente de Gini do rendimento disponível por adulto equivalente, de 0 (igualdade) a 100", en = "Gini coefficient of equivalised disposable income, from 0 (equality) to 100" }
 measure = { pt = "Gini, de 0 a 100", en = "Gini, 0 to 100" }
@@ -1827,6 +1866,54 @@ topics = ["desigualdade", "pobreza", "inequality"]
 say = { pt = "a desigualdade de rendimento", en = "income inequality" }
 explain = { pt = "O coeficiente de Gini do rendimento disponível das famílias, ajustado à sua dimensão, segundo o inquérito às condições de vida do Eurostat: 0 se todos tivessem o mesmo rendimento, 100 se uma só família tivesse tudo. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Diferenças de um ponto entre países ou entre anos são pequenas.", en = "The Gini coefficient of household disposable income, adjusted for household size, from Eurostat's survey of living conditions: 0 if everyone had the same income, 100 if a single household had it all. Each year's survey records the previous year's income, and the chart dates it by that year. Differences of a point between countries or years are small." }
 fetch = { source = "eurostat", dataset = "ilc_di12", filters = { age = "TOTAL", statinfo = "GINI_HND" }, shift = -1 }
+
+[[series]]
+id = "s80s20"
+section = "inequality"
+name = { pt = "Rendimento dos 20% mais ricos face aos 20% mais pobres", en = "Income of the richest fifth over the poorest fifth" }
+note = { pt = "Rácio entre o rendimento total dos 20% com mais rendimento e o dos 20% com menos (S80/S20)", en = "Ratio of the total income of the top 20% to that of the bottom 20% (S80/S20)" }
+measure = { pt = "vezes, S80/S20", en = "times, S80/S20" }
+unit = "times"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["desigualdade", "inequality"]
+say = { pt = "o rácio entre os rendimentos mais altos e os mais baixos", en = "the ratio of top to bottom incomes" }
+explain = { pt = "Quantas vezes o rendimento disponível do quinto da população com mais rendimento excede o do quinto com menos, com o rendimento ajustado à dimensão das famílias, segundo o inquérito às condições de vida do Eurostat. É mais fácil de ler do que o Gini e mais sensível ao que se passa nos extremos. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "How many times the disposable income of the fifth of the population with the most income exceeds that of the fifth with the least, with income adjusted for household size, from Eurostat's survey of living conditions. It is easier to read than the Gini and more sensitive to what happens at the extremes. Each year's survey records the previous year's income, and the chart dates it by that year." }
+fetch = { source = "eurostat", dataset = "ilc_di11", filters = { age = "TOTAL", sex = "T", unit = "RAT" }, shift = -1 }
+
+[[series]]
+id = "poverty_rate"
+section = "inequality"
+name = { pt = "Risco de pobreza", en = "At risk of poverty" }
+note = { pt = "Pessoas com rendimento abaixo de 60% da mediana nacional, depois de transferências sociais, em %", en = "People with income below 60% of the national median, after social transfers, %" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["pobreza", "risco de pobreza", "poverty"]
+say = { pt = "a taxa de risco de pobreza", en = "the at-risk-of-poverty rate" }
+explain = { pt = "A percentagem das pessoas cujo rendimento disponível, ajustado à dimensão da família, fica abaixo de 60% da mediana do seu país, segundo o inquérito às condições de vida do Eurostat. É uma medida relativa: o limiar é mais baixo em euros nos países com rendimentos mais baixos, como Portugal, por isso a mesma taxa não significa o mesmo nível de vida. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "The percentage of people whose disposable income, adjusted for household size, falls below 60% of their country's median, from Eurostat's survey of living conditions. It is a relative measure: the threshold is lower in euros in countries with lower incomes, such as Portugal, so the same rate does not mean the same standard of living. Each year's survey records the previous year's income, and the chart dates it by that year." }
+fetch = { source = "eurostat", dataset = "ilc_li02", filters = { statinfo = "MED_EI", unit = "PC", rskpovth = "B_60", sex = "T", age = "TOTAL" }, shift = -1 }
+
+[[series]]
+id = "deprivation"
+section = "inequality"
+name = { pt = "Privação material e social severa", en = "Severe material and social deprivation" }
+note = { pt = "Pessoas que não conseguem pagar pelo menos 7 de 13 itens considerados necessários, em %", en = "People who cannot afford at least 7 of 13 items considered necessary, %" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["privação material", "pobreza", "poverty"]
+say = { pt = "a privação material e social severa", en = "severe material and social deprivation" }
+explain = { pt = "A percentagem das pessoas que, por falta de dinheiro, não conseguem ter pelo menos 7 de 13 coisas consideradas necessárias, como aquecer a casa, pagar uma despesa inesperada, comer carne ou peixe de dois em dois dias ou ter ligação à internet, segundo o inquérito às condições de vida do Eurostat. Ao contrário do risco de pobreza, não depende do rendimento mediano de cada país, por isso compara-se melhor entre países. Mede a situação no ano do inquérito.", en = "The percentage of people who, for lack of money, cannot have at least 7 of 13 things considered necessary, such as keeping the home warm, meeting an unexpected expense, eating meat or fish every second day or having an internet connection, from Eurostat's survey of living conditions. Unlike the poverty rate, it does not depend on each country's median income, so it compares better across countries. It measures the situation in the survey year." }
+fetch = { source = "eurostat", dataset = "ilc_mdsd11", filters = { age = "TOTAL", sex = "T", unit = "PC" } }
 
 # ---------------------------------------------------------------- migration
 
@@ -1843,8 +1930,8 @@ lag = 330
 compare = true
 topics = ["imigração", "imigrantes", "AIMA", "immigration"]
 say = { pt = "a população nascida no estrangeiro", en = "the foreign-born population" }
-explain = { pt = "A percentagem dos residentes que nasceram noutro país, no início de cada ano, segundo as estatísticas demográficas do Eurostat. Inclui quem já tem a nacionalidade do país e os filhos de emigrantes nascidos no estrangeiro que regressaram. A série começa em 2012, porque de 2011 para 2012 o número de residentes de Portugal nascidos fora salta mais de 60%, uma quebra que o Eurostat não assinala; os valores desde 2022 incluem uma revisão em alta da população, que assinala.", en = "The percentage of residents born in another country, at the start of each year, from Eurostat's demographic statistics. It includes people who already hold the country's nationality, and emigrants' children born abroad who came back. The series starts in 2012, because from 2011 to 2012 the number of Portugal's residents born abroad jumps by more than 60%, a break Eurostat does not mark; the figures from 2022 include an upward revision of the population, which it does mark." }
-fetch = { source = "eurostat", dataset = "migr_pop3ctb", filters = { unit = "NR", sex = "T", age = "TOTAL" }, share = { dim = "c_birth", num = { FOR = 1 }, den = { TOTAL = 1 } }, ref = "EU", since = "2012" }
+explain = { pt = "A percentagem dos residentes que nasceram noutro país, no início de cada ano, segundo as estatísticas demográficas do Eurostat. Inclui quem já tem a nacionalidade do país e os filhos de emigrantes nascidos no estrangeiro que regressaram. A série começa em 2012, porque de 2011 para 2012 o número de residentes de Portugal nascidos fora salta mais de 60%, uma quebra que o Eurostat não assinala; os valores desde 2022 incluem uma revisão em alta da população, que assinala. A linha da área do euro é calculada pelo Maré a partir dos países membros.", en = "The percentage of residents born in another country, at the start of each year, from Eurostat's demographic statistics. It includes people who already hold the country's nationality, and emigrants' children born abroad who came back. The series starts in 2012, because from 2011 to 2012 the number of Portugal's residents born abroad jumps by more than 60%, a break Eurostat does not mark; the figures from 2022 include an upward revision of the population, which it does mark. Maré computes the euro-area line from the member countries." }
+fetch = { source = "eurostat", dataset = "migr_pop3ctb", filters = { unit = "NR", sex = "T", age = "TOTAL" }, share = { dim = "c_birth", num = { FOR = 1 }, den = { TOTAL = 1 } }, ea = "members", since = "2012" }
 
 [[series]]
 id = "foreign_born_tertiary"
@@ -1892,8 +1979,8 @@ lag = 420
 compare = true
 topics = ["emigração", "emigrantes", "fuga de cérebros", "qualificações", "emigration", "brain drain"]
 say = { pt = "a parte dos emigrantes com ensino superior", en = "the share of emigrants with tertiary education" }
-explain = { pt = "Entre os cidadãos de cada país que vivem noutro país da UE ou da EFTA, a percentagem com ensino superior, por ano, segundo os inquéritos ao emprego desses países. Para Portugal, pesam sobretudo as comunidades em França, na Suíça e no Luxemburgo, e o Reino Unido deixou de contar quando saiu da UE. Não mede a escolaridade de quem parte em cada ano, que as estatísticas de migrações não registam.", en = "Among the citizens of each country who live in another EU or EFTA country, the percentage with tertiary education, yearly, from those countries' labour force surveys. For Portugal, the communities in France, Switzerland and Luxembourg weigh most, and the United Kingdom dropped out when it left the EU. It does not measure the schooling of those who leave in each year, which migration statistics do not record." }
-fetch = { source = "eurostat", dataset = "lfst_lmbpcited", filters = { unit = "THS_PER", age = "Y20-64", c_resid = "EU27_2020_EFTA" }, country = "citizen", share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ref = "EU", ref_code = "EU27_2020_FOR", drop_flags = ["u"], complete = 0.5 }
+explain = { pt = "Entre os cidadãos de cada país que vivem noutro país da UE ou da EFTA, a percentagem com ensino superior, por ano, segundo os inquéritos ao emprego desses países. Para Portugal, pesam sobretudo as comunidades em França, na Suíça e no Luxemburgo, e o Reino Unido deixou de contar quando saiu da UE. Não mede a escolaridade de quem parte em cada ano, que as estatísticas de migrações não registam. A linha da área do euro soma os emigrantes dos países membros.", en = "Among the citizens of each country who live in another EU or EFTA country, the percentage with tertiary education, yearly, from those countries' labour force surveys. For Portugal, the communities in France, Switzerland and Luxembourg weigh most, and the United Kingdom dropped out when it left the EU. It does not measure the schooling of those who leave in each year, which migration statistics do not record. The euro-area line adds up the member countries' emigrants." }
+fetch = { source = "eurostat", dataset = "lfst_lmbpcited", filters = { unit = "THS_PER", age = "Y20-64", c_resid = "EU27_2020_EFTA" }, country = "citizen", share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ea = "members", drop_flags = ["u"], complete = 0.5 }
 
 [[series]]
 id = "immigration"

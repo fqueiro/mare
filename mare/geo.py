@@ -4,6 +4,10 @@ sources use ISO 3166 codes, which these maps translate."""
 EU27 = ("AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "FI", "FR", "HR", "HU", "IE", "IT", "LT",
         "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK")
 
+# The euro area's members since Bulgaria joined on 1 January 2026: Eurostat's EA21.
+EA21 = ("AT", "BE", "BG", "CY", "DE", "EE", "EL", "ES", "FI", "FR", "HR", "IE", "IT", "LT", "LU", "LV", "MT", "NL",
+        "PT", "SI", "SK")
+
 # ISO alpha-2 codes that differ from Eurostat's.
 _ISO2 = {"GR": "EL", "GB": "UK"}
 _ISO3 = {
