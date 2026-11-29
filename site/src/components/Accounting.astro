@@ -86,7 +86,6 @@ const input: ChartInput = {
   // The EU line at 100, unlabelled: the share aged 15-64 runs along it, and the caption names it.
   refs: [{ value: 100, label: { pt: "", en: "" } }],
   events: data.events,
-  noBand: true,
 };
 const m = view ? chartCore(input, lang) : null;
 const aside = asideText(Y, data, lang);

@@ -20,7 +20,7 @@ FREQS = ("D", "W", "M", "Q", "A")
 GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade", "outcomes")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
-            "group", "aside")
+            "group", "aside", "crossings")
 # {id} in an aside is that series' latest value; {id.period} its latest period.
 ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period)?\}")
 
@@ -48,6 +48,7 @@ class Series:
     digits: int | None = None
     group: str = ""
     aside: dict = field(default_factory=dict)
+    crossings: bool = False
 
 
 @dataclass(frozen=True)
@@ -102,6 +103,8 @@ def _series(raw: dict) -> Series:
         raise ValueError(f"series {sid}: aside needs exactly pt and en")
     if "digits" in raw and (not isinstance(raw["digits"], int) or not 0 <= raw["digits"] <= 3):
         raise ValueError(f"series {sid}: digits must be a whole number from 0 to 3")
+    if "crossings" in raw and (not isinstance(raw["crossings"], bool) or not (raw.get("compare") or raw.get("peers"))):
+        raise ValueError(f"series {sid}: crossings = true needs a series with comparators (compare or peers)")
     if "group" in raw and raw["group"] not in GROUPS:
         raise ValueError(f"series {sid}: group = {raw['group']!r}, expected one of {GROUPS}")
     # What a number shown away from its chart is ("variação homóloga", "% do PIB"):

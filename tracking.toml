@@ -29,6 +29,9 @@
 #   lag       days after the end of the next period by which its value should
 #             be out; past that date the series is marked overdue
 #   compare   true also fetches the comparator countries below
+#   crossings true names, on the chart and in a sentence, the countries that
+#             changed places with Portugal (site/src/lib/named.ts): for the
+#             series whose point is who overtook whom
 #   peers     the id of a compare = true series whose comparator lines this
 #             series' chart borrows: Portugal from a national source (often a
 #             quarter more current), the others from Eurostat
@@ -60,9 +63,11 @@
 # no end. Its label is in Portuguese and English.
 
 [countries]
-# Comparators. Charts draw them as a band, the range of the middle 80%, and name
-# a country only when it changed places with Portugal over the chart's window
-# (site/src/lib/named.ts). Codes are Eurostat's (Greece is EL).
+# Comparators. Charts draw each as a faint line that the reader can identify by
+# pointing at it; the scale follows Portugal, the reference line and the middle
+# 80% of the countries, so an extreme one may leave the frame until the reader
+# fits the scale to all. A country is named only on series with crossings = true.
+# Codes are Eurostat's (Greece is EL).
 europe = ["CZ", "DE", "DK", "EE", "EL", "ES", "FI", "HU", "IT", "LT", "NL", "PL", "RO", "SE", "SI", "SK"]
 # A chart draws one reference line, the one its fetch names in `ref`: the euro
 # area by default, the EU where a table has no euro area, the OECD average for
@@ -1289,6 +1294,7 @@ fetch = { source = "bpstat", series = 12471597 }
 id = "gdp_pps"
 section = "longrun"
 headline = true
+crossings = true
 name = { pt = "PIB per capita em PPC", en = "GDP per head in PPS" }
 note = { pt = "PIB por habitante em padrões de poder de compra, em % da média da UE27", en = "GDP per head in purchasing power standards, as % of the EU27 average" }
 measure = { pt = "por habitante, poder de compra", en = "per head, purchasing power" }
@@ -1308,6 +1314,7 @@ fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU
 id = "productivity_hour"
 section = "longrun"
 headline = true
+crossings = true
 name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
 note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % da média da UE27", en = "GDP per hour worked in purchasing power standards, as % of the EU27 average" }
 measure = { pt = "por hora, poder de compra", en = "per hour, purchasing power" }

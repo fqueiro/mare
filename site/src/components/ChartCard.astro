@@ -1,10 +1,10 @@
 ---
 // One series: its latest figure, a chart of Portugal (cobalt) against its
-// reference line (the euro area, else the EU or the OECD average) and the band
-// of European economies, with any country lib/named.ts
-// names, Portugal's place among them, what the series measures, and its
-// source, status and data. The chart's markup comes from lib/plot.ts, which the
-// browser reuses to redraw it for another time range (scripts/ranges.ts).
+// reference line (the euro area, else the EU or the OECD average) and a faint
+// line for each European economy, with any country lib/named.ts names,
+// Portugal's place among them, what the series measures, and its source,
+// status and data. The chart's markup comes from lib/plot.ts, which the
+// browser reuses to redraw it for another time range or scale (scripts/ranges.ts).
 //
 // `compact` is the version shown under a topic on the commentary pages: the
 // figure, the chart and its legend and source, and a link to the full card on
@@ -61,6 +61,8 @@ const ranges = full > (spans[0] ?? Infinity) ? [...spans, Infinity] : [];
 const current = WINDOW[s.freq] < full ? WINDOW[s.freq] : Infinity;
 const rangeLabel = (y: number) => (y === Infinity ? tr.rangeAll : `${y}${tr.yearsShort}`);
 const rangeAria = (y: number) => (y === Infinity ? tr.rangeAll : y === 1 ? tr.lastYear : tr.lastYears.replace("{n}", String(y)));
+// The scale switch appears where some country leaves the frame on some span.
+const clips = !!m && [current, ...ranges].some((y) => chartCore(input, lang, y)?.clipped);
 
 const st = s.status;
 const state = shownState(s, built);
@@ -100,15 +102,22 @@ const stateText =
     m && (
       <div class="plot-head">
         <span class="axis">{axisLabel(s.unit, s.show, lang)}</span>
-        {ranges.length > 1 && (
-          <div class="ranges" role="group" aria-label={tr.range}>
-            {ranges.map((y) => (
-              <button type="button" data-years={y === Infinity ? "all" : y} aria-pressed={y === current ? "true" : "false"} aria-label={rangeAria(y)}>
-                {rangeLabel(y)}
-              </button>
-            ))}
-          </div>
-        )}
+        <div class="ctl">
+          {clips && (
+            <button type="button" class="fit" data-fit aria-pressed="false" title={tr.fitTitle}>
+              ↕ {tr.allCountries}
+            </button>
+          )}
+          {ranges.length > 1 && (
+            <div class="ranges" role="group" aria-label={tr.range}>
+              {ranges.map((y) => (
+                <button type="button" data-years={y === Infinity ? "all" : y} aria-pressed={y === current ? "true" : "false"} aria-label={rangeAria(y)}>
+                  {rangeLabel(y)}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
     )
   }
@@ -134,8 +143,8 @@ const stateText =
             </li>
           )}
           <li>
-            <i class="sw g-band" />
-            {tr.band.replace("{n}", String(packSize))}
+            <i class="sw g-europe" />
+            {tr.europe.replace("{n}", String(packSize))}
           </li>
           {named.length > 0 && (
             <li>
@@ -266,11 +275,19 @@ const stateText =
     letter-spacing: 0.04em;
     color: var(--ink-3);
   }
+  .ctl {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.3rem 0.6rem;
+    margin-left: auto;
+  }
   .ranges {
     display: flex;
     gap: 0.25rem;
-    margin-left: auto;
   }
+  .fit,
   .ranges button {
     font: 500 0.68rem/1 var(--f-mono);
     letter-spacing: 0.04em;
@@ -281,11 +298,19 @@ const stateText =
     padding: 0.35em 0.7em;
     cursor: pointer;
   }
+  /* The scale switch, shown where some country leaves the frame, is outlined
+     even when off, so it reads as a control and not as a label. */
+  .fit {
+    border-color: var(--rule);
+  }
+  .fit:hover,
+  .fit:focus-visible,
   .ranges button:hover,
   .ranges button:focus-visible {
     color: var(--ink);
     border-color: var(--rule);
   }
+  .fit[aria-pressed="true"],
   .ranges button[aria-pressed="true"] {
     color: var(--azul);
     border-color: color-mix(in oklab, var(--azul) 45%, transparent);
@@ -325,9 +350,10 @@ const stateText =
   .sw.g-reference {
     background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 8px);
   }
-  .sw.g-band {
-    height: 10px;
-    background: color-mix(in oklab, var(--ink) 12%, transparent);
+  .sw.g-europe {
+    height: 1px;
+    background: var(--ink-3);
+    opacity: 0.7;
   }
   .sw.g-named {
     background: var(--ink-2);

@@ -29,19 +29,17 @@ const resolve = (ref: string): { s: Series; label: string; card: Series } => {
   return { s: view, label: `${s.name[lang]}: ${COUNTRY[geo]?.[lang] ?? geo}`, card };
 };
 const tr = T[lang];
-// The legend of an opened chart: its reference line and the band, when it has them.
+// The legend of an opened chart: its reference line and the countries, when it has them.
 const legend = (card: Series) => {
   const refs = data.countries.reference ?? [];
   const all = comparators(card, data);
   const n = all.filter(([g]) => !refs.includes(g)).length;
   if (!n) return "";
   const ref = all.find(([g]) => refs.includes(g))?.[0];
-  const band = tr.band.replace("{n}", String(n));
-  if (!ref) return lang === "pt" ? `Portugal a azul; a faixa: ${band}.` : `Portugal in blue; the band: ${band}.`;
+  const grey = lang === "pt" ? `a cinzento, ${n} economias europeias` : `in grey, ${n} European economies`;
+  if (!ref) return lang === "pt" ? `Portugal a azul; ${grey}.` : `Portugal in blue; ${grey}.`;
   const the = REF_PHRASE[ref][lang].the;
-  return lang === "pt"
-    ? `Portugal a azul, ${the} a tracejado; a faixa: ${band}.`
-    : `Portugal in blue, ${the} dashed; the band: ${band}.`;
+  return lang === "pt" ? `Portugal a azul, ${the} a tracejado; ${grey}.` : `Portugal in blue, ${the} dashed; ${grey}.`;
 };
 const qs = data.questions
   .map((q) => ({

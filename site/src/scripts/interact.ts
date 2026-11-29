@@ -2,6 +2,7 @@
 // clock, the theme switch, the sticky section bar and its menu, the section
 // highlight in the bar, chart tooltips, time ranges and the cards' link and
 // citation.
+import type { Fit } from "../lib/chart";
 import type { Freq, Lang } from "../lib/data";
 import { ago, lisbonDay, longDate, period, updatedText, withUnit } from "../lib/format";
 
@@ -260,28 +261,44 @@ document.querySelectorAll<HTMLElement>("[data-plot]").forEach((plot) => {
 
   const card = plot.closest(".card");
 
-  // Time ranges: the chart is redrawn by scripts/ranges.ts, loaded on first use.
+  // Time ranges and the scale switch: the chart is redrawn by scripts/ranges.ts,
+  // loaded on first use. The plot keeps the chosen span (data-years) and scale
+  // (data-fit) so that each control redraws with the other's choice.
+  const draw = async (b: HTMLButtonElement, years: number | undefined, fit: Fit, done: () => void) => {
+    plot.classList.add("loading");
+    try {
+      const { redraw } = await import("./ranges");
+      await redraw(plot, years, fit);
+      parts.delete(plot);
+      if (pinned === plot) pinned = null;
+      plot.classList.remove("hovering");
+      done();
+    } catch (e) {
+      // The chart stays as it was; the failure is reported, not hidden.
+      console.error(e);
+      b.setAttribute("title", String(e));
+    } finally {
+      plot.classList.remove("loading");
+    }
+  };
+  const yearsOf = (v: string | undefined) => (v === undefined ? undefined : v === "all" ? Infinity : Number(v));
   card?.querySelectorAll<HTMLButtonElement>(".ranges button").forEach((b) =>
-    b.addEventListener("click", async () => {
+    b.addEventListener("click", () => {
       if (b.getAttribute("aria-pressed") === "true") return;
-      const years = b.dataset.years === "all" ? Infinity : Number(b.dataset.years);
-      plot.classList.add("loading");
-      try {
-        const { redraw } = await import("./ranges");
-        await redraw(plot, years);
-        parts.delete(plot);
-        if (pinned === plot) pinned = null;
-        plot.classList.remove("hovering");
+      draw(b, yearsOf(b.dataset.years), (plot.dataset.fit as Fit) ?? "focus", () => {
+        plot.dataset.years = b.dataset.years;
         card.querySelectorAll(".ranges button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      } catch (e) {
-        // The chart stays on its range; the failure is reported, not hidden.
-        console.error(e);
-        b.setAttribute("title", String(e));
-      } finally {
-        plot.classList.remove("loading");
-      }
+      });
     }),
   );
+  const fitBtn = card?.querySelector<HTMLButtonElement>("button[data-fit]");
+  fitBtn?.addEventListener("click", () => {
+    const fit: Fit = fitBtn.getAttribute("aria-pressed") === "true" ? "focus" : "all";
+    draw(fitBtn, yearsOf(plot.dataset.years), fit, () => {
+      plot.dataset.fit = fit;
+      fitBtn.setAttribute("aria-pressed", String(fit === "all"));
+    });
+  });
 });
 
 // Question rows: a row opens its chart in place, drawn on first opening by

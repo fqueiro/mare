@@ -1,6 +1,7 @@
-// Which comparator countries a chart names. The others are drawn only as the
-// European band; a country is named when it has a story with Portugal: it
-// changed places with Portugal over the chart's window, above it in the first
+// Which comparator countries a chart names, on the series with crossings = true
+// in tracking.toml (lib/chartdata.ts); every country is a faint line, and a
+// named one is drawn darker and labelled. A country is named when it has a
+// story with Portugal: it changed places with Portugal over the chart's window, above it in the first
 // year and below it in the last (or the reverse), comparing one-year averages,
 // with both gaps at least TAU cross-country standard deviations.
 //

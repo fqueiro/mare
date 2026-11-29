@@ -59,12 +59,11 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
         : `<rect class="ev" x="${e.x0 * 10}" y="0" width="${(e.x1 - e.x0) * 10}" height="1000"/>`,
     ),
     ...m.yTicks.map((tk) => `<line x1="0" x2="1000" y1="${tk.y * 10}" y2="${tk.y * 10}" class="grid${tk.v === 0 ? " zero" : ""}"/>`),
-    m.band ? `<path d="${m.band}" class="spread"/>` : "",
     ...m.refs.map((r) => `<line x1="0" x2="1000" y1="${r.y * 10}" y2="${r.y * 10}" class="ref"/>`),
     m.area ? `<path d="${m.area}" class="area" fill="url(#fill-${esc(id)})"/>` : "",
     ...m.lines.map((l) => `<path d="${l.d}" class="ln g-${esc(l.group)}" data-geo="${esc(l.geo)}"/>`),
-    // The country nearest the pointer, traced by the tooltip (scripts/interact.ts).
-    m.lines.length || m.band ? `<path class="ln near" d=""/>` : "",
+    // The country nearest the pointer, drawn darker over its faint line (scripts/interact.ts).
+    m.lines.length ? `<path class="ln near" d=""/>` : "",
     `<path d="${m.pt.d}" class="ln pt"/>`,
     `</svg>`,
   ].join("");

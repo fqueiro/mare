@@ -52,6 +52,8 @@ export interface Series {
   measure: Record<Lang, string>;
   /** Decimals shown, where the unit's default does not suit. */
   digits?: number;
+  /** Name the countries that changed places with Portugal (lib/named.ts), where that is the chart's point. */
+  crossings?: boolean;
   /** The sub-heading the card sits under in a long section (tracking.toml `group`). */
   group?: string;
   /** A sentence under the chart, {id} filled with that series' latest value (lib/aside.ts). */

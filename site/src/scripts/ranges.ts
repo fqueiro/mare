@@ -2,7 +2,7 @@
 // question row's chart when it is first opened. Loaded on first use: it
 // fetches the series' chart input (chart/<id>.json, written at build time) and
 // draws it with the same code the build used.
-import { chartCore, type ChartInput } from "../lib/chart";
+import { chartCore, type ChartInput, type Fit } from "../lib/chart";
 import type { Lang } from "../lib/data";
 import { plotHTML, type PlotMeta } from "../lib/plot";
 
@@ -29,12 +29,12 @@ function file(id: string): Promise<ChartFile> {
 }
 
 /** Draw `plot` over the last `years` (Infinity: the whole series; left out: the
- *  default window, as the build draws it). */
-export async function redraw(plot: HTMLElement, years?: number): Promise<void> {
+ *  default window, as the build draws it), on the given vertical scale. */
+export async function redraw(plot: HTMLElement, years?: number, fit: Fit = "focus"): Promise<void> {
   const id = plot.dataset.series!;
   const lang = plot.dataset.lang as Lang;
   const f = await file(id);
-  const m = chartCore(f.input, lang, years);
+  const m = chartCore(f.input, lang, years, fit);
   if (!m) throw new Error(`${id}: nothing to draw over ${years} years`);
   plot.innerHTML = plotHTML(m, { ...f.meta, lang });
 }

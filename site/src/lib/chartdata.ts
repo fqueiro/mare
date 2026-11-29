@@ -9,10 +9,12 @@ import { comparators, type Data, type Lang, type Series } from "./data";
 import { namedCountries, type Named } from "./named";
 import type { PlotMeta } from "./plot";
 
-/** The countries a card names, and the first year of the window they are judged over. */
+/** The countries a card names, and the first year of the window they are judged
+ *  over: only on the series whose point is who overtook whom (tracking.toml
+ *  `crossings`); elsewhere every country is a faint line the reader can identify. */
 export function namedFor(s: Series, data: Data): { named: Named[]; since: number } {
   const src = s.peers ? data.series.find((x) => x.id === s.peers) : s.compare ? s : undefined;
-  if (!src) return { named: [], since: 0 };
+  if (!src || !s.crossings) return { named: [], since: 0 };
   const ref = data.countries.reference ?? [];
   // Portugal in the comparators' own source, like the rank sentence (lib/rank.ts).
   const pt = charted(s, src.values.PT ?? []);

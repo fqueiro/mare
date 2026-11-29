@@ -27,20 +27,24 @@ export interface ChartInput {
   others: [string, Obs[]][];
   /** The euro area's code among `others`, drawn as a line. */
   reference: string | null;
-  /** The countries drawn as lines of their own (lib/named.ts); the rest form the band. */
+  /** The countries drawn darker and labelled at the end of their lines (lib/named.ts). */
   named: string[];
   refs: Ref[];
   events: ChartEvent[];
-  /** True when `others` are not countries (the long-run section's factors): no band. */
-  noBand?: boolean;
 }
 
+/** The vertical scale: "focus" follows Portugal, the reference line, the named
+ *  lines and the middle 80% of the countries, so an extreme country may leave
+ *  the frame; "all" fits every line. */
+export type Fit = "focus" | "all";
+
 export interface ChartModel {
-  lines: Line[]; // the euro area and the named countries, drawn behind Portugal
+  /** Every comparator, faint, then the named countries and the reference line, drawn behind Portugal. */
+  lines: Line[];
   pt: Line;
   area: string | null;
-  /** The European band: the middle 80% of the comparator countries, period by period. */
-  band: string | null;
+  /** True when some line leaves the frame (only in the "focus" scale). */
+  clipped: boolean;
   yTicks: { v: number; y: number }[];
   xTicks: { label: string; x: number }[];
   /** Reference lines inside the scale, in percent from the top. */
@@ -70,8 +74,8 @@ const MAX_COMPARATOR = 150;
 // Lines with more points than this are drawn straight: a monotone curve looks
 // the same there and its Bézier commands triple the path data.
 const SMOOTH_UP_TO = 150;
-// The band covers the middle 80% of the countries, at the periods where at
-// least BAND_COVERAGE of them have published.
+// The "focus" scale takes in the middle 80% of the countries, at the periods
+// where at least BAND_COVERAGE of them have published.
 const BAND = [0.1, 0.9];
 const BAND_COVERAGE = 0.75;
 // A reference value is brought into the scale when that widens it by at most
@@ -118,8 +122,8 @@ function monthSpan(p: string): [number, number] {
   return [y + (m - 1) / 12, y + m / 12];
 }
 
-/** The chart over the last `years` (Infinity: the whole series). */
-export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.freq]): ChartModel | null {
+/** The chart over the last `years` (Infinity: the whole series), on the given scale. */
+export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.freq], fit: Fit = "focus"): ChartModel | null {
   const { freq } = input;
   const ptAll = input.pt;
   if (ptAll.length < 2) return null;
@@ -129,23 +133,26 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   const inWin = (obs: Obs[]) => obs.filter(([p]) => t(p, freq) >= tStart && t(p, freq) <= tEnd + 1e-9);
   const pt = thin(inWin(ptAll));
   if (pt.length < 2) return null;
-  const drawn = new Set([input.reference, ...input.named]);
+  // Every comparator is drawn: the countries faint, in the order given, then the
+  // named ones and the reference line over them.
+  const firmGeo = new Set([input.reference, ...input.named]);
   const others = input.others
-    .filter(([g]) => drawn.has(g))
-    .map(([g, obs]) => [g, thin(inWin(obs), g === input.reference ? MAX_POINTS : MAX_COMPARATOR)] as [string, Obs[]])
-    .filter(([, obs]) => obs.length > 0);
+    .map(([g, obs]) => [g, thin(inWin(obs), firmGeo.has(g) ? MAX_POINTS : MAX_COMPARATOR)] as [string, Obs[]])
+    .filter(([, obs]) => obs.length > 0)
+    .sort(([a], [b]) => Number(firmGeo.has(a)) - Number(firmGeo.has(b)) || Number(a === input.reference) - Number(b === input.reference));
   const withPeers = input.others.length > 0;
 
-  // The band, at Portugal's periods: the middle 80% of the countries that have published.
-  const pack = input.noBand ? [] : input.others.filter(([g]) => g !== input.reference).map(([, obs]) => new Map(obs));
+  // The middle 80% of the countries that have published, at Portugal's periods.
+  const pack = input.others.filter(([g]) => g !== input.reference && !input.named.includes(g)).map(([, obs]) => new Map(obs));
   const bandAt = pt.map(([p]) => {
     const vs = pack.filter((m) => m.has(p)).map((m) => m.get(p)!).sort((a, b) => a - b);
     return vs.length >= BAND_COVERAGE * pack.length && vs.length > 2 ? ([quantile(vs, BAND[0])!, quantile(vs, BAND[1])!] as [number, number]) : null;
   });
 
-  // y range: Portugal, the euro area, the named countries and the band.
-  const firm = [...pt, ...others.flatMap(([, o]) => o)].map((o) => o[1]);
-  const banded = bandAt.flatMap((b) => b ?? []);
+  // y range: Portugal, the reference line, the named lines and the middle 80%
+  // of the countries; on the "all" scale, every line.
+  const firm = [...pt, ...others.filter(([g]) => firmGeo.has(g)).flatMap(([, o]) => o)].map((o) => o[1]);
+  const banded = fit === "all" ? others.flatMap(([, o]) => o.map((x) => x[1])) : bandAt.flatMap((b) => b ?? []);
   let lo = Math.min(...firm, ...banded);
   let hi = Math.max(...firm, ...banded);
   // Reference values close enough to the data join the scale.
@@ -186,20 +193,7 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   };
   const lines = others.map(([g, obs]) => mk(g, obs, false));
   const ptLine = mk("PT", pt, pt.length <= SMOOTH_UP_TO);
-  // The band as one closed shape per run of periods with enough countries.
-  const runs: string[] = [];
-  let run: number[] = [];
-  const close = () => {
-    if (run.length > 1) {
-      const top = run.map((i) => [x(t(pt[i][0], freq)), y(bandAt[i]![1])] as [number, number]);
-      const bottom = run.map((i) => [x(t(pt[i][0], freq)), y(bandAt[i]![0])] as [number, number]).reverse();
-      runs.push(relPath([...top, ...bottom]) + "Z");
-    }
-    run = [];
-  };
-  bandAt.forEach((b, i) => (b ? run.push(i) : close()));
-  close();
-  const band = runs.length ? runs.join("") : null;
+  const clipped = others.some(([, o]) => o.some(([, v]) => v < dLo || v > dHi));
   // The area under a single series reuses its line and closes it along the zero
   // line when the series crosses it, else along the bottom.
   const base = dLo < 0 && dHi > 0 ? r1(y(0)) : 1000;
@@ -245,7 +239,7 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
     lines,
     pt: ptLine,
     area,
-    band,
+    clipped,
     yTicks,
     xTicks,
     refs,
