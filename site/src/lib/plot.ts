@@ -13,7 +13,7 @@ export interface PlotMeta {
   /** The unit and decimals of the values as charted, for the tooltip. */
   unit: string;
   digits: number;
-  /** Names for lines that are not countries (the long-run section's factors); else COUNTRY. */
+  /** Names for lines that are not countries (the growth section's factors); else COUNTRY. */
   names?: Record<string, string>;
 }
 
