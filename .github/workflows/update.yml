@@ -1,10 +1,11 @@
 # Fetch every tracked series, keep the data on the `data` branch, and rebuild and
 # publish the site on GitHub Pages.
 #
-# Runs hourly on weekdays from 06:17 to 19:17 UTC (Lisbon office hours, when INE,
-# Banco de Portugal and Eurostat publish), once a day at weekends, on every push
-# to main, and on demand (`gh workflow run update.yml`, which the local daily
-# briefing uses after it pushes a briefing to the data branch).
+# Runs every three hours, every day (00:17, 03:17, ... UTC), on every push to
+# main, and on demand (`gh workflow run update.yml`, which the local daily
+# briefing uses after it pushes a briefing to the data branch). GitHub's schedule
+# is best effort, with runs late or skipped, so the owner's machine starts a run
+# when the latest is more than 3 h 45 min old (scripts/nudge_update.ps1).
 #
 # A source that fails or goes stale keeps its last good data on the page, marked
 # overdue; the run fails once, when the problem has lasted into a second run (so
@@ -15,8 +16,7 @@ name: Update
 
 on:
   schedule:
-    - cron: "17 6-19 * * 1-5"
-    - cron: "17 9 * * 0,6"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
