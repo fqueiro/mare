@@ -87,7 +87,7 @@ export const T = {
     footer:
       "Dados do INE, do Banco de Portugal, do Eurostat, do BCE, da OCDE e do Instituto Europeu de Patentes, recolhidos automaticamente várias vezes por dia; os tempos da justiça são actualizados à mão, uma vez por ano. Cada série mostra a data do último valor publicado.",
     code: "Código e dados",
-    nav: "Secções",
+    nav: "Temas",
     calendar: "Calendário",
     allSeries: "Todas as séries",
     table: "Tabela",
@@ -182,7 +182,7 @@ export const T = {
     footer:
       "Data from INE, Banco de Portugal, Eurostat, the ECB, the OECD and the European Patent Office, collected automatically several times a day; court times are updated by hand once a year. Each series shows the date of its latest published value.",
     code: "Code and data",
-    nav: "Sections",
+    nav: "Topics",
     calendar: "Calendar",
     allSeries: "All series",
     table: "Table",
