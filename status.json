@@ -174,9 +174,9 @@
   "state": "ok"
  },
  "elec_renewables": {
+  "changed_at": "2026-11-29T10:28:04Z",
   "last_period": "2026-11-28",
   "due": "2026-12-07",
-  "changed_at": "2026-11-29T10:28:04Z",
   "state": "ok"
  },
  "employment": {
