@@ -35,9 +35,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      uploaded: ${{ steps.uploaded.outputs.ok }}
     steps:
       - uses: actions/checkout@v7
 
@@ -135,11 +134,28 @@ jobs:
         with:
           path: site/dist
 
-      - id: deploy
-        uses: actions/deploy-pages@v5
+      - id: uploaded
+        run: echo "ok=true" >> "$GITHUB_OUTPUT"
 
       - name: Fail on a problem that lasted into a second run
         if: env.CHECK_FAILED != '0'
         run: |
           echo "A tracked series has a problem that lasted into a second run; see the Data problems issue."
           exit 1
+
+  # The deploy runs as a job of its own, after the update job has ended: run in
+  # the same job seconds after the upload, deploy-pages twice found no artifact
+  # (28 and 29 Nov 2026), and re-running such a run then finds two. It runs
+  # whenever the site was uploaded, also when the update job then failed on a
+  # lasting data problem.
+  deploy:
+    needs: update
+    if: ${{ !cancelled() && needs.update.outputs.uploaded == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
