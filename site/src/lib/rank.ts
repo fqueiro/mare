@@ -36,18 +36,18 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
     const rank = 1 + have.filter((g) => maps[g].get(p)! > v).length;
     const when = period(p, s.freq, lang);
     const unit = s.show === "yoy" ? "pct" : s.unit;
+    // Counted from the nearer end: "the 2nd lowest of 15", never "the 14th highest".
+    const fromTop = rank <= (n + 1) / 2;
+    const k = fromTop ? rank : n - rank + 1;
+    const word = lang === "pt" ? (fromTop ? "mais alto" : "mais baixo") : fromTop ? "highest" : "lowest";
     const pos =
       lang === "pt"
-        ? rank === 1
-          ? `o mais alto de ${n} economias`
-          : rank === n
-            ? `o mais baixo de ${n} economias`
-            : `o ${ordinal(rank, lang)} mais alto de ${n} economias`
-        : rank === 1
-          ? `the highest of ${n} economies`
-          : rank === n
-            ? `the lowest of ${n} economies`
-            : `the ${ordinal(rank, lang)} highest of ${n} economies`;
+        ? k === 1
+          ? `o ${word} de ${n} economias`
+          : `o ${ordinal(k, lang)} ${word} de ${n} economias`
+        : k === 1
+          ? `the ${word} of ${n} economies`
+          : `the ${ordinal(k, lang)} ${word} of ${n} economies`;
     let gap = "";
     const ea = ref ? maps[ref].get(p) : undefined;
     if (ea !== undefined) {
