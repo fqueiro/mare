@@ -328,10 +328,11 @@ const other = lang === "pt" ? `${base}en/` : base;
     text-decoration: none;
     border-bottom: 1px solid var(--rule);
   }
-  /* The ten short labels need about 960 px in Portuguese with the wordmark
-     showing, which a 1281 px window still gives (the bar is never wider than
-     about 1030 px, so they carry no numbers; the menu below keeps them). */
-  @media (max-width: 1280px) {
+  /* The eleven short labels need about 960 px in Portuguese; with the wordmark
+     showing in the stuck bar there are about 976 at any window from 1361 px
+     (the bar is never wider), so they carry no numbers and little padding; the
+     menu below keeps the numbers. */
+  @media (max-width: 1360px) {
     .secbar .secnav,
     .secbar .to-table {
       display: none;
@@ -352,7 +353,7 @@ const other = lang === "pt" ? `${base}en/` : base;
     display: inline-flex;
     align-items: baseline;
     gap: 0.4em;
-    padding: 0.4rem 0.55rem;
+    padding: 0.4rem 0.42rem;
     border-radius: 99px;
     text-decoration: none;
     font-size: 0.9rem;
