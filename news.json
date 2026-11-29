@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-29T19:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sondagem dá vitória ao PP em Espanha. Maioria absoluta apenas com Vox",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/sondagem-da-vitoria-ao-pp-em-espanha-maioria-absoluta-apenas-com-vox"
+  },
+  {
    "date": "2026-11-29T18:59:00Z",
    "source": "ECO",
    "kind": "press",
@@ -55,14 +63,6 @@
    "lang": "pt",
    "title": "Participação eleitoral em Espanha regista novo recorde até às 18:00",
    "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/participacao-eleitoral-em-espanha-regista-novo-recorde-ate-as-18-00"
-  },
-  {
-   "date": "2026-11-29T17:02:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OPEP+ assinala incerteza e mantém oferta de petróleo no início de 2027",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/opep-assinala-incerteza-e-mantem-oferta-de-petroleo-no-inicio-de-2027"
   },
   {
    "date": "2026-11-29T16:15:20Z",
