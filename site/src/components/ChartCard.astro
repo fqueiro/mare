@@ -1,9 +1,13 @@
 ---
-// One series: its latest figure, a chart of Portugal (cobalt) over the
-// comparator countries (faint, coloured by group), Portugal's place among them,
-// what the series measures, and its source, status and data. The chart's
-// markup comes from lib/plot.ts, which the browser reuses to redraw it for
-// another time range (scripts/ranges.ts).
+// One series: its latest figure, a chart of Portugal (cobalt) against the euro
+// area and the band of European economies, with any country lib/named.ts
+// names, Portugal's place among them, what the series measures, and its
+// source, status and data. The chart's markup comes from lib/plot.ts, which the
+// browser reuses to redraw it for another time range (scripts/ranges.ts).
+//
+// `compact` is the version shown under a topic on the commentary pages: the
+// figure, the chart and its legend and source, and a link to the full card on
+// the front page; no sentence, rank, explanation or copy actions, and no id.
 import "../styles/plot.css";
 import { figure, t } from "../lib/calc";
 import { chartCore, RANGES, WINDOW } from "../lib/chart";
@@ -20,8 +24,9 @@ interface Props {
   data: Data;
   lang: Lang;
   built: Date;
+  compact?: boolean;
 }
-const { s, data, lang, built } = Astro.props;
+const { s, data, lang, built, compact = false } = Astro.props;
 const tr = T[lang];
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const input = chartInput(s, data);
@@ -64,7 +69,7 @@ const stateText =
       : null;
 ---
 
-<article class="card" id={`s-${s.id}`} data-state={state} data-chart={s.id} data-name={s.name[lang]} data-src={s.source?.name ?? ""}>
+<article class:list={["card", { compact }]} id={compact ? undefined : `s-${s.id}`} data-state={state} data-chart={s.id} data-name={s.name[lang]} data-src={s.source?.name ?? ""}>
   <header class="card-head">
     <h3 class="card-title display" data-split="title">{s.name[lang]}</h3>
     <p class="card-note">{s.note[lang]}</p>
@@ -86,8 +91,8 @@ const stateText =
       </p>
     )
   }
-  {sto && <p class="card-say">{sto.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}</p>}
-  {rank && <p class="rank">{rank}</p>}
+  {!compact && sto && <p class="card-say">{sto.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}</p>}
+  {!compact && rank && <p class="rank">{rank}</p>}
   {
     m && ranges.length > 1 && (
       <div class="ranges" role="group" aria-label={tr.range}>
@@ -135,7 +140,7 @@ const stateText =
     }
     {namedText.map((t) => <p class="named">{t}</p>)}
     {
-      s.explain && (
+      !compact && s.explain && (
         <details class="explain">
           <summary>{tr.whatIs}</summary>
           <p>{s.explain[lang]}</p>
@@ -149,7 +154,14 @@ const stateText =
       {stateText && <span class="late">{stateText}</span>}
     </p>
     {
-      m && (
+      compact && (
+        <p class="actions">
+          <a href={`${base}${lang === "en" ? "en/" : ""}#s-${s.id}`}>{tr.onDashboard} →</a>
+        </p>
+      )
+    }
+    {
+      !compact && m && (
         <p class="actions">
           <button type="button" data-act="link">{tr.link}</button>
           <a href={`${base}data/${s.id}.csv`} download={`mare-${s.id}.csv`}>{tr.csv}</a>

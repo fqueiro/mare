@@ -83,6 +83,7 @@ export const T = {
     copyFailed: "Não foi possível copiar",
     accessed: "consultado em",
     seeChart: "Ver o gráfico",
+    onDashboard: "Ver no painel",
   },
   en: {
     title: "Maré",
@@ -161,6 +162,7 @@ export const T = {
     copyFailed: "Could not copy",
     accessed: "accessed",
     seeChart: "See the chart",
+    onDashboard: "See on the dashboard",
   },
 } satisfies Record<Lang, unknown>;
 

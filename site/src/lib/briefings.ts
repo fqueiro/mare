@@ -5,7 +5,7 @@
 // through Astro's escaping (never set:html), and the feeds escape it here.
 import fs from "node:fs";
 import path from "node:path";
-import { load, type Lang } from "./data";
+import { load, type Lang, type Series } from "./data";
 import { SECTIONS } from "./i18n";
 
 export interface Source {
@@ -190,6 +190,17 @@ export function seriesLinks(ids: string[], lang: Lang): { id: string; name: stri
     if (!s || s.hide || !sections.includes(s.section)) return [];
     return [{ id, name: s.name[lang], href: `${base}${PATHS.home[lang]}#s-${id}` }];
   });
+}
+
+/** The series whose charts a topic shows under its text: the first two it names that have a card and data. */
+export const TOPIC_CHARTS = 2;
+export function topicCharts(ids: string[]): Series[] {
+  const byId = new Map(load().series.map((s) => [s.id, s]));
+  const sections: readonly string[] = SECTIONS;
+  return [...new Set(ids)]
+    .map((id) => byId.get(id))
+    .filter((s): s is Series => !!s && !s.hide && sections.includes(s.section) && (s.values.PT ?? []).length > 1)
+    .slice(0, TOPIC_CHARTS);
 }
 
 export const ARCHIVE = {
