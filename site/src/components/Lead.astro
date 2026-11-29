@@ -1,9 +1,9 @@
 ---
 // The front-page story, kept short so the headline figures follow within a
-// screen or so on a phone. With a daily commentary: its headline, standfirst
-// and topics, each topic a link into the commentary's own page. Without one:
-// the rule-written sentence on the most recent release among the headline
-// series, with a link to its chart.
+// screen or so on a phone. With a daily commentary: its headline and
+// standfirst, a link to the commentary's own page, and its topics, each a link
+// to its place there. Without one: the rule-written sentence on the most
+// recent release among the headline series, a link to its chart.
 import { ARCHIVE, base, detailPath } from "../lib/briefings";
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { ago } from "../lib/format";
@@ -45,12 +45,14 @@ const st = pick ? story(pick, lang) : null;
             <span class="pulse" aria-hidden="true" />
             {tr.inFocus} · <time data-ago datetime={`${briefing!.date}T12:00:00Z`}>{ago(`${briefing!.date}T12:00:00Z`, built, lang)}</time>
           </p>
-          <h2 class:list={["lead-title display", { long: bl.head.length > 48 }]} data-split="lead">
-            {figureRuns(bl.head).map((r) => ("t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>))}
-          </h2>
-          <p class="lead-dek" data-reveal="fade">
-            {figureRuns(bl.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}
-          </p>
+          <a class="lead-link" href={page} aria-labelledby="lead-h">
+            <h2 id="lead-h" class:list={["lead-title display", { long: bl.head.length > 48 }]} data-split="lead">
+              {figureRuns(bl.head).map((r) => ("t" in r ? r.t : <span class="fig" data-odo data-lang={lang}>{r.fig}</span>))}
+            </h2>
+            <p class="lead-dek" data-reveal="fade">
+              {figureRuns(bl.dek).map((r) => ("t" in r ? r.t : <b>{r.fig}</b>))}
+            </p>
+          </a>
         </>
       )
     }
@@ -61,23 +63,22 @@ const st = pick ? story(pick, lang) : null;
             <span class="pulse" aria-hidden="true" />
             {tr.inFocus} · {tr.sections[pick.section as keyof typeof tr.sections]}
           </p>
-          <h2 class="lead-title display" data-split="lead">
-            {st.head.map((p) =>
-              "t" in p ? (
-                p.t
-              ) : (
-                <span class="fig" data-odo data-value={p.n} data-digits={p.digits} data-lang={lang} data-sign={p.sign ? "1" : null}>
-                  {partText(p, lang)}
-                </span>
-              ),
-            )}
-          </h2>
-          <p class="lead-dek" data-reveal="fade">
-            {st.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}
-          </p>
-          <p class="lead-more" data-reveal="fade">
-            <a href={`#s-${pick.id}`}>{tr.seeChart} ↓</a>
-          </p>
+          <a class="lead-link" href={`#s-${pick.id}`} aria-labelledby="lead-h">
+            <h2 id="lead-h" class="lead-title display" data-split="lead">
+              {st.head.map((p) =>
+                "t" in p ? (
+                  p.t
+                ) : (
+                  <span class="fig" data-odo data-value={p.n} data-digits={p.digits} data-lang={lang} data-sign={p.sign ? "1" : null}>
+                    {partText(p, lang)}
+                  </span>
+                ),
+              )}
+            </h2>
+            <p class="lead-dek" data-reveal="fade">
+              {st.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}
+            </p>
+          </a>
         </>
       )
     }
@@ -217,16 +218,21 @@ const st = pick ? story(pick, lang) : null;
   .lead-topics li a:hover .t {
     color: var(--azul);
   }
-  .lead-more {
-    margin-top: 1.2rem;
-    font-family: var(--f-mono);
-    font-size: var(--step--1);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-  .lead-more a {
+  /* The headline and standfirst are one link; its name is the headline alone. */
+  .lead-link {
+    display: block;
+    color: inherit;
     text-decoration: none;
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 2px;
+  }
+  .lead-link .lead-title {
+    transition: color 0.2s;
+  }
+  .lead-link:hover .lead-title {
+    color: var(--azul-2);
+  }
+  .lead-link:focus-visible {
+    outline: 2px solid var(--azul);
+    outline-offset: 6px;
+    border-radius: 4px;
   }
 </style>
