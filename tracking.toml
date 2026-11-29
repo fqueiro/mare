@@ -62,7 +62,11 @@
 #
 # Each [[event]] marks a period on every chart that spans it: a shaded band
 # from `from` to `to` (months, YYYY-MM), or a single line at `from` when it has
-# no end. Its label is in Portuguese and English.
+# no end. Its label is in Portuguese and English. `off_scale_to` (optional)
+# leaves the months from `from` to it out of the default scale of daily,
+# weekly, monthly and quarterly charts where they would widen it by more than
+# half; `off_scale_to_yoy` is the end for charts of the change on a year earlier,
+# which carry the episode a year further. "Escala completa" shows them all.
 
 [countries]
 # Comparators. Charts draw each as a faint line that the reader can identify by
@@ -2036,11 +2040,15 @@ from = "2011-05"
 to = "2014-05"
 label = { pt = "Troika", en = "Troika" }
 
-# The first state of emergency, 18 March 2020.
+# The first state of emergency, 18 March 2020. Lockdowns and reopenings swung
+# monthly and quarterly figures far beyond their usual range until the end of
+# 2021, and year-on-year changes to mid-2022, against the lockdown months.
 [[event]]
 id = "covid"
 from = "2020-03"
 label = { pt = "Covid-19", en = "Covid-19" }
+off_scale_to = "2021-12"
+off_scale_to_yoy = "2022-06"
 
 # ---------------------------------------------------------------- questions
 #

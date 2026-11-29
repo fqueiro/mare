@@ -21,6 +21,10 @@ export interface ChartEvent {
   from: string;
   to?: string;
   label: Record<Lang, string>;
+  /** The months from `from` to this are left out of the default scale where they would stretch it. */
+  off_scale_to?: string;
+  /** The same end for charts of the change on a year earlier. */
+  off_scale_to_yoy?: string;
 }
 
 export interface Status {

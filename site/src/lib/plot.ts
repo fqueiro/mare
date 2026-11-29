@@ -3,7 +3,7 @@
 // range, so both draw the same chart. Styles: src/styles/plot.css.
 import type { ChartModel } from "./chart";
 import type { Freq, Lang } from "./data";
-import { num } from "./format";
+import { num, period, withUnit } from "./format";
 import { COUNTRY } from "./i18n";
 
 export interface PlotMeta {
@@ -78,12 +78,20 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
         : `<span class="ev-l band" style="left:${e.x0}%;max-width:${e.x1 - e.x0}%">${esc(e.label)}</span>`,
     )
     .join("");
+  // Where Portugal's line leaves the frame, how far it went, at the edge.
+  const off = m.offscale
+    .map((o) => {
+      const shift = o.x < 12 ? "0" : o.x > 88 ? "-100%" : "-50%";
+      const text = `${o.side === "top" ? "↑" : "↓"} ${withUnit(o.v, meta.unit, lang, meta.digits)} (${period(o.p, meta.freq, lang, "short")})`;
+      return `<span class="off ${o.side}" style="left:${o.x}%;transform:translateX(${shift})">${esc(text)}</span>`;
+    })
+    .join("");
   const end = m.pt.end ? `<span class="end-dot" style="left:${m.pt.end.x}%;top:${m.pt.end.y}%"></span>` : "";
   return (
     svg +
     `<div class="yt" aria-hidden="true">${yt}</div>` +
     `<div class="xt" aria-hidden="true">${xt}</div>` +
-    `<div class="marks" aria-hidden="true">${refs}${evs}${labels}</div>` +
+    `<div class="marks" aria-hidden="true">${refs}${evs}${labels}${off}</div>` +
     end +
     `<div class="hover" aria-hidden="true"><div class="rule"></div><div class="tip"></div></div>` +
     `<script type="application/json" data-hover>${json}</script>`

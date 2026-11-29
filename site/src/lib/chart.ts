@@ -22,6 +22,8 @@ export interface Line {
 /** What a chart is drawn from: values already as charted (lib/chartdata.ts). */
 export interface ChartInput {
   freq: Freq;
+  /** True when the chart is the change on a year earlier (an episode then lasts a year longer, see Fit). */
+  yoy?: boolean;
   pt: Obs[];
   /** Comparator countries and the euro area, Portugal excluded. */
   others: [string, Obs[]][];
@@ -35,7 +37,9 @@ export interface ChartInput {
 
 /** The vertical scale: "focus" follows Portugal, the reference line, the named
  *  lines and the middle 80% of the countries, so an extreme country may leave
- *  the frame; "all" fits every line. */
+ *  the frame, and on daily to quarterly charts it leaves out the months of an
+ *  episode marked off_scale_to (the pandemic) where they would stretch it by
+ *  more than OFF_SCALE_STRETCH; "all" fits everything. */
 export type Fit = "focus" | "all";
 
 export interface ChartModel {
@@ -45,6 +49,8 @@ export interface ChartModel {
   area: string | null;
   /** True when some line leaves the frame (only in the "focus" scale). */
   clipped: boolean;
+  /** Portugal's furthest values beyond the frame, labelled at its edge (x in percent). */
+  offscale: { side: "top" | "bottom"; x: number; v: number; p: string }[];
   yTicks: { v: number; y: number }[];
   xTicks: { label: string; x: number }[];
   /** Reference lines inside the scale, in percent from the top. */
@@ -81,6 +87,15 @@ const BAND_COVERAGE = 0.75;
 // A reference value is brought into the scale when that widens it by at most
 // half; one further out is left off rather than drawn at the edge.
 const REF_STRETCH = 0.5;
+// An episode's months (off_scale_to) leave the default scale when they would
+// widen it to more than this multiple of the range without them.
+const OFF_SCALE_STRETCH = 1.5;
+
+/** The month a period falls in or ends, "YYYY-MM", to compare with events. */
+function monthOf(p: string, freq: Freq): string {
+  if (freq === "Q") return `${p.slice(0, 4)}-${String(3 * +p.slice(6)).padStart(2, "0")}`;
+  return p.slice(0, 7);
+}
 
 /** Every k-th observation, keeping the last, so a line has at most `max` points. */
 function thin(obs: Obs[], max = MAX_POINTS): Obs[] {
@@ -150,11 +165,28 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   });
 
   // y range: Portugal, the reference line, the named lines and the middle 80%
-  // of the countries; on the "all" scale, every line.
-  const firm = [...pt, ...others.filter(([g]) => firmGeo.has(g)).flatMap(([, o]) => o)].map((o) => o[1]);
-  const banded = fit === "all" ? others.flatMap(([, o]) => o.map((x) => x[1])) : bandAt.flatMap((b) => b ?? []);
-  let lo = Math.min(...firm, ...banded);
-  let hi = Math.max(...firm, ...banded);
+  // of the countries; on the "all" scale, every line. On the default scale of a
+  // daily to quarterly chart, an episode's months (the pandemic) are left out
+  // when they would stretch it by more than OFF_SCALE_STRETCH.
+  const firmObs = [...pt, ...others.filter(([g]) => firmGeo.has(g)).flatMap(([, o]) => o)];
+  const bandObs: Obs[] = pt.flatMap(([p], i) => (bandAt[i] ? bandAt[i]!.map((v) => [p, v] as Obs) : []));
+  const spreadObs = fit === "all" ? others.flatMap(([, o]) => o) : bandObs;
+  const episodes =
+    fit === "all" || freq === "A"
+      ? []
+      : input.events
+          .filter((e) => e.off_scale_to)
+          .map((e) => [e.from, (input.yoy && e.off_scale_to_yoy) || e.off_scale_to!] as [string, string]);
+  const offEpisode = (p: string) => episodes.some(([a, b]) => monthOf(p, freq) >= a && monthOf(p, freq) <= b);
+  const valuesOf = (obs: Obs[]) => obs.map((o) => o[1]);
+  let scaleVals = valuesOf([...firmObs, ...spreadObs]);
+  if (episodes.length) {
+    const rest = valuesOf([...firmObs, ...spreadObs].filter(([p]) => !offEpisode(p)));
+    const range = (v: number[]) => Math.max(...v) - Math.min(...v);
+    if (rest.length > 1 && range(scaleVals) > OFF_SCALE_STRETCH * (range(rest) || 1)) scaleVals = rest;
+  }
+  let lo = Math.min(...scaleVals);
+  let hi = Math.max(...scaleVals);
   // Reference values close enough to the data join the scale.
   const span0 = hi - lo || 1;
   const refsIn = input.refs.filter((r) => r.value >= lo - REF_STRETCH * span0 && r.value <= hi + REF_STRETCH * span0);
@@ -193,7 +225,16 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   };
   const lines = others.map(([g, obs]) => mk(g, obs, false));
   const ptLine = mk("PT", pt, pt.length <= SMOOTH_UP_TO);
-  const clipped = others.some(([, o]) => o.some(([, v]) => v < dLo || v > dHi));
+  const outside = ([, v]: Obs) => v < dLo || v > dHi;
+  const clipped = pt.some(outside) || others.some(([, o]) => o.some(outside));
+  // Portugal's furthest point beyond each edge, so a reader sees how far it went.
+  const offscale: ChartModel["offscale"] = [];
+  for (const side of ["bottom", "top"] as const) {
+    const beyond = pt.filter(([, v]) => (side === "top" ? v > dHi : v < dLo));
+    if (!beyond.length) continue;
+    const o = beyond.reduce((a, b) => (side === "top" ? (b[1] > a[1] ? b : a) : b[1] < a[1] ? b : a));
+    offscale.push({ side, x: pct1(x(t(o[0], freq)) / 10), v: o[1], p: o[0] });
+  }
   // The area under a single series reuses its line and closes it along the zero
   // line when the series crosses it, else along the bottom.
   const base = dLo < 0 && dHi > 0 ? r1(y(0)) : 1000;
@@ -240,6 +281,7 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
     pt: ptLine,
     area,
     clipped,
+    offscale,
     yTicks,
     xTicks,
     refs,

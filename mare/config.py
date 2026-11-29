@@ -121,12 +121,15 @@ def load(path: Path = TRACKING) -> Tracking:
     unknown = set(raw) - {"series", "countries", "question", "event"}
     if unknown:
         raise ValueError(f"{path.name}: unknown top-level keys {sorted(unknown)}")
+    keys = {"id", "from", "to", "label", "off_scale_to", "off_scale_to_yoy"}
     for ev in raw.get("event", []):
-        if not {"id", "from", "label"} <= set(ev) <= {"id", "from", "to", "label"} or set(ev["label"]) != {"pt", "en"}:
-            raise ValueError(f"event {ev.get('id', '?')}: needs id, from, label (pt, en) and optionally to")
-        for k in ("from", "to"):
+        if not {"id", "from", "label"} <= set(ev) <= keys or set(ev["label"]) != {"pt", "en"}:
+            raise ValueError(f"event {ev.get('id', '?')}: needs id, from, label (pt, en), optionally to and off_scale_to(_yoy)")
+        for k in ("from", "to", "off_scale_to", "off_scale_to_yoy"):
             if k in ev:
                 periods.check(ev[k], "M")
+        if "off_scale_to_yoy" in ev and "off_scale_to" not in ev:
+            raise ValueError(f"event {ev['id']}: off_scale_to_yoy needs off_scale_to")
     series = [_series(s) for s in raw["series"]]
     ids = [s.id for s in series]
     dupes = {i for i in ids if ids.count(i) > 1}

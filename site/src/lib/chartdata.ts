@@ -29,6 +29,7 @@ export function chartInput(s: Series, data: Data): ChartInput {
   const reference = others.find(([g]) => (data.countries.reference ?? []).includes(g))?.[0] ?? null;
   return {
     freq: s.freq,
+    yoy: s.show === "yoy",
     pt: charted(s, s.values.PT ?? []),
     others,
     reference,
