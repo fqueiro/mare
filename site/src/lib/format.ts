@@ -34,6 +34,8 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return `${n}%`;
     case "pct_gdp":
       return lang === "pt" ? `${n}% do PIB` : `${n}% of GDP`;
+    case "pct_eu":
+      return lang === "pt" ? `${n}% da média da UE` : `${n}% of the EU average`;
     case "pp":
       return lang === "pt" ? `${n} p.p.` : `${n} pp`;
     case "bp":
@@ -69,6 +71,33 @@ export function unitTail(unit: string, lang: Lang): string {
 /** The unit written before a figure, split from the number: "€" in English, else "". */
 export function unitHead(unit: string, lang: Lang): string {
   return withUnit(0, unit, lang, 0).match(/^(.*?)0/)![1];
+}
+
+const AXIS: Record<string, Record<Lang, string>> = {
+  pct: { pt: "%", en: "%" },
+  pct_gdp: { pt: "% do PIB", en: "% of GDP" },
+  pct_eu: { pt: "% da média da UE", en: "% of the EU average" },
+  pp: { pt: "pontos percentuais", en: "percentage points" },
+  bp: { pt: "pontos base", en: "basis points" },
+  index: { pt: "pontos", en: "points" },
+  eur: { pt: "euros", en: "euros" },
+  eur_m: { pt: "milhões de euros", en: "€ millions" },
+  eur_bn: { pt: "mil milhões de euros", en: "€ billions" },
+  eur_m2: { pt: "€ por m²", en: "€ per m²" },
+  eur_l: { pt: "€ por litro", en: "€ per litre" },
+  eur_mwh: { pt: "€ por MWh", en: "€ per MWh" },
+  gwh: { pt: "GWh", en: "GWh" },
+  thousand: { pt: "milhares", en: "thousands" },
+  count: { pt: "número", en: "number" },
+};
+
+/** What a chart's vertical axis measures: the series' unit, or the change on a
+ *  year earlier for a series charted that way. */
+export function axisLabel(unit: string, show: string, lang: Lang): string {
+  if (show === "yoy") return lang === "pt" ? "variação homóloga, %" : "change on a year earlier, %";
+  const a = AXIS[unit];
+  if (!a) throw new Error(`no axis label for unit ${unit}`);
+  return a[lang];
 }
 
 export function period(p: string, freq: Freq, lang: Lang, style: "long" | "short" = "long"): string {

@@ -13,7 +13,7 @@ import { figure, t } from "../lib/calc";
 import { chartCore, RANGES, WINDOW } from "../lib/chart";
 import { chartInput, namedFor, plotMeta } from "../lib/chartdata";
 import { shownState, type Data, type Lang, type Series } from "../lib/data";
-import { ago, num, period, unitHead, unitTail } from "../lib/format";
+import { ago, axisLabel, num, period, unitHead, unitTail } from "../lib/format";
 import { COUNTRY, T } from "../lib/i18n";
 import { plotHTML } from "../lib/plot";
 import { rankLine } from "../lib/rank";
@@ -94,13 +94,18 @@ const stateText =
   {!compact && sto && <p class="card-say">{sto.dek.map((p) => ("t" in p ? p.t : <b>{partText(p, lang)}</b>))}</p>}
   {!compact && rank && <p class="rank">{rank}</p>}
   {
-    m && ranges.length > 1 && (
-      <div class="ranges" role="group" aria-label={tr.range}>
-        {ranges.map((y) => (
-          <button type="button" data-years={y === Infinity ? "all" : y} aria-pressed={y === current ? "true" : "false"} aria-label={rangeAria(y)}>
-            {rangeLabel(y)}
-          </button>
-        ))}
+    m && (
+      <div class="plot-head">
+        <span class="axis">{axisLabel(s.unit, s.show, lang)}</span>
+        {ranges.length > 1 && (
+          <div class="ranges" role="group" aria-label={tr.range}>
+            {ranges.map((y) => (
+              <button type="button" data-years={y === Infinity ? "all" : y} aria-pressed={y === current ? "true" : "false"} aria-label={rangeAria(y)}>
+                {rangeLabel(y)}
+              </button>
+            ))}
+          </div>
+        )}
       </div>
     )
   }
@@ -242,11 +247,25 @@ const stateText =
     font-size: 0.78rem;
     color: var(--ink-3);
   }
+  /* Above the chart: what its axis measures, and the time ranges. */
+  .plot-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.3rem 1rem;
+    margin: -0.3rem 0 -0.5rem;
+  }
+  .axis {
+    font-family: var(--f-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+  }
   .ranges {
     display: flex;
     gap: 0.25rem;
-    justify-content: flex-end;
-    margin: -0.3rem 2.6rem -0.5rem 0;
+    margin-left: auto;
   }
   .ranges button {
     font: 500 0.68rem/1 var(--f-mono);
@@ -382,10 +401,5 @@ const stateText =
   .card[data-state="overdue"] .big,
   .card[data-state="overdue"] .tail {
     color: var(--ink-3);
-  }
-  @media (max-width: 520px) {
-    .ranges {
-      margin-right: 0;
-    }
   }
 </style>

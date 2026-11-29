@@ -16,7 +16,8 @@ export interface Figure {
   spark: Obs[];
 }
 
-const RATE_UNITS = new Set(["pct", "pct_gdp", "pp"]);
+// Units whose changes are in percentage points.
+const RATE_UNITS = new Set(["pct", "pct_gdp", "pct_eu", "pp"]);
 
 /** Numeric time in years, for positioning: '2026-10' -> 2026.79. */
 export function t(p: string, freq: Freq): number {
@@ -109,7 +110,8 @@ export function figure(s: Series): Figure | null {
     const daily = (s.freq === "D" || s.freq === "W") && s.section === "markets";
     const k = daily ? 100 : 1;
     const unit: DeltaUnit = daily ? "bp" : "pp";
-    if (last > 0) deltas.push({ value: (v - pt[last - 1][1]) * k, unit, basis: "prev" });
+    // For annual series the previous period is the year before: one comparison.
+    if (last > 0 && s.freq !== "A") deltas.push({ value: (v - pt[last - 1][1]) * k, unit, basis: "prev" });
     if (daily) {
       const prevYear = String(+p.slice(0, 4) - 1);
       const ref = [...pt].reverse().find(([q]) => q.startsWith(prevYear));

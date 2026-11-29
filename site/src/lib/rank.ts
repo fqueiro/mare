@@ -50,7 +50,7 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
     const ea = ref ? maps[ref].get(p) : undefined;
     if (ea !== undefined) {
       const d = v - ea;
-      const pp = unit === "pct" || unit === "pct_gdp" || unit === "pp";
+      const pp = unit === "pct" || unit === "pct_gdp" || unit === "pct_eu" || unit === "pp";
       // An index's gap is in points.
       const size = pp
         ? lang === "pt"
@@ -69,7 +69,7 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
     const by = s.peers && src.source ? (lang === "pt" ? ` (dados do ${src.source.name})` : ` (${src.source.name} data)`) : "";
     return lang === "pt"
       ? `${s.freq === "Q" ? "No" : "Em"} ${when}, o valor de Portugal era ${pos}${gap}${by}.`
-      : `In ${when}, Portugal's value was ${pos}${gap}${by}.`;
+      : `${s.freq === "D" || s.freq === "W" ? "On" : "In"} ${when}, Portugal's value was ${pos}${gap}${by}.`;
   }
   return null;
 }

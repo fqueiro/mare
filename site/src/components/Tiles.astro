@@ -35,7 +35,7 @@ const fresh = (iso?: string) => !!iso && built.getTime() - new Date(iso).getTime
         const daily = s.freq === "D" || s.freq === "W";
         // The unit of a change in the figure, as calc.ts writes the deltas: market
         // rates in basis points, other rates in points, indices in points.
-        const rate = ["pct", "pct_gdp", "pp"].includes(f!.unit);
+        const rate = ["pct", "pct_gdp", "pct_eu", "pp"].includes(f!.unit);
         const dunit = rate ? (daily && s.section === "markets" ? "bp" : "pp") : f!.unit === "index" ? "pts" : f!.unit;
         const head = unitHead(f!.unit, lang);
         const state = shownState(s, built);

@@ -11,6 +11,7 @@
 #   name      label in Portuguese (pre-1990 spelling) and English
 #   note      one line under the label: definition and unit
 #   unit      how values are written: pct (a rate in %), pct_gdp (% of GDP),
+#             pct_eu (% of the EU average: an index with EU27 = 100),
 #             pp (percentage points), bp (basis points), index, count,
 #             thousand, eur, eur_m and eur_bn (millions and billions of euros),
 #             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh
@@ -1200,15 +1201,15 @@ id = "gdp_pps"
 section = "external"
 headline = true
 name = { pt = "PIB per capita em PPC", en = "GDP per head in PPS" }
-note = { pt = "PIB por habitante em padrões de poder de compra, UE27 = 100", en = "GDP per head in purchasing power standards, EU27 = 100" }
-unit = "index"
+note = { pt = "PIB por habitante em padrões de poder de compra, em % da média da UE27", en = "GDP per head in purchasing power standards, as % of the EU27 average" }
+unit = "pct_eu"
 show = "level"
 freq = "A"
 lag = 200
 compare = true
 topics = ["convergência", "PIB per capita", "nível de vida", "União Europeia", "convergence", "living standards"]
 say = { pt = "o PIB per capita em PPC", en = "GDP per head in PPS" }
-explain = { pt = "O PIB por habitante em padrões de poder de compra, uma moeda artificial que elimina as diferenças de preços entre países, com a média da UE igual a 100, por ano, segundo o Eurostat. Abaixo de 100, a produção por pessoa fica abaixo da média europeia. A evolução mostra se Portugal se está a aproximar do nível de vida europeu.", en = "GDP per head in purchasing power standards, an artificial currency that removes differences in price levels between countries, with the EU average at 100, yearly, from Eurostat. Below 100, output per person is below the EU average. Its path shows whether Portugal is catching up with European living standards." }
+explain = { pt = "O PIB por habitante em padrões de poder de compra, uma moeda artificial que elimina as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, a produção por pessoa fica abaixo da média europeia. A evolução mostra se Portugal se está a aproximar do nível de vida europeu.", en = "GDP per head in purchasing power standards, an artificial currency that removes differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, output per person is below the EU average. Its path shows whether Portugal is catching up with European living standards." }
 fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" } }
 
 [[series]]
@@ -1216,15 +1217,15 @@ id = "productivity_hour"
 section = "external"
 headline = false
 name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
-note = { pt = "PIB por hora trabalhada em padrões de poder de compra, UE27 = 100", en = "GDP per hour worked in purchasing power standards, EU27 = 100" }
-unit = "index"
+note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % da média da UE27", en = "GDP per hour worked in purchasing power standards, as % of the EU27 average" }
+unit = "pct_eu"
 show = "level"
 freq = "A"
 lag = 200
 compare = true
 topics = ["produtividade", "salários", "competitividade", "convergência", "productivity", "competitiveness"]
 say = { pt = "a produtividade por hora trabalhada", en = "labour productivity per hour worked" }
-explain = { pt = "O PIB por hora trabalhada em padrões de poder de compra, que eliminam as diferenças de preços entre países, com a média da UE igual a 100, por ano, segundo o Eurostat. Abaixo de 100, uma hora de trabalho produz menos do que a média europeia. A produtividade é o que permite aos salários subir de forma duradoura.", en = "GDP per hour worked in purchasing power standards, which remove differences in price levels between countries, with the EU average at 100, yearly, from Eurostat. Below 100, an hour of work produces less than the EU average. Productivity is what allows wages to rise lastingly." }
+explain = { pt = "O PIB por hora trabalhada em padrões de poder de compra, que eliminam as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, uma hora de trabalho produz menos do que a média europeia. A produtividade é o que permite aos salários subir de forma duradoura.", en = "GDP per hour worked in purchasing power standards, which remove differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, an hour of work produces less than the EU average. Productivity is what allows wages to rise lastingly." }
 fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
 
 # ---------------------------------------------------------------- events
@@ -1277,4 +1278,4 @@ note = { pt = "O saldo é o das administrações públicas nos últimos quatro t
 id = "convergence"
 ask = { pt = "Portugal está a aproximar-se da Europa?", en = "Is Portugal catching up with Europe?" }
 series = ["gdp_pps", "productivity_hour"]
-note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, com a média da União Europeia igual a 100. Os gráficos comparam Portugal com dezasseis economias europeias e nomeiam as que trocaram de lugar com ele.", en = "GDP per head and productivity per hour in purchasing power standards, with the EU average at 100. The charts compare Portugal with sixteen European economies and name those that changed places with it." }
+note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, em percentagem da média da União Europeia. Os gráficos comparam Portugal com dezasseis economias europeias e nomeiam as que trocaram de lugar com ele.", en = "GDP per head and productivity per hour in purchasing power standards, as a percentage of the EU average. The charts compare Portugal with sixteen European economies and name those that changed places with it." }

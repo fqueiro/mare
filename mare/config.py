@@ -11,7 +11,7 @@ TRACKING = ROOT / "tracking.toml"
 
 SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "outlook")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
-         "gwh", "eur_l", "eur_mwh")
+         "pct_eu", "gwh", "eur_l", "eur_mwh")
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "A")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
