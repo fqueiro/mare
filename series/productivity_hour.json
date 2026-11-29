@@ -1,5 +1,5 @@
 {
-"meta": {"id": "productivity_hour", "freq": "A", "unit": "index", "source": {"name": "Eurostat", "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"}},
+"meta": {"id": "productivity_hour", "freq": "A", "unit": "pct_eu", "source": {"name": "Eurostat", "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table"}},
 "values": {
 "PT": [
   ["2000", 67.6],

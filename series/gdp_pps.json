@@ -1,5 +1,5 @@
 {
-"meta": {"id": "gdp_pps", "freq": "A", "unit": "index", "source": {"name": "Eurostat", "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table"}},
+"meta": {"id": "gdp_pps", "freq": "A", "unit": "pct_eu", "source": {"name": "Eurostat", "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table"}},
 "values": {
 "PT": [
   ["2000", 85.2],
