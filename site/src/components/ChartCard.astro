@@ -145,7 +145,7 @@ const stateText =
     <p class="src">
       {tr.source}:{" "}
       {s.source ? <a href={s.source.url} rel="noopener">{s.source.name}</a> : "-"}
-      {st.changed_at && <span class="muted"> · {ago(st.changed_at, built, lang)}</span>}
+      {st.changed_at && <span class="muted"> · <time data-ago datetime={st.changed_at}>{ago(st.changed_at, built, lang)}</time></span>}
       {stateText && <span class="late">{stateText}</span>}
     </p>
     {

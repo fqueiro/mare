@@ -48,7 +48,7 @@ const T = {
             {[...days.entries()].map(([d, rs]) => {
               const l = dayLabel(d);
               return (
-                <li class="day">
+                <li class="day" data-day={d}>
                   <p class="date">
                     <span class="wd">{l.wd}</span>
                     <span class="dn num">{l.day}</span>
@@ -82,7 +82,7 @@ const T = {
             {official.map((n) => (
               <li>
                 <p class="meta">
-                  <span class="s off">{n.source}</span> · {ago(n.date, built, lang)}
+                  <span class="s off">{n.source}</span> · <time data-ago datetime={n.date}>{ago(n.date, built, lang)}</time>
                 </p>
                 <a href={n.url} rel="noopener nofollow" target="_blank" lang={hl(n)}>{n.title}</a>
               </li>
@@ -97,7 +97,7 @@ const T = {
             {press.map((n) => (
               <li>
                 <p class="meta">
-                  <span class="s">{n.source}</span> · {ago(n.date, built, lang)}
+                  <span class="s">{n.source}</span> · <time data-ago datetime={n.date}>{ago(n.date, built, lang)}</time>
                 </p>
                 <a href={n.url} rel="noopener nofollow" target="_blank" lang={hl(n)}>{n.title}</a>
               </li>

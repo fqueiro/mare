@@ -192,6 +192,10 @@ body::before {
 .muted {
   color: var(--ink-3);
 }
+/* Hidden by the browser's date checks (interact.ts) whatever a component's display. */
+[hidden] {
+  display: none !important;
+}
 .sr-only {
   position: absolute;
   width: 1px;

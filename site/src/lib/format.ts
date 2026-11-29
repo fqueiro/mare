@@ -108,10 +108,32 @@ export function timeLisbon(d: Date): string {
   return new Intl.DateTimeFormat("pt-PT", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" }).format(d);
 }
 
-/** "há 3 dias" / "3 days ago", from an ISO timestamp, relative to the build. */
+/** A moment's calendar day in Lisbon: "2026-11-29". */
+export function lisbonDay(d: Date): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Lisbon", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+
+/** Calendar days in Lisbon from `then` to `now`: 0 the same day, 1 the day before. */
+function daysBetween(then: Date, now: Date): number {
+  const n = (day: string) => Date.UTC(+day.slice(0, 4), +day.slice(5, 7) - 1, +day.slice(8, 10)) / 86400e3;
+  return Math.round(n(lisbonDay(now)) - n(lisbonDay(then)));
+}
+
+/** "hoje", "ontem", "há 3 dias" / "today", ...: calendar days in Lisbon. The
+ *  build writes it against its own time; the browser rewrites it against the
+ *  reader's (scripts/interact.ts). */
 export function ago(iso: string, now: Date, lang: Lang): string {
-  const days = Math.floor((now.getTime() - new Date(iso).getTime()) / 86400e3);
+  const days = daysBetween(new Date(iso), now);
   if (days <= 0) return lang === "pt" ? "hoje" : "today";
   if (days === 1) return lang === "pt" ? "ontem" : "yesterday";
   return lang === "pt" ? `há ${days} dias` : `${days} days ago`;
+}
+
+/** "Actualizado às 10:29", "Actualizado ontem às 23:32", "Actualizado a 27 de Novembro de 2026 às 23:32". */
+export function updatedText(built: Date, now: Date, lang: Lang): string {
+  const days = daysBetween(built, now);
+  const time = timeLisbon(built);
+  const on = period(lisbonDay(built), "D", lang);
+  if (lang === "pt") return days <= 0 ? `Actualizado às ${time}` : days === 1 ? `Actualizado ontem às ${time}` : `Actualizado a ${on} às ${time}`;
+  return days <= 0 ? `Updated at ${time}` : days === 1 ? `Updated yesterday at ${time}` : `Updated on ${on} at ${time}`;
 }

@@ -5,7 +5,7 @@ import Footer from "../../components/Footer.astro";
 import SeriesTable from "../../components/SeriesTable.astro";
 import Base from "../../layouts/Base.astro";
 import { load, shown } from "../../lib/data";
-import { longDate, timeLisbon } from "../../lib/format";
+import { longDate, updatedText } from "../../lib/format";
 import { T } from "../../lib/i18n";
 
 const lang = "en";
@@ -33,7 +33,7 @@ const n = shown(data).length;
   </header>
   <main class="wrap tb-main">
     <p class="kicker">
-      {longDate(built, lang)} · {tr.updated} <time datetime={built.toISOString()}>{timeLisbon(built)}</time>
+      <span data-today>{longDate(built, lang)}</span> · <time data-updated datetime={built.toISOString()}>{updatedText(built, built, lang)}</time>
     </p>
     <h1 class="tb-title display">All series</h1>
     <p class="tb-dek">
