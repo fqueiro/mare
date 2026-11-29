@@ -56,6 +56,7 @@ class Question:
     ask: dict
     series: list
     note: dict
+    see: str = ""
 
 
 @dataclass(frozen=True)
@@ -148,8 +149,10 @@ def load(path: Path = TRACKING) -> Tracking:
             raise ValueError(f"series {s.id}: a hidden series cannot be a headline")
     questions = []
     for q in raw.get("question", []):
-        if set(q) != {"id", "ask", "series", "note"}:
-            raise ValueError(f"question {q.get('id', '?')}: needs exactly id, ask, series, note")
+        if not {"id", "ask", "series", "note"} <= set(q) <= {"id", "ask", "series", "note", "see"}:
+            raise ValueError(f"question {q.get('id', '?')}: needs id, ask, series, note and optionally see")
+        if "see" in q and q["see"] not in SECTIONS:
+            raise ValueError(f"question {q['id']}: see = {q['see']!r} is not a section")
         # A series is an id, or "id:GEO" for one comparator country of a compare = true series.
         missing = [i for i in q["series"] if i.split(":")[0] not in ids]
         if missing:

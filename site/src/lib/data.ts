@@ -66,6 +66,8 @@ export interface Question {
   ask: Record<Lang, string>;
   series: string[];
   note: Record<Lang, string>;
+  /** A section that goes further, linked under the note. */
+  see?: string;
 }
 
 /** news.json, written by mare.news: headlines and links only. */

@@ -115,6 +115,11 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
               })}
             </ul>
             <p class="q-note">{q.note[lang]}</p>
+            {q.see && (
+              <a class="q-see" href={`#${q.see}`}>
+                {lang === "pt" ? "Mais em" : "More in"} {tr.sections[q.see as keyof typeof tr.sections]} ↓
+              </a>
+            )}
           </li>
         ))}
       </ol>
@@ -291,5 +296,11 @@ const title = lang === "pt" ? `${qs.length === 5 ? "Cinco" : qs.length} pergunta
     font-size: 0.86rem;
     line-height: 1.5;
     color: var(--ink-2);
+  }
+  .q-see {
+    align-self: flex-start;
+    font-family: var(--f-mono);
+    font-size: 0.72rem;
+    color: var(--azul);
   }
 </style>

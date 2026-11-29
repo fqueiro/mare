@@ -18,15 +18,17 @@ demographic statistics were revised up for immigration from 2022 while the
 national accounts were not:
     gdp_head_demo  GDP per head in PPS on the demographic population (demo_pjan,
                    the mean of 1 January of the year and of the next), EU = 100
+    gdp_head_na    the same on the national-accounts population, Eurostat's own
+                   figure, for the same years, so the two compare like with like
     pop_gap        how far that demographic population is above the national-
                    accounts one, in % (Portugal's own figure, not relative)
-Both start in the first year with the next 1 January published.
+All three stop at the last year with the next 1 January published.
 """
 
 from . import eurostat
 
 NAME = "Eurostat"
-FACTORS = ("hours_wa", "wa_share", "gdp_head_demo", "pop_gap")
+FACTORS = ("hours_wa", "wa_share", "gdp_head_demo", "gdp_head_na", "pop_gap")
 EU = "EU27_2020"
 
 
@@ -67,7 +69,8 @@ def fetch(series, geos):
             rel = {p: 100 * (mean["PT"][p] / na_pop["PT"][p] - 1) for p in mean["PT"] if p in na_pop["PT"]}
         else:
             gdp = _get("nama_10_gdp", {"unit": "CP_MPPS_EU27_2020", "na_item": "B1GQ"})
-            head = {g: {p: gdp[g][p] / mean[g][p] for p in mean[g] if p in gdp[g]} for g in ("PT", EU)}
+            pop = mean if factor == "gdp_head_demo" else na_pop
+            head = {g: {p: gdp[g][p] / pop[g][p] for p in mean[g] if p in gdp[g] and p in pop[g]} for g in ("PT", EU)}
             rel = {p: 100 * head["PT"][p] / head[EU][p] for p in head["PT"] if p in head[EU]}
     if not rel:
         raise ValueError(f"{series.id}: no year with every input")

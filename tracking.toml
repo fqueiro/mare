@@ -1301,7 +1301,7 @@ topics = ["convergência", "PIB per capita", "nível de vida", "União Europeia"
 say = { pt = "o PIB per capita em PPC", en = "GDP per head in PPS" }
 explain = { pt = "O PIB por habitante em padrões de poder de compra, uma moeda artificial que elimina as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, a produção por pessoa fica abaixo da média europeia. A evolução mostra se Portugal se está a aproximar do nível de vida europeu.", en = "GDP per head in purchasing power standards, an artificial currency that removes differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, output per person is below the EU average. Its path shows whether Portugal is catching up with European living standards." }
 # Portugal's demographic statistics were revised up for immigration from 2022; the national accounts, which GDP per head divides by, were not.
-aside = { pt = "Em {pop_gap.period}, as estatísticas demográficas do Eurostat punham a população de Portugal {pop_gap}% acima da que as contas nacionais usam. Com essa população, o PIB per capita seria {gdp_pps_demo}% da média da UE.", en = "In {pop_gap.period}, Eurostat's demographic statistics put Portugal's population {pop_gap}% above the figure the national accounts use. On that population, GDP per head would be {gdp_pps_demo}% of the EU average." }
+aside = { pt = "Em {pop_gap.period}, as estatísticas demográficas do Eurostat punham a população de Portugal {pop_gap}% acima da que as contas nacionais usam. Com essa população, o PIB per capita desse ano seria {gdp_pps_demo}% da média da UE, e não {gdp_pps_na}%.", en = "In {pop_gap.period}, Eurostat's demographic statistics put Portugal's population {pop_gap}% above the figure the national accounts use. On that population, GDP per head that year would be {gdp_pps_demo}% of the EU average, not {gdp_pps_na}%." }
 fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU27_2020_HAB_MPPS_CP", na_item = "B1GQ" } }
 
 [[series]]
@@ -1359,6 +1359,18 @@ lag = 600
 fetch = { source = "accounts", factor = "gdp_head_demo" }
 
 [[series]]
+id = "gdp_pps_na"
+section = "longrun"
+hide = true
+name = { pt = "PIB per capita oficial, anos com população demográfica", en = "Official GDP per head, years with a demographic population" }
+note = { pt = "PIB por habitante em padrões de poder de compra, na população das contas nacionais, em % da média da UE27, nos anos em que há população demográfica para comparar", en = "GDP per head in purchasing power standards on the national-accounts population, as % of the EU27 average, in the years with a demographic population to compare" }
+unit = "pct_eu"
+show = "level"
+freq = "A"
+lag = 600
+fetch = { source = "accounts", factor = "gdp_head_na" }
+
+[[series]]
 id = "pop_gap"
 section = "longrun"
 hide = true
@@ -1382,7 +1394,7 @@ show = "level"
 freq = "A"
 lag = 120
 compare = true
-topics = ["investimento", "PRR", "capital", "investment"]
+topics = ["investimento", "PRR", "investment"]
 say = { pt = "o investimento", en = "investment" }
 explain = { pt = "O investimento em capital fixo (construção, máquinas e equipamento, e propriedade intelectual, como software e investigação) em percentagem do PIB, por ano, segundo o Eurostat. É a parte da produção que se destina a aumentar a capacidade de produzir no futuro. Uma economia que investe pouco durante muitos anos acumula menos capital por trabalhador.", en = "Investment in fixed capital (construction, machinery and equipment, and intellectual property such as software and research) as a percentage of GDP, yearly, from Eurostat. It is the part of output set aside to raise future productive capacity. An economy that invests little for many years accumulates less capital per worker." }
 fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P51G" } }
@@ -1416,10 +1428,11 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-topics = ["ensino superior", "universidades", "educação", "qualificações", "education", "graduates"]
+topics = ["ensino superior", "licenciados", "qualificações", "graduates"]
 say = { pt = "a população jovem com ensino superior", en = "young people with tertiary education" }
-refs = [{ value = 45, label = { pt = "Meta da UE para 2030", en = "EU target for 2030" } }]
-explain = { pt = "A percentagem das pessoas dos 25 aos 34 anos que concluíram o ensino superior (licenciatura, mestrado, doutoramento ou cursos superiores curtos), por ano, segundo o inquérito ao emprego. Mostra a escolaridade das gerações que estão a entrar no mercado de trabalho. A meta da UE para 2030 é de 45%.", en = "The percentage of people aged 25–34 who have completed tertiary education (bachelor's, master's, doctoral or short-cycle tertiary courses), yearly, from the labour force survey. It shows the schooling of the generations now entering the labour market. The EU's target for 2030 is 45%." }
+# The EU-level target, as the Council's resolution of 29 June 2026 (second cycle of the European Education Area) set it.
+refs = [{ value = 47, label = { pt = "Meta da UE para 2030", en = "EU target for 2030" } }]
+explain = { pt = "A percentagem das pessoas dos 25 aos 34 anos que concluíram o ensino superior (licenciatura, mestrado, doutoramento ou cursos superiores curtos), por ano, segundo o inquérito ao emprego. Mostra a escolaridade das gerações que estão a entrar no mercado de trabalho. A meta da UE para 2030, revista em 2026, é de pelo menos 47%.", en = "The percentage of people aged 25–34 who have completed tertiary education (bachelor's, master's, doctoral or short-cycle tertiary courses), yearly, from the labour force survey. It shows the schooling of the generations now entering the labour market. The EU's target for 2030, revised in 2026, is at least 47%." }
 fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-34", isced11 = "ED5-8" }, ea = "EA21" }
 
 [[series]]
@@ -1434,7 +1447,7 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-topics = ["escolaridade", "educação", "qualificações", "education"]
+topics = ["escolaridade", "qualificações"]
 say = { pt = "a população adulta sem o secundário", en = "adults without upper secondary education" }
 explain = { pt = "A percentagem dos adultos dos 25 aos 64 anos que não concluíram o ensino secundário, por ano, segundo o inquérito ao emprego. Mede a escolaridade de toda a população em idade activa, incluindo as gerações mais velhas. Desce à medida que gerações mais escolarizadas substituem as anteriores.", en = "The percentage of adults aged 25–64 who did not complete upper secondary education, yearly, from the labour force survey. It measures the schooling of the whole working-age population, older generations included. It falls as better-schooled generations replace earlier ones." }
 fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED0-2" }, ea = "EA21" }
@@ -1451,10 +1464,11 @@ show = "level"
 freq = "A"
 lag = 150
 compare = true
-topics = ["abandono escolar", "educação", "escola", "education"]
+topics = ["abandono escolar", "early school leaving"]
 say = { pt = "o abandono escolar precoce", en = "early school leaving" }
-refs = [{ value = 9, label = { pt = "Meta da UE para 2030", en = "EU target for 2030" } }]
-explain = { pt = "A percentagem dos jovens dos 18 aos 24 anos que saíram da escola sem concluir o ensino secundário e não estão a estudar nem em formação, por ano, segundo o inquérito ao emprego. Indica quantos entram na vida activa com pouca escolaridade. A meta da UE para 2030 é ficar abaixo de 9%.", en = "The percentage of people aged 18–24 who left school without completing upper secondary education and are not in education or training, yearly, from the labour force survey. It shows how many start working life with little schooling. The EU's target for 2030 is below 9%." }
+# The EU-level target, as the Council's resolution of 29 June 2026 set it.
+refs = [{ value = 8, label = { pt = "Meta da UE para 2030", en = "EU target for 2030" } }]
+explain = { pt = "A percentagem dos jovens dos 18 aos 24 anos que saíram da escola sem concluir o ensino secundário e não estão a estudar nem em formação, por ano, segundo o inquérito ao emprego. Indica quantos entram na vida activa com pouca escolaridade. A meta da UE para 2030, revista em 2026, é ficar abaixo de 8%.", en = "The percentage of people aged 18–24 who left school without completing upper secondary education and are not in education or training, yearly, from the labour force survey. It shows how many start working life with little schooling. The EU's target for 2030, revised in 2026, is below 8%." }
 fetch = { source = "eurostat", dataset = "edat_lfse_14", filters = { unit = "PC", sex = "T", age = "Y18-24", wstatus = "POP" }, ea = "EA21" }
 
 [[series]]
@@ -1470,7 +1484,7 @@ freq = "A"
 # PISA runs every three or four years; results come out about a year after each round.
 lag = 1500
 compare = true
-topics = ["PISA", "educação", "escolas", "matemática", "alunos", "education", "schools"]
+topics = ["PISA"]
 say = { pt = "a pontuação do PISA em matemática", en = "the PISA mathematics score" }
 explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matemática do PISA, o programa de avaliação da OCDE, realizado a cada três ou quatro anos. A escala foi fixada em 2003 com uma média de 500 pontos nos países da OCDE. Diferenças de poucos pontos entre países ou entre edições estão dentro da margem de erro da amostra. Dados da OCDE, republicados pelo Our World in Data.", en = "The mean score of 15-year-old students in the mathematics tests of PISA, the OECD's assessment programme, run every three or four years. The scale was set in 2003 with a mean of 500 points across OECD countries. Differences of a few points between countries or rounds are within the sample's margin of error. OECD data, republished by Our World in Data." }
 fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "OECD" }
@@ -1487,7 +1501,7 @@ show = "level"
 freq = "A"
 lag = 300
 compare = true
-topics = ["empresários", "empreendedorismo", "gestão", "educação", "entrepreneurs", "management"]
+topics = ["empresários", "empreendedorismo", "entrepreneurs"]
 say = { pt = "a parte dos empregadores com ensino superior", en = "the share of employers with tertiary education" }
 explain = { pt = "Entre os empregadores, quem trabalha por conta própria e tem pessoal ao serviço, a percentagem que concluiu o ensino superior, por ano, segundo o inquérito ao emprego. É a medida pública mais próxima da escolaridade de quem dirige as empresas mais pequenas. Deixa de fora os gestores assalariados e, em muitos países, os sócios-gerentes de sociedades, que o inquérito conta como trabalhadores por conta de outrem.", en = "Among employers, those who work for themselves and have staff, the percentage with tertiary education, yearly, from the labour force survey. It is the closest public measure of the schooling of those who run smaller firms. It leaves out salaried managers and, in many countries, owner-managers of incorporated firms, whom the survey counts as employees." }
 fetch = { source = "eurostat", dataset = "lfsa_esgaed", filters = { unit = "THS_PER", sex = "T", age = "Y25-64", wstatus = "SELF_S" }, share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ea = "EA21" }
@@ -1504,7 +1518,7 @@ show = "level"
 freq = "A"
 lag = 300
 compare = true
-topics = ["empresários", "empreendedorismo", "sucessão", "envelhecimento", "entrepreneurs"]
+topics = ["empresários", "empreendedorismo", "entrepreneurs"]
 say = { pt = "a parte dos empregadores com 55 ou mais anos", en = "the share of employers aged 55 or over" }
 explain = { pt = "A percentagem dos empregadores, quem trabalha por conta própria e tem pessoal ao serviço, com 55 ou mais anos, por ano, segundo o inquérito ao emprego. Mostra a idade de quem está à frente das empresas mais pequenas. Uma proporção alta significa que muitas empresas terão de mudar de mãos nos próximos anos.", en = "The percentage of employers, those who work for themselves and have staff, aged 55 or over, yearly, from the labour force survey. It shows the age of those at the head of smaller firms. A high share means many firms will need to change hands in the coming years." }
 fetch = { source = "eurostat", dataset = "lfsa_egaps", filters = { unit = "THS_PER", sex = "T", wstatus = "SELF_S" }, share = { dim = "age", num = { "Y55-64" = 1, "Y_GE65" = 1 }, den = { "Y_GE15" = 1 } }, ea = "EA21" }
@@ -1573,7 +1587,7 @@ show = "level"
 freq = "A"
 lag = 90
 compare = true
-topics = ["patentes", "inovação", "patents", "innovation"]
+topics = ["patentes", "patents"]
 say = { pt = "os pedidos de patente europeia", en = "European patent applications" }
 explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Patentes por requerentes residentes em cada país, por milhão de habitantes, por ano. Mede invenções a que os requerentes atribuem valor comercial, porque um pedido europeu é caro. Uma única grande empresa ou universidade pode pesar muito no total de um país pequeno.", en = "Patent applications filed with the European Patent Office by applicants resident in each country, per million inhabitants, yearly. It measures inventions to which the applicants attach commercial value, since a European application is costly. A single large firm or university can weigh heavily in a small country's total." }
 fetch = { source = "epo", ref = "EU" }
@@ -1591,7 +1605,7 @@ freq = "A"
 # The EU Justice Scoreboard comes out each spring or summer with data for two years earlier.
 lag = 560
 compare = true
-topics = ["justiça", "tribunais", "processos", "justice", "courts"]
+topics = ["morosidade", "pendências", "processos pendentes"]
 say = { pt = "o tempo de resolução dos processos cíveis", en = "the time to resolve civil cases" }
 explain = { pt = "Quanto tempo os tribunais de primeira instância levariam a resolver os processos cíveis e comerciais pendentes, ao ritmo a que os resolvem, em dias: processos pendentes no fim do ano a dividir pelos resolvidos no ano, vezes 365. Os dados são do estudo da CEPEJ, a comissão do Conselho da Europa para a eficácia da justiça, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Até 2019 há valores só de dois em dois anos.", en = "How long first-instance courts would take to clear their pending civil and commercial cases at the pace they resolve them, in days: cases pending at the end of the year divided by cases resolved in it, times 365. The data come from the CEPEJ, the Council of Europe's commission on the efficiency of justice, as published in the EU Justice Scoreboard two years later. Before 2019 there are values only every two years." }
 fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "none", manual = true }
@@ -1608,7 +1622,7 @@ show = "level"
 freq = "A"
 lag = 560
 compare = true
-topics = ["justiça", "tribunais administrativos", "processos", "justice", "courts"]
+topics = ["morosidade", "pendências", "tribunais administrativos"]
 say = { pt = "o tempo de resolução dos processos administrativos", en = "the time to resolve administrative cases" }
 explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear." }
 fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "none", manual = true, missing = ["DK"] }
@@ -1625,7 +1639,7 @@ show = "level"
 freq = "A"
 lag = 330
 compare = true
-topics = ["envelhecimento", "demografia", "pensões", "ageing", "demography"]
+topics = ["envelhecimento da população", "demografia", "pensões"]
 say = { pt = "o índice de dependência de idosos", en = "the old-age dependency ratio" }
 explain = { pt = "O número de pessoas com 65 ou mais anos por cada 100 pessoas em idade activa (15 a 64 anos), no início de cada ano, segundo o Eurostat. Sobe com o envelhecimento e pesa nas pensões e na saúde. A imigração de pessoas em idade activa trava a subida.", en = "The number of people aged 65 or over for every 100 people of working age (15–64), at the start of each year, from Eurostat. It rises as the population ages and weighs on pensions and health care. Immigration of working-age people slows its rise." }
 fetch = { source = "eurostat", dataset = "demo_pjanind", filters = { indic_de = "OLDDEP1" }, ea = "EA21" }
@@ -1642,7 +1656,7 @@ show = "level"
 freq = "A"
 lag = 120
 compare = true
-topics = ["exportações", "turismo", "abertura", "exports", "trade"]
+topics = ["exportações", "exports"]
 say = { pt = "as exportações", en = "exports" }
 explain = { pt = "As vendas de bens e serviços ao estrangeiro, turismo incluído, em percentagem do PIB, por ano, segundo o Eurostat. Mede quanto da economia vende a mercados maiores do que o interno. Os países pequenos exportam naturalmente uma parte maior do que produzem, por isso a comparação mais justa é com economias de dimensão parecida.", en = "Sales of goods and services abroad, tourism included, as a percentage of GDP, yearly, from Eurostat. It measures how much of the economy sells to markets larger than the domestic one. Small countries naturally export a larger share of what they produce, so the fairest comparison is with economies of similar size." }
 fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P6" } }
@@ -1660,7 +1674,7 @@ freq = "A"
 # Dated by income year: the survey of year t, out about a year later, records the income of t - 1.
 lag = 550
 compare = true
-topics = ["rendimento", "nível de vida", "famílias", "income", "living standards"]
+topics = ["rendimento", "nível de vida", "living standards"]
 say = { pt = "o rendimento mediano das famílias", en = "median household income" }
 explain = { pt = "O rendimento disponível da família típica, a meio da distribuição, ajustado à sua dimensão e às diferenças de preços entre países, em percentagem do valor da UE, segundo o inquérito às condições de vida do Eurostat. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Ao contrário do PIB per capita, mede o que chega às famílias depois de impostos e transferências.", en = "The disposable income of the typical household, at the middle of the distribution, adjusted for household size and for price differences between countries, as a percentage of the EU's, from Eurostat's survey of living conditions. Each year's survey records the previous year's income, and the chart dates it by that year. Unlike GDP per head, it measures what reaches households after taxes and transfers." }
 fetch = { source = "eurostat", dataset = "ilc_di03", filters = { age = "TOTAL", sex = "T", statinfo = "MED_EI", unit = "PPS" }, relative = "EU27_2020", shift = -1 }
@@ -1677,7 +1691,7 @@ show = "level"
 freq = "A"
 lag = 550
 compare = true
-topics = ["desigualdade", "rendimento", "pobreza", "inequality", "income"]
+topics = ["desigualdade", "pobreza", "inequality"]
 say = { pt = "a desigualdade de rendimento", en = "income inequality" }
 explain = { pt = "O coeficiente de Gini do rendimento disponível das famílias, ajustado à sua dimensão, segundo o inquérito às condições de vida do Eurostat: 0 se todos tivessem o mesmo rendimento, 100 se uma só família tivesse tudo. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Diferenças de um ponto entre países ou entre anos são pequenas.", en = "The Gini coefficient of household disposable income, adjusted for household size, from Eurostat's survey of living conditions: 0 if everyone had the same income, 100 if a single household had it all. Each year's survey records the previous year's income, and the chart dates it by that year. Differences of a point between countries or years are small." }
 fetch = { source = "eurostat", dataset = "ilc_di12", filters = { age = "TOTAL", statinfo = "GINI_HND" }, shift = -1 }
@@ -1695,7 +1709,7 @@ show = "level"
 freq = "A"
 lag = 330
 compare = true
-topics = ["imigração", "imigrantes", "estrangeiros", "AIMA", "immigration", "migrants"]
+topics = ["imigração", "imigrantes", "AIMA", "immigration"]
 say = { pt = "a população nascida no estrangeiro", en = "the foreign-born population" }
 explain = { pt = "A percentagem dos residentes que nasceram noutro país, no início de cada ano, segundo as estatísticas demográficas do Eurostat. Inclui quem já tem a nacionalidade do país e os filhos de emigrantes nascidos no estrangeiro que regressaram. A série começa em 2012, porque de 2011 para 2012 o número de residentes de Portugal nascidos fora salta mais de 60%, uma quebra que o Eurostat não assinala; os valores desde 2022 incluem uma revisão em alta da população, que assinala.", en = "The percentage of residents born in another country, at the start of each year, from Eurostat's demographic statistics. It includes people who already hold the country's nationality, and emigrants' children born abroad who came back. The series starts in 2012, because from 2011 to 2012 the number of Portugal's residents born abroad jumps by more than 60%, a break Eurostat does not mark; the figures from 2022 include an upward revision of the population, which it does mark." }
 fetch = { source = "eurostat", dataset = "migr_pop3ctb", filters = { unit = "NR", sex = "T", age = "TOTAL" }, share = { dim = "c_birth", num = { FOR = 1 }, den = { TOTAL = 1 } }, ref = "EU", since = "2012" }
@@ -1711,7 +1725,7 @@ show = "level"
 freq = "A"
 lag = 300
 compare = true
-topics = ["imigração", "imigrantes", "qualificações", "immigration", "skills"]
+topics = ["imigrantes", "qualificações"]
 say = { pt = "a parte dos imigrantes com ensino superior", en = "the share of immigrants with tertiary education" }
 explain = { pt = "Entre os residentes dos 25 aos 64 anos nascidos noutro país, a percentagem com ensino superior, por ano, segundo o inquérito ao emprego. Mostra a escolaridade de todos os que vivem no país, não só de quem chegou no último ano. Compare-se com a mesma percentagem entre os nascidos no país, no gráfico seguinte.", en = "Among residents aged 25–64 born in another country, the percentage with tertiary education, yearly, from the labour force survey. It shows the schooling of all who live in the country, not only of those who arrived last year. Compare it with the same share among the native-born, in the next chart." }
 fetch = { source = "eurostat", dataset = "edat_lfs_9912", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED5-8", c_birth = "FOR" }, ea = "EA21" }
@@ -1727,7 +1741,7 @@ show = "level"
 freq = "A"
 lag = 300
 compare = true
-topics = ["educação", "qualificações", "education", "skills"]
+topics = ["qualificações"]
 say = { pt = "a parte dos nascidos no país com ensino superior", en = "the share of the native-born with tertiary education" }
 explain = { pt = "Entre os residentes dos 25 aos 64 anos nascidos no país, a percentagem com ensino superior, por ano, segundo o inquérito ao emprego. Serve de termo de comparação para a escolaridade dos imigrantes, no gráfico anterior. Quando os imigrantes têm mais escolaridade do que os nascidos no país, a imigração eleva a escolaridade média.", en = "Among residents aged 25–64 born in the country, the percentage with tertiary education, yearly, from the labour force survey. It is the benchmark for the schooling of immigrants, in the previous chart. When immigrants have more schooling than the native-born, immigration raises average schooling." }
 fetch = { source = "eurostat", dataset = "edat_lfs_9912", filters = { unit = "PC", sex = "T", age = "Y25-64", isced11 = "ED5-8", c_birth = "NAT" }, ea = "EA21" }
@@ -1747,7 +1761,7 @@ compare = true
 topics = ["emigração", "emigrantes", "fuga de cérebros", "qualificações", "emigration", "brain drain"]
 say = { pt = "a parte dos emigrantes com ensino superior", en = "the share of emigrants with tertiary education" }
 explain = { pt = "Entre os cidadãos de cada país que vivem noutro país da UE ou da EFTA, a percentagem com ensino superior, por ano, segundo os inquéritos ao emprego desses países. Para Portugal, pesam sobretudo as comunidades em França, na Suíça e no Luxemburgo, e o Reino Unido deixou de contar quando saiu da UE. Não mede a escolaridade de quem parte em cada ano, que as estatísticas de migrações não registam.", en = "Among the citizens of each country who live in another EU or EFTA country, the percentage with tertiary education, yearly, from those countries' labour force surveys. For Portugal, the communities in France, Switzerland and Luxembourg weigh most, and the United Kingdom dropped out when it left the EU. It does not measure the schooling of those who leave in each year, which migration statistics do not record." }
-fetch = { source = "eurostat", dataset = "lfst_lmbpcited", filters = { unit = "THS_PER", age = "Y20-64", c_resid = "EU27_2020_EFTA" }, country = "citizen", share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ref = "EU", ref_code = "EU27_2020_FOR" }
+fetch = { source = "eurostat", dataset = "lfst_lmbpcited", filters = { unit = "THS_PER", age = "Y20-64", c_resid = "EU27_2020_EFTA" }, country = "citizen", share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ref = "EU", ref_code = "EU27_2020_FOR", drop_flags = ["u"], complete = 0.5 }
 
 [[series]]
 id = "immigration"
@@ -1775,7 +1789,7 @@ unit = "thousand"
 show = "level"
 freq = "A"
 lag = 700
-topics = ["emigração", "emigrantes", "jovens", "emigration"]
+topics = ["emigração", "emigrantes", "emigration"]
 say = { pt = "a emigração", en = "emigration" }
 explain = { pt = "O número de pessoas que deixaram de residir em Portugal durante o ano para viver no estrangeiro, segundo o Eurostat, com dados do INE. Inclui portugueses que emigram e estrangeiros que partem. A série começa em 2021 pela mesma razão que a da imigração: de 2020 para 2021 os valores mais do que quadruplicam, sem quebra assinalada pelo Eurostat.", en = "The number of people who stopped living in Portugal during the year to live abroad, from Eurostat, with data from INE. It includes Portuguese who emigrate and foreigners who leave. The series starts in 2021 for the same reason as immigration's: from 2020 to 2021 the figures more than quadruple, with no break marked by Eurostat." }
 fetch = { source = "eurostat", dataset = "migr_emi2", filters = { unit = "NR", sex = "T", agedef = "COMPLET", age = "TOTAL" }, scale = 0.001, since = "2021" }
@@ -1800,7 +1814,8 @@ label = { pt = "Covid-19", en = "Covid-19" }
 # The framing questions, each answered on the page with the latest figures of
 # its series and a note on how to read them; no verdicts. A series is named by
 # its id, or as "id:GEO" for one comparator country of a compare = true series
-# (gdp_growth:EA is the euro area's GDP growth).
+# (gdp_growth:EA is the euro area's GDP growth). `see` (optional) names a
+# section that goes further, linked under the note.
 
 [[question]]
 id = "growth"
@@ -1831,3 +1846,4 @@ id = "convergence"
 ask = { pt = "Portugal está a aproximar-se da Europa?", en = "Is Portugal catching up with Europe?" }
 series = ["gdp_pps", "productivity_hour"]
 note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, em percentagem da média da União Europeia. Os gráficos comparam Portugal com dezasseis economias europeias e nomeiam as que trocaram de lugar com ele.", en = "GDP per head and productivity per hour in purchasing power standards, as a percentage of the EU average. The charts compare Portugal with sixteen European economies and name those that changed places with it." }
+see = "longrun"

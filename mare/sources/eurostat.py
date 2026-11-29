@@ -38,6 +38,12 @@ Optional keys:
     parts     a list of { dataset, filters, share } read in turn; a later part
               replaces an earlier one where both have a period. It joins a table
               that stopped to the one that replaced it
+    drop_flags  status flags whose cells are left out (["u"]: low reliability)
+    complete  for a share: a country's period is left out when its denominator
+              is below this fraction of the previous period's. Eurostat fills
+              some tables country by country, and a year published for a few
+              countries of residence would otherwise give a share of a fraction
+              of the population
 """
 
 from .. import net, periods
@@ -55,7 +61,7 @@ def page(spec: dict) -> str:
 
 
 def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict | None = None,
-          country: str = "geo") -> dict:
+          country: str = "geo", drop_flags: tuple = (), complete: float = 0) -> dict:
     """{code: {period: value}} for the requested codes, one value per country and
     period. Other sources use it for Eurostat's population."""
     params = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", SINCE[freq])]
@@ -81,13 +87,16 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
     if absent:
         raise ValueError(f"Eurostat {dataset}: no data for {absent}")
     values = js["value"]
+    status = js.get("status", {})
 
     def at(g: str, t: str, cat: str | None = None) -> float | None:
         k = pos[country][g] * stride[country] + pos["time"][t] * stride["time"]
         if cat is not None:
             k += pos[share["dim"]][cat] * stride[share["dim"]]
         v = values.get(str(k))
-        return None if v is None else float(v)
+        if v is None or any(f in status.get(str(k), "") for f in drop_flags):
+            return None
+        return float(v)
 
     if share:
         cats = set(share["num"]) | set(share["den"])
@@ -97,7 +106,8 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
     out = {}
     for g in wanted:
         obs = {}
-        for t in pos["time"]:
+        prev_den = None
+        for t in sorted(pos["time"]):
             if not share:
                 v = at(g, t)
             else:
@@ -106,7 +116,9 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
                     continue
                 num = sum(w * got[c] for c, w in share["num"].items())
                 den = sum(w * got[c] for c, w in share["den"].items())
-                v = 100 * num / den if den else None
+                partial = complete and prev_den and den < complete * prev_den
+                prev_den = den
+                v = 100 * num / den if den and not partial else None
             if v is not None:
                 obs[periods.check(t, freq)] = v
         out[g] = obs
@@ -134,7 +146,8 @@ def fetch(series, geos):
     parts = spec.get("parts") or [{k: spec[k] for k in ("dataset", "filters", "share") if k in spec}]
     merged: dict[str, dict] = {code: {} for code in wanted}
     for part in parts:
-        got = table(part["dataset"], part.get("filters", {}), wanted, series.freq, part.get("share"), country)
+        got = table(part["dataset"], part.get("filters", {}), wanted, series.freq, part.get("share"), country,
+                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0))
         for code, obs in got.items():
             merged[code].update(obs)
     if relative:
