@@ -71,14 +71,21 @@ jobs:
           uv run python -m mare.calendar --data data || status=1
           exit $status
 
-      - name: Check for problems and update the issue
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Check for problems
         run: |
           set +e
           uv run python -m mare.check --data data --since "$RUN_START" --body problems.md
           echo "CHECK_FAILED=$?" >> "$GITHUB_ENV"
-          set -e
+
+      # GitHub's API sometimes answers 504 (29 Nov 2026); the issue is
+      # bookkeeping, so its failure marks the step and the data are still
+      # committed and the site still built. A lasting data problem fails the
+      # run at the end whatever happens here.
+      - name: Update the Data problems issue
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           open=$(gh issue list --label data-problem --state open --json number --jq '.[0].number')
           if [ -s problems.md ]; then
             gh label create data-problem --color C4462F --description "A tracked series is not current" --force > /dev/null
