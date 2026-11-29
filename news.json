@@ -358,13 +358,13 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "ValueError: no XML element in the answer"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "ValueError: no XML element in the answer"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
   }
  ]
 }
