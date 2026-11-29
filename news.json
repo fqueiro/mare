@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-29T12:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Política cultural",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/manuel-falcao/detalhe/politica-cultural"
+  },
+  {
    "date": "2026-11-29T12:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -105,14 +113,6 @@
    "url": "https://observador.pt/opiniao/regressar-reformado-quanto-vale-a-equidade/"
   },
   {
-   "date": "2026-11-29T00:02:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo vai avaliar todas as normas aprovadas por Chega e PS",
-   "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/"
-  },
-  {
    "date": "2026-11-28T22:43:06Z",
    "source": "Expresso",
    "kind": "press",
@@ -143,14 +143,6 @@
    "lang": "pt",
    "title": "MB Way bate recorde de transações na Black Friday, mas multibanco ainda domina",
    "url": "https://expresso.pt/economia/2026-11-28-mb-way-bate-recorde-de-transacoes-na-black-friday-mas-multibanco-ainda-domina-b07cd9b9"
-  },
-  {
-   "date": "2026-11-28T21:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo \"perde liberdade\" no desconto do ISP após alterações ao OE",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-perde-liberdade-no-desconto-do-isp-apos-alteracoes-ao-oe"
   },
   {
    "date": "2026-11-28T17:01:12Z",
@@ -382,13 +374,13 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+   "error": "ValueError: no XML element in the answer"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
+   "error": "ValueError: no XML element in the answer"
   }
  ]
 }
