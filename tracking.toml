@@ -113,6 +113,34 @@ peers = "gdp_growth"
 explain = { pt = "O PIB real é o valor de tudo o que se produz em Portugal, descontada a variação dos preços. Aqui compara-se cada trimestre com o mesmo trimestre do ano anterior (variação homóloga), em %, com dados corrigidos de sazonalidade: acima de zero, a economia produz mais do que há um ano. É a medida mais ampla do crescimento.", en = "Real GDP is the value of everything produced in Portugal, with price changes taken out. Here each quarter is compared with the same quarter a year earlier, in %, seasonally adjusted: above zero, the economy produces more than a year before. It is the broadest measure of growth, on which jobs, incomes and tax revenue depend." }
 fetch = { source = "ine", code = "0013431", geo = "PT" }
 
+# INE's real GDP, chain-linked and seasonally adjusted, the input of gdp_qoq:
+# INE publishes the revised quarter days before Eurostat takes it in. Hidden.
+[[series]]
+id = "gdp_level"
+section = "activity"
+hide = true
+name = { pt = "PIB real", en = "Real GDP" }
+note = { pt = "PIB em volume, dados encadeados, corrigido de sazonalidade e de efeitos de calendário, milhões de euros (base 2021)", en = "GDP in volume, chain-linked, seasonally and calendar adjusted, € million (2021 base)" }
+unit = "eur_m"
+show = "level"
+freq = "Q"
+lag = 52
+fetch = { source = "ine", code = "0013430", geo = "PT" }
+
+# The other countries' quarterly growth, for gdp_qoq's lines; hidden.
+[[series]]
+id = "gdp_qoq_eu"
+section = "activity"
+hide = true
+name = { pt = "PIB em cadeia (Eurostat)", en = "GDP, quarter on quarter (Eurostat)" }
+note = { pt = "PIB em volume, variação face ao trimestre anterior, %, ajustado de sazonalidade e de efeitos de calendário", en = "Real GDP, change on the previous quarter, %, seasonally and calendar adjusted" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 52
+compare = true
+fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_PRE", s_adj = "SCA", na_item = "B1GQ" } }
+
 [[series]]
 id = "gdp_qoq"
 section = "activity"
@@ -124,11 +152,11 @@ unit = "pct"
 show = "level"
 freq = "Q"
 lag = 52
-compare = true
+peers = "gdp_qoq_eu"
 topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "economy"]
 say = { pt = "o crescimento em cadeia do PIB", en = "quarterly GDP growth" }
-explain = { pt = "A variação do PIB real face ao trimestre anterior (variação em cadeia), em %, corrigida de sazonalidade e de efeitos de calendário, segundo o Eurostat, o que permite comparar Portugal com outros países europeus. Reage mais depressa do que a variação homóloga, mas oscila mais. Um valor negativo significa que a produção caiu no trimestre.", en = "The change in real GDP from the previous quarter, in %, seasonally and calendar adjusted, from Eurostat, so that Portugal can be set against other European countries. It reacts faster than the change on a year earlier but is more erratic. A negative value means output fell during the quarter." }
-fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_PRE", s_adj = "SCA", na_item = "B1GQ" } }
+explain = { pt = "A variação do PIB real face ao trimestre anterior (variação em cadeia), em %, corrigida de sazonalidade e de efeitos de calendário, calculada por Maré a partir do PIB em volume das contas trimestrais do INE, que inclui as revisões do INE no dia em que saem; as linhas dos outros países e da área do euro são do Eurostat, que recebe as revisões dias depois. Reage mais depressa do que a variação homóloga, mas oscila mais. Um valor negativo significa que a produção caiu no trimestre.", en = "The change in real GDP from the previous quarter, in %, seasonally and calendar adjusted, computed by Maré from GDP in volume in INE's quarterly accounts, which carries INE's revisions on the day they come out; the other countries' and the euro area's lines are Eurostat's, which takes in revisions days later. It reacts faster than the change on a year earlier but is more erratic. A negative value means output fell during the quarter." }
+fetch = { source = "derived", op = "pct_change", of = ["gdp_level"] }
 
 [[series]]
 id = "investment_yoy"
@@ -360,7 +388,7 @@ id = "tourism_nonres_share"
 section = "activity"
 headline = false
 name = { pt = "Peso dos não residentes nas dormidas", en = "Non-residents' share of overnight stays" }
-note = { pt = "Dormidas de não residentes em % do total de dormidas, calculado a partir dos dados do INE", en = "Stays by non-residents as a % of all overnight stays, computed from INE data" }
+note = { pt = "Dormidas de não residentes em % do total de dormidas nos últimos 12 meses, calculado a partir dos dados do INE", en = "Stays by non-residents as a % of all overnight stays over the last 12 months, computed from INE data" }
 measure = { pt = "% das dormidas", en = "% of overnight stays" }
 unit = "pct"
 show = "level"
@@ -368,8 +396,8 @@ freq = "M"
 lag = 38
 topics = ["turismo", "turistas estrangeiros", "não residentes", "tourism", "foreign tourists", "non-residents"]
 say = { pt = "o peso dos não residentes nas dormidas", en = "the non-residents' share of overnight stays" }
-explain = { pt = "A parte das dormidas no alojamento turístico feita por hóspedes residentes no estrangeiro, em %, calculada a partir dos dados do INE. Um valor mais alto significa um turismo mais dependente dos visitantes estrangeiros, cujas despesas contam como exportações. A parte varia com a época do ano, por isso compare cada mês com o mesmo mês de outros anos.", en = "The share of overnight stays in tourist accommodation made by guests who live abroad, in %, computed from INE's figures. A higher value means tourism depends more on foreign visitors, whose spending counts as exports. The share varies with the season, so compare a month with the same month of other years." }
-fetch = { source = "derived", op = "ratio", of = ["tourism_nonres", "tourism_stays"] }
+explain = { pt = "A parte das dormidas no alojamento turístico feita por hóspedes residentes no estrangeiro nos 12 meses até cada mês, em %, calculada por Maré a partir dos dados do INE. Um valor mais alto significa um turismo mais dependente dos visitantes estrangeiros, cujas despesas contam como exportações. Mês a mês a parte sobe no Verão e desce no Inverno; somar 12 meses tira as estações e mostra a tendência.", en = "The share of overnight stays in tourist accommodation made by guests who live abroad over the 12 months to each month, in %, computed by Maré from INE's figures. A higher value means tourism depends more on foreign visitors, whose spending counts as exports. Month by month the share rises in summer and falls in winter; adding up 12 months removes the seasons and shows the trend." }
+fetch = { source = "derived", op = "rolling_ratio", of = ["tourism_nonres", "tourism_stays"], n = 12 }
 
 [[series]]
 id = "construction"
@@ -553,22 +581,37 @@ refs = [{ value = 100, label = { pt = "Média de longo prazo", en = "Long-term a
 explain = { pt = "Um índice das intenções de contratação das empresas da indústria, dos serviços, do comércio e da construção para os três meses seguintes, nos inquéritos mensais da Comissão Europeia, que o INE faz em Portugal. É calculado para que a média de longo prazo de cada país seja 100: acima de 100, mais empresas do que o habitual esperam contratar. Antecipa o emprego, mas é uma intenção, não uma contagem.", en = "An index of the hiring plans of firms in industry, services, retail and construction for the next three months, from the European Commission's monthly surveys, which INE runs in Portugal. It is scaled so that each country's long-term average is 100: above 100, more firms than usual expect to hire. It leads employment, but it records intentions, not jobs." }
 fetch = { source = "eurostat", dataset = "ei_bsee_m_r2", filters = { indic = "BS-EEI-I", s_adj = "SA", unit = "INX" }, ea = "EA21" }
 
+# The reports' totals since January; strikes_12m turns them into 12-month
+# totals, and the card's aside quotes this year's. Hidden.
 [[series]]
 id = "strike_notices"
 section = "labour"
+hide = true
 name = { pt = "Avisos prévios de greve", en = "Strike notices" }
 note = { pt = "Avisos prévios de greve comunicados à DGERT desde o início do ano", en = "Strike notices filed with DGERT since the start of the year" }
-measure = { pt = "desde o início do ano", en = "since the start of the year" }
 unit = "count"
 show = "ytd"
 freq = "M"
 lag = 45
-topics = ["greve", "greves", "pré-aviso de greve", "aviso prévio de greve", "strike", "strikes"]
-say = { pt = "os avisos prévios de greve", en = "strike notices" }
-explain = { pt = "O número de avisos prévios de greve comunicados à DGERT, a direcção-geral do Ministério do Trabalho, desde o início de cada ano, segundo os seus relatórios mensais; compara-se com o mesmo mês do ano anterior. Um aviso não quer dizer que a greve se fez, nem quantas pessoas pararam: uma greve longa ou nacional conta tanto como uma de um só dia numa empresa. Inclui as empresas públicas e as privadas; as greves na administração pública são registadas também pela DGAEP, e os relatórios não dizem se estão aqui contadas.", en = "The number of strike notices filed with DGERT, the Ministry of Labour's directorate, since the start of each year, from its monthly reports; it is compared with the same month a year earlier. A notice does not mean the strike took place, nor how many people stopped work: a long or national strike counts the same as a one-day strike at one firm. It covers state-owned and private firms; strikes in public administration are also registered by DGAEP, and the reports do not say whether they are counted here." }
 # DGERT's certificate chain is incomplete for Linux runners: fetched on the owner's machine.
 # The November 2024 report's table is an image, with no text to read.
 fetch = { source = "dgert", since = "2021-01", skip = ["2024-11"], runner = "local" }
+
+[[series]]
+id = "strikes_12m"
+section = "labour"
+name = { pt = "Avisos prévios de greve", en = "Strike notices" }
+note = { pt = "Avisos prévios de greve comunicados à DGERT nos últimos 12 meses", en = "Strike notices filed with DGERT over the last 12 months" }
+measure = { pt = "nos últimos 12 meses", en = "over the last 12 months" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 45
+topics = ["greve", "greves", "pré-aviso de greve", "aviso prévio de greve", "strike", "strikes"]
+say = { pt = "os avisos prévios de greve", en = "strike notices" }
+aside = { pt = "Desde Janeiro, até {strike_notices.period}, foram comunicados {strike_notices} avisos prévios de greve.", en = "From January to {strike_notices.period}, {strike_notices} strike notices were filed." }
+explain = { pt = "O número de avisos prévios de greve comunicados à DGERT, a direcção-geral do Ministério do Trabalho, nos 12 meses até cada mês, calculado por Maré a partir dos totais desde Janeiro dos seus relatórios mensais; falta o mês cujo relatório não se pode ler, e o mesmo mês do ano seguinte. Um aviso não quer dizer que a greve se fez, nem quantas pessoas pararam: uma greve longa ou nacional conta tanto como uma de um só dia numa empresa. Inclui as empresas públicas e as privadas; as greves na administração pública são registadas também pela DGAEP, e os relatórios não dizem se estão aqui contadas.", en = "The number of strike notices filed with DGERT, the Ministry of Labour's directorate, over the 12 months to each month, computed by Maré from the totals since January in its monthly reports; the month whose report cannot be read is missing, and so is the same month a year later. A notice does not mean the strike took place, nor how many people stopped work: a long or national strike counts the same as a one-day strike at one firm. It covers state-owned and private firms; strikes in public administration are also registered by DGAEP, and the reports do not say whether they are counted here." }
+fetch = { source = "derived", op = "ytd12", of = ["strike_notices"] }
 
 [[series]]
 id = "labour_slack"
@@ -765,7 +808,7 @@ id = "elec_renewables"
 section = "energy"
 headline = false
 name = { pt = "Electricidade renovável", en = "Renewable electricity" }
-note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nos últimos 28 dias, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 28 days, %" }
+note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nas últimas 52 semanas, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 52 weeks, %" }
 measure = { pt = "% do consumo", en = "% of consumption" }
 unit = "pct"
 show = "level"
@@ -773,8 +816,8 @@ freq = "D"
 lag = 8
 topics = ["energias renováveis", "electricidade", "eólica", "solar", "renewables", "electricity", "energy"]
 say = { pt = "a parte renovável da electricidade consumida", en = "the renewable share of electricity consumed" }
-explain = { pt = "A parte da electricidade abastecida a Portugal continental nos últimos 28 dias que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Passa de 100% quando a produção renovável excede o consumo e o excedente é exportado. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 28 days that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. It can pass 100% when renewable output exceeds domestic use and the surplus is exported. More renewables mean less imported fuel." }
-fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
+explain = { pt = "A parte da electricidade abastecida a Portugal continental nas últimas 52 semanas que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Numa semana chuvosa e ventosa de Inverno a parte passa de 90%, num Verão seco desce muito; um ano inteiro tira as estações e mostra a tendência. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 52 weeks that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. In a wet, windy winter week the share passes 90%, in a dry summer it falls a long way; a whole year removes the seasons and shows the trend. More renewables mean less imported fuel." }
+fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 364, since = "2024-01-01" }
 
 [[series]]
 id = "power_price"
@@ -1020,21 +1063,35 @@ say = { pt = "os fogos licenciados", en = "dwelling permits" }
 explain = { pt = "O número de fogos licenciados em construções novas para habitação familiar nos últimos três meses, segundo o INE. O valor mostrado é a variação homóloga, em %. A licença vem antes da obra, por isso este número indica quanta habitação nova vem a caminho.", en = "The number of homes licensed in new residential buildings over the last three months, from INE. The figure shown is the change on a year earlier, in %. A licence comes before building starts, so permits signal how much new housing is on the way." }
 fetch = { source = "ine", code = "0012098", geo = "PT" }
 
+# Each month's new mortgage lending, in € billions, the input of mortgage_new; hidden.
+[[series]]
+id = "mortgage_new_m"
+section = "housing"
+hide = true
+name = { pt = "Novos empréstimos à habitação no mês", en = "New mortgage loans in the month" }
+note = { pt = "Montante dos novos empréstimos à habitação no mês, excluindo renegociações, mil milhões de euros", en = "New loans for house purchase in the month, excluding renegotiations, € billions" }
+unit = "eur_bn"
+show = "level"
+freq = "M"
+lag = 40
+fetch = { source = "bpstat", series = 12748357, scale = 0.001 }
+
 [[series]]
 id = "mortgage_new"
 section = "housing"
 headline = false
 name = { pt = "Novos empréstimos à habitação", en = "New mortgage loans" }
-note = { pt = "Montante dos novos empréstimos à habitação, excluindo renegociações, M€", en = "New loans for house purchase, excluding renegotiations, € million" }
-measure = { pt = "montante emprestado no mês", en = "lent in the month" }
-unit = "eur_m"
+note = { pt = "Montante dos novos empréstimos à habitação nos últimos 12 meses, excluindo renegociações, mil milhões de euros", en = "New loans for house purchase over the last 12 months, excluding renegotiations, € billions" }
+measure = { pt = "emprestado nos últimos 12 meses", en = "lent over the last 12 months" }
+unit = "eur_bn"
 show = "level"
 freq = "M"
 lag = 40
 topics = ["crédito à habitação", "empréstimos", "habitação", "bancos", "mortgages", "housing", "house purchase"]
 say = { pt = "o montante de novos empréstimos à habitação", en = "new mortgage lending" }
-explain = { pt = "O montante dos novos empréstimos à habitação concedidos no mês, em milhões de euros, sem contar as renegociações de empréstimos existentes. Sobe com as vendas e os preços das casas e com a vontade dos bancos de emprestar, e tende a cair quando os juros sobem. Mostra quanto crédito entra no mercado da habitação.", en = "The amount of new loans for house purchase made in the month, in € million, not counting renegotiations of existing loans. It rises with home sales, prices and banks' willingness to lend, and tends to fall when interest rates rise. It shows how much credit is flowing into the housing market." }
-fetch = { source = "bpstat", series = 12748357 }
+aside = { pt = "Em {mortgage_new_m.period}, os bancos emprestaram {mortgage_new_m} mil milhões de euros para compra de casa.", en = "In {mortgage_new_m.period}, banks lent €{mortgage_new_m} billion for house purchase." }
+explain = { pt = "O montante dos novos empréstimos à habitação concedidos nos 12 meses até cada mês, em mil milhões de euros, sem contar as renegociações de empréstimos existentes, segundo o Banco de Portugal. Somar 12 meses tira as quedas de cada Agosto e mostra a tendência. Sobe com as vendas e os preços das casas e com a vontade dos bancos de emprestar, e tende a cair quando os juros sobem.", en = "The amount of new loans for house purchase made over the 12 months to each month, in € billions, not counting renegotiations of existing loans, from Banco de Portugal. Adding up 12 months removes each August's dip and shows the trend. It rises with home sales, prices and banks' willingness to lend, and tends to fall when interest rates rise." }
+fetch = { source = "derived", op = "rolling_sum", of = ["mortgage_new_m"], n = 12 }
 
 [[series]]
 id = "mortgage_rate"
@@ -1521,21 +1578,36 @@ say = { pt = "a dívida pública", en = "government debt" }
 hide = true
 fetch = { source = "eurostat", dataset = "gov_10q_ggdebt", filters = { unit = "PC_GDP", sector = "S13", na_item = "GD" }, ea = "EA21" }
 
+# The cash balance since January, as published, the input of gg_budget_balance
+# and its aside; hidden.
+[[series]]
+id = "gg_budget_ytd"
+section = "public"
+hide = true
+name = { pt = "Saldo em contabilidade pública desde Janeiro", en = "Budget balance, cash basis, since January" }
+note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa), acumulado desde Janeiro, M€", en = "General government balance on a public-accounts (cash) basis, year to date, € million" }
+unit = "eur_m"
+show = "ytd"
+freq = "M"
+lag = 41
+fetch = { source = "bpstat", series = 12560943 }
+
 [[series]]
 id = "gg_budget_balance"
 section = "public"
 headline = false
 name = { pt = "Saldo em contabilidade pública", en = "Budget balance, cash basis" }
-note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa), acumulado desde Janeiro, M€", en = "General government balance on a public-accounts (cash) basis, year to date, € million" }
-measure = { pt = "acumulado desde Janeiro", en = "since January" }
+note = { pt = "Saldo das administrações públicas em contabilidade pública (óptica de caixa) nos últimos 12 meses, M€", en = "General government balance on a public-accounts (cash) basis over the last 12 months, € million" }
+measure = { pt = "nos últimos 12 meses", en = "over the last 12 months" }
 unit = "eur_m"
-show = "ytd"
+show = "level"
 freq = "M"
 lag = 41
 topics = ["execução orçamental", "saldo orçamental", "excedente", "défice", "contas públicas", "budget", "deficit"]
-say = { pt = "o saldo orçamental acumulado no ano", en = "the year-to-date budget balance" }
-explain = { pt = "O saldo das administrações públicas em contabilidade pública (óptica de caixa): dinheiro recebido menos dinheiro pago desde Janeiro, em milhões de euros. O total recomeça em cada Janeiro, por isso compara-se com o mesmo mês do ano anterior. Sai todos os meses, mas regista os pagamentos quando são feitos, ao contrário das contas nacionais usadas nas regras europeias.", en = "The general government balance on a cash basis (public accounts): money received minus money paid out since January, in € million. The total restarts every January, so it is compared with the same month a year earlier. It comes out monthly, but records payments when made, unlike the national accounts used in EU rules." }
-fetch = { source = "bpstat", series = 12560943 }
+say = { pt = "o saldo orçamental dos últimos 12 meses", en = "the budget balance over the last 12 months" }
+aside = { pt = "Desde Janeiro, até {gg_budget_ytd.period}, o saldo foi de {gg_budget_ytd} milhões de euros.", en = "From January to {gg_budget_ytd.period}, the balance was €{gg_budget_ytd} million." }
+explain = { pt = "O saldo das administrações públicas em contabilidade pública (óptica de caixa), dinheiro recebido menos dinheiro pago, nos 12 meses até cada mês, em milhões de euros, calculado por Maré a partir do saldo acumulado desde Janeiro que o Banco de Portugal publica. Somar 12 meses tira o ritmo do ano, com os reembolsos de IRS na Primavera e os subsídios de Verão e de Natal, e mostra a tendência. Sai todos os meses, mas regista os pagamentos quando são feitos, ao contrário das contas nacionais usadas nas regras europeias.", en = "The general government balance on a cash basis (public accounts), money received less money paid out, over the 12 months to each month, in € million, computed by Maré from the year-to-date balance Banco de Portugal publishes. Adding up 12 months removes the year's rhythm, with income-tax refunds in spring and the summer and Christmas bonuses, and shows the trend. It comes out monthly, but records payments when made, unlike the national accounts used in EU rules." }
+fetch = { source = "derived", op = "ytd12", of = ["gg_budget_ytd"] }
 
 [[series]]
 id = "tax_burden"
@@ -2010,8 +2082,8 @@ fetch = { source = "eurostat", dataset = "namq_10_lp_ulc", filters = { unit = "P
 id = "reer_ulc"
 section = "productivity"
 name = { pt = "Competitividade-custo", en = "Cost competitiveness" }
-note = { pt = "Taxa de câmbio efectiva real deflacionada pelos custos unitários do trabalho, face a 37 parceiros, 2015 = 100", en = "Real effective exchange rate deflated by unit labour costs, against 37 partners, 2015 = 100" }
-measure = { pt = "índice, 2015 = 100", en = "index, 2015 = 100" }
+note = { pt = "Custos do trabalho por unidade produzida face aos de 37 parceiros, em euros, 2015 = 100; acima de 100, Portugal perdeu competitividade desde 2015", en = "Unit labour costs against those of 37 partners, in euros, 2015 = 100; above 100, Portugal has lost competitiveness since 2015" }
+measure = { pt = "índice, 2015 = 100; mais alto, menos competitivo", en = "index, 2015 = 100; higher, less competitive" }
 unit = "index"
 show = "level"
 freq = "Q"
@@ -2610,20 +2682,34 @@ fetch = { source = "ine", geo = "PT", parts = [
     { code = "0012094", where = { dim_3 = "T" } },
 ] }
 
+# This year's births since January, for the aside of births_12m; hidden.
 [[series]]
 id = "births_ytd"
 section = "demography"
-name = { pt = "Nascimentos", en = "Births" }
+hide = true
+name = { pt = "Nascimentos desde Janeiro", en = "Births since January" }
 note = { pt = "Nados-vivos de mães residentes em Portugal desde o início do ano", en = "Live births to mothers resident in Portugal since the start of the year" }
-measure = { pt = "desde o início do ano", en = "since the start of the year" }
 unit = "count"
 show = "ytd"
 freq = "M"
 lag = 65
+fetch = { source = "derived", op = "ytd", of = ["births"] }
+
+[[series]]
+id = "births_12m"
+section = "demography"
+name = { pt = "Nascimentos", en = "Births" }
+note = { pt = "Nados-vivos de mães residentes em Portugal nos últimos 12 meses", en = "Live births to mothers resident in Portugal over the last 12 months" }
+measure = { pt = "nos últimos 12 meses", en = "over the last 12 months" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 65
 topics = ["nascimentos", "natalidade", "bebés", "births"]
 say = { pt = "o número de nascimentos", en = "the number of births" }
-explain = { pt = "Os bebés nascidos vivos de mães residentes em Portugal desde o início de cada ano, segundo o INE, comparados com o mesmo mês do ano anterior; os números do ano corrente são preliminares. Nascem mais crianças entre o Verão e o Outono, por isso só a comparação com o mesmo ponto do ano anterior diz se a natalidade sobe ou desce. Em 2025 nasceram 87 764 bebés.", en = "Babies born alive to mothers resident in Portugal since the start of each year, from INE, compared with the same month a year earlier; the current year's figures are preliminary. More children are born from summer to autumn, so only the comparison with the same point a year earlier says whether births are rising or falling. In 2025, 87,764 babies were born." }
-fetch = { source = "derived", op = "ytd", of = ["births"] }
+aside = { pt = "Desde Janeiro, até {births_ytd.period}, nasceram {births_ytd} bebés.", en = "From January to {births_ytd.period}, {births_ytd} babies were born." }
+explain = { pt = "Os bebés nascidos vivos de mães residentes em Portugal nos 12 meses até cada mês, segundo o INE; os números do ano corrente são preliminares. Somar 12 meses tira o efeito das estações (nascem mais crianças entre o Verão e o Outono) e mostra a tendência; o valor de Dezembro é o total do ano, que em 2025 foi de 87 764.", en = "Babies born alive to mothers resident in Portugal over the 12 months to each month, from INE; the current year's figures are preliminary. Adding up 12 months removes the seasons (more children are born from summer to autumn) and shows the trend; December's value is the year's total, 87,764 in 2025." }
+fetch = { source = "derived", op = "rolling_sum", of = ["births"], n = 12 }
 
 # ---------------------------------------------------------------- migration
 

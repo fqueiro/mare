@@ -10,6 +10,12 @@ fetch = { source = "derived", op = "<op>", of = ["<id>", ...], n = <window>, k =
     ytd            the total of monthly of[0] since January of each year; a year
                    whose months do not run from January without a gap is left
                    out where it starts mid-year, and a gap inside a year fails
+    pct_change     100 * (of[0] / its previous period - 1), on consecutive periods:
+                   a quarter's growth from a seasonally adjusted level
+    ytd12          the total of the last 12 months from monthly totals since
+                   January (of[0]): this year's total so far, plus last year's
+                   December total, less last year's total at the same month; a
+                   month lacking either of last year's values is left out
     real           the growth of of[0] relative to of[1] on a year earlier, in %:
                    100 * ((1 + g0/100) / (1 + g1/100) - 1), where each g is the
                    input's own year-on-year rate (kinds = "rate") or computed
@@ -33,7 +39,7 @@ import json
 from .. import periods, sources
 
 NAME = "Maré"
-OPS = ("sub", "ratio", "rolling_sum", "rolling_ratio", "scale", "real", "ytd")
+OPS = ("sub", "ratio", "rolling_sum", "rolling_ratio", "scale", "real", "ytd", "ytd12", "pct_change")
 
 
 def page(spec: dict) -> str:
@@ -143,6 +149,19 @@ def fetch(series, geos):
             total += v
             out.append((p, total))
             prev = p
+    elif op == "pct_change":
+        out = [(p, 100 * (v / a - 1)) for (q, a), (p, v) in zip(xs[0], xs[0][1:])
+               if a and _consecutive(q, p, f)]
+    elif op == "ytd12":
+        if f != "M":
+            raise ValueError(f"{series.id}: the ytd12 op reads monthly totals; set freq = 'M'")
+        d = dict(xs[0])
+        out = []
+        for p, v in xs[0]:
+            last = str(int(p[:4]) - 1)
+            dec, same = d.get(f"{last}-12"), d.get(f"{last}-{p[5:7]}")
+            if dec is not None and same is not None:
+                out.append((p, v + dec - same))
     elif op == "rolling_sum":
         out = _rolling(xs[0], spec["n"], f)
     elif op in ("sub", "ratio"):
