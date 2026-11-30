@@ -1,0 +1,133 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:03:19+00:00",
+ "lead": {
+  "pt": {
+   "head": "Inflação de Novembro e detalhe do PIB saem hoje",
+   "dek": "O INE divulga às 11:00 a estimativa rápida dos preços e as contas do terceiro trimestre. Em Outubro, a inflação foi de 3,8%; o PIB cresceu 0,2% em cadeia no trimestre."
+  },
+  "en": {
+   "head": "November inflation and GDP detail out today",
+   "dek": "INE releases its flash price estimate and third-quarter accounts at 11:00. Inflation was 3.8% in October; GDP grew 0.2% on the quarter."
+  },
+  "series": [
+   "cpi",
+   "gdp_qoq"
+  ]
+ },
+ "topics": [
+  {
+   "id": "inflation-gdp-today",
+   "title": {
+    "pt": "INE divulga hoje a inflação de Novembro e o detalhe do PIB",
+    "en": "INE publishes November inflation and GDP detail today"
+   },
+   "body": {
+    "pt": "O INE publica hoje, às 11:00, a estimativa rápida da inflação de Novembro, o detalhe das contas do terceiro trimestre e os números do emprego de Outubro, segundo a agenda do ECO. Em Outubro, a inflação medida pelo IPC foi de 3,8% e a harmonizada de 3,9%. A energia subia 17,4% em termos homólogos e a inflação subjacente estava em 2,8%.\n\nNa estimativa rápida, o PIB cresceu 0,2% em cadeia e 2,4% em termos homólogos no terceiro trimestre, depois de 0,9% em cadeia no segundo. O detalhe mostrará que componentes da procura abrandaram. Na terça-feira, o Eurostat divulga a inflação da zona euro, que os analistas esperam que desça de 4,0% para 3,9%.",
+    "en": "INE publishes its flash estimate of November inflation at 11:00 today, along with the detail of the third-quarter accounts and October employment figures, according to ECO's diary. In October, CPI inflation was 3.8% and harmonised inflation 3.9%. Energy prices were up 17.4% on a year earlier and core inflation stood at 2.8%.\n\nThe flash estimate showed GDP growing 0.2% on the quarter and 2.4% on the year in the third quarter, after 0.9% quarter on quarter in the second. The detail will show which parts of demand slowed. On Tuesday Eurostat releases euro area inflation, which analysts expect to ease from 4.0% to 3.9%."
+   },
+   "series": [
+    "cpi",
+    "hicp",
+    "cpi_energy",
+    "cpi_core",
+    "gdp_qoq",
+    "gdp_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
+     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
+     "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
+    }
+   ]
+  },
+  {
+   "id": "collective-dismissals",
+   "title": {
+    "pt": "Despedimentos colectivos no nível mais alto desde a pandemia",
+    "en": "Collective dismissals at their highest since the pandemic"
+   },
+   "body": {
+    "pt": "Segundo dados da DGERT citados pelo DN, o número de trabalhadores abrangidos por despedimentos colectivos deve superar os sete mil em 2026, o valor mais alto desde a pandemia. Em Outubro deram entrada 57 processos, com 808 trabalhadores. Os dados excluem os Açores e a Madeira. Hoje há greves na saúde e do pessoal não docente; o Jornal de Negócios nota que a proporção de trabalhadores em greve em 2025 foi a mais alta em quinze anos.\n\nOs indicadores agregados mostram outro quadro. A taxa de desemprego estava em 5,6% em Setembro e o desemprego registado caiu 10,1% num ano. As expectativas de emprego subiram para 99,1 em Novembro.",
+    "en": "According to DGERT data cited by DN, the number of workers covered by collective dismissals should exceed seven thousand in 2026, the highest since the pandemic. In October, 57 procedures covering 808 workers were filed. The data exclude the Azores and Madeira. Health workers and non-teaching school staff are on strike today; Jornal de Negócios notes that the share of workers on strike in 2025 was the highest in fifteen years.\n\nThe aggregate indicators tell a different story. The unemployment rate was 5.6% in September and registered unemployment was down 10.1% on a year earlier. Employment expectations rose to 99.1 in November."
+   },
+   "series": [
+    "unemployment",
+    "registered_unemployment",
+    "employment_expectations"
+   ],
+   "sources": [
+    {
+     "publisher": "SAPO / DN",
+     "title": "Despedimentos coletivos em 2026 atingem dos piores valores de sempre",
+     "url": "https://sapo.pt/artigo/despedimentos-coletivos-em-2026-atingem-dos-piores-valores-de-sempre-6b0d33bded7962199d9b45fa"
+    },
+    {
+     "publisher": "Diário de Notícias",
+     "title": "Despedimentos coletivos em 2026 atingem dos piores valores de sempre",
+     "url": "https://www.dn.pt/economia/despedimentos-coletivos-em-2026-atingem-dos-piores-valores-de-sempre"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Impacto das greves no privado subiu para níveis da troika",
+     "url": "https://www.jornaldenegocios.pt/economia/emprego/lei-laboral/detalhe/impacto-das-greves-no-privado-subiu-para-niveis-da-troika"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
+     "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
+    }
+   ]
+  },
+  {
+   "id": "oil-opec",
+   "title": {
+    "pt": "Petróleo perto dos 92 dólares depois de a OPEP adiar decisões",
+    "en": "Oil nears 92 dollars after OPEC postpones decisions"
+   },
+   "body": {
+    "pt": "O Brent subia 1,14% para 91,88 dólares por barril esta manhã, segundo o Jornal de Negócios, depois de a OPEP ter adiado duas decisões na reunião de domingo. Ainda assim, caminha para a primeira queda mensal desde Junho, e a Agência Internacional de Energia prevê um excedente global este trimestre.\n\nEm Portugal, o gasóleo custava 2,04 euros por litro na semana de 23 de Novembro, abaixo dos 2,078 euros da semana anterior. Em Outubro, os preços da energia no IPC subiam 17,4% em termos homólogos. O preço grossista da electricidade está hoje em 228,01 euros por MWh.",
+    "en": "Brent was up 1.14% at 91.88 dollars a barrel this morning, according to Jornal de Negócios, after OPEC postponed two decisions at its Sunday meeting. Even so, it is heading for its first monthly fall since June, and the International Energy Agency expects a global surplus this quarter.\n\nIn Portugal, diesel cost 2.04 euros a litre in the week of 23 November, down from 2.078 euros the week before. In October, energy prices in the CPI were up 17.4% on a year earlier. The wholesale electricity price stands at 228.01 euros per MWh today."
+   },
+   "series": [
+    "diesel",
+    "cpi_energy",
+    "power_price"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Petróleo sobe e aproxima-se dos 92 dólares. SK Hynix brilha na Ásia e sobe 11%",
+     "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+    }
+   ]
+  },
+  {
+   "id": "psi-profits",
+   "title": {
+    "pt": "Cotadas do PSI já superam os lucros de todo o ano passado",
+    "en": "PSI companies already beat last year's full-year profits"
+   },
+   "body": {
+    "pt": "As cotadas do PSI lucraram mais de 5,8 mil milhões de euros até Setembro, contra 4,2 mil milhões no mesmo período de 2025, segundo as contas do Jornal de Negócios. O aumento é de mais de 37% e o valor já supera os 5,5 mil milhões de todo o ano passado. As energéticas lideraram os resultados, mas algumas empresas estão em dificuldades. Três cotadas ainda não reportaram.\n\nO índice fechou a 9489,66 pontos na sexta-feira, 27 de Novembro. A seguir: os resultados das três empresas em falta.",
+    "en": "Companies in the PSI earned more than 5.8 billion euros to September, against 4.2 billion in the same period of 2025, according to Jornal de Negócios. That is an increase of more than 37%, and the total already exceeds the 5.5 billion earned in the whole of last year. Energy companies led the results, though some firms are struggling. Three companies have yet to report.\n\nThe index closed at 9489.66 points on Friday 27 November. Next to watch: results from the three outstanding companies."
+   },
+   "series": [
+    "psi_daily"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Em apenas nove meses, cotadas do PSI já batem lucros de todo o ano passado",
+     "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/em-apenas-nove-meses-cotadas-do-psi-ja-batem-lucros-de-todo-o-ano-passado"
+    }
+   ]
+  }
+ ]
+}
