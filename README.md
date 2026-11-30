@@ -6,7 +6,7 @@ A running read on the Portuguese economy: growth, jobs, prices, housing, interes
 
 - [`tracking.toml`](tracking.toml) lists every series the dashboard tracks: its source, frequency and how late a new value may be before it is marked overdue.
 - A GitHub Actions workflow ([`update.yml`](.github/workflows/update.yml)) fetches the series from the official sources several times a day, stores them on the [`data`](../../tree/data) branch, and rebuilds and publishes the site when anything changes.
-- A series whose source fails or stops updating keeps its last published value on the page, with its date and an overdue mark, and is listed in the repository's "Data problems" issue until it is current again.
+- A series whose source fails or stops updating keeps its last published value on the page, with its date and an overdue mark, until it is current again; the owner's daily check reports a lasting problem for fixing.
 - Sentences under the figures are written by rule from the data. The daily briefing is written with the help of an AI model and its figures are checked against the data before publication; past briefings are archived, with an RSS feed in each language.
 - Every chart's data can be downloaded as CSV, and a table lists every series on one page.
 

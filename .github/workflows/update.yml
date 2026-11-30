@@ -8,10 +8,11 @@
 # when the latest is more than 3 h 45 min old (scripts/nudge_update.ps1).
 #
 # A source that fails or goes stale keeps its last good data on the page, marked
-# overdue; the run fails once, when the problem has lasted into a second run (so
-# a passing outage does not email), and an issue titled "Data problems" lists
-# what is open until it is fixed. Series marked runner = "local" in
-# tracking.toml come from the owner's machine; this workflow only checks them.
+# overdue, and its problem is recorded in status.json; the run does not fail for
+# it. The owner's daily task reads status.json and hands lasting problems to Hal
+# (mare/health.py), so a failed run means broken code. Series marked runner =
+# "local" in tracking.toml come from the owner's machine; this workflow only
+# checks them.
 name: Update
 
 on:
@@ -25,7 +26,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  issues: write
 
 concurrency:
   group: update
@@ -56,9 +56,7 @@ jobs:
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
 
       - name: Fetch the series
-        run: |
-          echo "RUN_START=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
-          uv run python -m mare.fetch --data data --runner ci
+        run: uv run python -m mare.fetch --data data --runner ci
 
       # Each exits non-zero only when every feed failed (news.json or calendar.json
       # then stays as it was); the series fetched above must still be committed,
@@ -70,33 +68,6 @@ jobs:
           uv run python -m mare.news --data data || status=1
           uv run python -m mare.calendar --data data || status=1
           exit $status
-
-      - name: Check for problems
-        run: |
-          set +e
-          uv run python -m mare.check --data data --since "$RUN_START" --body problems.md
-          echo "CHECK_FAILED=$?" >> "$GITHUB_ENV"
-
-      # GitHub's API sometimes answers 504 (29 Nov 2026); the issue is
-      # bookkeeping, so its failure marks the step and the data are still
-      # committed and the site still built. A lasting data problem fails the
-      # run at the end whatever happens here.
-      - name: Update the Data problems issue
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          open=$(gh issue list --label data-problem --state open --json number --jq '.[0].number')
-          if [ -s problems.md ]; then
-            gh label create data-problem --color C4462F --description "A tracked series is not current" --force > /dev/null
-            if [ -z "$open" ]; then
-              gh issue create --title "Data problems" --label data-problem --body-file problems.md
-            else
-              gh issue edit "$open" --body-file problems.md
-            fi
-          elif [ -n "$open" ]; then
-            gh issue close "$open" --comment "Every series is current again."
-          fi
 
       - name: Commit the data
         run: |
@@ -144,17 +115,11 @@ jobs:
       - id: uploaded
         run: echo "ok=true" >> "$GITHUB_OUTPUT"
 
-      - name: Fail on a problem that lasted into a second run
-        if: env.CHECK_FAILED != '0'
-        run: |
-          echo "A tracked series has a problem that lasted into a second run; see the Data problems issue."
-          exit 1
-
   # The deploy runs as a job of its own, after the update job has ended: run in
   # the same job seconds after the upload, deploy-pages twice found no artifact
   # (28 and 29 Nov 2026), and re-running such a run then finds two. It runs
-  # whenever the site was uploaded, also when the update job then failed on a
-  # lasting data problem.
+  # whenever the site was uploaded, also when a later step of the update job
+  # failed.
   deploy:
     needs: update
     if: ${{ !cancelled() && needs.update.outputs.uploaded == 'true' }}

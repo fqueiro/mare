@@ -30,8 +30,8 @@ Sources:
   pt-PT; a title that still has one raises.
 
 The sources are independent, so one that fails does not stop the others: its
-error goes into the "errors" list of calendar.json, which mare.check reports in
-the "Data problems" issue. This is a deliberate exception to the project's
+error goes into the "errors" list of calendar.json, which the daily health
+check (mare.health) hands to Hal. This is a deliberate exception to the project's
 no-fallback rule, approved by the owner, as in mare.news. The run fails only
 when every source fails.
 

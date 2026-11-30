@@ -9,7 +9,8 @@ Writes, inside the data folder:
                        and since when a problem has lasted
 
 A series whose fetch fails keeps its last good file; the problem goes into
-status.json, and `python -m mare.check` turns new problems into a failed run.
+status.json, and the owner's daily health check (mare/health.py) hands one that
+lasts to Hal.
 Files are rewritten only when their content changes, so an unchanged run
 commits nothing. Each series' outcome is printed as soon as it is known.
 
@@ -101,13 +102,11 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
     t0 = time.monotonic()
 
     def carry(entry: dict, prev: dict) -> None:
-        """Keep since and notified while a problem lasts, even when it changes
-        between overdue and error, so it is reported once, after two runs."""
+        """Keep since while a problem lasts, even when it changes between overdue
+        and error, so the health check ages it from when it began."""
         if entry["state"] != "ok":
             same = prev.get("state", "ok") != "ok"
             entry["since"] = prev.get("since") if same else now()
-            if same and prev.get("notified"):
-                entry["notified"] = True
 
     def done(sid: str, entry: dict) -> None:
         status[sid] = entry
@@ -160,7 +159,7 @@ def run(data: Path, only: set[str] | None, tracking_path: Path = config.TRACKING
                 entry |= {"state": "overdue", "message": f"next value was due by {due}, latest is {last}"}
             else:
                 entry |= {"state": "ok"}
-        except Exception as e:  # recorded per series; mare.check fails the run on it
+        except Exception as e:  # recorded per series; mare.health hands a lasting one to Hal
             entry |= {"state": "error", "message": f"{type(e).__name__}: {e}"}
         carry(entry, prev)
         done(s.id, entry)

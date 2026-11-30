@@ -8,8 +8,9 @@ The file holds one table per series, one entry per country, years as keys:
     [civil]
     PT = { 2022 = 237.9, 2023 = 267.0 }
 and, at its top, `url` (where the figures come from) and `name` (the source as
-the page credits it). manual = true makes a late update a reminder in the Data
-problems issue rather than a failed run (mare/check.py). Annual series only.
+the page credits it). manual = true marks a late update as a reminder to update
+the file in the daily health check's alert to Hal (mare/health.py). Annual
+series only.
 
 The court figures come with no European average and no caseloads to weight
 one, so ref = "EAMED" draws the median of the euro area's members (the 21 of

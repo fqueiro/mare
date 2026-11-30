@@ -173,7 +173,7 @@ export function comparators(s: Series, d: Data): [string, Obs[]][] {
  * What a reader is told about a series' state. A failed fetch matters to them
  * only once the value is late: until the next value's due date, a series whose
  * last fetch failed still shows its current value as current (the failure is
- * in the repository's "Data problems" issue). Without any data it is missing.
+ * in status.json, for the owner's daily health check). Without any data it is missing.
  */
 export function shownState(s: Series, now: Date): "ok" | "overdue" | "missing" {
   const st = s.status.state;
