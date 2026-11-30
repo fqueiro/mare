@@ -23,14 +23,15 @@
 #             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh, days,
 #             score (test points), per_mn (per million inhabitants), times
 #             (a ratio, "4,9 vezes"), years, per_woman (children per woman),
-#             per_k (per 1,000 residents), per_100k (per 100,000 residents)
+#             per_k (per 1,000 residents), per_100k (per 100,000 residents),
+#             eur_kwh (€/kWh)
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
 #             earlier, for indices and levels), change (difference from the
 #             previous period, for rates), ytd (a year-to-date total, compared
 #             with the same point a year earlier)
-#   freq      D daily, W weekly, M monthly, Q quarterly, A annual
+#   freq      D daily, W weekly, M monthly, Q quarterly, S half-yearly, A annual
 #   lag       days after the end of the next period by which its value should
 #             be out; past that date the series is marked overdue
 #   compare   true also fetches the comparator countries below
@@ -790,6 +791,22 @@ topics = ["electricidade", "preço da luz", "mercado grossista", "OMIE", "electr
 say = { pt = "o preço grossista da electricidade", en = "the wholesale electricity price" }
 explain = { pt = "O preço médio do mercado diário da electricidade para Portugal no mercado ibérico (OMIE), por dia de entrega, em euros por megawatt-hora (1 MWh = 1000 kWh). É o preço grossista pago aos produtores, não a factura das famílias, que soma redes, impostos e margens. Portugal e Espanha partilham o mercado; os preços só diferem quando a interligação está congestionada.", en = "The average day-ahead wholesale price of electricity for Portugal on the Iberian market (OMIE), by delivery day, in € per megawatt-hour (1 MWh = 1,000 kWh). It is what generators are paid, not the household bill, which adds networks, taxes and margins. Portugal and Spain share the market; prices differ only when the link between them is congested." }
 fetch = { source = "omie", file = "marginalpdbcpt", since = "2024-01-01" }
+
+[[series]]
+id = "household_power_price"
+section = "energy"
+name = { pt = "Preço da electricidade para as famílias", en = "Household electricity price" }
+note = { pt = "Preço médio da electricidade para famílias com consumo de 2500 a 5000 kWh por ano, com impostos e taxas, €/kWh, por semestre", en = "Average electricity price for households using 2,500 to 5,000 kWh a year, taxes and levies included, €/kWh, by half-year" }
+measure = { pt = "€/kWh, com impostos", en = "€/kWh, with taxes" }
+unit = "eur_kwh"
+show = "level"
+freq = "S"
+lag = 150
+compare = true
+topics = ["preço da luz", "factura da electricidade", "tarifas de electricidade", "electricity bills"]
+say = { pt = "o preço da electricidade para as famílias", en = "the household electricity price" }
+explain = { pt = "O preço médio que as famílias com um consumo típico (2500 a 5000 kWh por ano) pagam pela electricidade, com a energia, as redes, os impostos e as taxas, em euros por kWh, por semestre, segundo o Eurostat. Ao contrário do preço grossista ao lado, é o que chega à factura; muda mais devagar, porque os contratos e as tarifas reguladas seguem o mercado com atraso.", en = "The average price households with typical use (2,500 to 5,000 kWh a year) pay for electricity, including energy, networks, taxes and levies, in € per kWh, by half-year, from Eurostat. Unlike the wholesale price beside it, it is what reaches the bill; it moves more slowly, because contracts and regulated tariffs follow the market with a delay." }
+fetch = { source = "eurostat", dataset = "nrg_pc_204", filters = { siec = "E7000", nrg_cons = "KWH2500-4999", unit = "KWH", tax = "I_TAX", currency = "EUR" } }
 
 [[series]]
 id = "gas_industry"
@@ -2556,6 +2573,40 @@ topics = ["idade da mãe", "primeiro filho", "natalidade", "maternidade tardia",
 say = { pt = "a idade média da mãe ao primeiro filho", en = "the mean age of mothers at first birth" }
 explain = { pt = "A idade média das mulheres quando nasce o seu primeiro filho, segundo o Eurostat. Ter o primeiro filho mais tarde deixa menos anos para os seguintes, e por isso acompanha a queda da fecundidade; em Portugal subiu de 26,5 anos em 2000 para mais de 30.", en = "The mean age of women when their first child is born, from Eurostat. Having the first child later leaves fewer years for the next ones, so it goes with falling fertility; in Portugal it rose from 26.5 in 2000 to over 30." }
 fetch = { source = "eurostat", dataset = "demo_find", filters = { indic_de = "AGEMOTH1" }, ea = "EA21" }
+
+# Births each month, joined from INE's annual tables by month of birth (final)
+# and its monthly table for the current year (preliminary); the input of
+# births_ytd, hidden.
+[[series]]
+id = "births"
+section = "demography"
+hide = true
+name = { pt = "Nascimentos", en = "Births" }
+note = { pt = "Nados-vivos de mães residentes em Portugal, por mês", en = "Live births to mothers resident in Portugal, by month" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 65
+fetch = { source = "ine", geo = "PT", parts = [
+    { code = "0008086", where = { dim_3 = "T" }, month_dim = "dim_4" },
+    { code = "0012436", where = { dim_3 = "T" }, month_dim = "dim_4" },
+    { code = "0012094", where = { dim_3 = "T" } },
+] }
+
+[[series]]
+id = "births_ytd"
+section = "demography"
+name = { pt = "Nascimentos", en = "Births" }
+note = { pt = "Nados-vivos de mães residentes em Portugal desde o início do ano", en = "Live births to mothers resident in Portugal since the start of the year" }
+measure = { pt = "desde o início do ano", en = "since the start of the year" }
+unit = "count"
+show = "ytd"
+freq = "M"
+lag = 65
+topics = ["nascimentos", "natalidade", "bebés", "births"]
+say = { pt = "o número de nascimentos", en = "the number of births" }
+explain = { pt = "Os bebés nascidos vivos de mães residentes em Portugal desde o início de cada ano, segundo o INE, comparados com o mesmo mês do ano anterior; os números do ano corrente são preliminares. Nascem mais crianças entre o Verão e o Outono, por isso só a comparação com o mesmo ponto do ano anterior diz se a natalidade sobe ou desce. Em 2025 nasceram 87 764 bebés.", en = "Babies born alive to mothers resident in Portugal since the start of each year, from INE, compared with the same month a year earlier; the current year's figures are preliminary. More children are born from summer to autumn, so only the comparison with the same point a year earlier says whether births are rising or falling. In 2025, 87,764 babies were born." }
+fetch = { source = "derived", op = "ytd", of = ["births"] }
 
 # ---------------------------------------------------------------- migration
 

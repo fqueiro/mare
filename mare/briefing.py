@@ -130,7 +130,7 @@ def _series(data: Path, sid: str) -> dict | None:
 
 def _year_before(obs, i, freq):
     p = obs[i][0]
-    if freq in ("M", "Q", "A"):
+    if freq in ("M", "Q", "S", "A"):
         target = str(int(p[:4]) - 1) + p[4:]
         return next((o for o in reversed(obs[:i]) if o[0] == target), None)
     day = lambda q: datetime.fromisoformat(q).toordinal()  # noqa: E731

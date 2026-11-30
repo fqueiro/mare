@@ -48,6 +48,8 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} €/l` : `€${n}/l`;
     case "eur_mwh":
       return lang === "pt" ? `${n} €/MWh` : `€${n}/MWh`;
+    case "eur_kwh":
+      return lang === "pt" ? `${n} €/kWh` : `€${n}/kWh`;
     case "gwh":
       return `${n} GWh`;
     case "eur":
@@ -102,6 +104,7 @@ const AXIS: Record<string, Record<Lang, string>> = {
   eur_m2: { pt: "€ por m²", en: "€ per m²" },
   eur_l: { pt: "€ por litro", en: "€ per litre" },
   eur_mwh: { pt: "€ por MWh", en: "€ per MWh" },
+  eur_kwh: { pt: "€ por kWh", en: "€ per kWh" },
   gwh: { pt: "GWh", en: "GWh" },
   thousand: { pt: "milhares", en: "thousands" },
   count: { pt: "número", en: "number" },
@@ -131,6 +134,11 @@ export function period(p: string, freq: Freq, lang: Lang, style: "long" | "short
     const q = p.slice(6);
     if (lang === "en") return `Q${q} ${y}`;
     return style === "long" ? `${q}.º trimestre de ${y}` : `${q}.º trim. ${y}`;
+  }
+  if (freq === "S") {
+    const h = p.slice(6);
+    if (lang === "en") return style === "long" ? `${h === "1" ? "first" : "second"} half of ${y}` : `H${h} ${y}`;
+    return style === "long" ? `${h}.º semestre de ${y}` : `${h}.º sem. ${y}`;
   }
   const m = +p.slice(5, 7) - 1;
   if (freq === "M") {

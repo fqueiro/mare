@@ -23,6 +23,7 @@ FORMS = {
     "W": re.compile(r"\d{4}-\d{2}-\d{2}"),
     "M": re.compile(r"\d{4}-\d{2}"),
     "Q": re.compile(r"\d{4}-Q[1-4]"),
+    "S": re.compile(r"\d{4}-S[12]"),  # half-years, as Eurostat writes them
     "A": re.compile(r"\d{4}"),
 }
 
@@ -42,6 +43,8 @@ def from_date(d: str, freq: str) -> str:
         return f"{y}-{m}"
     if freq == "Q":
         return f"{y}-Q{(int(m) - 1) // 3 + 1}"
+    if freq == "S":
+        return f"{y}-S{1 if int(m) <= 6 else 2}"
     if freq == "A":
         return y
     raise ValueError(f"unknown frequency {freq!r}")
@@ -74,6 +77,8 @@ def end(p: str, freq: str) -> date:
         y, q = int(p[:4]), int(p[6])
         m = 3 * q
         return date(y, m, calendar.monthrange(y, m)[1])
+    if freq == "S":
+        return date(int(p[:4]), 6, 30) if p[6] == "1" else date(int(p[:4]), 12, 31)
     return date(int(p), 12, 31)
 
 
@@ -85,8 +90,8 @@ def next_end(p: str, freq: str) -> date:
         return e + timedelta(days=7)
     if freq == "M":
         return end(from_date((e + timedelta(days=1)).isoformat(), "M"), "M")
-    if freq == "Q":
-        return end(from_date((e + timedelta(days=1)).isoformat(), "Q"), "Q")
+    if freq in ("Q", "S"):
+        return end(from_date((e + timedelta(days=1)).isoformat(), freq), freq)
     return date(e.year + 1, 12, 31)
 
 

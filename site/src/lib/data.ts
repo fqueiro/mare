@@ -6,7 +6,7 @@ import { parse } from "smol-toml";
 
 export type Lang = "pt" | "en";
 export type Obs = [string, number];
-export type Freq = "D" | "W" | "M" | "Q" | "A";
+export type Freq = "D" | "W" | "M" | "Q" | "S" | "A";
 export type State = "ok" | "overdue" | "error" | "missing";
 
 /** A fixed reference value drawn on a series' chart (tracking.toml `refs`). */

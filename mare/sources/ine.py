@@ -6,7 +6,17 @@ fetch = { source = "ine", code = "<7-digit indicator code>", geo = "PT", where =
 `Dim1=T` asks for every period. `where` picks one category in each further
 dimension; exactly one row per period must match, or the spec is ambiguous.
 `since` (optional) drops periods before it, for an indicator whose early rows
-are duplicated in INE's data (0009797 has two rows for 2000-Q1). Indicator codes
+are duplicated in INE's data (0009797 has two rows for 2000-Q1).
+
+fetch = { source = "ine", geo = "PT", parts = [
+            { code = "0008086", where = { dim_3 = "T" }, month_dim = "dim_4" },
+            { code = "0012094", where = { dim_3 = "T" } } ] }
+
+`parts` reads several indicators in turn, a later one replacing an earlier one
+where both have a period: it joins an annual table of past years to the table
+of the current one. `month_dim` reads monthly values from an annual indicator
+whose months are a dimension (codes 01 to 12; other codes, such as a total,
+are ignored). Indicator codes
 and their dimensions are on https://www.ine.pt/xurl/indx/<code>; the full
 catalogue is https://www.ine.pt/ine/xml_indic.jsp?opc=2&lang=PT.
 
@@ -18,6 +28,7 @@ sometimes accepts connections and never answers, and the run has 30 minutes.
 """
 
 import json
+import re
 import time
 
 from .. import net, periods
@@ -31,8 +42,12 @@ _failed: dict[tuple, Exception] = {}
 _streak: list[Exception] = []  # consecutive indicators that failed in this run
 
 
+MONTH_CODE = re.compile(r"^(0[1-9]|1[0-2])$")
+
+
 def page(spec: dict) -> str:
-    return f"https://www.ine.pt/xurl/indx/{spec['code']}"
+    code = spec["parts"][-1]["code"] if "parts" in spec else spec["code"]
+    return f"https://www.ine.pt/xurl/indx/{code}"
 
 
 def _get(code: str, geo: str) -> dict:
@@ -76,27 +91,40 @@ def _get(code: str, geo: str) -> dict:
     return rec
 
 
+def _part(part: dict, geo: str, freq: str) -> dict[str, float]:
+    """{period: value} from one indicator."""
+    code, where, since = part["code"], part.get("where", {}), part.get("since", "")
+    month_dim = part.get("month_dim")
+    if month_dim and freq != "M":
+        raise ValueError(f"INE {code}: month_dim gives monthly periods; set freq = 'M'")
+    rec = _get(code, geo)
+    out = {}
+    for label, rows in rec["Dados"].items():
+        if month_dim:
+            year = periods.from_ine_label(label, "A")
+            months = sorted({str(r.get(month_dim)) for r in rows if MONTH_CODE.match(str(r.get(month_dim)))})
+            cells = [(f"{year}-{m}", [r for r in rows if str(r.get(month_dim)) == m]) for m in months]
+        else:
+            cells = [(periods.from_ine_label(label, freq), rows)]
+        for p, rs in cells:
+            if p < since:
+                continue
+            hits = [r for r in rs if r["geocod"] == geo and all(r.get(k) == v for k, v in where.items())]
+            if len(hits) != 1:
+                extra = sorted({k for r in rs for k in r if k.startswith("dim_")} - set(where) - {month_dim})
+                raise ValueError(f"INE {code} {p}: {len(hits)} rows match {where}; unfiltered dimensions: {extra}")
+            value = hits[0].get("valor")
+            if value in (None, "", "x", "..", "-"):  # INE's marks for confidential or not available
+                continue
+            out[p] = float(value)
+    return out
+
+
 def fetch(series, geos):
     if geos:
         raise ValueError(f"{series.id}: INE has no comparator countries; set compare = false")
     spec = series.fetch
-    geo, where, since = spec["geo"], spec.get("where", {}), spec.get("since", "")
-    rec = _get(spec["code"], geo)
-    out = []
-    for label, rows in rec["Dados"].items():
-        p = periods.from_ine_label(label, series.freq)
-        if p < since:
-            continue
-        hits = [r for r in rows if r["geocod"] == geo and all(r.get(k) == v for k, v in where.items())]
-        if len(hits) != 1:
-            extra = sorted({k for r in rows for k in r if k.startswith("dim_")} - set(where))
-            raise ValueError(
-                f"INE {spec['code']} {label}: {len(hits)} rows match {where}; "
-                f"unfiltered dimensions: {extra}"
-            )
-        value = hits[0].get("valor")
-        if value in (None, "", "x", "..", "-"):  # INE's marks for confidential or not available
-            continue
-        out.append((p, float(value)))
-    out.sort()
-    return {"PT": out}
+    merged: dict[str, float] = {}
+    for part in spec.get("parts") or [spec]:
+        merged.update(_part(part, spec["geo"], series.freq))
+    return {"PT": sorted(merged.items())}

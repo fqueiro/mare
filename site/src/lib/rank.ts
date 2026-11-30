@@ -69,7 +69,7 @@ export function rankLine(s: Series, data: Data, lang: Lang, digits: number): str
     }
     const by = s.peers && src.source ? (lang === "pt" ? ` (dados do ${src.source.name})` : ` (${src.source.name} data)`) : "";
     return lang === "pt"
-      ? `${s.freq === "Q" ? "No" : "Em"} ${when}, o valor de Portugal era ${pos}${gap}${by}.`
+      ? `${s.freq === "Q" || s.freq === "S" ? "No" : "Em"} ${when}, o valor de Portugal era ${pos}${gap}${by}.`
       : `${s.freq === "D" || s.freq === "W" ? "On" : "In"} ${when}, Portugal's value was ${pos}${gap}${by}.`;
   }
   return null;

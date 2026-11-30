@@ -64,9 +64,9 @@ export interface ChartModel {
 }
 
 /** The years a chart shows by default. */
-export const WINDOW: Record<Freq, number> = { D: 3, W: 5, M: 10, Q: 15, A: 26 };
+export const WINDOW: Record<Freq, number> = { D: 3, W: 5, M: 10, Q: 15, S: 20, A: 26 };
 /** The other spans a reader can pick, besides the whole series. */
-export const RANGES: Record<Freq, number[]> = { D: [1, 3, 10], W: [1, 5], M: [1, 5, 10], Q: [5, 15], A: [10] };
+export const RANGES: Record<Freq, number[]> = { D: [1, 3, 10], W: [1, 5], M: [1, 5, 10], Q: [5, 15], S: [10], A: [10] };
 // Coordinates in whole units of the 1000-wide box: a tenth of a percent of the
 // chart, finer than a pixel at any width the page uses.
 const r1 = (v: number) => Math.round(v);
@@ -96,6 +96,7 @@ const OFF_SCALE_STRETCH = 1.5;
 /** The month a period falls in or ends, "YYYY-MM", to compare with events. */
 function monthOf(p: string, freq: Freq): string {
   if (freq === "Q") return `${p.slice(0, 4)}-${String(3 * +p.slice(6)).padStart(2, "0")}`;
+  if (freq === "S") return `${p.slice(0, 4)}-${p[6] === "1" ? "06" : "12"}`;
   return p.slice(0, 7);
 }
 

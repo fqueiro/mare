@@ -7,6 +7,9 @@ fetch = { source = "derived", op = "<op>", of = ["<id>", ...], n = <window>, k =
     rolling_sum    sum over the last n periods of of[0]
     rolling_ratio  100 * (sum of of[0]) / (sum of of[1]) over the last n periods
     scale          k * of[0]
+    ytd            the total of monthly of[0] since January of each year; a year
+                   whose months do not run from January without a gap is left
+                   out where it starts mid-year, and a gap inside a year fails
     real           the growth of of[0] relative to of[1] on a year earlier, in %:
                    100 * ((1 + g0/100) / (1 + g1/100) - 1), where each g is the
                    input's own year-on-year rate (kinds = "rate") or computed
@@ -30,7 +33,7 @@ import json
 from .. import periods, sources
 
 NAME = "Maré"
-OPS = ("sub", "ratio", "rolling_sum", "rolling_ratio", "scale", "real")
+OPS = ("sub", "ratio", "rolling_sum", "rolling_ratio", "scale", "real", "ytd")
 
 
 def page(spec: dict) -> str:
@@ -126,6 +129,20 @@ def fetch(series, geos):
     xs = [_read(s) for s in spec["of"]]
     if op == "scale":
         out = [(p, spec["k"] * v) for p, v in xs[0]]
+    elif op == "ytd":
+        if f != "M":
+            raise ValueError(f"{series.id}: the ytd op adds up months; set freq = 'M'")
+        out, total, prev = [], 0.0, None
+        for p, v in xs[0]:
+            if p[5:7] == "01":
+                total = 0.0
+            elif prev is None:
+                continue  # the input starts after January: its first year is incomplete
+            elif not _consecutive(prev, p, "M"):
+                raise ValueError(f"{series.id}: {spec['of'][0]} jumps from {prev} to {p} inside a year")
+            total += v
+            out.append((p, total))
+            prev = p
     elif op == "rolling_sum":
         out = _rolling(xs[0], spec["n"], f)
     elif op in ("sub", "ratio"):

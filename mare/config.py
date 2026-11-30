@@ -15,9 +15,9 @@ SECTIONS = ("activity", "labour", "prices", "energy", "housing", "markets", "ext
             "public", "health", "justice",
             "productivity", "education", "firms", "demography", "migration", "inequality")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
-         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k", "per_100k")
+         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k", "per_100k", "eur_kwh")
 SHOWS = ("level", "yoy", "change", "ytd")
-FREQS = ("D", "W", "M", "Q", "A")
+FREQS = ("D", "W", "M", "Q", "S", "A")
 # The sub-headings of a long section, in page order; their labels are in the site's i18n.
 GROUPS = ("size", "owners", "investment", "dynamics")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")

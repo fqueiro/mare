@@ -59,7 +59,8 @@ from .. import geo, net, periods
 from . import START
 
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
-SINCE = {"D": START[:10], "W": START[:10], "M": START[:7], "Q": START[:4] + "-Q1", "A": START[:4]}
+SINCE = {"D": START[:10], "W": START[:10], "M": START[:7], "Q": START[:4] + "-Q1", "S": START[:4] + "-S1",
+         "A": START[:4]}
 NAME = "Eurostat"
 REF_CODES = {"EU": "EU27_2020"}
 MEMBERS_SHARE = 0.75

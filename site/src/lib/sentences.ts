@@ -18,14 +18,14 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
  *  Novembro de 2026", "em Outubro de 2026"; "on 18 November 2026", "in Q2 2026". */
 function at(p: string, freq: Freq, lang: Lang): string {
   const w = period(p, freq, lang);
-  if (lang === "pt") return freq === "Q" ? `no ${w}` : freq === "D" || freq === "W" ? `a ${w}` : `em ${w}`;
+  if (lang === "pt") return freq === "Q" || freq === "S" ? `no ${w}` : freq === "D" || freq === "W" ? `a ${w}` : `em ${w}`;
   return freq === "D" || freq === "W" ? `on ${w}` : `in ${w}`;
 }
 
 /** "desde o 4.º trimestre de 2009", "desde Setembro de 2025"; "since Q4 2009". */
 function since(p: string, freq: Freq, lang: Lang): string {
   const w = period(p, freq, lang);
-  return lang === "pt" ? (freq === "Q" ? `desde o ${w}` : `desde ${w}`) : `since ${w}`;
+  return lang === "pt" ? (freq === "Q" || freq === "S" ? `desde o ${w}` : `desde ${w}`) : `since ${w}`;
 }
 
 function say(s: Series, lang: Lang): string {
@@ -36,7 +36,7 @@ function say(s: Series, lang: Lang): string {
 
 /** "The highest since March 2023.", when the run back is at least a year long. */
 function extreme(s: Series, obs: Obs[], lang: Lang, kind: "value" | "pace"): string {
-  const minRun = { D: 250, W: 52, M: 12, Q: 4, A: 3 }[s.freq];
+  const minRun = { D: 250, W: 52, M: 12, Q: 4, S: 2, A: 3 }[s.freq];
   if (obs.length < 2) return "";
   const last = obs[obs.length - 1][1];
   const prev = obs[obs.length - 2][1];
@@ -55,7 +55,7 @@ function extreme(s: Series, obs: Obs[], lang: Lang, kind: "value" | "pace"): str
         : dir > 0 ? "The fastest pace" : "The slowest pace";
   if (from === "start") {
     const first = period(obs[0][0], s.freq, lang);
-    const art = s.freq === "Q" ? "o " : "";
+    const art = s.freq === "Q" || s.freq === "S" ? "o " : "";
     return lang === "pt" ? ` ${word} desde pelo menos ${art}${first}.` : ` ${word} since at least ${first}.`;
   }
   return ` ${word} ${since(from, s.freq, lang)}.`;

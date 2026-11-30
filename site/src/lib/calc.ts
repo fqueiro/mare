@@ -24,6 +24,7 @@ export function t(p: string, freq: Freq): number {
   const y = +p.slice(0, 4);
   if (freq === "M") return y + (+p.slice(5, 7) - 0.5) / 12;
   if (freq === "Q") return y + (+p.slice(6) - 0.5) / 4;
+  if (freq === "S") return y + (+p.slice(6) - 0.5) / 2;
   if (freq === "A") return y + 0.5;
   const d = new Date(p + "T00:00:00Z");
   const start = Date.UTC(y, 0, 1);
@@ -33,7 +34,7 @@ export function t(p: string, freq: Freq): number {
 /** The observation a year before obs[i], or undefined. */
 export function yearBefore(obs: Obs[], freq: Freq, i: number): Obs | undefined {
   const [p] = obs[i];
-  if (freq === "M" || freq === "Q" || freq === "A") {
+  if (freq === "M" || freq === "Q" || freq === "S" || freq === "A") {
     const target = String(+p.slice(0, 4) - 1) + p.slice(4);
     for (let j = i - 1; j >= 0; j--) {
       if (obs[j][0] === target) return obs[j];
@@ -71,14 +72,14 @@ export function digitsFor(s: Series): number {
   if (s.digits !== undefined) return s.digits;
   // Market rates and spreads move in basis points, so they show two decimals.
   if ((s.unit === "pct" || s.unit === "pp") && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
-  if (s.unit === "eur_l") return 3;
+  if (s.unit === "eur_l" || s.unit === "eur_kwh") return 3;
   if (s.unit === "per_woman" || s.unit === "per_100k") return 2;
   if (RATE_UNITS.has(s.unit) || ["index", "eur_bn", "eur_mwh", "times", "years", "per_k"].includes(s.unit)) return 1;
   return 0;
 }
 
 function sparkWindow(freq: Freq): number {
-  return { D: 1.0, W: 2, M: 3, Q: 5, A: 15 }[freq];
+  return { D: 1.0, W: 2, M: 3, Q: 5, S: 8, A: 15 }[freq];
 }
 
 export function sparkOf(obs: Obs[], freq: Freq): Obs[] {
