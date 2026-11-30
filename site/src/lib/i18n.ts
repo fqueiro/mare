@@ -11,7 +11,7 @@ export const SECTIONS = [
 type Section = (typeof SECTIONS)[number];
 
 /** The section bar's rows: the economy now on the first, the state and the long
- *  run on the second, each opened by its family's name. */
+ *  run on the second. */
 export const FAMILIES: { id: "now" | "state" | "long"; row: 1 | 2; sections: Section[] }[] = [
   { id: "now", row: 1, sections: ["activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook"] },
   { id: "state", row: 2, sections: ["public", "health", "justice"] },
@@ -65,7 +65,6 @@ export const T = {
       migration: "Migrações",
       inequality: "Desigualdade",
     },
-    families: { now: "Conjuntura", state: "Estado", long: "Estrutura" },
     deks: {
       activity: "Quanto cresce a economia, quanto se investe, e o que dizem os indicadores mais rápidos.",
       labour: "Desemprego, emprego e o que os salários compram.",
@@ -178,7 +177,6 @@ export const T = {
       migration: "Migration",
       inequality: "Inequality",
     },
-    families: { now: "Economy now", state: "Public sector", long: "Long run" },
     deks: {
       activity: "How fast the economy grows, how much it invests, and what the quickest indicators say.",
       labour: "Unemployment, employment and what wages buy.",
