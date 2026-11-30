@@ -1,20 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-11-30T12:32:58Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-11-30T13:30:41Z",
+   "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Trump admite que Irão pode ter usado Starlink em ataques militares",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-admite-que-irao-pode-ter-usado-starlink-em-ataques-militares"
+   "title": "Controlo da Logoplaste muda de mãos: acionistas fundadores mantém-se e querem acompanhar crescimento",
+   "url": "https://expresso.pt/economia/2026-11-30-controlo-da-logoplaste-muda-de-maos-acionistas-fundadores-mantem-se-e-querem-acompanhar-crescimento-d7ca111b"
   },
   {
-   "date": "2026-11-30T12:26:00Z",
+   "date": "2026-11-30T13:18:17Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Investimento direto estrangeiro em Portugal sobe 16,3% para 5,4 mil milhões no terceiro trimestre",
+   "url": "https://eco.sapo.pt/2026/11/30/investimento-direto-estrangeiro-em-portugal-sobe-163-para-54-mil-milhoes-no-terceiro-trimestre/"
+  },
+  {
+   "date": "2026-11-30T13:14:48Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "PIB avançou 0,3% no verão com consumo das famílias quase a estagnar",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/pib-avancou-0-3-no-verao-com-consumo-das-familias-quase-a-estagnar"
+   "title": "Candidaturas aos apoios do Menos Ruído em Lisboa abertas até ao fim do ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/candidaturas-aos-apoios-do-menos-ruido-em-lisboa-abertas-ate-ao-fim-do-ano"
+  },
+  {
+   "date": "2026-11-30T13:12:36Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Facebook e Instagram vão facilitar denúncia de conteúdos ilegais na UE",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/facebook-e-instagram-vao-facilitar-denuncia-de-conteudos-ilegais-na-ue"
+  },
+  {
+   "date": "2026-11-30T13:11:23Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicatos da TAP reuniram com a Lufthansa. Trabalhadores querem compromissos no acordo parassocial",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/sindicatos-da-tap-reuniram-com-a-lufthansa-trabalhadores-querem-compromissos-no-acordo-parassocial"
+  },
+  {
+   "date": "2026-11-30T13:02:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carneiro não recua nas críticas ao Governo e nas alterações ao OE 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/carneiro-nao-recua-nas-criticas-ao-governo-e-nas-alteracoes-ao-oe-2027"
+  },
+  {
+   "date": "2026-11-30T13:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IMF – Inflação PCE subjacente nos EUA acelerou",
+   "url": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-pce-subjacente-nos-eua-acelerou"
+  },
+  {
+   "date": "2026-11-30T13:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fusão da SpaceX e da Tesla pode chegar ainda antes do final do ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/fusao-da-spacex-e-da-tesla-pode-chegar-ainda-antes-do-final-do-ano"
   },
   {
    "date": "2026-11-30T12:24:38Z",
@@ -33,44 +81,28 @@
    "url": "https://observador.pt/2026/11/30/30-anos-de-sociedade-ponto-verde-rumo-ao-futuro/"
   },
   {
-   "date": "2026-11-30T12:20:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-11-30T12:23:03Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Bruxelas avisada: tem 18 meses para garantir que não fica fora da corrida à IA",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/bruxelas-avisada-tem-18-meses-para-garantir-que-nao-fica-fora-da-corrida-a-ia"
+   "title": "\"Tem alguma casa disponível?\": a pergunta que valeu 397 habitações em Benfica",
+   "url": "https://www.publico.pt/2026/11/30/video/casa-disponivel-pergunta-valeu-397-habitacoes-benfica-20261130-121553"
   },
   {
-   "date": "2026-11-30T12:15:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-11-30T12:13:44Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "CMVM inov: compreender a inovação para melhor a acompanhar",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/cmvm-inov-compreender-a-inovacao-para-melhor-a-acompanhar"
-  },
-  {
-   "date": "2026-11-30T12:14:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Média da Euribor sobe a seis e 12 meses em novembro. Bolsas europeias negoceiam em alta",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+   "title": "Forte impulso do turismo em Outubro não chegou aos Açores",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/forte-impulso-turismo-outubro-nao-chegou-acores-2196770"
   },
   {
    "date": "2026-11-30T12:07:55Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Preços das casas no Reino Unido deverão atingir em 2027 o nível mais baixo dos últimos 25 anos",
-   "url": "https://expresso.pt/economia/2026-11-30-precos-das-casas-no-reino-unido-deverao-atingir-em-2027-o-nivel-mais-baixo-dos-ultimos-25-anos-36f296f1"
-  },
-  {
-   "date": "2026-11-30T12:01:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dormidas turísticas crescem ao ritmo mais elevado desde julho de 2025. Residentes dão impulso",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/dormidas-turisticas-crescem-ao-ritmo-mais-elevado-desde-julho-de-2025-residentes-dao-impulso"
+   "title": "Preços das casas no Reino Unido deverão atingir em 2027 o nível mais baixo dos últimos 25 anos face ao rendimento",
+   "url": "https://expresso.pt/economia/2026-11-30-precos-das-casas-no-reino-unido-deverao-atingir-em-2027-o-nivel-mais-baixo-dos-ultimos-25-anos-face-ao-rendimento-36f296f1"
   },
   {
    "date": "2026-11-30T11:50:31Z",
@@ -257,36 +289,12 @@
    "url": "https://www.publico.pt/2026/11/30/economia/podcast/ricardo-marques-privados-sao-fundamentais-resolver-problema-habitacao-2196750"
   },
   {
-   "date": "2026-11-30T09:39:28Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolsa espanhola lidera ganhos na Europa após vitória da direita",
-   "url": "https://eco.sapo.pt/2026/11/30/bolsa-espanhola-lidera-ganhos-na-europa-apos-vitoria-da-direita/"
-  },
-  {
    "date": "2026-11-30T07:35:32Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Trabalhadores da saúde e não docentes em greve esta segunda-feira",
    "url": "https://expresso.pt/economia/2026-11-30-trabalhadores-da-saude-e-nao-docentes-em-greve-esta-segunda-feira-1da5db00"
-  },
-  {
-   "date": "2026-11-30T07:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“Hoje, o Brasil depende menos dos Estados Unidos do que os EUA do Brasil”, diz ex-OMC",
-   "url": "https://www.publico.pt/2026/11/30/publico-brasil/entrevista/hoje-brasil-precisa-menos-estados-unidos-eua-brasil-exomc-2196713"
-  },
-  {
-   "date": "2026-11-30T06:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Antes dos efeitos positivos, a IA já está a mexer com a economia portuguesa",
-   "url": "https://www.publico.pt/2026/11/30/economia/noticia/efeitos-positivos-ia-ja-mexer-economia-portuguesa-2196629"
   },
   {
    "date": "2026-11-29T23:35:18Z",
@@ -311,14 +319,6 @@
    "lang": "pt",
    "title": "Candidatos à privatização da SATA, cuja identidade é desconhecida, com mais tempo para avançarem com proposta",
    "url": "https://expresso.pt/economia/2026-11-29-candidatos-a-privatizacao-da-sata-cuja-identidade-e-desconhecida-com-mais-tempo-para-avancarem-com-proposta-82a07d6e"
-  },
-  {
-   "date": "2026-11-28T22:43:06Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Assembleia Municipal de Ferreira do Zêzere rejeita prospeção de ouro em nome da proteção da água",
-   "url": "https://expresso.pt/economia/2026-11-28-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-em-nome-da-protecao-da-agua-0f1cee01"
   },
   {
    "date": "2026-11-27T11:00:00Z",
