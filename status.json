@@ -48,6 +48,12 @@
   "due": "2027-01-11",
   "state": "ok"
  },
+ "cohesion_paid": {
+  "changed_at": "2026-11-30T08:59:54Z",
+  "last_period": "2026",
+  "due": "2028-01-30",
+  "state": "ok"
+ },
  "coinc_activity": {
   "last_period": "2026-10",
   "due": "2026-12-26",
