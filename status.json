@@ -1,14 +1,28 @@
 {
+ "ai_firms": {
+  "changed_at": "2026-11-30T12:35:03Z",
+  "last_period": "2025",
+  "due": "2027-07-19",
+  "state": "ok"
+ },
  "appraisal": {
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "bankruptcies": {
   "changed_at": "2026-11-30T00:07:12Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
+  "state": "ok"
+ },
+ "bev_share": {
+  "changed_at": "2026-11-30T12:33:48Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
   "state": "ok"
  },
  "bond10y_m": {
@@ -64,6 +78,12 @@
   "due": "2026-12-26",
   "state": "ok"
  },
+ "cold_homes": {
+  "changed_at": "2026-11-30T12:33:48Z",
+  "last_period": "2025",
+  "due": "2027-10-27",
+  "state": "ok"
+ },
  "construction": {
   "changed_at": "2026-11-30T00:07:12Z",
   "last_period": "2026-09",
@@ -103,7 +123,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
   "since": "2026-11-29T22:32:57Z",
   "notified": true
  },
@@ -111,7 +131,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
   "since": "2026-11-29T22:32:57Z",
   "notified": true
  },
@@ -119,7 +139,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -127,7 +147,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -135,7 +155,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -177,12 +197,16 @@
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
@@ -193,7 +217,9 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:38Z"
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
@@ -294,7 +320,9 @@
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-11-30T12:33:37Z"
  },
  "employment_expectations": {
   "changed_at": "2026-11-30T00:09:24Z",
@@ -327,6 +355,12 @@
   "changed_at": "2026-11-30T00:15:47Z",
   "last_period": "2024",
   "due": "2027-03-26",
+  "state": "ok"
+ },
+ "firm_loan_rate": {
+  "changed_at": "2026-11-30T12:35:53Z",
+  "last_period": "2026-09",
+  "due": "2026-12-15",
   "state": "ok"
  },
  "firms_50": {
@@ -402,7 +436,9 @@
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:34:14Z"
  },
  "gg_budget_balance": {
   "last_period": "2026-09",
@@ -466,6 +502,12 @@
   "due": "2027-01-08",
   "state": "ok"
  },
+ "household_debt": {
+  "changed_at": "2026-11-30T12:34:08Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
+ },
  "household_saving": {
   "changed_at": "2026-11-30T00:15:06Z",
   "last_period": "2026-Q2",
@@ -481,17 +523,23 @@
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:48Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "hpi_vs_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -522,10 +570,22 @@
   "due": "2026-12-10",
   "state": "ok"
  },
+ "labour_slack": {
+  "changed_at": "2026-11-30T12:33:42Z",
+  "last_period": "2026-Q2",
+  "due": "2027-02-27",
+  "state": "ok"
+ },
  "leaving_home": {
   "changed_at": "2026-11-30T00:14:53Z",
   "last_period": "2025",
   "due": "2027-05-30",
+  "state": "ok"
+ },
+ "life_expectancy": {
+  "changed_at": "2026-11-30T12:35:57Z",
+  "last_period": "2024",
+  "due": "2027-06-04",
   "state": "ok"
  },
  "loans_households": {
@@ -571,10 +631,22 @@
   "due": "2026-12-10",
   "state": "ok"
  },
+ "mother_age_first": {
+  "changed_at": "2026-11-30T12:35:59Z",
+  "last_period": "2024",
+  "due": "2027-03-26",
+  "state": "ok"
+ },
  "native_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
+  "state": "ok"
+ },
+ "neet": {
+  "changed_at": "2026-11-30T12:34:52Z",
+  "last_period": "2026-Q2",
+  "due": "2027-02-27",
   "state": "ok"
  },
  "niip_gdp": {
@@ -605,6 +677,12 @@
   "due": "2027-11-26",
   "state": "ok"
  },
+ "oop_health": {
+  "changed_at": "2026-11-30T12:34:26Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
+  "state": "ok"
+ },
  "patents": {
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2025",
@@ -629,6 +707,24 @@
   "due": "2027-08-23",
   "state": "ok"
  },
+ "pop_growth": {
+  "changed_at": "2026-11-30T12:35:55Z",
+  "last_period": "2025",
+  "due": "2027-08-28",
+  "state": "ok"
+ },
+ "pop_migration": {
+  "changed_at": "2026-11-30T12:35:56Z",
+  "last_period": "2025",
+  "due": "2027-08-28",
+  "state": "ok"
+ },
+ "pop_natural": {
+  "changed_at": "2026-11-30T12:35:56Z",
+  "last_period": "2025",
+  "due": "2027-08-28",
+  "state": "ok"
+ },
  "poverty_rate": {
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
@@ -639,17 +735,23 @@
   "changed_at": "2026-11-29T12:36:30Z",
   "last_period": "2026-11-30",
   "due": "2026-12-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://www.omie.es/es/file-download?parents=marginalpdbcpt&filename=marginalpdbcpt_20261201.1",
+  "since": "2026-11-30T12:33:47Z"
  },
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:43Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:43Z"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -661,6 +763,12 @@
   "changed_at": "2026-11-29T13:29:27Z",
   "last_period": "2025",
   "due": "2027-07-19",
+  "state": "ok"
+ },
+ "productivity_yoy": {
+  "changed_at": "2026-11-30T12:34:43Z",
+  "last_period": "2026-Q2",
+  "due": "2027-01-08",
   "state": "ok"
  },
  "psi_daily": {
@@ -692,6 +800,12 @@
   "due": "2027-02-26",
   "state": "ok"
  },
+ "reer_ulc": {
+  "changed_at": "2026-11-30T12:34:44Z",
+  "last_period": "2026-Q2",
+  "due": "2027-02-17",
+  "state": "ok"
+ },
  "registered_unemployment": {
   "last_period": "2026-09",
   "due": "2026-12-07",
@@ -706,11 +820,21 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT)",
+  "since": "2026-11-30T12:33:49Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-11-30T12:30:57Z"
+ },
+ "road_deaths": {
+  "changed_at": "2026-11-30T12:34:32Z",
+  "last_period": "2024",
+  "due": "2027-12-01",
   "state": "ok"
  },
  "s80s20": {
@@ -729,6 +853,18 @@
   "changed_at": "2026-11-30T10:13:44Z",
   "last_period": "2026-11-30",
   "due": "2026-12-08",
+  "state": "ok"
+ },
+ "sns_arrears": {
+  "changed_at": "2026-11-30T12:34:25Z",
+  "last_period": "2026-08",
+  "due": "2027-01-08",
+  "state": "ok"
+ },
+ "sns_doctors": {
+  "changed_at": "2026-11-30T12:34:25Z",
+  "last_period": "2026-10",
+  "due": "2027-01-09",
   "state": "ok"
  },
  "spread10y": {
@@ -758,6 +894,12 @@
   "changed_at": "2026-11-30T00:15:21Z",
   "last_period": "2025",
   "due": "2027-11-16",
+  "state": "ok"
+ },
+ "teachers_50": {
+  "changed_at": "2026-11-30T12:34:53Z",
+  "last_period": "2024",
+  "due": "2027-09-12",
   "state": "ok"
  },
  "tertiary_adults": {
@@ -794,7 +936,9 @@
   "changed_at": "2026-11-30T11:44:06Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-11-30T12:33:06Z"
  },
  "unemployment_eu": {
   "changed_at": "2026-11-28T23:21:07Z",
@@ -806,6 +950,14 @@
   "changed_at": "2026-11-30T11:44:07Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
+  "state": "error",
+  "message": "RuntimeError: indicator 0007984 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-11-30T12:33:07Z"
+ },
+ "unmet_medical": {
+  "changed_at": "2026-11-30T12:34:26Z",
+  "last_period": "2025",
+  "due": "2027-11-26",
   "state": "ok"
  },
  "vacancy_rate": {

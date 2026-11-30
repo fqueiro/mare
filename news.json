@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-11-30T12:32:58Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump admite que Irão pode ter usado Starlink em ataques militares",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-admite-que-irao-pode-ter-usado-starlink-em-ataques-militares"
+  },
+  {
+   "date": "2026-11-30T12:26:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PIB avançou 0,3% no verão com consumo das famílias quase a estagnar",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/pib-avancou-0-3-no-verao-com-consumo-das-familias-quase-a-estagnar"
+  },
+  {
    "date": "2026-11-30T12:24:38Z",
    "source": "ECO",
    "kind": "press",
@@ -15,6 +31,14 @@
    "lang": "pt",
    "title": "30 anos de Sociedade Ponto Verde, rumo ao futuro",
    "url": "https://observador.pt/2026/11/30/30-anos-de-sociedade-ponto-verde-rumo-ao-futuro/"
+  },
+  {
+   "date": "2026-11-30T12:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas avisada: tem 18 meses para garantir que não fica fora da corrida à IA",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/bruxelas-avisada-tem-18-meses-para-garantir-que-nao-fica-fora-da-corrida-a-ia"
   },
   {
    "date": "2026-11-30T12:15:00Z",
@@ -47,30 +71,6 @@
    "lang": "pt",
    "title": "Dormidas turísticas crescem ao ritmo mais elevado desde julho de 2025. Residentes dão impulso",
    "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/dormidas-turisticas-crescem-ao-ritmo-mais-elevado-desde-julho-de-2025-residentes-dao-impulso"
-  },
-  {
-   "date": "2026-11-30T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IA permite cortar mais burocracia no Estado, mas obriga a mudanças difíceis",
-   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/ia-permite-cortar-mais-burocracia-no-estado-mas-obriga-a-mudancas-dificeis"
-  },
-  {
-   "date": "2026-11-30T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entrevista na íntegra a Maria da Graça Carvalho, ministra do Ambiente e da Energia",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/20261127-144446-entrevista-na-integra-a-maria-da-graca-carvalho-ministra-do-ambiente-e-da-energia"
-  },
-  {
-   "date": "2026-11-30T11:51:45Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxa de desemprego sobe em outubro para 5,7%. População ativa cai pelo 5.º mês",
-   "url": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/taxa-de-desemprego-sobe-em-outubro-para-5-7-populacao-ativa-cai-pelo-5-mes"
   },
   {
    "date": "2026-11-30T11:50:31Z",
@@ -223,6 +223,14 @@
    "lang": "en",
    "title": "Overnight stays recorded the largest growth since July 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Investimento direto: nota de informação estatística de setembro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   },
   {
    "date": "2026-11-30T10:55:00Z",
@@ -463,14 +471,6 @@
    "lang": "en",
    "title": "GDP up by 0.4% and employment stable in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-13112026-ap"
-  },
-  {
-   "date": "2026-11-12T16:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Inflação em Portugal",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
    "date": "2026-11-09T10:00:00Z",
