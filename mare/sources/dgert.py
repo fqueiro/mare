@@ -37,8 +37,14 @@ from .. import net, sources
 API = "https://www.dgert.gov.pt/wp-json/wp/v2/media"
 NAME = "DGERT"
 FILE = re.compile(r"Relatorio-Avisos-Previos-Greve-(\d{4})\.(\d{2})[^/]*\.pdf$")
-# The table's total row: the month and the year to date, last year then this year.
-ROW = re.compile(r"TOTAL Avisos pr.vios de greve\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)")
+# The table's head names its two years, in either order ("2023 2024" in most
+# reports, "2024 2023" in some, a "(*)" after a year to date), then the line
+# "janeiro Ano janeiro Ano", then the total row: the month and the year to date
+# for each year, in the head's order.
+ROW = re.compile(
+    r"(20\d\d)\s*(?:\(\*\))?\s+(20\d\d)\s*(?:\(\*\))?\s*\n[^\n]*\n\s*"
+    r"TOTAL Avisos pr.vios de greve\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)"
+)
 REREAD = 3
 
 
@@ -80,7 +86,14 @@ def _ytd(month: str, url: str) -> int | None:
     m = ROW.search(text)
     if not m:
         return None
-    _, _, cur_month, cur_ytd = map(int, m.groups())
+    first, second = m.group(1), m.group(2)
+    year = month[:4]
+    if first == year:
+        cur_month, cur_ytd = int(m.group(3)), int(m.group(4))
+    elif second == year:
+        cur_month, cur_ytd = int(m.group(5)), int(m.group(6))
+    else:
+        raise ValueError(f"DGERT {month}: the table is for {first} and {second}, not {year}")
     if cur_ytd < cur_month:
         raise ValueError(f"DGERT {month}: the year to date ({cur_ytd}) is below the month ({cur_month})")
     return cur_ytd
