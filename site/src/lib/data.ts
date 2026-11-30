@@ -139,11 +139,14 @@ export function load(): Data {
     const file = path.join(dir, "series", `${s.id}.json`);
     const doc = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
     if (!s.hide && !(s.measure?.pt && s.measure?.en)) throw new Error(`series ${s.id} has a card but no measure in tracking.toml`);
+    // A series Maré builds day by day (tracking.toml `min_obs`) shows its card
+    // once it has that many observations.
+    const young = s.min_obs ? (doc?.values?.PT?.length ?? 0) < s.min_obs : false;
     return {
       ...s,
       headline: Boolean(s.headline),
       compare: Boolean(s.compare),
-      hide: Boolean(s.hide),
+      hide: Boolean(s.hide) || young,
       topics: s.topics ?? [],
       refs: s.refs ?? [],
       source: doc?.meta.source,

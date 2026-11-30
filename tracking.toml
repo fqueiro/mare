@@ -1012,6 +1012,25 @@ say = { pt = "a idade de saída de casa dos pais", en = "the age at leaving the 
 explain = { pt = "A idade a que metade dos jovens já não vive em casa dos pais, estimada pelo Eurostat a partir do inquérito ao emprego. Depende do preço da habitação, dos salários e da estabilidade do emprego dos jovens, e também de hábitos que variam muito na Europa: nos países nórdicos sai-se de casa por volta dos 21 ou 22 anos, no Sul e em parte do Leste perto dos 30 ou depois.", en = "The age by which half of young people no longer live with their parents, estimated by Eurostat from the labour force survey. It depends on house prices, wages and how secure young people's jobs are, and on customs that differ widely across Europe: in the Nordic countries people leave home around 21 or 22, in the South and parts of the East near 30 or later." }
 fetch = { source = "eurostat", dataset = "yth_demo_030", filters = { unit = "AVG", sex = "T" }, ea = "EA21" }
 
+# The register gives no history: Maré counts it each day from 2026-11-30, and the
+# card shows once there are 30 counts (min_obs).
+[[series]]
+id = "short_term_rentals"
+section = "housing"
+name = { pt = "Alojamento local", en = "Short-term rentals" }
+note = { pt = "Registos de alojamento local em vigor no Registo Nacional, Portugal continental e Madeira, contagem diária", en = "Short-term rental registrations in force in the national register, mainland Portugal and Madeira, daily count" }
+measure = { pt = "registos em vigor", en = "registrations in force" }
+unit = "count"
+show = "level"
+freq = "D"
+lag = 7
+min_obs = 30
+topics = ["alojamento local", "short-term rentals", "Airbnb"]
+say = { pt = "o número de registos de alojamento local", en = "the number of short-term rental registrations" }
+explain = { pt = "O número de registos de alojamento local em vigor no Registo Nacional do Turismo de Portugal, em Portugal continental e na Madeira (os Açores têm registo próprio), contado por Maré todos os dias a partir da lista de cada concelho. Um registo é uma casa, apartamento ou quarto autorizado a receber turistas; nem todos estão activos. O registo não guarda a história, por isso a série começa no dia em que Maré passou a contá-lo, 30 de Novembro de 2026.", en = "The number of short-term rental registrations in force in Turismo de Portugal's national register, in mainland Portugal and Madeira (the Azores keep their own register), counted by Maré every day from each municipality's list. A registration is a house, flat or room licensed to take tourists; not all are active. The register keeps no history, so the series starts on the day Maré began counting it, 30 November 2026." }
+# About 290 requests, megabytes for Lisbon or Albufeira: once a day, on the owner's machine.
+fetch = { source = "rnal", runner = "local" }
+
 # ---------------------------------------------------------------- rates and markets
 
 [[series]]

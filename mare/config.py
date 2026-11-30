@@ -20,7 +20,7 @@ FREQS = ("D", "W", "M", "Q", "A")
 GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
-            "group", "aside", "crossings", "breaks")
+            "group", "aside", "crossings", "breaks", "min_obs")
 # {id} in an aside is that series' latest value, {id.period} its latest period,
 # {id@2000} its value in that period.
 ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period|@[0-9]{4}(?:-[0-9Q]{1,2})?)?\}")
@@ -53,6 +53,9 @@ class Series:
     # Changes of definition, [{ at = "<period>", label = { pt, en } }]: the chart
     # draws a segment on each side and no change is computed across one.
     breaks: list = field(default_factory=list)
+    # The card stays hidden until Portugal's series has this many observations
+    # (a series Maré builds day by day from today); the site applies it.
+    min_obs: int = 0
 
 
 def comparable(s: Series, obs: list) -> list:
@@ -122,6 +125,8 @@ def _series(raw: dict) -> Series:
         if raw["freq"] != "M":
             raise ValueError(f"series {sid}: breaks are drawn on monthly series only")
         periods.check(b["at"], raw["freq"])
+    if "min_obs" in raw and (not isinstance(raw["min_obs"], int) or raw["min_obs"] < 2):
+        raise ValueError(f"series {sid}: min_obs must be a whole number of at least 2")
     if "group" in raw and raw["group"] not in GROUPS:
         raise ValueError(f"series {sid}: group = {raw['group']!r}, expected one of {GROUPS}")
     # What a number shown away from its chart is ("variação homóloga", "% do PIB"):
