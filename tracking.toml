@@ -648,7 +648,7 @@ topics = ["inflação", "preços", "custo de vida", "IPC", "inflation", "prices"
 say = { pt = "a inflação", en = "inflation" }
 refs = [{ value = 2, label = { pt = "Objectivo do BCE", en = "ECB target" } }]
 explain = { pt = "O índice de preços no consumidor do INE mede o custo de um cabaz de bens e serviços típico das famílias; aqui mostra-se a sua variação homóloga, face ao mesmo mês do ano anterior, em %. Uma taxa positiva significa preços mais altos do que há um ano, o que reduz o que salários, pensões e poupanças compram. As linhas dos outros países e da área do euro são o índice harmonizado (IHPC), com regras comuns na UE e o objectivo de 2% do BCE; difere do IPC em poucas décimas, e a posição de Portugal mede-se no seu IHPC.", en = "INE's consumer price index measures the cost of a basket of goods and services typical of household spending; this is its change on the same month a year earlier, in %. A positive rate means prices are higher than a year before, which erodes what wages, pensions and savings can buy. The other countries' and the euro area's lines are the harmonised index (HICP), with rules common across the EU and the ECB's 2% target; it differs from the CPI by a few tenths, and Portugal's place is measured on its HICP." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "T" } }
+fetch = { source = "ine", code = "0014648", geo = "PT", timeout = 150, where = { dim_3 = "T" } }
 
 [[series]]
 id = "cpi_core"
@@ -666,7 +666,7 @@ lag = 21
 topics = ["inflação subjacente", "preços", "BCE", "core inflation", "prices", "ECB"]
 say = { pt = "a inflação subjacente", en = "core inflation" }
 explain = { pt = "A inflação no consumidor excepto produtos alimentares não transformados e energéticos, a medida de inflação subjacente do INE: variação homóloga, em %. Ao deixar de fora os preços mais voláteis, mostra a tendência de fundo. As exclusões não são as da inflação subjacente harmonizada usada na área do euro, por isso as duas podem divergir.", en = "Consumer price inflation excluding unprocessed food and energy, INE's measure of core inflation: the change on the same month a year earlier, in %. Leaving out the most volatile prices shows the underlying trend. Its exclusions differ from those of the harmonised core rate used across the euro area, so the two can diverge." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "002" } }
+fetch = { source = "ine", code = "0014648", geo = "PT", timeout = 150, where = { dim_3 = "002" } }
 
 [[series]]
 id = "hicp"
@@ -719,7 +719,7 @@ lag = 21
 topics = ["energia", "combustíveis", "electricidade", "gás", "energy", "fuel", "electricity"]
 say = { pt = "a inflação da energia", en = "energy inflation" }
 explain = { pt = "A variação homóloga dos preços da energia no consumidor, como a electricidade, o gás e os combustíveis, em %, no IPC do INE. Estes preços oscilam muito com os mercados do petróleo, do gás e da electricidade e explicam muitas vezes os altos e baixos da inflação total. Pesam também nos custos das empresas e, por essa via, noutros preços.", en = "The change in consumer prices of energy, such as electricity, gas and fuels, on the same month a year earlier, in %, from INE's CPI. These prices swing with oil, gas and wholesale electricity markets and often explain the ups and downs of headline inflation. They also feed into firms' costs, and through them into other prices." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "007" } }
+fetch = { source = "ine", code = "0014648", geo = "PT", timeout = 150, where = { dim_3 = "007" } }
 
 [[series]]
 id = "cpi_food_unprocessed"
@@ -735,7 +735,7 @@ lag = 21
 topics = ["alimentação", "alimentos", "supermercado", "cabaz", "food prices", "groceries"]
 say = { pt = "a inflação dos alimentos não transformados", en = "unprocessed food inflation" }
 explain = { pt = "A variação homóloga dos preços no consumidor dos alimentos não transformados, como a carne e o peixe frescos, a fruta e os legumes, em %, no IPC do INE. Dependem das colheitas, do tempo e da pesca, por isso oscilam muito. A alimentação pesa mais no orçamento das famílias de menores rendimentos, que sentem mais estas subidas.", en = "The change in consumer prices of unprocessed food, such as fresh meat, fish, fruit and vegetables, on the same month a year earlier, in %, from INE's CPI. These prices depend on harvests, weather and fishing, so they are volatile. Food takes a larger share of the budget of lower-income households, who feel these rises most." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "005" } }
+fetch = { source = "ine", code = "0014648", geo = "PT", timeout = 150, where = { dim_3 = "005" } }
 
 [[series]]
 id = "cpi_services"
@@ -751,7 +751,7 @@ lag = 21
 topics = ["serviços", "preços", "inflação", "services", "prices", "inflation"]
 say = { pt = "a inflação dos serviços", en = "services inflation" }
 explain = { pt = "A variação homóloga dos preços no consumidor dos serviços, como as rendas de casa, a restauração, a hotelaria, os transportes e as telecomunicações, em %, no IPC do INE. Os serviços dependem sobretudo de custos internos, em especial dos salários, por isso a sua inflação tende a ser mais persistente do que a dos bens.", en = "The change in consumer prices of services, such as rents, restaurants, hotels, transport and telecommunications, on the same month a year earlier, in %, from INE's CPI. Services depend mostly on domestic costs, above all wages, so their inflation tends to be more persistent than that of goods." }
-fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "009" } }
+fetch = { source = "ine", code = "0014648", geo = "PT", timeout = 150, where = { dim_3 = "009" } }
 
 [[series]]
 id = "ppi_domestic"
