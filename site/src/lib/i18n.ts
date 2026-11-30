@@ -76,7 +76,7 @@ export const T = {
       outlook: "O que esperam o Governo, o Banco de Portugal e as instituições internacionais.",
       public: "Saldo orçamental, dívida, impostos, investimento, fundos europeus e contratos públicos.",
       health: "O acesso ao Serviço Nacional de Saúde: médico de família, cirurgias e consultas no hospital.",
-      justice: "Quanto tempo demoram os tribunais, quantos processos esperam decisão, e o crime que a polícia regista.",
+      justice: "Quanto tempo demoram os tribunais e quantos processos esperam decisão, o crime que a polícia regista, a corrupção e a evasão fiscal.",
       productivity: "De onde vem a distância à média europeia: produtividade, horas trabalhadas e emprego.",
       education: "A escolaridade dos adultos e dos jovens, e o que os alunos aprendem.",
       firms: "A dimensão e os donos das empresas, o investimento e a inovação, e as empresas que nascem e fecham.",
@@ -84,12 +84,15 @@ export const T = {
       migration: "Quem chega, quem parte e com que escolaridade.",
       inequality: "O rendimento das famílias, como se reparte, e quem fica para trás.",
     },
-    // Sub-headings of the firms section (tracking.toml `group`).
+    // Sub-headings of the firms and justice sections (tracking.toml `group`).
     groups: {
       size: "Dimensão",
       owners: "Empresários",
       investment: "Investimento, inovação e financiamento",
       dynamics: "Novas empresas e insolvências",
+      courts: "Tribunais",
+      safety: "Crime e segurança",
+      integrity: "Corrupção e evasão fiscal",
     },
     basis: { prev: "face ao período anterior", year: "num ano", ytd: "desde o início do ano" },
     basisShort: { prev: "no período", year: "num ano", ytd: "no ano" },
@@ -188,7 +191,7 @@ export const T = {
       outlook: "What the Government, Banco de Portugal and international institutions expect.",
       public: "The budget balance, debt, taxes, investment, EU funds and public contracts.",
       health: "Access to the National Health Service: family doctors, surgery and hospital appointments.",
-      justice: "How long the courts take, how many cases are waiting, and the crime the police record.",
+      justice: "How long the courts take and how many cases are waiting, the crime the police record, corruption and tax evasion.",
       productivity: "Where the gap to the European average comes from: productivity, hours worked and employment.",
       education: "The schooling of adults and of the young, and what pupils learn.",
       firms: "How big firms are and who runs them, investment and innovation, and the firms that open and close.",
@@ -196,12 +199,15 @@ export const T = {
       migration: "Who arrives, who leaves, and with what schooling.",
       inequality: "Household income, how it is shared, and who is left behind.",
     },
-    // Sub-headings of the firms section (tracking.toml `group`).
+    // Sub-headings of the firms and justice sections (tracking.toml `group`).
     groups: {
       size: "Size",
       owners: "Owners",
       investment: "Investment, innovation and finance",
       dynamics: "New firms and bankruptcies",
+      courts: "Courts",
+      safety: "Crime and safety",
+      integrity: "Corruption and tax evasion",
     },
     basis: { prev: "on the previous period", year: "on a year earlier", ytd: "since the start of the year" },
     basisShort: { prev: "on the period", year: "in a year", ytd: "this year" },

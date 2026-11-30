@@ -1,6 +1,7 @@
 """Values kept in a file of the data branch's reference/ folder, for figures no
 interface serves: court times from the EU Justice Scoreboard's yearly workbook,
-written by scripts/courts.py.
+written by scripts/courts.py, and the Eurobarometer's questions on corruption,
+written by scripts/eurobarometer.py.
 
 fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "none", manual = true }
 
@@ -15,6 +16,8 @@ series only.
 The court figures come with no European average and no caseloads to weight
 one, so ref = "EAMED" draws the median of the euro area's members (the 21 of
 2026) that have a value, in the years that cover at least MEMBERS_SHARE of them.
+A table that holds the source's own euro-area figure under "EA" draws it with
+ref = "EA".
 """
 
 import statistics
@@ -50,14 +53,15 @@ def fetch(series, geos):
     if series.freq != "A":
         raise ValueError(f"{series.id}: reference tables are annual")
     ref = spec.get("ref", "none")
-    if ref not in ("none", "EAMED"):
-        raise ValueError(f"{series.id}: a reference table draws the euro area's median (EAMED) or nothing")
+    if ref not in ("none", "EAMED", "EA"):
+        raise ValueError(f"{series.id}: a reference table draws the euro area's median (EAMED), "
+                         "its own euro-area figure (EA) or nothing")
     table = _doc(spec).get(spec["table"])
     if not table:
         raise ValueError(f"{spec['file']}: no table [{spec['table']}]")
     # Countries the source does not cover (no separate administrative courts), as in eurostat.py.
     skip = set(spec.get("missing", []))
-    wanted = ["PT", *(g for g in geos if g not in skip and g != ref)]
+    wanted = ["PT", *(g for g in geos if g not in skip and g != ref)] + (["EA"] if ref == "EA" else [])
     absent = [g for g in wanted if g not in table]
     if absent:
         raise ValueError(f"{spec['file']} [{spec['table']}]: no values for {absent}")

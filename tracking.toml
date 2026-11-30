@@ -1837,6 +1837,7 @@ fetch = { source = "eurostat", dataset = "hlth_silc_08", filters = { unit = "PC"
 [[series]]
 id = "courts_civil"
 section = "justice"
+group = "courts"
 name = { pt = "Justiça: processos cíveis e comerciais", en = "Courts: civil and commercial cases" }
 note = { pt = "Tempo estimado para resolver processos cíveis e comerciais contenciosos em primeira instância, em dias", en = "Estimated time needed to resolve litigious civil and commercial cases at first instance, in days" }
 measure = { pt = "dias, primeira instância", en = "days, first instance" }
@@ -1854,6 +1855,7 @@ fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "EA
 [[series]]
 id = "courts_admin"
 section = "justice"
+group = "courts"
 name = { pt = "Justiça: processos administrativos", en = "Courts: administrative cases" }
 note = { pt = "Tempo estimado para resolver processos administrativos em primeira instância, em dias", en = "Estimated time needed to resolve administrative cases at first instance, in days" }
 measure = { pt = "dias, primeira instância", en = "days, first instance" }
@@ -1870,6 +1872,7 @@ fetch = { source = "reference", file = "courts.toml", table = "administrative", 
 [[series]]
 id = "pending_cases"
 section = "justice"
+group = "courts"
 name = { pt = "Processos pendentes nos tribunais", en = "Cases pending in the courts" }
 note = { pt = "Processos pendentes nos tribunais judiciais de primeira instância no fim do trimestre", en = "Cases pending in the first-instance judicial courts at the end of the quarter" }
 measure = { pt = "processos pendentes", en = "pending cases" }
@@ -1885,6 +1888,7 @@ fetch = { source = "dgpj", table = "Tribunais/Judiciais1Instancia/JSON/GetMovime
 [[series]]
 id = "crimes_registered"
 section = "justice"
+group = "safety"
 name = { pt = "Crimes registados", en = "Recorded crime" }
 note = { pt = "Crimes participados às autoridades policiais em cada ano", en = "Crimes reported to the police each year" }
 measure = { pt = "crimes registados no ano", en = "crimes recorded in the year" }
@@ -1900,6 +1904,7 @@ fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrim
 [[series]]
 id = "homicide_rate"
 section = "justice"
+group = "safety"
 name = { pt = "Homicídios", en = "Homicides" }
 note = { pt = "Homicídios voluntários registados pela polícia, por 100 mil habitantes", en = "Intentional homicides recorded by the police, per 100,000 residents" }
 measure = { pt = "por 100 mil habitantes", en = "per 100,000 residents" }
@@ -1916,6 +1921,7 @@ fetch = { source = "eurostat", dataset = "crim_off_cat", filters = { iccs = "ICC
 [[series]]
 id = "road_deaths"
 section = "justice"
+group = "safety"
 name = { pt = "Mortes na estrada", en = "Road deaths" }
 note = { pt = "Mortos em acidentes de viação, até 30 dias após o acidente, por milhão de habitantes", en = "People killed in road accidents, within 30 days of the accident, per million residents" }
 measure = { pt = "por milhão de habitantes", en = "per million residents" }
@@ -1928,6 +1934,110 @@ topics = ["sinistralidade rodoviária", "acidentes de viação", "mortes na estr
 say = { pt = "a mortalidade na estrada", en = "road deaths" }
 explain = { pt = "As pessoas mortas em acidentes de viação em cada ano, contando quem morre até 30 dias depois do acidente, segundo o Eurostat; Maré divide-as pela população média do ano, e a área do euro soma as mortes e a população dos países membros. A estrada mata em Portugal muito mais do que os homicídios, e mais do que na maioria dos países da UE.", en = "People killed in road accidents each year, counting those who die within 30 days, from Eurostat; Maré divides them by the year's average population, and the euro area adds up its members' deaths and population. Roads kill far more people in Portugal than homicide does, and more than in most EU countries." }
 fetch = { source = "eurostat", dataset = "tran_sf_roadus", filters = { sex = "T", age = "TOTAL", pers_cat = "TOTAL", unit = "NR" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 1000000 }, ea = "members" }
+
+[[series]]
+id = "vat_gap"
+section = "justice"
+group = "integrity"
+name = { pt = "IVA por cobrar", en = "VAT compliance gap" }
+note = { pt = "IVA devido que não foi cobrado, em % do IVA teoricamente devido; o último ano é provisório", en = "VAT due that was not collected, as % of the total theoretical VAT liability; the latest year is provisional" }
+measure = { pt = "% do IVA devido", en = "% of VAT due" }
+unit = "pct"
+show = "level"
+freq = "A"
+# The Commission's VAT gap report comes out each December, with a provisional estimate for the year before.
+lag = 400
+compare = true
+topics = ["evasão fiscal", "fraude fiscal", "fraude no IVA", "economia paralela", "VAT gap", "tax evasion"]
+say = { pt = "a parte do IVA por cobrar", en = "the VAT compliance gap" }
+explain = { pt = "O IVA que devia ter entrado nos cofres do Estado e não entrou, em % do IVA que seria pago se todos cumprissem as regras, segundo as estimativas anuais da Comissão Europeia. Junta a fraude e a evasão às falências, aos erros e às dívidas que não se cobram, por isso não mede só a fraude; ainda assim, permite comparar entre países a parte do imposto que fica por pagar. O último ano é uma estimativa provisória. O gráfico começa em 2019: os valores anteriores que a Comissão publica não coincidem com os do seu relatório mais recente. A área do euro, calculada pelo Maré, soma o IVA por cobrar dos países membros e divide-o pelo IVA que deviam ter pago.", en = "The VAT that should have reached the state and did not, as % of the VAT that would be paid if everyone followed the rules, from the European Commission's annual estimates. It lumps fraud and evasion together with bankruptcies, errors and debts that go uncollected, so it does not measure fraud alone; still, it compares across countries the share of the tax that goes unpaid. The latest year is a provisional estimate. The chart starts in 2019: the earlier values the Commission publishes do not match those of its latest report. The euro area, computed by Maré, adds up its members' uncollected VAT and divides it by the VAT they owed." }
+fetch = { source = "taxud", dataset = "VAP_COMPL_GAP", filters = { UNIT = "MIO_EUR" }, share = { dim = "INDIC_VAT_COMPL_GAP", num = { VAT_COMPL_GAP = 1 }, den = { VTTL = 1 } }, ea = "members", since = "2019" }
+
+[[series]]
+id = "tax_crimes"
+section = "justice"
+group = "integrity"
+name = { pt = "Crimes fiscais registados", en = "Recorded tax crimes" }
+note = { pt = "Crimes fiscais registados pelas autoridades em cada ano, sobretudo abuso de confiança fiscal e fraude fiscal", en = "Tax crimes recorded by the authorities each year, mostly tax breach of trust and tax fraud" }
+measure = { pt = "crimes registados no ano", en = "crimes recorded in the year" }
+unit = "count"
+show = "level"
+freq = "A"
+lag = 150
+topics = ["crimes fiscais", "fraude fiscal", "abuso de confiança fiscal", "evasão fiscal", "tax fraud"]
+say = { pt = "o número de crimes fiscais registados", en = "recorded tax crimes" }
+explain = { pt = "Os crimes fiscais registados pelas autoridades em cada ano, segundo as estatísticas da justiça (DGPJ). A maior parte é abuso de confiança fiscal, quando uma empresa ou uma pessoa fica com o IVA ou o imposto que cobrou ou reteve em nome do Estado; o resto é sobretudo fraude fiscal. Mede a actividade de quem investiga, não quanta evasão há: mais crimes registados podem querer dizer mais evasão ou mais fiscalização.", en = "Tax crimes recorded by the authorities each year, from the justice statistics (DGPJ). Most are tax breach of trust, when a firm or a person keeps the VAT or tax it collected or withheld on the state's behalf; most of the rest is tax fraud. It measures the activity of investigators, not how much evasion there is: more recorded crimes may mean more evasion or more enforcement." }
+fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Legislação Avulsa", TipoCrimeN2 = "Fiscais", TipoCrimeN3 = "Total" }, value = "NumeroCrimes" }
+
+[[series]]
+id = "corruption_widespread"
+section = "justice"
+group = "integrity"
+name = { pt = "Corrupção: o que pensam os cidadãos", en = "Corruption as citizens see it" }
+note = { pt = "Inquiridos que acham a corrupção muito ou bastante generalizada no país, %", en = "Respondents who think corruption is very or fairly widespread in their country, %" }
+measure = { pt = "% dos inquiridos", en = "% of respondents" }
+unit = "pct"
+digits = 0
+show = "level"
+freq = "A"
+# The Special Eurobarometer on corruption comes out each June or July, its fieldwork early in the same year.
+lag = -150
+compare = true
+topics = ["corrupção", "percepção da corrupção", "Eurobarómetro", "corruption"]
+say = { pt = "a percepção da corrupção pelos cidadãos", en = "citizens' perception of corruption" }
+explain = { pt = "A percentagem das pessoas que, no Eurobarómetro Especial sobre a corrupção da Comissão Europeia, dizem que a corrupção é muito ou bastante generalizada no seu país, com cerca de mil entrevistas por país. Mede uma percepção, não a corrupção: as respostas reflectem também os casos nas notícias e a confiança nas instituições, e uma pequena variação de um ano para o outro pode ser do acaso da amostra. O inquérito faz-se todos os anos desde 2022; antes, a mesma pergunta foi feita em 2013, 2017 e 2019. A linha tracejada é a zona euro do inquérito.", en = "The share of people who tell the European Commission's Special Eurobarometer on corruption that corruption is very or fairly widespread in their country, from about a thousand interviews per country. It measures a perception, not corruption itself: answers also reflect the cases in the news and trust in institutions, and a small change from one year to the next may be sampling chance. The survey has run every year since 2022; before that, the same question was asked in 2013, 2017 and 2019. The dashed line is the survey's euro area." }
+aside = { pt = "Mas só {corruption_witnessed}% dizem ter vivido ou testemunhado um caso de corrupção nos 12 meses anteriores ao inquérito.", en = "Yet only {corruption_witnessed}% say they experienced or witnessed a case of corruption in the 12 months before the survey." }
+fetch = { source = "reference", file = "corruption.toml", table = "widespread", ref = "EA", manual = true }
+
+[[series]]
+id = "corruption_cpi"
+section = "justice"
+group = "integrity"
+name = { pt = "Corrupção: o que pensam os especialistas", en = "Corruption as experts see it" }
+note = { pt = "Índice de Percepção da Corrupção da Transparency International, de 0 (muito corrupto) a 100 (muito íntegro)", en = "Transparency International's Corruption Perceptions Index, from 0 (highly corrupt) to 100 (very clean)" }
+measure = { pt = "escala de 0 a 100", en = "scale of 0 to 100" }
+unit = "score"
+digits = 0
+show = "level"
+freq = "A"
+# Transparency International publishes the index each February; Eurostat copies it within weeks.
+lag = 120
+compare = true
+crossings = true
+topics = ["corrupção", "Transparência Internacional", "Transparency International", "percepção da corrupção", "corruption perceptions index"]
+say = { pt = "o Índice de Percepção da Corrupção", en = "the Corruption Perceptions Index" }
+explain = { pt = "O índice anual da Transparency International, uma organização não governamental, que resume numa nota de 0 (muito corrupto) a 100 (muito íntegro) as avaliações da corrupção no sector público feitas por especialistas e gestores de empresas, recolhidas por várias instituições. Mede percepções, não casos. A organização publica uma margem de erro para cada nota, e variações de um ou dois pontos de um ano para o outro podem ficar dentro dela. Os dados são os que o Eurostat publica, com a área do euro.", en = "Transparency International's annual index, from a non-governmental organisation, which sums up in a score from 0 (highly corrupt) to 100 (very clean) assessments of public-sector corruption by experts and business people, gathered by several institutions. It measures perceptions, not cases. The organisation publishes a margin of error for each score, and changes of one or two points from one year to the next may fall within it. The data are those Eurostat publishes, with the euro area." }
+fetch = { source = "eurostat", dataset = "sdg_16_50", filters = { unit = "SC" }, ea = "EA21" }
+
+[[series]]
+id = "corruption_inquiries"
+section = "justice"
+group = "integrity"
+name = { pt = "Inquéritos por corrupção", en = "Corruption inquiries" }
+note = { pt = "Inquéritos por crime de corrupção entrados na Polícia Judiciária em cada ano", en = "Inquiries into the crime of corruption received by the Polícia Judiciária each year" }
+measure = { pt = "inquéritos entrados no ano", en = "inquiries received in the year" }
+unit = "count"
+show = "level"
+freq = "A"
+lag = 150
+topics = ["corrupção", "Polícia Judiciária", "inquéritos", "corruption"]
+say = { pt = "o número de inquéritos por corrupção", en = "corruption inquiries" }
+explain = { pt = "Os inquéritos por crime de corrupção que entraram em cada ano na Polícia Judiciária, a polícia que investiga a corrupção e a criminalidade económica, segundo as estatísticas da justiça (DGPJ). Mede a actividade de investigação, não quanta corrupção há: um inquérito pode não dar acusação, e mais inquéritos podem querer dizer mais corrupção ou mais denúncias e investigação. As condenações por corrupção são poucas e variam muito de um ano para o outro com um só processo grande, por isso não se mostram.", en = "Inquiries into the crime of corruption received each year by the Polícia Judiciária, the police force that investigates corruption and economic crime, from the justice statistics (DGPJ). It measures investigative activity, not how much corruption there is: an inquiry may end without charges, and more inquiries may mean more corruption or more complaints and investigation. Convictions for corruption are few and swing widely from year to year with a single large case, so they are not shown." }
+fetch = { source = "dgpj", table = "Policias/PoliciaJudiciaria/JSON/GetMovimentoProcessosPorcrime", where = { TipoCrimeN1 = "(CP) Contra o Estado", TipoCrimeN2 = "Comet. exercício funções públicas", TipoCrimeN3 = "Corrupção" }, value = "Entrados" }
+
+# Read by the aside of corruption_widespread.
+[[series]]
+id = "corruption_witnessed"
+section = "justice"
+hide = true
+name = { pt = "Corrupção vivida ou testemunhada", en = "Corruption experienced or witnessed" }
+note = { pt = "Inquiridos que viveram ou testemunharam um caso de corrupção nos 12 meses anteriores, %", en = "Respondents who experienced or witnessed a case of corruption in the previous 12 months, %" }
+unit = "pct"
+digits = 0
+show = "level"
+freq = "A"
+lag = -150
+fetch = { source = "reference", file = "corruption.toml", table = "witnessed", manual = true }
 
 # ---------------------------------------------------------------- productivity
 

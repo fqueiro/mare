@@ -72,20 +72,23 @@ def page(spec: dict) -> str:
 
 
 def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict | None = None,
-          country: str = "geo", drop_flags: tuple = (), complete: float = 0, parts: bool = False) -> dict:
+          country: str = "geo", drop_flags: tuple = (), complete: float = 0, parts: bool = False,
+          url: str = URL, time: str = "time") -> dict:
     """{code: {period: value}} for the requested codes, one value per country and
     period; with a share and parts = True, {code: {period: (numerator,
-    denominator)}}. Other sources use it for Eurostat's population."""
+    denominator)}}. Other sources use it for Eurostat's population, and
+    mare/sources/taxud.py for the Commission's tax statistics, served in the same
+    format at another `url` with an upper-case `time` dimension."""
     params = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", SINCE[freq])]
     params += [(k, v) for k, v in filters.items()]
     params += [(country, g) for g in wanted]
-    js = net.get_json(URL + dataset, params)
+    js = net.get_json(url + dataset, params)
     if "error" in js:
         raise RuntimeError(f"Eurostat {dataset}: {js['error']}")
     ids, size = js["id"], js["size"]
     if country not in ids:
         raise ValueError(f"Eurostat {dataset}: no dimension {country!r}")
-    open_dims = {country, "time"} | ({share["dim"]} if share else set())
+    open_dims = {country, time} | ({share["dim"]} if share else set())
     loose = [d for d, n in zip(ids, size) if d not in open_dims and n != 1]
     if loose:
         raise ValueError(f"Eurostat {dataset}: filters leave {loose} open")
@@ -102,7 +105,7 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
     status = js.get("status", {})
 
     def at(g: str, t: str, cat: str | None = None) -> float | None:
-        k = pos[country][g] * stride[country] + pos["time"][t] * stride["time"]
+        k = pos[country][g] * stride[country] + pos[time][t] * stride[time]
         if cat is not None:
             k += pos[share["dim"]][cat] * stride[share["dim"]]
         v = values.get(str(k))
@@ -119,7 +122,7 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
     for g in wanted:
         obs = {}
         prev_den = None
-        for t in sorted(pos["time"]):
+        for t in sorted(pos[time]):
             if not share:
                 v = at(g, t)
             else:
@@ -139,7 +142,9 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
     return out
 
 
-def fetch(series, geos):
+def fetch(series, geos, url: str = URL, time: str = "time", country_dim: str = "geo"):
+    """The series' values by country. Another source served in Eurostat's format
+    (mare/sources/taxud.py) passes its own `url` and dimension names."""
     spec = series.fetch
     skip = set(spec.get("missing", []))
     unknown = skip - set(geos)
@@ -164,18 +169,20 @@ def fetch(series, geos):
     relative = spec.get("relative")
     extra = [m for m in geo.EA21 if m not in stored] if members else []
     wanted = list(stored) + ([relative] if relative and relative not in stored else []) + extra
-    country = spec.get("country", "geo")
+    country = spec.get("country", country_dim)
     merged: dict[str, dict] = {code: {} for code in wanted}
     for part in parts:
         got = table(part["dataset"], part.get("filters", {}), wanted, series.freq, part.get("share"), country,
-                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0), parts=members and not per)
+                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0), parts=members and not per,
+                    url=url, time=time)
         for code, obs in got.items():
             merged[code].update(obs)
     # With per, every value becomes k x value / denominator; the euro area built
     # from members adds up both sides first, as for a share.
     k = per["k"] if per else 100
     if per:
-        den = table(per["dataset"], per.get("filters", {}), list(merged), series.freq, country=country)
+        den = table(per["dataset"], per.get("filters", {}), list(merged), series.freq, country=country,
+                    url=url, time=time)
         pairs = {c: {p: (v, den[c][p]) for p, v in obs.items() if den[c].get(p)} for c, obs in merged.items()}
         merged = pairs if members else {c: {p: k * n / d for p, (n, d) in obs.items()} for c, obs in pairs.items()}
     if members:

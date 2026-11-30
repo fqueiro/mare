@@ -19,7 +19,7 @@ UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "tho
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "S", "A")
 # The sub-headings of a long section, in page order; their labels are in the site's i18n.
-GROUPS = ("size", "owners", "investment", "dynamics")
+GROUPS = ("size", "owners", "investment", "dynamics", "courts", "safety", "integrity")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
             "group", "aside", "crossings", "breaks", "min_obs")
