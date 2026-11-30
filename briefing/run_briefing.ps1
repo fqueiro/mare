@@ -1,6 +1,8 @@
-# The scheduled task "Mare Briefing": writes the day's briefing with `claude -p`
-# on the owner's subscription, checks it and, with -Publish, pushes it to the
-# data branch and starts the site's workflow (see mare/briefing.py).
+# The scheduled task "Mare Briefing", daily at 9:00 Lisbon time: writes the day's
+# briefing with `claude -p` on the owner's subscription, checks it and, with
+# -Publish, pushes it to the data branch and starts the site's workflow (see
+# mare/briefing.py). INE's and Banco de Portugal's 11:00 releases reach the next
+# day's briefing.
 #
 # Started hidden through windowless-launch.vbs; windowless-self.ps1 logs each run
 # to ~/.task-logs and records a failure when the briefing exits non-zero.
