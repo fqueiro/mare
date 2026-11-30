@@ -66,6 +66,12 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} por milhão` : `${n} per million`;
     case "times":
       return lang === "pt" ? `${n} vezes` : `${n} times`;
+    case "years":
+      return lang === "pt" ? `${n} anos` : `${n} years`;
+    case "per_woman":
+      return lang === "pt" ? `${n} filhos por mulher` : `${n} children per woman`;
+    case "per_k":
+      return lang === "pt" ? `${n} por mil habitantes` : `${n} per 1,000 residents`;
     default:
       return n;
   }
@@ -101,6 +107,9 @@ const AXIS: Record<string, Record<Lang, string>> = {
   score: { pt: "pontos", en: "points" },
   per_mn: { pt: "por milhão de habitantes", en: "per million inhabitants" },
   times: { pt: "vezes", en: "times" },
+  years: { pt: "anos", en: "years" },
+  per_woman: { pt: "filhos por mulher", en: "children per woman" },
+  per_k: { pt: "por mil habitantes", en: "per 1,000 residents" },
 };
 
 /** What a chart's vertical axis measures: the series' unit, or the change on a

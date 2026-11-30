@@ -361,6 +361,58 @@ say = { pt = "a parte renovável da electricidade consumida", en = "the renewabl
 explain = { pt = "A parte da electricidade abastecida a Portugal continental nos últimos 28 dias que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Passa de 100% quando a produção renovável excede o consumo e o excedente é exportado. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 28 days that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. It can pass 100% when renewable output exceeds domestic use and the surplus is exported. More renewables mean less imported fuel." }
 fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
 
+[[series]]
+id = "construction"
+section = "activity"
+name = { pt = "Produção na construção", en = "Construction output" }
+note = { pt = "Índice de produção na construção, corrigido de efeitos de calendário e de sazonalidade, base 2021 = 100", en = "Production in construction index, calendar and seasonally adjusted, 2021 = 100" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "index"
+show = "yoy"
+freq = "M"
+lag = 55
+compare = true
+topics = ["construção", "obras públicas", "sector da construção", "construction"]
+say = { pt = "a produção na construção", en = "construction output" }
+explain = { pt = "O volume de obras feitas pelas empresas de construção, em edifícios e em engenharia civil (estradas, ferrovia, redes), corrigido de efeitos de calendário e de sazonalidade, segundo o Eurostat. Mostra-se a variação homóloga, face ao mesmo mês do ano anterior, em %. A construção segue o investimento em habitação e em obras públicas, incluindo as pagas pelo PRR, e reage depressa aos juros.", en = "The volume of work done by construction firms, on buildings and civil engineering (roads, rail, networks), calendar and seasonally adjusted, from Eurostat. The figure is the change on the same month a year earlier, in %. Construction follows investment in housing and public works, including those paid for by the Recovery and Resilience Plan, and responds quickly to interest rates." }
+fetch = { source = "eurostat", dataset = "sts_copr_m", filters = { indic_bt = "PRD", nace_r2 = "F", s_adj = "SCA", unit = "I21" }, ea = "EA21", missing = ["EL", "LT", "EE"] }
+
+[[series]]
+id = "bankruptcies"
+section = "activity"
+name = { pt = "Insolvências de empresas", en = "Business bankruptcies" }
+note = { pt = "Índice das declarações de insolvência de empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of business bankruptcy declarations, seasonally adjusted, 2019 average = 100" }
+measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
+unit = "index"
+show = "level"
+freq = "Q"
+lag = 60
+compare = true
+topics = ["insolvências", "insolvência", "falências", "insolvency", "bankruptcies"]
+say = { pt = "as insolvências de empresas", en = "business bankruptcies" }
+refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
+explain = { pt = "O número de empresas declaradas insolventes pelos tribunais em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. As moratórias e os apoios de 2020 e 2021 adiaram muitas insolvências, por isso a base de 2021 do Eurostat exagera as subidas seguintes; Maré muda a base para 2019. O índice compara a evolução de cada país, não o número de insolvências entre países.", en = "The number of firms declared insolvent by the courts each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Moratoria and support in 2020 and 2021 delayed many insolvencies, so Eurostat's 2021 base exaggerates the rises that followed; Maré moves the base to 2019. The index compares each country's trend, not the number of insolvencies across countries." }
+# Eurostat's series for CZ, EL, FI, HU and SE start in 2020-21, after the 2019 base.
+fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "BKRT", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["CZ", "EL", "FI", "HU", "SE"] }
+
+[[series]]
+id = "registrations"
+section = "activity"
+name = { pt = "Novas empresas", en = "New businesses" }
+note = { pt = "Índice dos registos de novas empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of new business registrations, seasonally adjusted, 2019 average = 100" }
+measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
+unit = "index"
+show = "level"
+freq = "Q"
+lag = 60
+compare = true
+topics = ["criação de empresas", "novas empresas", "constituição de empresas", "business registrations", "new businesses"]
+say = { pt = "o registo de novas empresas", en = "new business registrations" }
+refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
+explain = { pt = "O número de empresas novas registadas em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. Muitas empresas novas são pequenas e algumas nunca chegam a ter actividade, por isso o índice mede a vontade de criar empresas mais do que o investimento. O Eurostat usa a base de 2021; Maré muda-a para 2019, como nas insolvências.", en = "The number of new firms registered each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Many new firms are small and some never trade, so the index measures the drive to start firms more than investment. Eurostat uses a 2021 base; Maré moves it to 2019, as for bankruptcies." }
+# Eurostat's series for EL, FI, HU and SE start in 2020-21, after the 2019 base.
+fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "REG", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["EL", "FI", "HU", "SE"] }
+
 # ---------------------------------------------------------------- labour
 
 [[series]]
@@ -509,6 +561,23 @@ topics = ["salário mínimo", "salários", "rendimentos", "minimum wage", "wages
 say = { pt = "o salário mínimo em percentagem do mediano", en = "the minimum wage as a share of the median wage" }
 explain = { pt = "O salário mínimo mensal em % do ganho bruto mensal mediano (o do trabalhador a meio da distribuição salarial), na indústria, construção e serviços, segundo o Eurostat, por ano. Um valor mais alto significa um salário mínimo mais próximo do salário típico. É a forma habitual de comparar o nível do salário mínimo entre países.", en = "The monthly minimum wage as a % of median gross monthly earnings (the pay of the worker in the middle of the pay scale), in industry, construction and services, yearly, from Eurostat. A higher value means the minimum wage is closer to typical pay. It is the usual way to compare minimum wages across countries." }
 fetch = { source = "eurostat", dataset = "earn_mw_avgr2", filters = { unit = "PC", nace_r2 = "B-S", indic_se = "MMW_MED_ME_PP" } }
+
+[[series]]
+id = "employment_expectations"
+section = "labour"
+name = { pt = "Expectativas de emprego", en = "Employment expectations" }
+note = { pt = "Indicador de expectativas de emprego da Comissão Europeia, corrigido de sazonalidade, média de longo prazo = 100", en = "European Commission Employment Expectations Indicator, seasonally adjusted, long-term average = 100" }
+measure = { pt = "índice, média = 100", en = "index, average = 100" }
+unit = "index"
+show = "level"
+freq = "M"
+lag = 10
+compare = true
+topics = ["expectativas de emprego", "contratações", "intenções de contratação", "hiring", "employment expectations"]
+say = { pt = "as expectativas de emprego", en = "employment expectations" }
+refs = [{ value = 100, label = { pt = "Média de longo prazo", en = "Long-term average" } }]
+explain = { pt = "Um índice das intenções de contratação das empresas da indústria, dos serviços, do comércio e da construção para os três meses seguintes, nos inquéritos mensais da Comissão Europeia, que o INE faz em Portugal. É calculado para que a média de longo prazo de cada país seja 100: acima de 100, mais empresas do que o habitual esperam contratar. Antecipa o emprego, mas é uma intenção, não uma contagem.", en = "An index of the hiring plans of firms in industry, services, retail and construction for the next three months, from the European Commission's monthly surveys, which INE runs in Portugal. It is scaled so that each country's long-term average is 100: above 100, more firms than usual expect to hire. It leads employment, but it records intentions, not jobs." }
+fetch = { source = "eurostat", dataset = "ei_bsee_m_r2", filters = { indic = "BS-EEI-I", s_adj = "SA", unit = "INX" }, ea = "EA21" }
 
 # ---------------------------------------------------------------- prices
 
@@ -879,6 +948,38 @@ say = { pt = "a taxa de juro dos novos créditos à habitação", en = "the inte
 explain = { pt = "A taxa de juro média acordada nos novos empréstimos à habitação do mês, anualizada, em %, sem renegociações. É a taxa do contrato, sem comissões nem seguros, por isso fica abaixo da TAEG. Acompanha os juros de mercado, como a Euribor, a que muitos créditos à habitação em Portugal estão indexados.", en = "The average interest rate agreed on new loans for house purchase in the month, annualised, in %, excluding renegotiations. It is the contract rate, without fees or insurance, so it is below the APR (TAEG). It moves with market rates such as Euribor, to which many Portuguese mortgages are tied." }
 fetch = { source = "bpstat", series = 12748362 }
 
+[[series]]
+id = "housing_overburden"
+section = "housing"
+name = { pt = "Sobrecarga das despesas com a habitação", en = "Housing cost overburden" }
+note = { pt = "Pessoas em agregados que gastam mais de 40% do rendimento disponível com a habitação, % da população", en = "People in households spending more than 40% of disposable income on housing, % of the population" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["custo da habitação", "taxa de esforço", "acessibilidade da habitação", "housing costs", "housing affordability"]
+say = { pt = "a sobrecarga das despesas com a habitação", en = "housing cost overburden" }
+explain = { pt = "A percentagem das pessoas que vivem em agregados cujas despesas com a habitação (renda ou juros do crédito, condomínio, água, electricidade, gás e outros combustíveis), descontados os subsídios, passam de 40% do rendimento disponível, segundo o inquérito às condições de vida do Eurostat. Em Portugal muitas famílias têm casa própria já paga, o que mantém a média baixa; a taxa não mostra o peso da habitação para quem arrenda ou compra casa agora.", en = "The share of people living in households whose housing costs (rent or mortgage interest, building charges, water, electricity, gas and other fuels), net of allowances, exceed 40% of disposable income, from Eurostat's survey of living conditions. In Portugal many households own their home outright, which keeps the average low; the rate does not show the burden on those renting or buying now." }
+fetch = { source = "eurostat", dataset = "ilc_lvho07a", filters = { unit = "PC", rskpovth = "TOTAL", age = "TOTAL", sex = "T" } }
+
+[[series]]
+id = "leaving_home"
+section = "housing"
+name = { pt = "Idade de saída de casa dos pais", en = "Age at leaving the parental home" }
+note = { pt = "Idade média estimada a que os jovens saem de casa dos pais, anos", en = "Estimated average age at which young people leave the parental household, years" }
+measure = { pt = "idade, anos", en = "age, years" }
+unit = "years"
+show = "level"
+freq = "A"
+lag = 150
+compare = true
+topics = ["sair de casa dos pais", "casa dos pais", "autonomia dos jovens", "leaving home"]
+say = { pt = "a idade de saída de casa dos pais", en = "the age at leaving the parental home" }
+explain = { pt = "A idade a que metade dos jovens já não vive em casa dos pais, estimada pelo Eurostat a partir do inquérito ao emprego. Depende do preço da habitação, dos salários e da estabilidade do emprego dos jovens, e também de hábitos que variam muito na Europa: nos países nórdicos sai-se de casa por volta dos 21 ou 22 anos, no Sul e em parte do Leste perto dos 30 ou depois.", en = "The age by which half of young people no longer live with their parents, estimated by Eurostat from the labour force survey. It depends on house prices, wages and how secure young people's jobs are, and on customs that differ widely across Europe: in the Nordic countries people leave home around 21 or 22, in the South and parts of the East near 30 or later." }
+fetch = { source = "eurostat", dataset = "yth_demo_030", filters = { unit = "AVG", sex = "T" }, ea = "EA21" }
+
 # ---------------------------------------------------------------- rates and markets
 
 [[series]]
@@ -1073,6 +1174,37 @@ say = { pt = "o rácio de crédito malparado", en = "the non-performing loan rat
 explain = { pt = "A parte dos empréstimos do sector bancário que são não produtivos, em termos brutos, antes de imparidades, em %: com mais de 90 dias de atraso ou com pagamento integral improvável. Um rácio mais alto significa mais devedores em dificuldade e menos margem dos bancos para emprestar. É um indicador central da saúde da banca.", en = "The share of the banking sector's loans that are non-performing, gross of provisions, in %: more than 90 days overdue or unlikely to be repaid in full. A higher ratio means more borrowers in trouble and less room for banks to lend. It is a key gauge of the health of the banking system." }
 fetch = { source = "bpstat", series = 12504544 }
 
+[[series]]
+id = "household_saving"
+section = "markets"
+name = { pt = "Taxa de poupança das famílias", en = "Household saving rate" }
+note = { pt = "Poupança bruta das famílias, em % do rendimento disponível bruto, corrigida de sazonalidade", en = "Gross household saving, as % of gross disposable income, seasonally adjusted" }
+measure = { pt = "% do rendimento disponível", en = "% of disposable income" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 120
+compare = true
+topics = ["poupança das famílias", "taxa de poupança", "household saving", "saving rate"]
+say = { pt = "a taxa de poupança das famílias", en = "the household saving rate" }
+explain = { pt = "A parte do rendimento disponível das famílias que não é gasta em consumo, por trimestre, corrigida de sazonalidade, segundo as contas nacionais do Eurostat, que em Portugal são do INE. Subiu muito em 2020, quando os confinamentos travaram o consumo. A poupança das famílias portuguesas está entre as mais baixas da área do euro, o que lhes deixa menos margem perante uma perda de rendimento ou uma subida dos juros.", en = "The share of households' disposable income not spent on consumption, each quarter, seasonally adjusted, from Eurostat's national accounts, compiled by INE in Portugal. It jumped in 2020, when lockdowns held back spending. Portuguese households save less than most in the euro area, which leaves them less room when income falls or interest rates rise." }
+fetch = { source = "eurostat", dataset = "nasq_10_ki", filters = { na_item = "SRG_S14_S15", unit = "PC", s_adj = "SCA", sector = "S14_S15" }, ea = "EA21", missing = ["SK", "SI", "LT", "EE"] }
+
+[[series]]
+id = "savings_certificates"
+section = "markets"
+name = { pt = "Certificados de Aforro", en = "Savings certificates" }
+note = { pt = "Montante aplicado em Certificados de Aforro, sem juros capitalizados, fim do mês, mil milhões de euros", en = "Amount held in savings certificates, excluding capitalised interest, end of month, € billions" }
+measure = { pt = "montante, fim do mês", en = "amount, end of month" }
+unit = "eur_bn"
+show = "level"
+freq = "M"
+lag = 35
+topics = ["certificados de aforro", "certificados do tesouro", "IGCP", "savings certificates"]
+say = { pt = "o montante em Certificados de Aforro", en = "the amount held in savings certificates" }
+explain = { pt = "O capital que as famílias têm aplicado em Certificados de Aforro, a poupança do Estado vendida nos CTT e no AforroNet, no fim de cada mês, em mil milhões de euros, segundo o Banco de Portugal; os juros já capitalizados não estão incluídos. A procura segue a diferença entre a taxa dos certificados, ligada à Euribor, e a dos depósitos bancários. Para o Estado, é dívida pública detida directamente pelas famílias.", en = "The capital households hold in savings certificates, the state savings product sold at post offices (CTT) and online (AforroNet), at the end of each month, in € billions, from Banco de Portugal; interest already capitalised is not included. Demand follows the gap between the certificates' rate, linked to Euribor, and what bank deposits pay. For the state, it is public debt held directly by households." }
+fetch = { source = "bpstat", series = 12561438, scale = 0.001 }
+
 # ---------------------------------------------------------------- public finances
 
 [[series]]
@@ -1159,6 +1291,38 @@ topics = ["execução orçamental", "saldo orçamental", "excedente", "défice",
 say = { pt = "o saldo orçamental acumulado no ano", en = "the year-to-date budget balance" }
 explain = { pt = "O saldo das administrações públicas em contabilidade pública (óptica de caixa): dinheiro recebido menos dinheiro pago desde Janeiro, em milhões de euros. O total recomeça em cada Janeiro, por isso compara-se com o mesmo mês do ano anterior. Sai todos os meses, mas regista os pagamentos quando são feitos, ao contrário das contas nacionais usadas nas regras europeias.", en = "The general government balance on a cash basis (public accounts): money received minus money paid out since January, in € million. The total restarts every January, so it is compared with the same month a year earlier. It comes out monthly, but records payments when made, unlike the national accounts used in EU rules." }
 fetch = { source = "bpstat", series = 12560943 }
+
+[[series]]
+id = "tax_burden"
+section = "public"
+name = { pt = "Carga fiscal", en = "Tax burden" }
+note = { pt = "Impostos e contribuições sociais efectivas obrigatórias, em % do PIB", en = "Taxes and compulsory actual social contributions, as % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 320
+compare = true
+topics = ["carga fiscal", "receita fiscal", "tax burden", "tax revenue"]
+say = { pt = "a carga fiscal", en = "the tax burden" }
+explain = { pt = "Os impostos (sobre a produção e as importações, como o IVA, sobre o rendimento e o património, e sobre o capital) e as contribuições sociais efectivas obrigatórias, menos o que é liquidado mas não se espera cobrar, em percentagem do PIB, segundo o Eurostat. É o conceito de carga fiscal do INE. Uma carga mais baixa não quer dizer que cada pessoa pague menos: depende também dos salários, da economia informal e de quem paga.", en = "Taxes (on production and imports, such as VAT, on income and wealth, and on capital) and compulsory actual social contributions, less amounts assessed but unlikely to be collected, as % of GDP, from Eurostat. It is INE's definition of the tax burden. A lower burden does not mean each person pays less: it also depends on wages, the informal economy and who pays." }
+fetch = { source = "eurostat", dataset = "gov_10a_taxag", filters = { unit = "PC_GDP", sector = "S13_S212", na_item = "D2_D5_D91_D61_M_D611V_D612_M_M_D613V_D614_M_D995" }, ea = "EA21" }
+
+[[series]]
+id = "public_investment"
+section = "public"
+name = { pt = "Investimento público", en = "Public investment" }
+note = { pt = "Formação bruta de capital fixo das administrações públicas, em % do PIB", en = "General government gross fixed capital formation, as % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 130
+compare = true
+topics = ["investimento público", "obras públicas", "public investment"]
+say = { pt = "o investimento público", en = "public investment" }
+explain = { pt = "O investimento das administrações públicas (Estado, regiões, autarquias e fundos) em estradas, ferrovia, hospitais, escolas, equipamento e software, em percentagem do PIB, segundo o Eurostat. Inclui o que é pago com fundos europeus, como o PRR. Em Portugal caiu muito com o programa de ajustamento e está abaixo do da área do euro todos os anos desde 2012.", en = "Investment by general government (central, regional and local government and social security funds) in roads, rail, hospitals, schools, equipment and software, as % of GDP, from Eurostat. It includes what EU funds pay for, such as the Recovery and Resilience Plan. In Portugal it fell sharply with the adjustment programme and has been below the euro area's every year since 2012." }
+fetch = { source = "eurostat", dataset = "gov_10a_main", filters = { unit = "PC_GDP", sector = "S13", na_item = "P51G" }, ea = "EA21" }
 
 # ---------------------------------------------------------------- external and convergence
 
@@ -1435,6 +1599,24 @@ topics = ["investimento", "empresas", "investment"]
 say = { pt = "o investimento das empresas", en = "business investment" }
 explain = { pt = "O investimento das empresas não financeiras em percentagem do valor que elas próprias geram, por ano, segundo o Eurostat. Exclui o Estado e as famílias, cujo investimento é sobretudo em habitação. Mede quanto do rendimento das empresas volta a ser aplicado em capital produtivo.", en = "Investment by non-financial corporations as a percentage of the value they themselves generate, yearly, from Eurostat. It excludes government and households, whose investment is mostly in housing. It measures how much of firms' income goes back into productive capital." }
 fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", sector = "S11", na_item = "IRG_S11" }, ea = "EA21" }
+
+[[series]]
+id = "rd_gdp"
+section = "longrun"
+group = "capital"
+name = { pt = "Investigação e desenvolvimento", en = "Research and development" }
+note = { pt = "Despesa em I&D das empresas, do Estado, do ensino superior e das instituições sem fins lucrativos, em % do PIB", en = "R&D spending by business, government, higher education and non-profit institutions, as % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 340
+compare = true
+topics = ["investigação e desenvolvimento", "I&D", "R&D", "research and development"]
+say = { pt = "a despesa em investigação e desenvolvimento", en = "R&D spending" }
+refs = [{ value = 3, label = { pt = "Meta da UE", en = "EU target" } }]
+explain = { pt = "A despesa em investigação e desenvolvimento feita no país, pelas empresas, pelo Estado, pelas universidades e politécnicos e por instituições sem fins lucrativos, em percentagem do PIB, segundo o Eurostat. A UE fixou como meta 3% do PIB. Mede o esforço, não o resultado: as patentes e o capital de risco, no grupo das empresas, mostram parte do que dele resulta.", en = "Spending on research and development carried out in the country, by business, government, universities and polytechnics and non-profit institutions, as % of GDP, from Eurostat. The EU's target is 3% of GDP. It measures effort, not results: patents and venture capital, in the firms group, show part of what comes of it." }
+fetch = { source = "eurostat", dataset = "rd_e_gerdtot", filters = { sectperf = "TOTAL", unit = "PC_GDP" }, ea = "EA21" }
 
 # Schooling by age group, Portugal against the EU, for the card that opens the
 # education group (site/src/components/EducationAge.astro); hidden.
@@ -1790,6 +1972,24 @@ explain = { pt = "O número de pessoas com 65 ou mais anos por cada 100 pessoas 
 fetch = { source = "eurostat", dataset = "demo_pjanind", filters = { indic_de = "OLDDEP1" }, ea = "EA21" }
 
 [[series]]
+id = "fertility"
+section = "longrun"
+group = "people"
+name = { pt = "Fecundidade", en = "Fertility" }
+note = { pt = "Índice sintético de fecundidade, filhos por mulher", en = "Total fertility rate, children per woman" }
+measure = { pt = "filhos por mulher", en = "children per woman" }
+unit = "per_woman"
+show = "level"
+freq = "A"
+lag = 450
+compare = true
+topics = ["natalidade", "fecundidade", "taxa de natalidade", "birth rate", "fertility rate"]
+say = { pt = "a fecundidade", en = "fertility" }
+refs = [{ value = 2.1, label = { pt = "Substituição das gerações", en = "Replacement level" } }]
+explain = { pt = "O número médio de filhos que uma mulher teria ao longo da vida se tivesse, em cada idade, a fecundidade observada nesse ano, segundo o Eurostat. São precisos cerca de 2,1 filhos por mulher para que cada geração substitua a anterior sem migrações. O Eurostat deixou de publicar o valor da área do euro e da UE depois de 2021, por isso o gráfico não tem linha de referência.", en = "The average number of children a woman would have over her life if she had, at each age, the fertility observed that year, from Eurostat. About 2.1 children per woman are needed for each generation to replace the one before without migration. Eurostat stopped publishing the euro-area and EU values after 2021, so the chart has no reference line." }
+fetch = { source = "eurostat", dataset = "demo_find", filters = { indic_de = "TOTFERRT" }, ref = "none" }
+
+[[series]]
 id = "exports_gdp"
 section = "longrun"
 group = "trade"
@@ -1987,6 +2187,22 @@ topics = ["emigração", "emigrantes", "emigration"]
 say = { pt = "a emigração", en = "emigration" }
 explain = { pt = "O número de pessoas que deixaram de residir em Portugal durante o ano para viver no estrangeiro, segundo o Eurostat, com dados do INE. Inclui portugueses que emigram e estrangeiros que partem. A série começa em 2021 pela mesma razão que a da imigração: de 2020 para 2021 os valores mais do que quadruplicam, sem quebra assinalada pelo Eurostat.", en = "The number of people who stopped living in Portugal during the year to live abroad, from Eurostat, with data from INE. It includes Portuguese who emigrate and foreigners who leave. The series starts in 2021 for the same reason as immigration's: from 2020 to 2021 the figures more than quadruple, with no break marked by Eurostat." }
 fetch = { source = "eurostat", dataset = "migr_emi2", filters = { unit = "NR", sex = "T", agedef = "COMPLET", age = "TOTAL" }, scale = 0.001, since = "2021" }
+
+[[series]]
+id = "work_permits"
+section = "migration"
+name = { pt = "Autorizações de residência para trabalhar", en = "Residence permits for work" }
+note = { pt = "Primeiras autorizações de residência emitidas a cidadãos de fora da UE por motivo de trabalho, por mil habitantes", en = "First residence permits issued to non-EU citizens for work, per 1,000 residents" }
+measure = { pt = "por mil habitantes", en = "per 1,000 residents" }
+unit = "per_k"
+show = "level"
+freq = "A"
+lag = 340
+compare = true
+topics = ["autorizações de residência", "manifestação de interesse", "vistos de trabalho", "residence permits", "work visas"]
+say = { pt = "as autorizações de residência para trabalhar", en = "residence permits for work" }
+explain = { pt = "As primeiras autorizações de residência que cada país emitiu num ano a cidadãos de fora da UE para trabalhar, por mil habitantes, segundo o Eurostat; as renovações não contam. Conta autorizações emitidas, não chegadas: em Portugal, nos últimos anos, muitas foram dadas a pessoas que já viviam e trabalhavam no país à espera de regularização, incluindo os processos em atraso que a AIMA tratou a partir de 2024. Um ano com muitas autorizações pode reflectir mais a capacidade de resposta dos serviços do que a imigração desse ano.", en = "The first residence permits each country issued in a year to non-EU citizens for work, per 1,000 residents, from Eurostat; renewals do not count. It counts permits issued, not arrivals: in Portugal, in recent years, many went to people already living and working in the country while they waited to be regularised, including the backlog AIMA worked through from 2024. A year with many permits may say more about how fast the services processed them than about that year's immigration." }
+fetch = { source = "eurostat", dataset = "migr_resfirst", filters = { reason = "EMP", duration = "TOTAL", citizen = "TOTAL", unit = "PER" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 1000 }, ea = "members" }
 
 # ---------------------------------------------------------------- events
 

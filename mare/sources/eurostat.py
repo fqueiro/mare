@@ -15,9 +15,9 @@ Optional keys:
               composition "EA" (tables rebuilt in 2026 often carry only "EA21");
               its values are stored under "EA" all the same. ea = "members"
               builds the euro area from its members (Eurostat's EA21) for a
-              table that has none, which only a share allows: the members'
-              numerators added up over their denominators added up, in the
-              periods that cover at least MEMBERS_SHARE of the members
+              table that has none, which only a share or a per ratio allows:
+              the members' numerators added up over their denominators added
+              up, in the periods that cover at least MEMBERS_SHARE of the members
     ref_code  the code to request for the reference when it is neither of those;
               stored under the ref's key
     missing   comparator countries the table does not publish; they are not
@@ -33,6 +33,12 @@ Optional keys:
               category is left out
     relative  an aggregate ("EU27_2020") that every country's value is divided
               by, period by period, times 100: median income as a % of the EU's
+    per       { dataset, filters, k }: every country's value divided by its value
+              in that table for the same period, times k; first permits over
+              the population, k = 1000, give permits per 1,000 residents
+    rebase    a year ("2019"): every country's index divided by its own mean
+              over that year's periods, times 100. A comparator without that
+              year fails the fetch; list it in missing
     scale     a factor applied to every value (0.001 writes counts in thousands)
     shift     whole years added to annual periods: -1 dates an income survey by
               the year whose income it records
@@ -140,9 +146,10 @@ def fetch(series, geos):
         raise ValueError(f"{series.id}: missing lists {sorted(unknown)}, which are not comparators")
     ref = spec.get("ref", "EA")
     parts = spec.get("parts") or [{k: spec[k] for k in ("dataset", "filters", "share") if k in spec}]
+    per = spec.get("per")
     members = ref == "EA" and spec.get("ea") == "members" and "EA" in geos
-    if members and not all("share" in p for p in parts):
-        raise ValueError(f"{series.id}: ea = \"members\" builds the euro area for shares only")
+    if members and not (per or all("share" in p for p in parts)):
+        raise ValueError(f"{series.id}: ea = \"members\" builds the euro area for shares and per ratios only")
     # The codes requested, and the key each is stored under.
     stored = {}
     for g in ["PT", *(g for g in geos if g not in skip)]:
@@ -160,21 +167,36 @@ def fetch(series, geos):
     merged: dict[str, dict] = {code: {} for code in wanted}
     for part in parts:
         got = table(part["dataset"], part.get("filters", {}), wanted, series.freq, part.get("share"), country,
-                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0), parts=members)
+                    tuple(spec.get("drop_flags", [])), spec.get("complete", 0), parts=members and not per)
         for code, obs in got.items():
             merged[code].update(obs)
+    # With per, every value becomes k x value / denominator; the euro area built
+    # from members adds up both sides first, as for a share.
+    k = per["k"] if per else 100
+    if per:
+        den = table(per["dataset"], per.get("filters", {}), list(merged), series.freq, country=country)
+        pairs = {c: {p: (v, den[c][p]) for p, v in obs.items() if den[c].get(p)} for c, obs in merged.items()}
+        merged = pairs if members else {c: {p: k * n / d for p, (n, d) in obs.items()} for c, obs in pairs.items()}
     if members:
         ea = {}
         for p in sorted({p for m in geo.EA21 for p in merged[m]}):
             have = [m for m in geo.EA21 if p in merged[m]]
             if len(have) >= MEMBERS_SHARE * len(geo.EA21):
-                ea[p] = 100 * sum(merged[m][p][0] for m in have) / sum(merged[m][p][1] for m in have)
-        merged = {c: {p: 100 * n / d for p, (n, d) in obs.items()} for c, obs in merged.items()}
+                ea[p] = k * sum(merged[m][p][0] for m in have) / sum(merged[m][p][1] for m in have)
+        merged = {c: {p: k * n / d for p, (n, d) in obs.items()} for c, obs in merged.items()}
         merged["EA (members)"] = ea
         stored["EA (members)"] = "EA"
     if relative:
         base = merged[relative]
         merged = {c: {p: 100 * v / base[p] for p, v in obs.items() if base.get(p)} for c, obs in merged.items()}
+    rebase = spec.get("rebase")
+    if rebase:
+        for code in stored:
+            year = [v for p, v in merged[code].items() if p[:4] == rebase]
+            if not year:
+                raise ValueError(f"Eurostat {series.id}: {code} has no values in {rebase} to rebase on; list it in missing")
+            mean = sum(year) / len(year)
+            merged[code] = {p: 100 * v / mean for p, v in merged[code].items()}
     scale = spec.get("scale", 1)
     shift = spec.get("shift", 0)
     if shift and series.freq != "A":

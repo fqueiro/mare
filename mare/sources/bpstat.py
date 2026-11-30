@@ -1,10 +1,11 @@
 """Banco de Portugal's BPstat API.
 
-fetch = { source = "bpstat", series = <series id> }
+fetch = { source = "bpstat", series = <series id>, scale = 0.001 }
 
 The series id is the number in https://bpstat.bportugal.pt/serie/<id>. Its domain
 and dataset come from the series metadata; the observations come as JSON-stat,
-one value per reference date.
+one value per reference date. `scale` (optional) multiplies every value: 0.001
+writes a series published in € millions in € billions.
 """
 
 from .. import net, periods
@@ -36,8 +37,9 @@ def fetch(series, geos):
     other = [n for d, n in zip(js["id"], js["size"]) if d != "reference_date" and n != 1]
     if other or len(dates) != len(values):
         raise ValueError(f"BPstat series {sid}: shape {js['size']} does not hold one series")
+    scale = series.fetch.get("scale", 1)
     out = [
-        (periods.from_date(d, series.freq), float(v))
+        (periods.from_date(d, series.freq), scale * float(v))
         for d, v in zip(dates, values)
         if v is not None
     ]
