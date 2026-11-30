@@ -72,7 +72,7 @@ export function digitsFor(s: Series): number {
   // Market rates and spreads move in basis points, so they show two decimals.
   if ((s.unit === "pct" || s.unit === "pp") && (s.freq === "D" || s.freq === "W") && s.section === "markets") return 2;
   if (s.unit === "eur_l") return 3;
-  if (s.unit === "per_woman") return 2;
+  if (s.unit === "per_woman" || s.unit === "per_100k") return 2;
   if (RATE_UNITS.has(s.unit) || ["index", "eur_bn", "eur_mwh", "times", "years", "per_k"].includes(s.unit)) return 1;
   return 0;
 }
@@ -145,7 +145,7 @@ export function figure(s: Series): Figure | null {
       const ref = [...pt].reverse().find(([q]) => q.startsWith(prevYear));
       if (ref && ref[1] !== 0) deltas.push({ value: (v / ref[1] - 1) * 100, unit: "pct", basis: "ytd" });
     }
-  } else if (["days", "score", "times", "years", "per_woman", "per_k"].includes(s.unit)) {
+  } else if (["days", "score", "times", "years", "per_woman", "per_k", "per_100k"].includes(s.unit)) {
     // Court times, test scores, ratios, ages and rates per person move by their own unit. PISA's rounds
     // are three or four years apart, so a score is compared with the round before.
     if (s.unit === "score") {

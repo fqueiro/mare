@@ -23,7 +23,7 @@
 #             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh, days,
 #             score (test points), per_mn (per million inhabitants), times
 #             (a ratio, "4,9 vezes"), years, per_woman (children per woman),
-#             per_k (per 1,000 residents)
+#             per_k (per 1,000 residents), per_100k (per 100,000 residents)
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
@@ -1647,6 +1647,52 @@ topics = ["morosidade", "pendências", "tribunais administrativos"]
 say = { pt = "o tempo de resolução dos processos administrativos", en = "the time to resolve administrative cases" }
 explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem. A linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear. The dashed line is the median of the euro-area countries with data, computed by Maré." }
 fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "EAMED", manual = true, missing = ["DK"] }
+
+[[series]]
+id = "pending_cases"
+section = "justice"
+name = { pt = "Processos pendentes nos tribunais", en = "Cases pending in the courts" }
+note = { pt = "Processos pendentes nos tribunais judiciais de primeira instância no fim do trimestre", en = "Cases pending in the first-instance judicial courts at the end of the quarter" }
+measure = { pt = "processos pendentes", en = "pending cases" }
+unit = "count"
+show = "level"
+freq = "Q"
+lag = 150
+topics = ["processos pendentes", "pendências", "tribunais", "court backlog"]
+say = { pt = "o número de processos pendentes", en = "the number of pending cases" }
+explain = { pt = "Os processos à espera de decisão nos tribunais judiciais de primeira instância (cíveis, penais, laborais e de família e menores) no fim de cada trimestre, segundo as estatísticas da justiça (DGPJ). Caíram de 1,55 milhões no fim de 2007 para pouco mais de 600 mil, sobretudo nos processos cíveis. Medem o trabalho que espera os tribunais, não quanto tempo demora cada processo, que os cartões ao lado mostram; não incluem os tribunais administrativos e fiscais.", en = "Cases awaiting a decision in the first-instance judicial courts (civil, criminal, labour, and family and juvenile) at the end of each quarter, from the justice statistics (DGPJ). They fell from 1.55 million at the end of 2007 to just over 600,000, mostly in civil cases. They measure the work waiting for the courts, not how long each case takes, which the cards beside show; they leave out the administrative and tax courts." }
+fetch = { source = "dgpj", table = "Tribunais/Judiciais1Instancia/JSON/GetMovimentoProcessos", where = { AreaProcessual = "Total" }, value = "Pendentes" }
+
+[[series]]
+id = "crimes_registered"
+section = "justice"
+name = { pt = "Crimes registados", en = "Recorded crime" }
+note = { pt = "Crimes participados às autoridades policiais em cada ano", en = "Crimes reported to the police each year" }
+measure = { pt = "crimes registados no ano", en = "crimes recorded in the year" }
+unit = "count"
+show = "level"
+freq = "A"
+lag = 150
+topics = ["criminalidade", "crimes registados", "criminalidade participada", "RASI", "recorded crime"]
+say = { pt = "o número de crimes registados", en = "recorded crime" }
+explain = { pt = "O número de crimes participados às autoridades policiais (GNR, PSP, Polícia Judiciária e outras) em cada ano, segundo as estatísticas da justiça (DGPJ). Mede o crime que chega ao conhecimento da polícia, não todo o crime: depende também da vontade das vítimas de apresentar queixa e da actividade policial, como as operações de fiscalização na estrada, que fazem subir os crimes de condução com álcool ou sem carta.", en = "The number of crimes reported to the police (GNR, PSP, Polícia Judiciária and others) each year, from the justice statistics (DGPJ). It measures the crime that comes to the police's attention, not all crime: it also depends on victims' willingness to report and on police activity, such as road checks, which raise the count of drink-driving and driving without a licence." }
+fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Total" }, value = "NumeroCrimes" }
+
+[[series]]
+id = "homicide_rate"
+section = "justice"
+name = { pt = "Homicídios", en = "Homicides" }
+note = { pt = "Homicídios voluntários registados pela polícia, por 100 mil habitantes", en = "Intentional homicides recorded by the police, per 100,000 residents" }
+measure = { pt = "por 100 mil habitantes", en = "per 100,000 residents" }
+unit = "per_100k"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["homicídio", "homicídios", "homicide"]
+say = { pt = "a taxa de homicídios", en = "the homicide rate" }
+explain = { pt = "Os homicídios voluntários registados pela polícia em cada ano, segundo o Eurostat, que reúne os números das polícias de cada país; Maré divide-os pela população média do ano, também do Eurostat, e a área do euro soma os homicídios e a população dos países membros. É a medida de crime violento mais comparável entre países, porque quase todos os homicídios chegam ao conhecimento da polícia; com números tão pequenos, a taxa de um país pequeno muda muito de um ano para o outro.", en = "Intentional homicides recorded by the police each year, from Eurostat, which gathers each country's police figures; Maré divides them by the year's average population, also from Eurostat, and the euro area adds up its members' homicides and population. It is the most comparable measure of violent crime across countries, since almost every homicide comes to police attention; with such small numbers, a small country's rate swings from year to year." }
+fetch = { source = "eurostat", dataset = "crim_off_cat", filters = { iccs = "ICCS0101", unit = "NR" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 100000 }, ea = "members" }
 
 # ---------------------------------------------------------------- productivity
 
