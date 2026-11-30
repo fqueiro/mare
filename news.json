@@ -1,100 +1,148 @@
 {
  "items": [
   {
-   "date": "2026-11-30T15:51:43Z",
+   "date": "2026-11-30T18:27:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Excedente aumenta para 4,4 mil milhões até outubro",
+   "url": "https://eco.sapo.pt/2026/11/30/excedente-aumenta-para-44-mil-milhoes-ate-outubro/"
+  },
+  {
+   "date": "2026-11-30T18:24:35Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Subsídio de desemprego. Valor máximo nos 1.388 euros em 2027",
-   "url": "https://observador.pt/2026/11/30/montante-maximo-do-subsidio-de-desemprego-deve-fixar-se-nos-1-38848-euros-em-2027-referencial-de-apoios-sociais-deve-subir-34/"
+   "title": "Sabemos lavar a roupa, mas sabemos cuidar dela?",
+   "url": "https://observador.pt/programas/brainstorming/sabemos-lavar-a-roupa-mas-sabemos-cuidar-dela/"
   },
   {
-   "date": "2026-11-30T15:39:24Z",
+   "date": "2026-11-30T18:22:57Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve. Consultas com atrasos no hospital de Santa Maria",
-   "url": "https://observador.pt/2026/11/30/em-dia-de-greve-no-hospital-de-santa-maria-consultas-atrasaram-mas-maioria-dos-utentes-foi-atendida/"
+   "title": "18h. Chega vai propor baixar idade da reforma em duas fases",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2201/"
   },
   {
-   "date": "2026-11-30T15:30:00Z",
+   "date": "2026-11-30T18:21:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Bolsa chinesa já tocou no fundo, diz Morgan Stanley",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-chinesa-ja-tocou-no-fundo-diz-morgan-stanley"
+   "title": "Excedente das contas públicas sobe para 4,4 mil milhões de euros até outubro",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/excedente-das-contas-publicas-sobe-para-4-4-mil-milhoes-de-euros-ate-outubro"
   },
   {
-   "date": "2026-11-30T15:28:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aprolep denuncia venda de leite abaixo do preço de produção",
-   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/aprolep-denuncia-venda-de-leite-abaixo-do-preco-de-producao"
-  },
-  {
-   "date": "2026-11-30T15:23:53Z",
+   "date": "2026-11-30T18:12:35Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Talento não tem idade, mas tem atitude",
-   "url": "https://observador.pt/especiais/talento-nao-tem-idade-mas-tem-atitude/"
+   "title": "PCP acusa PS de esconder que inviabilizou aumento de pensões",
+   "url": "https://observador.pt/2026/11/30/pcp-acusa-ps-de-esconder-que-inviabilizou-aumentos-das-pensoes-e-pede-ao-chega-que-nao-brinque-com-o-assunto/"
   },
   {
-   "date": "2026-11-30T15:23:28Z",
+   "date": "2026-11-30T18:08:52Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Taxa de desemprego recua em outubro",
-   "url": "https://observador.pt/2026/11/30/taxa-de-desemprego-recua-para-57-em-outubro-e-menor-do-que-ha-um-ano/"
+   "title": "O caminho das pedras do Orçamento até 1 de janeiro 2027",
+   "url": "https://observador.pt/programas/passos-pedidos/o-caminho-das-pedras-do-orcamento-ate-1-de-janeiro-2027/"
   },
   {
-   "date": "2026-11-30T15:00:00Z",
+   "date": "2026-11-30T18:04:17Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Menos impostos, um milhão de casas e aposta nas centrais nucleares. O plano de Feijóo para Espanha",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/menos-impostos-mais-centrais-nucleares-e-um-milhao-de-casas-o-plano-de-feijoo-para-espanha"
+   "title": "Arranca construção de polo industrial e logístico de 300 milhões em Benavente",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/arranca-construcao-de-polo-industrial-e-logistico-de-300-milhoes-em-benavente"
   },
   {
-   "date": "2026-11-30T14:59:12Z",
+   "date": "2026-11-30T18:00:28Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor a 12 meses já subiu 50%, mas o aumento da prestação da casa é menor",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/euribor-12-meses-ja-subiu-50-aumento-prestacao-casa-menor-2196760"
+  },
+  {
+   "date": "2026-11-30T17:51:18Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mercado livre de eletricidade ganha 5.562 clientes em setembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/mercado-livre-de-eletricidade-ganha-5-562-clientes-em-setembro"
+  },
+  {
+   "date": "2026-11-30T17:43:42Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Pessoas e atitude: o ingrediente invisível do sucesso",
-   "url": "https://observador.pt/programas/o-ingrediente-invisivel/pessoas-e-atitude-o-ingrediente-invisivel-do-sucesso/"
+   "title": "Ventura diz que parar idade da reforma custa até 100 milhões",
+   "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/"
   },
   {
-   "date": "2026-11-30T14:57:38Z",
+   "date": "2026-11-30T17:37:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
-   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos"
-  },
-  {
-   "date": "2026-11-30T14:56:35Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pessoas e atitude: o talento não tem idade",
-   "url": "https://observador.pt/programas/o-ingrediente-invisivel/pessoas-e-atitude-o-talento-nao-tem-idade/"
-  },
-  {
-   "date": "2026-11-30T14:45:59Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nicolas Sarkozy condenado a cinco anos de prisão efetiva",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/nicolas-sarkozy-condenado-a-cinco-anos-de-prisao-efetiva"
-  },
-  {
-   "date": "2026-11-30T14:44:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Regresso do apetite por IA leva Wall Street para território positivo",
+   "title": "Bolsas europeias apagam subidas. Stoxx 600 fecha novembro em queda e Ibex termina na linha d'água",
    "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+  },
+  {
+   "date": "2026-11-30T17:34:38Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicatos da TAP recebidos em Frankfurt pelo CEO da Lufthansa que prepara caminho para compra de 100%",
+   "url": "https://expresso.pt/economia/2026-11-30-sindicatos-da-tap-recebidos-em-frankfurt-pelo-ceo-da-lufthansa-que-prepara-caminho-para-compra-de-100-23e14ba1"
+  },
+  {
+   "date": "2026-11-30T17:30:52Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banco de Portugal mantém requisitos de almofadas aos sete maiores bancos",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-de-portugal-mantem-requisitos-de-almofadas-aos-sete-maiores-bancos"
+  },
+  {
+   "date": "2026-11-30T17:27:59Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro reúne-se com primeiro-ministro no Montijo durante Presidência Aberta",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-reune-se-com-primeiro-ministro-no-montijo-durante-presidencia-aberta"
+  },
+  {
+   "date": "2026-11-30T17:17:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“O Brasil nos manteve de pé”, diz pioneiro dos videogames da Atari e criador do E.T.",
+   "url": "https://www.publico.pt/2026/11/30/publico-brasil/noticia/brasil-manteve-pe-pioneiro-videogames-atari-criador-et-2196756"
+  },
+  {
+   "date": "2026-11-30T17:03:08Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicatos da TAP exigem garantias à Lufthansa",
+   "url": "https://observador.pt/2026/11/30/sindicatos-da-tap-reuniram-com-a-lufthansa-em-frankfurt-e-exigem-garantias-nos-contratos-sobre-emprego-e-futuro-da-companhia/"
+  },
+  {
+   "date": "2026-11-30T16:32:31Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lagarde despede-se do Parlamento Europeu e afasta compra de dívida do BCE para ajudar França",
+   "url": "https://eco.sapo.pt/2026/11/30/lagarde-despede-se-do-parlamento-europeu-e-afasta-compra-de-divida-do-bce-para-ajudar-franca/"
+  },
+  {
+   "date": "2026-11-30T16:02:37Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dedução específica do IRS sobe para 4.743,05 euros em 2027",
+   "url": "https://eco.sapo.pt/2026/11/30/deducao-especifica-do-irs-sobe-para-4-74305-euros-em-2027/"
   },
   {
    "date": "2026-11-30T14:32:31Z",
@@ -169,110 +217,6 @@
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/maioria-pensoes-aumenta-34-2027-2196769"
   },
   {
-   "date": "2026-11-30T11:45:16Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação desacelera em Novembro com queda do preço dos combustíveis",
-   "url": "https://www.publico.pt/2026/11/30/economia/noticia/inflacao-desacelera-novembro-queda-preco-combustiveis-2196768"
-  },
-  {
-   "date": "2026-11-30T11:18:22Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação abranda para 3,4% em novembro com descida de combustíveis e hotéis",
-   "url": "https://eco.sapo.pt/2026/11/30/inflacao-abranda-para-34-em-novembro-com-descida-de-combustiveis-e-hoteis/"
-  },
-  {
-   "date": "2026-11-30T11:13:46Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Habitação: nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
-   "url": "https://www.publico.pt/2026/11/30/economia/noticia/habitacao-nove-municipios-agravaram-imi-07-predios-urbanos-2025-2196719"
-  },
-  {
-   "date": "2026-11-30T11:10:52Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxa de desemprego aumenta ligeiramente entre setembro e outubro",
-   "url": "https://eco.sapo.pt/2026/11/30/taxa-de-desemprego-aumenta-ligeiramente-entre-setembro-e-outubro/"
-  },
-  {
-   "date": "2026-11-30T11:09:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "INE revê em alta crescimento da economia no terceiro trimestre",
-   "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Overnight stays recorded the largest growth since July 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -311,46 +255,6 @@
    "lang": "pt",
    "title": "OPEP+ mantém inalterada oferta de petróleo nos primeiros meses de 2027",
    "url": "https://expresso.pt/economia/2026-11-29-opep--mantem-inalterada-oferta-de-petroleo-nos-primeiros-meses-de-2027-5067a83f"
-  },
-  {
-   "date": "2026-11-29T17:53:21Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Candidatos à privatização da SATA, cuja identidade é desconhecida, com mais tempo para avançarem com proposta",
-   "url": "https://expresso.pt/economia/2026-11-29-candidatos-a-privatizacao-da-sata-cuja-identidade-e-desconhecida-com-mais-tempo-para-avancarem-com-proposta-82a07d6e"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no comércio aumentaram 4,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover increased 4.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-26T10:55:00Z",
@@ -481,5 +385,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-09112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }
