@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-11-30T10:03:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bons ventos económicos de Espanha?",
+   "url": "https://eco.sapo.pt/opiniao/bons-ventos-economicos-de-espanha/"
+  },
+  {
+   "date": "2026-11-30T10:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolsa de Madrid chegou a saltar 1,5% após viragem à direita nas eleições. Europa com dia positivo",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+  },
+  {
+   "date": "2026-11-30T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Azeite a 4,5 euros é um preço justo para o setor\", diz CEO da Sovena",
+   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/azeite-a-4-5-euros-e-um-preco-justo-para-o-setor-diz-ceo-da-sovena"
+  },
+  {
    "date": "2026-11-30T09:39:28Z",
    "source": "ECO",
    "kind": "press",
@@ -23,14 +47,6 @@
    "lang": "pt",
    "title": "Apesar do apagão, SIRESP esteve 99,8% operacional em 2025",
    "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/apesar-do-apagao-siresp-esteve-99-8-operacional-em-2025"
-  },
-  {
-   "date": "2026-11-30T09:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Petróleo sobe e aproxima-se dos 92 dólares. Euro a caminho da sexta semana de quedas",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
   },
   {
    "date": "2026-11-30T09:15:00Z",
@@ -63,14 +79,6 @@
    "lang": "pt",
    "title": "Isaltino é apenas mais um populista na política",
    "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/isaltino-e-apenas-mais-um-populista-na-politica/"
-  },
-  {
-   "date": "2026-11-30T08:40:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Impacto das greves no privado subiu para níveis da troika",
-   "url": "https://www.jornaldenegocios.pt/economia/emprego/lei-laboral/detalhe/impacto-das-greves-no-privado-subiu-para-niveis-da-troika"
   },
   {
    "date": "2026-11-30T08:31:19Z",
@@ -185,14 +193,6 @@
    "url": "https://expresso.pt/economia/2026-11-29-candidatos-a-privatizacao-da-sata-cuja-identidade-e-desconhecida-com-mais-tempo-para-avancarem-com-proposta-82a07d6e"
   },
   {
-   "date": "2026-11-29T08:28:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "S&P revê outlook da França para negativo",
-   "url": "https://eco.sapo.pt/2026/11/29/sp-reve-outlook-da-franca-para-negativo/"
-  },
-  {
    "date": "2026-11-29T07:35:00Z",
    "source": "Público",
    "kind": "press",
@@ -245,14 +245,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Vendas no comércio aumentaram 4,0%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
   },
@@ -260,9 +252,9 @@
    "date": "2026-11-27T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "en",
-   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
+   "lang": "pt",
+   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-27T11:00:00Z",
@@ -271,6 +263,14 @@
    "lang": "en",
    "title": "Trade turnover increased 4.0%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-27T09:30:00Z",
@@ -325,16 +325,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
+   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-23T11:00:00Z",
