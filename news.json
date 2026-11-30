@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays recorded the largest growth since July 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Direct investment: statistical press release – September 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
+  },
+  {
    "date": "2026-11-30T10:40:58Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -273,22 +345,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-11-27T09:30:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Indicador de confiança dos Consumidores aumenta e indicador de clima económico estabiliza",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770299984&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T09:30:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Consumer confidence indicator increases and economic climate indicator stabilizes",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-26T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -303,54 +359,6 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3217"
-  },
-  {
-   "date": "2026-11-25T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Avaliação da habitação aumentou 12,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296433&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-25T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank appraisals on housing increased 12.7% year-on-year",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Energy intensity decreased by 6.7% and energy dependency fell to 61.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771937086&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2024, forestry and logging industry GVA decreased by 3.7% in volume and 7.7% in value. Timber removals accounted for 86.8% of net increment of timber",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771936613&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-23T10:55:00Z",
@@ -462,14 +470,6 @@
    "kind": "official",
    "lang": "pt",
    "title": "Inflação em Portugal",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
-  },
-  {
-   "date": "2026-11-12T16:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Inflation in Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
