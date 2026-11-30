@@ -540,7 +540,7 @@ measure = { pt = "% dos postos de trabalho", en = "% of jobs" }
 unit = "pct"
 show = "level"
 freq = "Q"
-lag = 86
+lag = 180
 compare = true
 topics = ["vagas", "emprego", "mercado de trabalho", "falta de trabalhadores", "job vacancies", "labour shortages"]
 say = { pt = "a taxa de vagas de emprego", en = "the job vacancy rate" }
