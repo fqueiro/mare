@@ -594,6 +594,23 @@ refs = [{ value = 100, label = { pt = "Média de longo prazo", en = "Long-term a
 explain = { pt = "Um índice das intenções de contratação das empresas da indústria, dos serviços, do comércio e da construção para os três meses seguintes, nos inquéritos mensais da Comissão Europeia, que o INE faz em Portugal. É calculado para que a média de longo prazo de cada país seja 100: acima de 100, mais empresas do que o habitual esperam contratar. Antecipa o emprego, mas é uma intenção, não uma contagem.", en = "An index of the hiring plans of firms in industry, services, retail and construction for the next three months, from the European Commission's monthly surveys, which INE runs in Portugal. It is scaled so that each country's long-term average is 100: above 100, more firms than usual expect to hire. It leads employment, but it records intentions, not jobs." }
 fetch = { source = "eurostat", dataset = "ei_bsee_m_r2", filters = { indic = "BS-EEI-I", s_adj = "SA", unit = "INX" }, ea = "EA21" }
 
+[[series]]
+id = "strike_notices"
+section = "labour"
+name = { pt = "Avisos prévios de greve", en = "Strike notices" }
+note = { pt = "Avisos prévios de greve comunicados à DGERT desde o início do ano", en = "Strike notices filed with DGERT since the start of the year" }
+measure = { pt = "desde o início do ano", en = "since the start of the year" }
+unit = "count"
+show = "ytd"
+freq = "M"
+lag = 45
+topics = ["greve", "greves", "pré-aviso de greve", "aviso prévio de greve", "strike", "strikes"]
+say = { pt = "os avisos prévios de greve", en = "strike notices" }
+explain = { pt = "O número de avisos prévios de greve comunicados à DGERT, a direcção-geral do Ministério do Trabalho, desde o início de cada ano, segundo os seus relatórios mensais; compara-se com o mesmo mês do ano anterior. Um aviso não quer dizer que a greve se fez, nem quantas pessoas pararam: uma greve longa ou nacional conta tanto como uma de um só dia numa empresa. Inclui as empresas públicas e as privadas; as greves na administração pública são registadas também pela DGAEP, e os relatórios não dizem se estão aqui contadas.", en = "The number of strike notices filed with DGERT, the Ministry of Labour's directorate, since the start of each year, from its monthly reports; it is compared with the same month a year earlier. A notice does not mean the strike took place, nor how many people stopped work: a long or national strike counts the same as a one-day strike at one firm. It covers state-owned and private firms; strikes in public administration are also registered by DGAEP, and the reports do not say whether they are counted here." }
+# DGERT's certificate chain is incomplete for Linux runners: fetched on the owner's machine.
+# The November 2024 report's table is an image, with no text to read.
+fetch = { source = "dgert", since = "2021-01", skip = ["2024-11"], runner = "local" }
+
 # ---------------------------------------------------------------- prices
 
 [[series]]
@@ -1354,6 +1371,22 @@ topics = ["fundos europeus", "Portugal 2030", "PT2030", "fundos de coesão", "EU
 say = { pt = "a parte dos fundos de coesão já paga", en = "the share of cohesion funds paid" }
 explain = { pt = "Quanto a Comissão Europeia já pagou aos programas da política de coesão de 2021 a 2027 (FEDER, Fundo de Coesão, FSE+ e Fundo para uma Transição Justa), em % do montante da UE previsto para eles, segundo a Cohesion Open Data da Comissão. Em Portugal, estes programas são o Portugal 2030, com cerca de 23 mil milhões de euros. Os pagamentos chegam à medida que os projectos apresentam despesa, por isso a percentagem sobe devagar nos primeiros anos e mostra o ritmo de execução; o período só fecha em 2029. Não inclui o PRR, que tem regras próprias.", en = "How much the European Commission has paid to the 2021–2027 cohesion policy programmes (ERDF, Cohesion Fund, ESF+ and Just Transition Fund), as % of the EU amount planned for them, from the Commission's Cohesion Open Data. In Portugal these programmes are Portugal 2030, worth about €23 billion. Payments arrive as projects declare spending, so the share rises slowly in the first years and shows the pace of execution; the period only closes in 2029. It leaves out the Recovery and Resilience Plan, which has its own rules." }
 fetch = { source = "cohesion", funds = ["ERDF", "CF", "ESF+", "JTF"] }
+
+[[series]]
+id = "direct_awards"
+section = "public"
+name = { pt = "Contratos por ajuste directo", en = "Contracts by direct award" }
+note = { pt = "Contratos publicados no Portal BASE adjudicados por ajuste directo, % dos contratos publicados no mês ao abrigo de um procedimento", en = "Contracts published on Portal BASE awarded directly, % of the contracts published in the month under a procurement procedure" }
+measure = { pt = "% dos contratos", en = "% of contracts" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 15
+topics = ["ajuste direto", "ajustes diretos", "ajuste directo", "contratação pública", "contratos públicos", "Portal BASE", "public procurement", "direct award"]
+say = { pt = "a parte dos contratos públicos por ajuste directo", en = "the share of public contracts awarded directly" }
+explain = { pt = "A parte dos contratos públicos publicados no Portal BASE em cada mês que foram adjudicados por ajuste directo, sem concurso nem consulta a várias empresas, em % do número de contratos feitos ao abrigo de um procedimento do Código dos Contratos Públicos, segundo os dados abertos do IMPIC; Maré conta os contratos de todas as entidades públicas e deixa de fora a contratação excluída e as isenções dos sectores especiais, que não seguem procedimento. Conta-se o número, não o valor, porque poucos contratos grandes dominariam a parte em valor; a maioria dos ajustes directos são compras pequenas, que a lei permite sem concurso. A série começa em 2019: o Código revisto de 2018 criou a consulta prévia, que passou a abranger parte do que antes eram ajustes directos, e durante 2018 ainda se publicavam contratos adjudicados pelas regras antigas.", en = "The share of public contracts published on Portal BASE each month that were awarded directly, without a tender or a consultation of several firms, as % of the number of contracts awarded under a procedure of the Public Procurement Code, from IMPIC's open data; Maré counts the contracts of every public body and leaves out excluded contracts and special-sector exemptions, which follow no procedure. It counts contracts, not value, because a few large contracts would dominate a share by value; most direct awards are small purchases, which the law allows without a tender. The series starts in 2019: the revised Code of 2018 created the prior consultation, which took over part of what had been direct awards, and through 2018 contracts awarded under the old rules were still being published." }
+# The yearly archives add up to about 600 MB: read weekly, on the owner's machine.
+fetch = { source = "base", since = "2019-01", runner = "local" }
 
 # ---------------------------------------------------------------- public services
 #
