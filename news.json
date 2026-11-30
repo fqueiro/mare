@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-11-30T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Menos impostos, um milhão de casas e aposta nas centrais nucleares. O plano de Feijóo para Espanha",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/menos-impostos-mais-centrais-nucleares-e-um-milhao-de-casas-o-plano-de-feijoo-para-espanha"
+  },
+  {
+   "date": "2026-11-30T14:59:12Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pessoas e atitude: o ingrediente invisível do sucesso",
+   "url": "https://observador.pt/programas/o-ingrediente-invisivel/pessoas-e-atitude-o-ingrediente-invisivel-do-sucesso/"
+  },
+  {
+   "date": "2026-11-30T14:57:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
+   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos"
+  },
+  {
+   "date": "2026-11-30T14:56:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pessoas e atitude: o talento não tem idade",
+   "url": "https://observador.pt/programas/o-ingrediente-invisivel/pessoas-e-atitude-o-talento-nao-tem-idade/"
+  },
+  {
+   "date": "2026-11-30T14:45:59Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nicolas Sarkozy condenado a cinco anos de prisão efetiva",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/nicolas-sarkozy-condenado-a-cinco-anos-de-prisao-efetiva"
+  },
+  {
+   "date": "2026-11-30T14:44:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Regresso do apetite por IA leva Wall Street para território positivo",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+  },
+  {
    "date": "2026-11-30T14:32:31Z",
    "source": "ECO",
    "kind": "press",
@@ -73,14 +121,6 @@
    "url": "https://eco.sapo.pt/2026/11/30/investimento-direto-estrangeiro-em-portugal-sobe-163-para-54-mil-milhoes-no-terceiro-trimestre/"
   },
   {
-   "date": "2026-11-30T13:14:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Candidaturas aos apoios do Menos Ruído em Lisboa abertas até ao fim do ano",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/candidaturas-aos-apoios-do-menos-ruido-em-lisboa-abertas-ate-ao-fim-do-ano"
-  },
-  {
    "date": "2026-11-30T13:13:57Z",
    "source": "Observador",
    "kind": "press",
@@ -89,44 +129,12 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2520/"
   },
   {
-   "date": "2026-11-30T13:12:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Facebook e Instagram vão facilitar denúncia de conteúdos ilegais na UE",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/facebook-e-instagram-vao-facilitar-denuncia-de-conteudos-ilegais-na-ue"
-  },
-  {
-   "date": "2026-11-30T13:11:23Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicatos da TAP reuniram com a Lufthansa. Trabalhadores querem compromissos no acordo parassocial",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/sindicatos-da-tap-reuniram-com-a-lufthansa-trabalhadores-querem-compromissos-no-acordo-parassocial"
-  },
-  {
-   "date": "2026-11-30T13:02:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carneiro não recua nas críticas ao Governo e nas alterações ao OE 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/carneiro-nao-recua-nas-criticas-ao-governo-e-nas-alteracoes-ao-oe-2027"
-  },
-  {
    "date": "2026-11-30T12:24:38Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Dormidas registam maior subida desde julho de 2025",
    "url": "https://eco.sapo.pt/2026/11/30/dormidas-registam-maior-subida-desde-julho-de-2025/"
-  },
-  {
-   "date": "2026-11-30T12:23:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "30 anos de Sociedade Ponto Verde, rumo ao futuro",
-   "url": "https://observador.pt/2026/11/30/30-anos-de-sociedade-ponto-verde-rumo-ao-futuro/"
   },
   {
    "date": "2026-11-30T12:23:03Z",
@@ -159,14 +167,6 @@
    "lang": "pt",
    "title": "Maioria das pensões aumenta 3,4% em 2027",
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/maioria-pensoes-aumenta-34-2027-2196769"
-  },
-  {
-   "date": "2026-11-30T11:47:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "KKR compra posição maioritária na Logoplaste",
-   "url": "https://observador.pt/2026/11/30/kkr-compra-participacao-maioritaria-na-logoplaste-que-era-do-fundo-de-pensoes-canadiano/"
   },
   {
    "date": "2026-11-30T11:45:16Z",
