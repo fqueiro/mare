@@ -1,79 +1,95 @@
 {
  "items": [
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
+   "date": "2026-11-30T11:19:19Z",
+   "source": "Observador",
+   "kind": "press",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+   "title": "Inflação desacelera em novembro para 3,4%",
+   "url": "https://observador.pt/2026/11/30/inflacao-desacelera-em-novembro-para-34-mas-acelera-nos-produtos-alimentares/"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
+   "date": "2026-11-30T11:18:22Z",
+   "source": "ECO",
+   "kind": "press",
    "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+   "title": "Inflação abranda para 3,4% em novembro com descida de combustíveis e hotéis",
+   "url": "https://eco.sapo.pt/2026/11/30/inflacao-abranda-para-34-em-novembro-com-descida-de-combustiveis-e-hoteis/"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
+   "date": "2026-11-30T11:12:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
    "lang": "pt",
-   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+   "title": "Inflação deverá levar maioria das pensões a aumentar 3,4%",
+   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/inflacao-devera-levar-maioria-das-pensoes-a-aumentar-3-4"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
+   "date": "2026-11-30T11:10:52Z",
+   "source": "ECO",
+   "kind": "press",
    "lang": "pt",
-   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de desemprego aumenta ligeiramente entre setembro e outubro",
+   "url": "https://eco.sapo.pt/2026/11/30/taxa-de-desemprego-aumenta-ligeiramente-entre-setembro-e-outubro/"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+   "date": "2026-11-30T11:10:12Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Maioria das pensões vai aumentar 3,4% em 2027",
+   "url": "https://observador.pt/2026/11/30/maioria-das-pensoes-vai-aumentar-34-em-2027/"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+   "date": "2026-11-30T11:09:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "INE revê em alta crescimento da economia no terceiro trimestre",
+   "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+   "date": "2026-11-30T11:06:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Oliver Wyman nomeia novo diretor-geral para a Península Ibérica e aposta na IA para a banca",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/oliver-wyman-nomeia-novo-diretor-geral-para-a-iberia-e-aposta-na-ia-para-a-banca"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Overnight stays recorded the largest growth since July 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
+   "date": "2026-11-30T11:05:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação abrandou para 3,4% em novembro, quebra ciclo de subidas de três meses",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/inflacao-abrandou-para-3-4-em-novembro-quebra-ciclo-de-subidas-de-tres-meses"
+  },
+  {
+   "date": "2026-11-30T11:05:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Crescimento do 3.º trimestre trava. Sobe 0,3% em cadeia",
+   "url": "https://observador.pt/2026/11/30/crescimento-da-economia-no-terceiro-trimestre-foi-de-03-em-cadeia-ine-confirma-crescimento-de-24-em-termos-homologos/"
   },
   {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "en",
-   "title": "Direct investment: statistical press release – September 2026",
+   "lang": "pt",
+   "title": "Investimento direto: nota de informação estatística de setembro de 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   },
   {
-   "date": "2026-11-30T10:40:58Z",
+   "date": "2026-11-30T10:53:32Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Veja o programa Negócios desta segunda-feira, 30 de novembro, no canal NOW",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-segunda-feira-30-de-novembro-no-canal-now"
+  },
+  {
+   "date": "2026-11-30T10:40:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
@@ -89,36 +105,12 @@
    "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/bull-bear-europa-porque"
   },
   {
-   "date": "2026-11-30T10:04:55Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"A confiança conquista-se\". Feijóo celebra vitória do PP nas legislativas em Espanha",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-confianca-conquista-se-feijoo-celebra-vitoria-do-pp-nas-legislativas-em-espanha"
-  },
-  {
    "date": "2026-11-30T10:03:30Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Bons ventos económicos de Espanha?",
    "url": "https://eco.sapo.pt/opiniao/bons-ventos-economicos-de-espanha/"
-  },
-  {
-   "date": "2026-11-30T10:02:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolsa de Madrid chegou a saltar 1,5% após viragem à direita nas eleições. Europa com dia positivo",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
-  },
-  {
-   "date": "2026-11-30T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Azeite a 4,5 euros é um preço justo para o setor\", diz CEO da Sovena",
-   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/azeite-a-4-5-euros-e-um-preco-justo-para-o-setor-diz-ceo-da-sovena"
   },
   {
    "date": "2026-11-30T09:57:48Z",
@@ -143,14 +135,6 @@
    "lang": "pt",
    "title": "Conferências Optimize promovem literacia financeira",
    "url": "https://observador.pt/especiais/conferencias-optimize-reforcam-o-seu-papel-na-promocao-da-literacia-financeira-em-portugal/"
-  },
-  {
-   "date": "2026-11-30T09:21:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Apesar do apagão, SIRESP esteve 99,8% operacional em 2025",
-   "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/apesar-do-apagao-siresp-esteve-99-8-operacional-em-2025"
   },
   {
    "date": "2026-11-30T08:43:03Z",
@@ -185,14 +169,6 @@
    "url": "https://expresso.pt/economia/2026-11-30-trabalhadores-da-saude-e-nao-docentes-em-greve-esta-segunda-feira-1da5db00"
   },
   {
-   "date": "2026-11-30T07:30:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
-   "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
-  },
-  {
    "date": "2026-11-30T07:30:00Z",
    "source": "Público",
    "kind": "press",
@@ -201,44 +177,12 @@
    "url": "https://www.publico.pt/2026/11/30/publico-brasil/entrevista/hoje-brasil-precisa-menos-estados-unidos-eua-brasil-exomc-2196713"
   },
   {
-   "date": "2026-11-30T07:02:45Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal aposta na proximidade na gestão dos fundos europeus",
-   "url": "https://eco.sapo.pt/2026/11/30/portugal-aposta-na-proximidade-na-gestao-dos-fundos-europeus/"
-  },
-  {
-   "date": "2026-11-30T06:54:41Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 30 de novembro",
-   "url": "https://eco.sapo.pt/2026/11/30/o-dia-em-direto-nos-mercados-e-na-economia-30-de-novembro-2/"
-  },
-  {
-   "date": "2026-11-30T06:50:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nunca se despediu tanta gente em Portugal como em 2026",
-   "url": "https://observador.pt/programas/conferencia-de-imprensa/nunca-se-despediu-tanta-gente-em-portugal-como-em-2026/"
-  },
-  {
    "date": "2026-11-30T06:30:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Antes dos efeitos positivos, a IA já está a mexer com a economia portuguesa",
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/efeitos-positivos-ia-ja-mexer-economia-portuguesa-2196629"
-  },
-  {
-   "date": "2026-11-30T04:15:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "4h. Trabalhadores da Saúde e não docentes em greve",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2474/"
   },
   {
    "date": "2026-11-29T23:35:18Z",
@@ -255,14 +199,6 @@
    "lang": "pt",
    "title": "OPEP+ mantém inalterada oferta de petróleo nos primeiros meses de 2027",
    "url": "https://expresso.pt/economia/2026-11-29-opep--mantem-inalterada-oferta-de-petroleo-nos-primeiros-meses-de-2027-5067a83f"
-  },
-  {
-   "date": "2026-11-29T18:59:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
-   "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
   },
   {
    "date": "2026-11-29T17:53:21Z",
@@ -311,38 +247,6 @@
    "lang": "pt",
    "title": "MB Way bate recorde de transações na Black Friday, mas multibanco ainda domina",
    "url": "https://expresso.pt/economia/2026-11-28-mb-way-bate-recorde-de-transacoes-na-black-friday-mas-multibanco-ainda-domina-b07cd9b9"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no comércio aumentaram 4,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover increased 4.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-27T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-26T10:55:00Z",
@@ -468,8 +372,8 @@
    "date": "2026-11-12T16:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "pt",
-   "title": "Inflação em Portugal",
+   "lang": "en",
+   "title": "Inflation in Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
@@ -481,5 +385,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-09112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }
