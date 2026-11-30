@@ -19,8 +19,9 @@ const items = list.map((s, i) => ({
   s,
   head: s.group && s.group !== list[i - 1]?.group ? (s.group as keyof typeof tr.groups) : null,
 }));
-// A group may open with a feature of its own, passed in the slot "g-<group>"
-// (the education group's schooling by age), right under its heading.
+// A group may open with a feature of its own, passed in the slot "g-<group>",
+// right under its heading; the slot "lead" opens the section's cards (the
+// education section's schooling by age).
 const features: Record<string, string> = {};
 for (const { head } of items) {
   if (head && Astro.slots.has(`g-${head}`)) features[head] = await Astro.slots.render(`g-${head}`);
@@ -35,6 +36,7 @@ for (const { head } of items) {
   </header>
   <slot name="top" />
   <div class:list={["cards", { grouped: items.some((x) => x.head) }]}>
+    <slot name="lead" />
     {
       items.map(({ s, head }) => (
         <>
@@ -49,8 +51,8 @@ for (const { head } of items) {
 </section>
 
 <style>
-  /* A section with sub-headings opens with its own feature (the growth
-     section's split), so its first card takes one column like the others. */
+  /* In a section with sub-headings (firms) a heading opens the cards, so its
+     first card takes one column like the others. */
   @media (min-width: 900px) {
     .cards.grouped > :global(.card:first-child) {
       grid-column: auto;

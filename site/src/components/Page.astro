@@ -28,7 +28,6 @@ const hasOutlook = !!readTOML("reference/forecasts.toml");
 const present = SECTIONS.filter(
   (s) => data.series.some((x) => x.section === s && !x.hide) || (s === "outlook" && hasOutlook),
 );
-const chartSections = present.filter((s) => s !== "outlook");
 ---
 
 <Base lang={lang}>
@@ -41,19 +40,22 @@ const chartSections = present.filter((s) => s !== "outlook");
     <Calcada id="c1" />
     <Questions lang={lang} data={data} />
     {
-      chartSections.map((id, i) => (
-        <Section id={id} index={i + 1} lang={lang} data={data} built={built}>
-          {id === "longrun" && (
-            <div slot="top">
-              <Accounting data={data} lang={lang} />
-            </div>
-          )}
-          {id === "longrun" && <EducationAge slot="g-skills" data={data} lang={lang} />}
-          {id === "markets" && <Ratings lang={lang} built={built} />}
-        </Section>
-      ))
+      present.map((id, i) =>
+        id === "outlook" ? (
+          <Outlook lang={lang} index={i + 1} />
+        ) : (
+          <Section id={id} index={i + 1} lang={lang} data={data} built={built}>
+            {id === "productivity" && (
+              <div slot="top">
+                <Accounting data={data} lang={lang} />
+              </div>
+            )}
+            {id === "education" && <EducationAge slot="lead" data={data} lang={lang} />}
+            {id === "markets" && <Ratings lang={lang} built={built} />}
+          </Section>
+        ),
+      )
     }
-    {hasOutlook && <Outlook lang={lang} index={chartSections.length + 1} />}
     <Calcada id="c2" />
     <Agenda lang={lang} built={built} />
   </main>

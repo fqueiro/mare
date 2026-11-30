@@ -5,12 +5,14 @@
 #
 # Each [[series]] is one time series. Its fields:
 #   id        short name, used in file names and by the briefing
-#   section   where it appears on the page: activity, labour, prices, housing,
-#             markets, public, external, longrun (growth), migration,
-#             inequality, outlook
-#   group     a sub-heading inside a long section (longrun): capital, skills,
-#             firms, institutions, people, trade; cards follow the file's
-#             order, a heading opening each new group
+#   section   where it appears on the page, in three families shown as the two
+#             rows of the section bar: the economy now (activity, labour,
+#             prices, energy, housing, markets, external, outlook), the state
+#             (public, health, justice) and the long run (productivity,
+#             education, firms, demography, migration, inequality)
+#   group     a sub-heading inside a long section (firms): size, owners,
+#             investment, dynamics; cards follow the file's order, a heading
+#             opening each new group
 #   headline  true puts it in the strip of headline figures at the top
 #   name      label in Portuguese (pre-1990 spelling) and English
 #   note      one line under the label: definition and unit
@@ -20,7 +22,8 @@
 #             thousand, eur, eur_m and eur_bn (millions and billions of euros),
 #             eur_m2 (€/m²), eur_l (€/litre), eur_mwh (€/MWh), gwh, days,
 #             score (test points), per_mn (per million inhabitants), times
-#             (a ratio, "4,9 vezes")
+#             (a ratio, "4,9 vezes"), years, per_woman (children per woman),
+#             per_k (per 1,000 residents)
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
@@ -52,9 +55,15 @@
 #             measures and how to read it, shown on its card
 #   aside     a sentence under the chart filled from other series: {id} is that
 #             series' latest value, {id.period} its period
+#   breaks    changes of definition, [{ at = "<month>", label = { pt, en } }]:
+#             the chart draws a segment on each side, and no change or
+#             comparison crosses one (monthly series only)
+#   min_obs   the card stays hidden until Portugal's series has this many
+#             observations: a series Maré builds day by day
 #   fetch     where the data comes from (source, code and filters); runner =
-#             "local" for a source that refuses GitHub's servers, which the
-#             owner's machine then fetches in the daily briefing task; source =
+#             "local" for a source that refuses GitHub's servers or is too heavy
+#             to fetch on every run, which the owner's machine then fetches in
+#             the daily briefing task; source =
 #             "derived" computes a series from others (mare/sources/derived.py);
 #             ref names the chart's reference line (see [countries]); manual =
 #             true marks values the owner enters by hand, which a late update
@@ -119,6 +128,38 @@ topics = ["PIB", "crescimento", "economia", "recessão", "GDP", "growth", "econo
 say = { pt = "o crescimento em cadeia do PIB", en = "quarterly GDP growth" }
 explain = { pt = "A variação do PIB real face ao trimestre anterior (variação em cadeia), em %, corrigida de sazonalidade e de efeitos de calendário, segundo o Eurostat, o que permite comparar Portugal com outros países europeus. Reage mais depressa do que a variação homóloga, mas oscila mais. Um valor negativo significa que a produção caiu no trimestre.", en = "The change in real GDP from the previous quarter, in %, seasonally and calendar adjusted, from Eurostat, so that Portugal can be set against other European countries. It reacts faster than the change on a year earlier but is more erratic. A negative value means output fell during the quarter." }
 fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_PRE", s_adj = "SCA", na_item = "B1GQ" } }
+
+[[series]]
+id = "investment_yoy"
+section = "activity"
+name = { pt = "Investimento", en = "Investment" }
+note = { pt = "Formação bruta de capital fixo em volume, variação homóloga, dados encadeados e corrigidos de sazonalidade, %", en = "Gross fixed capital formation in volume, change on a year earlier, chain-linked and seasonally adjusted, %" }
+measure = { pt = "crescimento homólogo, volume", en = "year-on-year growth, volume" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 70
+compare = true
+topics = ["investimento", "formação bruta de capital", "investment"]
+say = { pt = "o crescimento do investimento", en = "investment growth" }
+explain = { pt = "O investimento em capital fixo (construção, máquinas e equipamento, material de transporte e propriedade intelectual, como software e investigação), de empresas, Estado e famílias, em volume, face ao mesmo trimestre do ano anterior, em %, segundo as contas nacionais trimestrais do Eurostat. É a parte mais volátil do PIB: sobe e desce mais do que o consumo, com os juros, a confiança e, em Portugal, a execução do PRR e dos fundos europeus.", en = "Investment in fixed capital (construction, machinery and equipment, transport equipment and intellectual property such as software and research), by firms, government and households, in volume, on the same quarter a year earlier, in %, from Eurostat's quarterly national accounts. It is the most volatile part of GDP: it swings more than consumption, with interest rates, confidence and, in Portugal, the pace of the Recovery and Resilience Plan and EU funds." }
+fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CLV_PCH_SM", s_adj = "SCA", na_item = "P51G" }, ea = "EA21" }
+
+[[series]]
+id = "investment_rate"
+section = "activity"
+name = { pt = "Taxa de investimento", en = "Investment rate" }
+note = { pt = "Formação bruta de capital fixo em % do PIB, a preços correntes, corrigida de sazonalidade", en = "Gross fixed capital formation as % of GDP, at current prices, seasonally adjusted" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 70
+compare = true
+topics = ["investimento", "taxa de investimento", "investment rate"]
+say = { pt = "a taxa de investimento", en = "the investment rate" }
+explain = { pt = "O investimento em capital fixo de empresas, Estado e famílias em percentagem do PIB, por trimestre, a preços correntes e corrigido de sazonalidade, segundo o Eurostat. Mede o esforço de investimento da economia, de que depende o capital por trabalhador e, com ele, a produtividade. Em Portugal caiu de mais de 25% do PIB no início do século para menos de 15% durante o programa de ajustamento.", en = "Fixed capital investment by firms, government and households as a percentage of GDP, each quarter, at current prices and seasonally adjusted, from Eurostat. It measures how much the economy invests, which drives capital per worker and, with it, productivity. In Portugal it fell from over 25% of GDP at the start of the century to under 15% during the adjustment programme." }
+fetch = { source = "eurostat", dataset = "namq_10_gdp", filters = { unit = "CP_MEUR", s_adj = "SCA" }, share = { dim = "na_item", num = { P51G = 1 }, den = { B1GQ = 1 } }, ea = "EA21" }
 
 [[series]]
 id = "gdp_growth"
@@ -330,53 +371,6 @@ explain = { pt = "A parte das dormidas no alojamento turístico feita por hóspe
 fetch = { source = "derived", op = "ratio", of = ["tourism_nonres", "tourism_stays"] }
 
 [[series]]
-id = "elec_consumption"
-section = "activity"
-headline = false
-name = { pt = "Consumo de electricidade", en = "Electricity consumption" }
-note = { pt = "Consumo de electricidade em Portugal continental nos últimos 28 dias, corrigido do efeito da temperatura, GWh", en = "Electricity consumption in mainland Portugal over the last 28 days, corrected for temperature, GWh" }
-measure = { pt = "variação homóloga", en = "year-on-year change" }
-unit = "gwh"
-show = "yoy"
-freq = "D"
-lag = 8
-topics = ["electricidade", "consumo de energia", "energia", "REN", "electricity", "energy demand"]
-say = { pt = "o consumo de electricidade", en = "electricity consumption" }
-explain = { pt = "A electricidade consumida em Portugal continental nos últimos 28 dias, em gigawatts-hora (um GWh são um milhão de quilowatts-hora), corrigida do efeito da temperatura, segundo a REN. O valor mostrado é a variação homóloga, em %. As empresas gastam muita electricidade, por isso este dado dá uma leitura da actividade com poucos dias de atraso.", en = "Electricity used in mainland Portugal over the last 28 days, in gigawatt-hours (one GWh is a million kilowatt-hours), corrected for the effect of temperature, from the grid operator REN. The figure shown is the change on a year earlier, in %. Firms use a lot of electricity, so it gives a read on activity only days old." }
-fetch = { source = "ren", sum = ["CORRIGIDO_TEMPERATURA"], n = 28, since = "2024-01-01" }
-
-[[series]]
-id = "elec_renewables"
-section = "activity"
-headline = false
-name = { pt = "Electricidade renovável", en = "Renewable electricity" }
-note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nos últimos 28 dias, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 28 days, %" }
-measure = { pt = "% do consumo", en = "% of consumption" }
-unit = "pct"
-show = "level"
-freq = "D"
-lag = 8
-topics = ["energias renováveis", "electricidade", "eólica", "solar", "renewables", "electricity", "energy"]
-say = { pt = "a parte renovável da electricidade consumida", en = "the renewable share of electricity consumed" }
-explain = { pt = "A parte da electricidade abastecida a Portugal continental nos últimos 28 dias que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Passa de 100% quando a produção renovável excede o consumo e o excedente é exportado. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 28 days that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. It can pass 100% when renewable output exceeds domestic use and the surplus is exported. More renewables mean less imported fuel." }
-fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
-
-[[series]]
-id = "gas_industry"
-section = "activity"
-name = { pt = "Consumo de gás natural da indústria", en = "Industrial natural gas consumption" }
-note = { pt = "Gás natural consumido pelos clientes ligados à rede de alta pressão em Portugal continental nos últimos 28 dias, GWh", en = "Natural gas consumed by clients on the high-pressure grid in mainland Portugal over the last 28 days, GWh" }
-measure = { pt = "variação homóloga", en = "year-on-year change" }
-unit = "gwh"
-show = "yoy"
-freq = "D"
-lag = 8
-topics = ["gás natural", "consumo de gás", "natural gas", "gas demand"]
-say = { pt = "o consumo de gás natural da indústria", en = "industrial natural gas consumption" }
-explain = { pt = "O gás natural entregue nos últimos 28 dias aos clientes ligados directamente à rede de alta pressão, quase todos grandes indústrias (cerâmica, vidro, papel, química, refinação), em Portugal continental, em GWh, segundo a REN; mostra-se a variação homóloga, em %. Ao contrário do gás das casas, que segue o frio, depende sobretudo da actividade industrial e do preço do gás. Não inclui o gás queimado nas centrais eléctricas.", en = "The natural gas delivered over the last 28 days to clients connected directly to the high-pressure grid, nearly all large industrial plants (ceramics, glass, paper, chemicals, refining), in mainland Portugal, in GWh, from REN; the figure is the change on a year earlier, in %. Unlike household gas, which follows the cold, it depends mainly on industrial activity and the price of gas. It leaves out gas burned in power plants." }
-fetch = { source = "ren", kind = "gas", sum = ["CLIENTES_AP"], n = 28, since = "2024-01-01" }
-
-[[series]]
 id = "construction"
 section = "activity"
 name = { pt = "Produção na construção", en = "Construction output" }
@@ -391,42 +385,6 @@ topics = ["construção", "obras públicas", "sector da construção", "construc
 say = { pt = "a produção na construção", en = "construction output" }
 explain = { pt = "O volume de obras feitas pelas empresas de construção, em edifícios e em engenharia civil (estradas, ferrovia, redes), corrigido de efeitos de calendário e de sazonalidade, segundo o Eurostat. Mostra-se a variação homóloga, face ao mesmo mês do ano anterior, em %. A construção segue o investimento em habitação e em obras públicas, incluindo as pagas pelo PRR, e reage depressa aos juros.", en = "The volume of work done by construction firms, on buildings and civil engineering (roads, rail, networks), calendar and seasonally adjusted, from Eurostat. The figure is the change on the same month a year earlier, in %. Construction follows investment in housing and public works, including those paid for by the Recovery and Resilience Plan, and responds quickly to interest rates." }
 fetch = { source = "eurostat", dataset = "sts_copr_m", filters = { indic_bt = "PRD", nace_r2 = "F", s_adj = "SCA", unit = "I21" }, ea = "EA21", missing = ["EL", "LT", "EE"] }
-
-[[series]]
-id = "bankruptcies"
-section = "activity"
-name = { pt = "Insolvências de empresas", en = "Business bankruptcies" }
-note = { pt = "Índice das declarações de insolvência de empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of business bankruptcy declarations, seasonally adjusted, 2019 average = 100" }
-measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
-unit = "index"
-show = "level"
-freq = "Q"
-lag = 60
-compare = true
-topics = ["insolvências", "insolvência", "falências", "insolvency", "bankruptcies"]
-say = { pt = "as insolvências de empresas", en = "business bankruptcies" }
-refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
-explain = { pt = "O número de empresas declaradas insolventes pelos tribunais em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. As moratórias e os apoios de 2020 e 2021 adiaram muitas insolvências, por isso a base de 2021 do Eurostat exagera as subidas seguintes; Maré muda a base para 2019. O índice compara a evolução de cada país, não o número de insolvências entre países.", en = "The number of firms declared insolvent by the courts each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Moratoria and support in 2020 and 2021 delayed many insolvencies, so Eurostat's 2021 base exaggerates the rises that followed; Maré moves the base to 2019. The index compares each country's trend, not the number of insolvencies across countries." }
-# Eurostat's series for CZ, EL, FI, HU and SE start in 2020-21, after the 2019 base.
-fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "BKRT", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["CZ", "EL", "FI", "HU", "SE"] }
-
-[[series]]
-id = "registrations"
-section = "activity"
-name = { pt = "Novas empresas", en = "New businesses" }
-note = { pt = "Índice dos registos de novas empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of new business registrations, seasonally adjusted, 2019 average = 100" }
-measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
-unit = "index"
-show = "level"
-freq = "Q"
-lag = 60
-compare = true
-topics = ["criação de empresas", "novas empresas", "constituição de empresas", "business registrations", "new businesses"]
-say = { pt = "o registo de novas empresas", en = "new business registrations" }
-refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
-explain = { pt = "O número de empresas novas registadas em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. Muitas empresas novas são pequenas e algumas nunca chegam a ter actividade, por isso o índice mede a vontade de criar empresas mais do que o investimento. O Eurostat usa a base de 2021; Maré muda-a para 2019, como nas insolvências.", en = "The number of new firms registered each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Many new firms are small and some never trade, so the index measures the drive to start firms more than investment. Eurostat uses a 2021 base; Maré moves it to 2019, as for bankruptcies." }
-# Eurostat's series for EL, FI, HU and SE start in 2020-21, after the 2019 base.
-fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "REG", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["EL", "FI", "HU", "SE"] }
 
 # ---------------------------------------------------------------- labour
 
@@ -736,39 +694,6 @@ explain = { pt = "A variação homóloga dos preços no consumidor dos serviços
 fetch = { source = "ine", code = "0014648", geo = "PT", where = { dim_3 = "009" } }
 
 [[series]]
-id = "power_price"
-section = "prices"
-headline = false
-name = { pt = "Preço grossista da electricidade", en = "Wholesale electricity price" }
-note = { pt = "Preço médio do mercado diário do OMIE para Portugal, por dia de entrega, €/MWh", en = "Average OMIE day-ahead price for Portugal, by delivery day, €/MWh" }
-measure = { pt = "mercado diário, sem impostos", en = "day-ahead market, before taxes" }
-unit = "eur_mwh"
-show = "level"
-freq = "D"
-lag = 7
-topics = ["electricidade", "preço da luz", "mercado grossista", "OMIE", "electricity prices", "energy prices"]
-say = { pt = "o preço grossista da electricidade", en = "the wholesale electricity price" }
-explain = { pt = "O preço médio do mercado diário da electricidade para Portugal no mercado ibérico (OMIE), por dia de entrega, em euros por megawatt-hora (1 MWh = 1000 kWh). É o preço grossista pago aos produtores, não a factura das famílias, que soma redes, impostos e margens. Portugal e Espanha partilham o mercado; os preços só diferem quando a interligação está congestionada.", en = "The average day-ahead wholesale price of electricity for Portugal on the Iberian market (OMIE), by delivery day, in € per megawatt-hour (1 MWh = 1,000 kWh). It is what generators are paid, not the household bill, which adds networks, taxes and margins. Portugal and Spain share the market; prices differ only when the link between them is congested." }
-fetch = { source = "omie", file = "marginalpdbcpt", since = "2024-01-01" }
-
-[[series]]
-id = "diesel"
-section = "prices"
-headline = false
-name = { pt = "Gasóleo", en = "Diesel" }
-note = { pt = "Preço médio de venda ao público do gasóleo rodoviário, com impostos, à segunda-feira, €/litro", en = "Average pump price of road diesel, taxes included, on Mondays, €/litre" }
-measure = { pt = "preço final, com impostos", en = "pump price, with taxes" }
-unit = "eur_l"
-show = "level"
-freq = "W"
-lag = 10
-compare = true
-topics = ["combustíveis", "gasóleo", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "diesel", "petrol"]
-say = { pt = "o preço do gasóleo", en = "the price of diesel" }
-explain = { pt = "O preço médio de venda ao público do gasóleo rodoviário em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. Como combustível dos camiões e de muitos automóveis, pesa nos custos de transporte.", en = "The average pump price of road diesel in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. As the fuel of lorries and many cars, it feeds into transport costs." }
-fetch = { source = "wob", product = "diesel" }
-
-[[series]]
 id = "ppi_domestic"
 section = "prices"
 headline = false
@@ -799,6 +724,88 @@ topics = ["expectativas", "inflação", "consumidores", "preços", "price expect
 say = { pt = "as expectativas de preços dos consumidores", en = "consumers' price expectations" }
 explain = { pt = "Todos os meses o INE pergunta às famílias como esperam que os preços evoluam nos próximos 12 meses. O indicador é um saldo dessas respostas, em pontos percentuais, corrigido de sazonalidade: quanto mais alto, mais espalhada está a expectativa de subida de preços. Mede quantas famílias esperam subidas, não o tamanho da subida.", en = "Every month INE asks households how they expect prices to move over the next 12 months. The indicator is a balance of their answers, in percentage points, seasonally adjusted: the higher it is, the more widespread the expectation of rising prices. It shows how many expect rises, not how large they will be." }
 fetch = { source = "ine", code = "0014335", geo = "PT" }
+
+# ---------------------------------------------------------------- energy
+
+[[series]]
+id = "elec_consumption"
+section = "energy"
+headline = false
+name = { pt = "Consumo de electricidade", en = "Electricity consumption" }
+note = { pt = "Consumo de electricidade em Portugal continental nos últimos 28 dias, corrigido do efeito da temperatura, GWh", en = "Electricity consumption in mainland Portugal over the last 28 days, corrected for temperature, GWh" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "gwh"
+show = "yoy"
+freq = "D"
+lag = 8
+topics = ["electricidade", "consumo de energia", "energia", "REN", "electricity", "energy demand"]
+say = { pt = "o consumo de electricidade", en = "electricity consumption" }
+explain = { pt = "A electricidade consumida em Portugal continental nos últimos 28 dias, em gigawatts-hora (um GWh são um milhão de quilowatts-hora), corrigida do efeito da temperatura, segundo a REN. O valor mostrado é a variação homóloga, em %. As empresas gastam muita electricidade, por isso este dado dá uma leitura da actividade com poucos dias de atraso.", en = "Electricity used in mainland Portugal over the last 28 days, in gigawatt-hours (one GWh is a million kilowatt-hours), corrected for the effect of temperature, from the grid operator REN. The figure shown is the change on a year earlier, in %. Firms use a lot of electricity, so it gives a read on activity only days old." }
+fetch = { source = "ren", sum = ["CORRIGIDO_TEMPERATURA"], n = 28, since = "2024-01-01" }
+
+[[series]]
+id = "elec_renewables"
+section = "energy"
+headline = false
+name = { pt = "Electricidade renovável", en = "Renewable electricity" }
+note = { pt = "Parte do consumo de electricidade abastecida por produção renovável em Portugal continental nos últimos 28 dias, %", en = "Share of electricity consumption supplied by renewable generation in mainland Portugal over the last 28 days, %" }
+measure = { pt = "% do consumo", en = "% of consumption" }
+unit = "pct"
+show = "level"
+freq = "D"
+lag = 8
+topics = ["energias renováveis", "electricidade", "eólica", "solar", "renewables", "electricity", "energy"]
+say = { pt = "a parte renovável da electricidade consumida", en = "the renewable share of electricity consumed" }
+explain = { pt = "A parte da electricidade abastecida a Portugal continental nos últimos 28 dias que veio de fontes renováveis, como a água, o vento e o sol, em %, segundo a REN; o abastecimento é a produção mais o saldo importador. Passa de 100% quando a produção renovável excede o consumo e o excedente é exportado. Mais renováveis poupam combustíveis importados.", en = "The share of electricity supplied to mainland Portugal over the last 28 days that came from renewable sources such as water, wind and sun, in %, from REN; supply is domestic generation plus net imports. It can pass 100% when renewable output exceeds domestic use and the surplus is exported. More renewables mean less imported fuel." }
+fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
+
+[[series]]
+id = "power_price"
+section = "energy"
+headline = false
+name = { pt = "Preço grossista da electricidade", en = "Wholesale electricity price" }
+note = { pt = "Preço médio do mercado diário do OMIE para Portugal, por dia de entrega, €/MWh", en = "Average OMIE day-ahead price for Portugal, by delivery day, €/MWh" }
+measure = { pt = "mercado diário, sem impostos", en = "day-ahead market, before taxes" }
+unit = "eur_mwh"
+show = "level"
+freq = "D"
+lag = 7
+topics = ["electricidade", "preço da luz", "mercado grossista", "OMIE", "electricity prices", "energy prices"]
+say = { pt = "o preço grossista da electricidade", en = "the wholesale electricity price" }
+explain = { pt = "O preço médio do mercado diário da electricidade para Portugal no mercado ibérico (OMIE), por dia de entrega, em euros por megawatt-hora (1 MWh = 1000 kWh). É o preço grossista pago aos produtores, não a factura das famílias, que soma redes, impostos e margens. Portugal e Espanha partilham o mercado; os preços só diferem quando a interligação está congestionada.", en = "The average day-ahead wholesale price of electricity for Portugal on the Iberian market (OMIE), by delivery day, in € per megawatt-hour (1 MWh = 1,000 kWh). It is what generators are paid, not the household bill, which adds networks, taxes and margins. Portugal and Spain share the market; prices differ only when the link between them is congested." }
+fetch = { source = "omie", file = "marginalpdbcpt", since = "2024-01-01" }
+
+[[series]]
+id = "gas_industry"
+section = "energy"
+name = { pt = "Consumo de gás natural da indústria", en = "Industrial natural gas consumption" }
+note = { pt = "Gás natural consumido pelos clientes ligados à rede de alta pressão em Portugal continental nos últimos 28 dias, GWh", en = "Natural gas consumed by clients on the high-pressure grid in mainland Portugal over the last 28 days, GWh" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "gwh"
+show = "yoy"
+freq = "D"
+lag = 8
+topics = ["gás natural", "consumo de gás", "natural gas", "gas demand"]
+say = { pt = "o consumo de gás natural da indústria", en = "industrial natural gas consumption" }
+explain = { pt = "O gás natural entregue nos últimos 28 dias aos clientes ligados directamente à rede de alta pressão, quase todos grandes indústrias (cerâmica, vidro, papel, química, refinação), em Portugal continental, em GWh, segundo a REN; mostra-se a variação homóloga, em %. Ao contrário do gás das casas, que segue o frio, depende sobretudo da actividade industrial e do preço do gás. Não inclui o gás queimado nas centrais eléctricas.", en = "The natural gas delivered over the last 28 days to clients connected directly to the high-pressure grid, nearly all large industrial plants (ceramics, glass, paper, chemicals, refining), in mainland Portugal, in GWh, from REN; the figure is the change on a year earlier, in %. Unlike household gas, which follows the cold, it depends mainly on industrial activity and the price of gas. It leaves out gas burned in power plants." }
+fetch = { source = "ren", kind = "gas", sum = ["CLIENTES_AP"], n = 28, since = "2024-01-01" }
+
+[[series]]
+id = "diesel"
+section = "energy"
+headline = false
+name = { pt = "Gasóleo", en = "Diesel" }
+note = { pt = "Preço médio de venda ao público do gasóleo rodoviário, com impostos, à segunda-feira, €/litro", en = "Average pump price of road diesel, taxes included, on Mondays, €/litre" }
+measure = { pt = "preço final, com impostos", en = "pump price, with taxes" }
+unit = "eur_l"
+show = "level"
+freq = "W"
+lag = 10
+compare = true
+topics = ["combustíveis", "gasóleo", "gasolina", "preço dos combustíveis", "ISP", "fuel prices", "diesel", "petrol"]
+say = { pt = "o preço do gasóleo", en = "the price of diesel" }
+explain = { pt = "O preço médio de venda ao público do gasóleo rodoviário em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. Como combustível dos camiões e de muitos automóveis, pesa nos custos de transporte.", en = "The average pump price of road diesel in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. As the fuel of lorries and many cars, it feeds into transport costs." }
+fetch = { source = "wob", product = "diesel" }
 
 # ---------------------------------------------------------------- housing
 
@@ -1256,6 +1263,112 @@ say = { pt = "o montante em Certificados de Aforro", en = "the amount held in sa
 explain = { pt = "O capital que as famílias têm aplicado em Certificados de Aforro, a poupança do Estado vendida nos CTT e no AforroNet, no fim de cada mês, em mil milhões de euros, segundo o Banco de Portugal; os juros já capitalizados não estão incluídos. A procura segue a diferença entre a taxa dos certificados, ligada à Euribor, e a dos depósitos bancários. Para o Estado, é dívida pública detida directamente pelas famílias.", en = "The capital households hold in savings certificates, the state savings product sold at post offices (CTT) and online (AforroNet), at the end of each month, in € billions, from Banco de Portugal; interest already capitalised is not included. Demand follows the gap between the certificates' rate, linked to Euribor, and what bank deposits pay. For the state, it is public debt held directly by households." }
 fetch = { source = "bpstat", series = 12561438, scale = 0.001 }
 
+# ---------------------------------------------------------------- external accounts
+
+[[series]]
+id = "ca_gdp"
+section = "external"
+headline = true
+name = { pt = "Balança corrente e de capital", en = "Current and capital account" }
+note = { pt = "Saldo dos últimos quatro trimestres, % do PIB", en = "Balance over the last four quarters, % of GDP" }
+measure = { pt = "últimos quatro trimestres", en = "last four quarters" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 100
+topics = ["balança corrente", "exportações", "turismo", "contas externas", "current account", "external balance"]
+say = { pt = "o saldo da balança corrente e de capital", en = "the current and capital account balance" }
+explain = { pt = "O saldo da balança corrente e de capital nos últimos quatro trimestres, em % do PIB do mesmo período: o que Portugal recebe do exterior (exportações, rendimentos e transferências, incluindo fundos europeus) menos o que paga. Positivo significa que Portugal empresta ao resto do mundo; negativo, que pede emprestado.", en = "The current and capital account balance over the last four quarters, as a % of GDP over the same period: what Portugal earns from abroad (exports, income and transfers, EU funds included) minus what it pays. Positive means Portugal lends to the rest of the world; negative, that it borrows from it." }
+fetch = { source = "derived", op = "rolling_ratio", of = ["ca_balance_q", "gdp_nominal_q"], n = 4 }
+
+[[series]]
+id = "ca_balance_q"
+section = "external"
+hide = true
+name = { pt = "Saldo da balança corrente e de capital", en = "Current and capital account balance" }
+note = { pt = "Saldo trimestral, M€", en = "Quarterly balance, € million" }
+unit = "eur_m"
+show = "level"
+freq = "Q"
+lag = 57
+fetch = { source = "bpstat", series = 12510642 }
+
+[[series]]
+id = "gdp_nominal_q"
+section = "external"
+hide = true
+name = { pt = "PIB nominal", en = "Nominal GDP" }
+note = { pt = "PIB a preços correntes, trimestral, M€", en = "GDP at current prices, quarterly, € million" }
+unit = "eur_m"
+show = "level"
+freq = "Q"
+lag = 100
+fetch = { source = "bpstat", series = 12518283 }
+
+[[series]]
+id = "goods_exports"
+section = "external"
+headline = false
+name = { pt = "Exportações de bens", en = "Exports of goods" }
+note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "eur_m"
+show = "yoy"
+freq = "M"
+lag = 48
+topics = ["exportações", "comércio internacional", "comércio externo", "tarifas", "exports", "trade", "tariffs"]
+say = { pt = "as exportações de bens", en = "goods exports" }
+explain = { pt = "O valor dos bens vendidos ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE; os serviços, como o turismo, ficam de fora. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. Não desconta os preços: uma subida pode reflectir preços mais altos e não só mais quantidades.", en = "The value of goods sold abroad each month, in € million at current prices, from INE's international trade statistics; services such as tourism are not included. The figure shown is the change on the same month a year earlier, in %. Values include price changes, so a rise can come from higher prices as well as larger quantities." }
+fetch = { source = "bpstat", series = 12587155 }
+
+[[series]]
+id = "goods_imports"
+section = "external"
+headline = false
+name = { pt = "Importações de bens", en = "Imports of goods" }
+note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "eur_m"
+show = "yoy"
+freq = "M"
+lag = 48
+topics = ["importações", "comércio internacional", "comércio externo", "procura interna", "imports", "trade"]
+say = { pt = "as importações de bens", en = "goods imports" }
+explain = { pt = "O valor dos bens comprados ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. As importações sobem com a procura interna e com os materiais que os exportadores compram lá fora, e mexem-se com o preço da energia.", en = "The value of goods bought from abroad each month, in € million at current prices, from INE's international trade statistics. The figure shown is the change on the same month a year earlier, in %. Imports rise with domestic demand and with the inputs exporters buy abroad, and they move with energy prices." }
+fetch = { source = "bpstat", series = 12587161 }
+
+[[series]]
+id = "niip_gdp"
+section = "external"
+headline = false
+name = { pt = "Posição de investimento internacional", en = "International investment position" }
+note = { pt = "Posição líquida de investimento internacional, % do PIB, fim do trimestre", en = "Net international investment position, % of GDP, end of quarter" }
+measure = { pt = "fim do trimestre", en = "end of quarter" }
+unit = "pct_gdp"
+show = "level"
+freq = "Q"
+lag = 57
+topics = ["dívida externa", "posição externa", "investimento internacional", "external debt", "IIP", "foreign investment"]
+say = { pt = "a posição de investimento internacional", en = "the net international investment position" }
+explain = { pt = "Os activos financeiros de Portugal sobre o exterior menos as suas responsabilidades perante o exterior, no fim do trimestre, em % do PIB. Um valor negativo significa que o país deve mais ao exterior do que lhe devem. Uma posição muito negativa deixa a economia mais exposta a mudanças na confiança dos investidores estrangeiros.", en = "Portugal's financial assets abroad minus its liabilities to the rest of the world, at the end of the quarter, as a % of GDP. A negative value means the country owes more abroad than it is owed. A strongly negative position leaves the economy more exposed to shifts in foreign investors' confidence." }
+fetch = { source = "bpstat", series = 12471597 }
+
+[[series]]
+id = "exports_gdp"
+section = "external"
+name = { pt = "Exportações", en = "Exports" }
+note = { pt = "Exportações de bens e serviços, em % do PIB", en = "Exports of goods and services, as % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 120
+compare = true
+topics = ["exportações", "exports"]
+say = { pt = "as exportações", en = "exports" }
+explain = { pt = "As vendas de bens e serviços ao estrangeiro, turismo incluído, em percentagem do PIB, por ano, segundo o Eurostat. Mede quanto da economia vende a mercados maiores do que o interno. Os países pequenos exportam naturalmente uma parte maior do que produzem, por isso a comparação mais justa é com economias de dimensão parecida.", en = "Sales of goods and services abroad, tourism included, as a percentage of GDP, yearly, from Eurostat. It measures how much of the economy sells to markets larger than the domestic one. Small countries naturally export a larger share of what they produce, so the fairest comparison is with economies of similar size." }
+fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P6" } }
+
 # ---------------------------------------------------------------- public finances
 
 [[series]]
@@ -1407,15 +1520,15 @@ explain = { pt = "A parte dos contratos públicos publicados no Portal BASE em c
 # The yearly archives add up to about 600 MB: read weekly, on the owner's machine.
 fetch = { source = "base", since = "2019-01", runner = "local" }
 
-# ---------------------------------------------------------------- public services
-#
+# ---------------------------------------------------------------- health
+
 # The SNS transparency portal publishes one row per health unit; Maré adds them
 # up (mare/sources/sns.py). Mainland Portugal only: the Azores and Madeira run
 # their own health services.
 
 [[series]]
 id = "no_family_doctor"
-section = "services"
+section = "health"
 name = { pt = "Utentes sem médico de família", en = "Patients without a family doctor" }
 note = { pt = "Utentes inscritos nos centros de saúde sem médico de família atribuído, % dos inscritos; desde Julho de 2026, % dos elegíveis, Portugal continental", en = "Patients registered with health centres without an assigned family doctor, % of those registered; from July 2026, % of those eligible, mainland Portugal" }
 measure = { pt = "% dos utentes", en = "% of patients" }
@@ -1436,7 +1549,7 @@ fetch = { source = "sns", parts = [
 # The number behind the card above, for its aside; hidden.
 [[series]]
 id = "no_family_doctor_n"
-section = "services"
+section = "health"
 hide = true
 name = { pt = "Utentes sem médico de família", en = "Patients without a family doctor" }
 note = { pt = "Utentes inscritos sem médico de família atribuído; desde Julho de 2026, os elegíveis, Portugal continental", en = "Registered patients without an assigned family doctor; from July 2026, those eligible, mainland Portugal" }
@@ -1452,7 +1565,7 @@ fetch = { source = "sns", parts = [
 
 [[series]]
 id = "surgery_on_time"
-section = "services"
+section = "health"
 name = { pt = "Espera por cirurgia dentro do prazo", en = "Surgery waits within the limit" }
 note = { pt = "Doentes inscritos para cirurgia no SNS que esperam há menos de 180 dias, % da lista de espera, fim do mês, Portugal continental", en = "Patients on the SNS surgery waiting list who have waited less than 180 days, % of the list, end of month, mainland Portugal" }
 measure = { pt = "% da lista de espera", en = "% of the waiting list" }
@@ -1471,7 +1584,7 @@ fetch = { source = "sns", parts = [
 # The waiting list behind the card above, for its aside; hidden.
 [[series]]
 id = "surgery_list"
-section = "services"
+section = "health"
 hide = true
 name = { pt = "Lista de espera para cirurgia", en = "Surgery waiting list" }
 note = { pt = "Doentes inscritos para cirurgia nos hospitais do SNS, fim do mês, Portugal continental", en = "Patients on the SNS hospitals' surgery waiting lists, end of month, mainland Portugal" }
@@ -1485,7 +1598,7 @@ fetch = { source = "sns", parts = [
 
 [[series]]
 id = "consults_on_time"
-section = "services"
+section = "health"
 name = { pt = "Primeiras consultas no hospital a tempo", en = "First hospital appointments on time" }
 note = { pt = "Primeiras consultas de especialidade pedidas pelos centros de saúde e feitas dentro do tempo máximo de resposta garantido, % das feitas no mês, Portugal continental", en = "First specialist appointments requested by health centres and held within the guaranteed maximum response time, % of those held in the month, mainland Portugal" }
 measure = { pt = "% das primeiras consultas", en = "% of first appointments" }
@@ -1500,106 +1613,50 @@ fetch = { source = "sns", ytd = true, parts = [
     { dataset = "consultas-em-tempo-real", period = "tempo", num = ["no_primeiras_ce_prestadas_dentro_do_tmrg"], den = ["no_primeiras_ce_realizadas_com_registo_no_cth"] },
 ] }
 
-# ---------------------------------------------------------------- external and convergence
+# ---------------------------------------------------------------- justice and security
 
 [[series]]
-id = "ca_gdp"
-section = "external"
-headline = true
-name = { pt = "Balança corrente e de capital", en = "Current and capital account" }
-note = { pt = "Saldo dos últimos quatro trimestres, % do PIB", en = "Balance over the last four quarters, % of GDP" }
-measure = { pt = "últimos quatro trimestres", en = "last four quarters" }
-unit = "pct_gdp"
+id = "courts_civil"
+section = "justice"
+name = { pt = "Justiça: processos cíveis e comerciais", en = "Courts: civil and commercial cases" }
+note = { pt = "Tempo estimado para resolver processos cíveis e comerciais contenciosos em primeira instância, em dias", en = "Estimated time needed to resolve litigious civil and commercial cases at first instance, in days" }
+measure = { pt = "dias, primeira instância", en = "days, first instance" }
+unit = "days"
 show = "level"
-freq = "Q"
-lag = 100
-topics = ["balança corrente", "exportações", "turismo", "contas externas", "current account", "external balance"]
-say = { pt = "o saldo da balança corrente e de capital", en = "the current and capital account balance" }
-explain = { pt = "O saldo da balança corrente e de capital nos últimos quatro trimestres, em % do PIB do mesmo período: o que Portugal recebe do exterior (exportações, rendimentos e transferências, incluindo fundos europeus) menos o que paga. Positivo significa que Portugal empresta ao resto do mundo; negativo, que pede emprestado.", en = "The current and capital account balance over the last four quarters, as a % of GDP over the same period: what Portugal earns from abroad (exports, income and transfers, EU funds included) minus what it pays. Positive means Portugal lends to the rest of the world; negative, that it borrows from it." }
-fetch = { source = "derived", op = "rolling_ratio", of = ["ca_balance_q", "gdp_nominal_q"], n = 4 }
+freq = "A"
+# The EU Justice Scoreboard comes out each spring or summer with data for two years earlier.
+lag = 560
+compare = true
+topics = ["morosidade", "pendências", "processos pendentes"]
+say = { pt = "o tempo de resolução dos processos cíveis", en = "the time to resolve civil cases" }
+explain = { pt = "Quanto tempo os tribunais de primeira instância levariam a resolver os processos cíveis e comerciais pendentes, ao ritmo a que os resolvem, em dias: processos pendentes no fim do ano a dividir pelos resolvidos no ano, vezes 365. Os dados são do estudo da CEPEJ, a comissão do Conselho da Europa para a eficácia da justiça, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Até 2019 há valores só de dois em dois anos. A fonte não publica uma média europeia; a linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré: metade demora mais, metade menos.", en = "How long first-instance courts would take to clear their pending civil and commercial cases at the pace they resolve them, in days: cases pending at the end of the year divided by cases resolved in it, times 365. The data come from the CEPEJ, the Council of Europe's commission on the efficiency of justice, as published in the EU Justice Scoreboard two years later. Before 2019 there are values only every two years. The source publishes no European average; the dashed line is the median of the euro-area countries with data, computed by Maré: half take longer, half less." }
+fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "EAMED", manual = true }
 
 [[series]]
-id = "ca_balance_q"
-section = "external"
-hide = true
-name = { pt = "Saldo da balança corrente e de capital", en = "Current and capital account balance" }
-note = { pt = "Saldo trimestral, M€", en = "Quarterly balance, € million" }
-unit = "eur_m"
+id = "courts_admin"
+section = "justice"
+name = { pt = "Justiça: processos administrativos", en = "Courts: administrative cases" }
+note = { pt = "Tempo estimado para resolver processos administrativos em primeira instância, em dias", en = "Estimated time needed to resolve administrative cases at first instance, in days" }
+measure = { pt = "dias, primeira instância", en = "days, first instance" }
+unit = "days"
 show = "level"
-freq = "Q"
-lag = 57
-fetch = { source = "bpstat", series = 12510642 }
+freq = "A"
+lag = 560
+compare = true
+topics = ["morosidade", "pendências", "tribunais administrativos"]
+say = { pt = "o tempo de resolução dos processos administrativos", en = "the time to resolve administrative cases" }
+explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem. A linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear. The dashed line is the median of the euro-area countries with data, computed by Maré." }
+fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "EAMED", manual = true, missing = ["DK"] }
 
-[[series]]
-id = "gdp_nominal_q"
-section = "external"
-hide = true
-name = { pt = "PIB nominal", en = "Nominal GDP" }
-note = { pt = "PIB a preços correntes, trimestral, M€", en = "GDP at current prices, quarterly, € million" }
-unit = "eur_m"
-show = "level"
-freq = "Q"
-lag = 100
-fetch = { source = "bpstat", series = 12518283 }
-
-[[series]]
-id = "goods_exports"
-section = "external"
-headline = false
-name = { pt = "Exportações de bens", en = "Exports of goods" }
-note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
-measure = { pt = "variação homóloga", en = "year-on-year change" }
-unit = "eur_m"
-show = "yoy"
-freq = "M"
-lag = 48
-topics = ["exportações", "comércio internacional", "comércio externo", "tarifas", "exports", "trade", "tariffs"]
-say = { pt = "as exportações de bens", en = "goods exports" }
-explain = { pt = "O valor dos bens vendidos ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE; os serviços, como o turismo, ficam de fora. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. Não desconta os preços: uma subida pode reflectir preços mais altos e não só mais quantidades.", en = "The value of goods sold abroad each month, in € million at current prices, from INE's international trade statistics; services such as tourism are not included. The figure shown is the change on the same month a year earlier, in %. Values include price changes, so a rise can come from higher prices as well as larger quantities." }
-fetch = { source = "bpstat", series = 12587155 }
-
-[[series]]
-id = "goods_imports"
-section = "external"
-headline = false
-name = { pt = "Importações de bens", en = "Imports of goods" }
-note = { pt = "Comércio internacional de bens (INE), valor nominal, M€; sem ajustamento sazonal", en = "International trade in goods (Statistics Portugal), nominal value, € million; not seasonally adjusted" }
-measure = { pt = "variação homóloga", en = "year-on-year change" }
-unit = "eur_m"
-show = "yoy"
-freq = "M"
-lag = 48
-topics = ["importações", "comércio internacional", "comércio externo", "procura interna", "imports", "trade"]
-say = { pt = "as importações de bens", en = "goods imports" }
-explain = { pt = "O valor dos bens comprados ao estrangeiro por mês, em milhões de euros a preços correntes, segundo o INE. O valor mostrado é a variação homóloga, face ao mesmo mês do ano anterior, em %. As importações sobem com a procura interna e com os materiais que os exportadores compram lá fora, e mexem-se com o preço da energia.", en = "The value of goods bought from abroad each month, in € million at current prices, from INE's international trade statistics. The figure shown is the change on the same month a year earlier, in %. Imports rise with domestic demand and with the inputs exporters buy abroad, and they move with energy prices." }
-fetch = { source = "bpstat", series = 12587161 }
-
-[[series]]
-id = "niip_gdp"
-section = "external"
-headline = false
-name = { pt = "Posição de investimento internacional", en = "International investment position" }
-note = { pt = "Posição líquida de investimento internacional, % do PIB, fim do trimestre", en = "Net international investment position, % of GDP, end of quarter" }
-measure = { pt = "fim do trimestre", en = "end of quarter" }
-unit = "pct_gdp"
-show = "level"
-freq = "Q"
-lag = 57
-topics = ["dívida externa", "posição externa", "investimento internacional", "external debt", "IIP", "foreign investment"]
-say = { pt = "a posição de investimento internacional", en = "the net international investment position" }
-explain = { pt = "Os activos financeiros de Portugal sobre o exterior menos as suas responsabilidades perante o exterior, no fim do trimestre, em % do PIB. Um valor negativo significa que o país deve mais ao exterior do que lhe devem. Uma posição muito negativa deixa a economia mais exposta a mudanças na confiança dos investidores estrangeiros.", en = "Portugal's financial assets abroad minus its liabilities to the rest of the world, at the end of the quarter, as a % of GDP. A negative value means the country owes more abroad than it is owed. A strongly negative position leaves the economy more exposed to shifts in foreign investors' confidence." }
-fetch = { source = "bpstat", series = 12471597 }
-
-# ---------------------------------------------------------------- longrun
+# ---------------------------------------------------------------- productivity
 
 # The section opens with where Portugal's gap in GDP per head comes from (the
 # Accounting card: GDP per hour x hours per person aged 15-64 x the share aged
-# 15-64, from gdp_pps, productivity_hour, hours_wa and wa_share), then its cards
-# under the sub-headings their `group` names, in this order.
+# 15-64, from gdp_pps, productivity_hour, hours_wa and wa_share).
 
 [[series]]
 id = "gdp_pps"
-section = "longrun"
+section = "productivity"
 headline = true
 crossings = true
 name = { pt = "PIB per capita em PPC", en = "GDP per head in PPS" }
@@ -1620,7 +1677,7 @@ fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU
 
 [[series]]
 id = "productivity_hour"
-section = "longrun"
+section = "productivity"
 headline = true
 crossings = true
 name = { pt = "Produtividade por hora trabalhada", en = "Labour productivity per hour worked" }
@@ -1638,28 +1695,10 @@ aside = { pt = "Em percentagem da área do euro, a produtividade por hora passou
 explain = { pt = "O PIB por hora trabalhada em padrões de poder de compra, que eliminam as diferenças de preços entre países, em percentagem da média da UE, por ano, segundo o Eurostat. Abaixo de 100%, uma hora de trabalho produz menos do que a média europeia. A produtividade é o que permite aos salários subir de forma duradoura.", en = "GDP per hour worked in purchasing power standards, which remove differences in price levels between countries, as a percentage of the EU average, yearly, from Eurostat. Below 100%, an hour of work produces less than the EU average. Productivity is what allows wages to rise lastingly." }
 fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "PC_EU27_2020_MPPS_CP", na_item = "NLPR_HW" } }
 
-[[series]]
-id = "median_income"
-section = "longrun"
-name = { pt = "Rendimento mediano das famílias", en = "Median household income" }
-note = { pt = "Rendimento disponível mediano por adulto equivalente, em padrões de poder de compra, em % do da UE27", en = "Median equivalised disposable income in purchasing power standards, as % of the EU27's" }
-measure = { pt = "% da UE, poder de compra", en = "% of EU, purchasing power" }
-unit = "pct_eu"
-show = "level"
-freq = "A"
-# Dated by income year: the survey of year t, out about a year later, records the income of t - 1.
-lag = 550
-compare = true
-topics = ["rendimento", "nível de vida", "living standards"]
-say = { pt = "o rendimento mediano das famílias", en = "median household income" }
-refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
-explain = { pt = "O rendimento disponível da família típica, a meio da distribuição, ajustado à sua dimensão e às diferenças de preços entre países, em percentagem do valor da UE, segundo o inquérito às condições de vida do Eurostat. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Ao contrário do PIB per capita, mede o que chega às famílias depois de impostos e transferências.", en = "The disposable income of the typical household, at the middle of the distribution, adjusted for household size and for price differences between countries, as a percentage of the EU's, from Eurostat's survey of living conditions. Each year's survey records the previous year's income, and the chart dates it by that year. Unlike GDP per head, it measures what reaches households after taxes and transfers." }
-fetch = { source = "eurostat", dataset = "ilc_di03", filters = { age = "TOTAL", sex = "T", statinfo = "MED_EI", unit = "PPS" }, relative = "EU27_2020", shift = -1 }
-
 # Portugal as a percentage of the euro area, for the cards' sentences on convergence with it (hidden).
 [[series]]
 id = "gdp_pps_ea"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "PIB per capita em % da área do euro", en = "GDP per head as % of the euro area" }
 note = { pt = "PIB por habitante em padrões de poder de compra, em % do da área do euro", en = "GDP per head in purchasing power standards, as % of the euro area's" }
@@ -1671,7 +1710,7 @@ fetch = { source = "eurostat", dataset = "nama_10_pc", filters = { unit = "PC_EU
 
 [[series]]
 id = "productivity_ea"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "Produtividade por hora em % da área do euro", en = "Productivity per hour as % of the euro area" }
 note = { pt = "PIB por hora trabalhada em padrões de poder de compra, em % do da área do euro", en = "GDP per hour worked in purchasing power standards, as % of the euro area's" }
@@ -1684,7 +1723,7 @@ fetch = { source = "eurostat", dataset = "nama_10_lp_ulc", filters = { unit = "P
 # The other two factors of GDP per head, and what the population revision does to it (hidden; mare/sources/accounts.py).
 [[series]]
 id = "hours_wa"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "Horas trabalhadas por pessoa em idade activa", en = "Hours worked per person of working age" }
 note = { pt = "Horas trabalhadas por pessoa dos 15 aos 64 anos, em % da média da UE27", en = "Hours worked per person aged 15–64, as % of the EU27 average" }
@@ -1696,7 +1735,7 @@ fetch = { source = "accounts", factor = "hours_wa" }
 
 [[series]]
 id = "wa_share"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "Peso da população em idade activa", en = "Share of working age" }
 note = { pt = "Parte da população com 15 a 64 anos, em % da da UE27", en = "Share of the population aged 15–64, as % of the EU27's" }
@@ -1708,7 +1747,7 @@ fetch = { source = "accounts", factor = "wa_share" }
 
 [[series]]
 id = "gdp_pps_demo"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "PIB per capita na população demográfica", en = "GDP per head on the demographic population" }
 note = { pt = "PIB por habitante em padrões de poder de compra, dividido pela população das estatísticas demográficas, em % da média da UE27", en = "GDP per head in purchasing power standards over the population of the demographic statistics, as % of the EU27 average" }
@@ -1720,7 +1759,7 @@ fetch = { source = "accounts", factor = "gdp_head_demo" }
 
 [[series]]
 id = "gdp_pps_na"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "PIB per capita oficial, anos com população demográfica", en = "Official GDP per head, years with a demographic population" }
 note = { pt = "PIB por habitante em padrões de poder de compra, na população das contas nacionais, em % da média da UE27, nos anos em que há população demográfica para comparar", en = "GDP per head in purchasing power standards on the national-accounts population, as % of the EU27 average, in the years with a demographic population to compare" }
@@ -1732,7 +1771,7 @@ fetch = { source = "accounts", factor = "gdp_head_na" }
 
 [[series]]
 id = "pop_gap"
-section = "longrun"
+section = "productivity"
 hide = true
 name = { pt = "Diferença entre as duas populações", en = "Gap between the two populations" }
 note = { pt = "População das estatísticas demográficas acima da das contas nacionais, em %", en = "Population of the demographic statistics above that of the national accounts, in %" }
@@ -1742,63 +1781,13 @@ freq = "A"
 lag = 600
 fetch = { source = "accounts", factor = "pop_gap" }
 
-[[series]]
-id = "investment"
-section = "longrun"
-group = "capital"
-name = { pt = "Investimento", en = "Investment" }
-note = { pt = "Formação bruta de capital fixo, em % do PIB", en = "Gross fixed capital formation, as % of GDP" }
-measure = { pt = "% do PIB", en = "% of GDP" }
-unit = "pct_gdp"
-show = "level"
-freq = "A"
-lag = 120
-compare = true
-topics = ["investimento", "PRR", "investment"]
-say = { pt = "o investimento", en = "investment" }
-explain = { pt = "O investimento em capital fixo (construção, máquinas e equipamento, e propriedade intelectual, como software e investigação) em percentagem do PIB, por ano, segundo o Eurostat. É a parte da produção que se destina a aumentar a capacidade de produzir no futuro. Uma economia que investe pouco durante muitos anos acumula menos capital por trabalhador.", en = "Investment in fixed capital (construction, machinery and equipment, and intellectual property such as software and research) as a percentage of GDP, yearly, from Eurostat. It is the part of output set aside to raise future productive capacity. An economy that invests little for many years accumulates less capital per worker." }
-fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P51G" } }
-
-[[series]]
-id = "business_investment"
-section = "longrun"
-group = "capital"
-name = { pt = "Investimento das empresas", en = "Business investment" }
-note = { pt = "Formação bruta de capital fixo das sociedades não financeiras, em % do seu valor acrescentado bruto", en = "Gross fixed capital formation of non-financial corporations, as % of their gross value added" }
-measure = { pt = "% do valor acrescentado", en = "% of value added" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 300
-compare = true
-topics = ["investimento", "empresas", "investment"]
-say = { pt = "o investimento das empresas", en = "business investment" }
-explain = { pt = "O investimento das empresas não financeiras em percentagem do valor que elas próprias geram, por ano, segundo o Eurostat. Exclui o Estado e as famílias, cujo investimento é sobretudo em habitação. Mede quanto do rendimento das empresas volta a ser aplicado em capital produtivo.", en = "Investment by non-financial corporations as a percentage of the value they themselves generate, yearly, from Eurostat. It excludes government and households, whose investment is mostly in housing. It measures how much of firms' income goes back into productive capital." }
-fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", sector = "S11", na_item = "IRG_S11" }, ea = "EA21" }
-
-[[series]]
-id = "rd_gdp"
-section = "longrun"
-group = "capital"
-name = { pt = "Investigação e desenvolvimento", en = "Research and development" }
-note = { pt = "Despesa em I&D das empresas, do Estado, do ensino superior e das instituições sem fins lucrativos, em % do PIB", en = "R&D spending by business, government, higher education and non-profit institutions, as % of GDP" }
-measure = { pt = "% do PIB", en = "% of GDP" }
-unit = "pct_gdp"
-show = "level"
-freq = "A"
-lag = 340
-compare = true
-topics = ["investigação e desenvolvimento", "I&D", "R&D", "research and development"]
-say = { pt = "a despesa em investigação e desenvolvimento", en = "R&D spending" }
-refs = [{ value = 3, label = { pt = "Meta da UE", en = "EU target" } }]
-explain = { pt = "A despesa em investigação e desenvolvimento feita no país, pelas empresas, pelo Estado, pelas universidades e politécnicos e por instituições sem fins lucrativos, em percentagem do PIB, segundo o Eurostat. A UE fixou como meta 3% do PIB. Mede o esforço, não o resultado: as patentes e o capital de risco, no grupo das empresas, mostram parte do que dele resulta.", en = "Spending on research and development carried out in the country, by business, government, universities and polytechnics and non-profit institutions, as % of GDP, from Eurostat. The EU's target is 3% of GDP. It measures effort, not results: patents and venture capital, in the firms group, show part of what comes of it." }
-fetch = { source = "eurostat", dataset = "rd_e_gerdtot", filters = { sectperf = "TOTAL", unit = "PC_GDP" }, ea = "EA21" }
+# ---------------------------------------------------------------- education
 
 # Schooling by age group, Portugal against the EU, for the card that opens the
-# education group (site/src/components/EducationAge.astro); hidden.
+# education section (site/src/components/EducationAge.astro); hidden.
 [[series]]
 id = "edu_tert_2534"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Ensino superior, 25–34 anos", en = "Tertiary education, 25–34" }
 note = { pt = "População dos 25 aos 34 anos com ensino superior, em %", en = "Population aged 25–34 with tertiary education, %" }
@@ -1811,7 +1800,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_tert_3544"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Ensino superior, 35–44 anos", en = "Tertiary education, 35–44" }
 note = { pt = "População dos 35 aos 44 anos com ensino superior, em %", en = "Population aged 35–44 with tertiary education, %" }
@@ -1824,7 +1813,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_tert_4554"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Ensino superior, 45–54 anos", en = "Tertiary education, 45–54" }
 note = { pt = "População dos 45 aos 54 anos com ensino superior, em %", en = "Population aged 45–54 with tertiary education, %" }
@@ -1837,7 +1826,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_tert_5564"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Ensino superior, 55–64 anos", en = "Tertiary education, 55–64" }
 note = { pt = "População dos 55 aos 64 anos com ensino superior, em %", en = "Population aged 55–64 with tertiary education, %" }
@@ -1850,7 +1839,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_low_2534"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Sem o secundário, 25–34 anos", en = "Without upper secondary, 25–34" }
 note = { pt = "População dos 25 aos 34 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 25–34 with at most lower secondary education, %" }
@@ -1863,7 +1852,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_low_3544"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Sem o secundário, 35–44 anos", en = "Without upper secondary, 35–44" }
 note = { pt = "População dos 35 aos 44 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 35–44 with at most lower secondary education, %" }
@@ -1876,7 +1865,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_low_4554"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Sem o secundário, 45–54 anos", en = "Without upper secondary, 45–54" }
 note = { pt = "População dos 45 aos 54 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 45–54 with at most lower secondary education, %" }
@@ -1889,7 +1878,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "edu_low_5564"
-section = "longrun"
+section = "education"
 hide = true
 name = { pt = "Sem o secundário, 55–64 anos", en = "Without upper secondary, 55–64" }
 note = { pt = "População dos 55 aos 64 anos com, no máximo, o 3.º ciclo, em %", en = "Population aged 55–64 with at most lower secondary education, %" }
@@ -1904,8 +1893,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 # in some countries and already working in others), then the young.
 [[series]]
 id = "tertiary_adults"
-section = "longrun"
-group = "skills"
+section = "education"
 name = { pt = "Ensino superior, 25–64 anos", en = "Tertiary education, 25–64" }
 note = { pt = "População dos 25 aos 64 anos com ensino superior, em %", en = "Population aged 25–64 with tertiary education, %" }
 measure = { pt = "% dos 25 aos 64 anos", en = "% of those aged 25–64" }
@@ -1921,8 +1909,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "low_education"
-section = "longrun"
-group = "skills"
+section = "education"
 name = { pt = "Adultos sem o secundário", en = "Adults without upper secondary" }
 note = { pt = "População dos 25 aos 64 anos com, no máximo, o 3.º ciclo do ensino básico, em %", en = "Population aged 25–64 with at most lower secondary education, %" }
 measure = { pt = "% dos 25 aos 64 anos", en = "% of those aged 25–64" }
@@ -1938,8 +1925,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "tertiary_young"
-section = "longrun"
-group = "skills"
+section = "education"
 name = { pt = "Ensino superior aos 25–34 anos", en = "Tertiary education at 25–34" }
 note = { pt = "População dos 25 aos 34 anos com ensino superior, em %", en = "Population aged 25–34 with tertiary education, %" }
 measure = { pt = "% dos 25 aos 34 anos", en = "% of those aged 25–34" }
@@ -1957,8 +1943,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_03", filters = { unit = "PC"
 
 [[series]]
 id = "early_leavers"
-section = "longrun"
-group = "skills"
+section = "education"
 name = { pt = "Abandono escolar precoce", en = "Early school leavers" }
 note = { pt = "Jovens dos 18 aos 24 anos com, no máximo, o 3.º ciclo e fora do ensino e da formação, em %", en = "Young people aged 18–24 with at most lower secondary education and not in education or training, %" }
 measure = { pt = "% dos 18 aos 24 anos", en = "% of those aged 18–24" }
@@ -1976,8 +1961,7 @@ fetch = { source = "eurostat", dataset = "edat_lfse_14", filters = { unit = "PC"
 
 [[series]]
 id = "pisa_math"
-section = "longrun"
-group = "skills"
+section = "education"
 name = { pt = "PISA: matemática", en = "PISA: mathematics" }
 note = { pt = "Pontuação média dos alunos de 15 anos em matemática no PISA da OCDE", en = "Mean score of 15-year-old students in mathematics in the OECD's PISA" }
 measure = { pt = "pontos, alunos de 15 anos", en = "points, 15-year-olds" }
@@ -1992,44 +1976,15 @@ say = { pt = "a pontuação do PISA em matemática", en = "the PISA mathematics 
 explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matemática do PISA, o programa de avaliação da OCDE, realizado a cada três ou quatro anos. A escala foi fixada em 2003 com uma média de 500 pontos nos países da OCDE. Diferenças de poucos pontos entre países ou entre edições estão dentro da margem de erro da amostra. Dados da OCDE, republicados pelo Our World in Data; a linha da área do euro é a média dos países membros, como a OCDE calcula a sua.", en = "The mean score of 15-year-old students in the mathematics tests of PISA, the OECD's assessment programme, run every three or four years. The scale was set in 2003 with a mean of 500 points across OECD countries. Differences of a few points between countries or rounds are within the sample's margin of error. OECD data, republished by Our World in Data; the euro-area line is the mean of the member countries, the way the OECD computes its own." }
 fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "EA" }
 
-[[series]]
-id = "employers_tertiary"
-section = "longrun"
-group = "firms"
-name = { pt = "Empregadores com ensino superior", en = "Employers with tertiary education" }
-note = { pt = "Empregadores (por conta própria, com pessoal ao serviço) dos 25 aos 64 anos com ensino superior, em % dos empregadores", en = "Employers (self-employed with employees) aged 25–64 with tertiary education, as % of employers" }
-measure = { pt = "% dos empregadores", en = "% of employers" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 300
-compare = true
-topics = ["empresários", "empreendedorismo", "entrepreneurs"]
-say = { pt = "a parte dos empregadores com ensino superior", en = "the share of employers with tertiary education" }
-explain = { pt = "Entre os empregadores, quem trabalha por conta própria e tem pessoal ao serviço, a percentagem que concluiu o ensino superior, por ano, segundo o inquérito ao emprego. É a medida pública mais próxima da escolaridade de quem dirige as empresas mais pequenas. Deixa de fora os gestores assalariados e, em muitos países, os sócios-gerentes de sociedades, que o inquérito conta como trabalhadores por conta de outrem.", en = "Among employers, those who work for themselves and have staff, the percentage with tertiary education, yearly, from the labour force survey. It is the closest public measure of the schooling of those who run smaller firms. It leaves out salaried managers and, in many countries, owner-managers of incorporated firms, whom the survey counts as employees." }
-fetch = { source = "eurostat", dataset = "lfsa_esgaed", filters = { unit = "THS_PER", sex = "T", age = "Y25-64", wstatus = "SELF_S" }, share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ea = "EA21" }
+# ---------------------------------------------------------------- firms
 
-[[series]]
-id = "employers_55"
-section = "longrun"
-group = "firms"
-name = { pt = "Empregadores com 55 ou mais anos", en = "Employers aged 55 or over" }
-note = { pt = "Empregadores com 55 ou mais anos, em % dos empregadores", en = "Employers aged 55 or over, as % of employers" }
-measure = { pt = "% dos empregadores", en = "% of employers" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 300
-compare = true
-topics = ["empresários", "empreendedorismo", "entrepreneurs"]
-say = { pt = "a parte dos empregadores com 55 ou mais anos", en = "the share of employers aged 55 or over" }
-explain = { pt = "A percentagem dos empregadores, quem trabalha por conta própria e tem pessoal ao serviço, com 55 ou mais anos, por ano, segundo o inquérito ao emprego. Mostra a idade de quem está à frente das empresas mais pequenas. Uma proporção alta significa que muitas empresas terão de mudar de mãos nos próximos anos.", en = "The percentage of employers, those who work for themselves and have staff, aged 55 or over, yearly, from the labour force survey. It shows the age of those at the head of smaller firms. A high share means many firms will need to change hands in the coming years." }
-fetch = { source = "eurostat", dataset = "lfsa_egaps", filters = { unit = "THS_PER", sex = "T", wstatus = "SELF_S" }, share = { dim = "age", num = { "Y55-64" = 1, "Y_GE65" = 1 }, den = { "Y_GE15" = 1 } }, ea = "EA21" }
+# Cards under the sub-headings their `group` names, in this order: size,
+# owners, investment and innovation, new firms and bankruptcies.
 
 [[series]]
 id = "firms_50"
-section = "longrun"
-group = "firms"
+section = "firms"
+group = "size"
 name = { pt = "Emprego em empresas com 50 ou mais pessoas", en = "Jobs in firms of 50 or more" }
 note = { pt = "Pessoas ao serviço em empresas com 50 ou mais pessoas, em % do emprego da economia empresarial", en = "Persons employed in firms of 50 or more persons, as % of employment in the business economy" }
 measure = { pt = "% do emprego empresarial", en = "% of business employment" }
@@ -2045,8 +2000,8 @@ fetch = { source = "eurostat", dataset = "sbs_sc_ovw", filters = { indic_sbs = "
 
 [[series]]
 id = "manuf_250"
-section = "longrun"
-group = "firms"
+section = "firms"
+group = "size"
 name = { pt = "Indústria: emprego em grandes empresas", en = "Manufacturing: jobs in large firms" }
 note = { pt = "Pessoas ao serviço na indústria transformadora em empresas com 250 ou mais pessoas, em %", en = "Persons employed in manufacturing in firms of 250 or more persons, %" }
 measure = { pt = "% do emprego industrial", en = "% of manufacturing jobs" }
@@ -2061,9 +2016,78 @@ explain = { pt = "A percentagem das pessoas que trabalham na indústria transfor
 fetch = { source = "eurostat", parts = [{ dataset = "sbs_sc_sca_r2", filters = { nace_r2 = "C", indic_sb = "V16110" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }, { dataset = "sbs_sc_ovw", filters = { indic_sbs = "EMP_NR", nace_r2 = "C" }, share = { dim = "size_emp", num = { GE250 = 1 }, den = { TOTAL = 1 } } }], ea = "members" }
 
 [[series]]
+id = "employers_tertiary"
+section = "firms"
+group = "owners"
+name = { pt = "Empregadores com ensino superior", en = "Employers with tertiary education" }
+note = { pt = "Empregadores (por conta própria, com pessoal ao serviço) dos 25 aos 64 anos com ensino superior, em % dos empregadores", en = "Employers (self-employed with employees) aged 25–64 with tertiary education, as % of employers" }
+measure = { pt = "% dos empregadores", en = "% of employers" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 300
+compare = true
+topics = ["empresários", "empreendedorismo", "entrepreneurs"]
+say = { pt = "a parte dos empregadores com ensino superior", en = "the share of employers with tertiary education" }
+explain = { pt = "Entre os empregadores, quem trabalha por conta própria e tem pessoal ao serviço, a percentagem que concluiu o ensino superior, por ano, segundo o inquérito ao emprego. É a medida pública mais próxima da escolaridade de quem dirige as empresas mais pequenas. Deixa de fora os gestores assalariados e, em muitos países, os sócios-gerentes de sociedades, que o inquérito conta como trabalhadores por conta de outrem.", en = "Among employers, those who work for themselves and have staff, the percentage with tertiary education, yearly, from the labour force survey. It is the closest public measure of the schooling of those who run smaller firms. It leaves out salaried managers and, in many countries, owner-managers of incorporated firms, whom the survey counts as employees." }
+fetch = { source = "eurostat", dataset = "lfsa_esgaed", filters = { unit = "THS_PER", sex = "T", age = "Y25-64", wstatus = "SELF_S" }, share = { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }, ea = "EA21" }
+
+[[series]]
+id = "employers_55"
+section = "firms"
+group = "owners"
+name = { pt = "Empregadores com 55 ou mais anos", en = "Employers aged 55 or over" }
+note = { pt = "Empregadores com 55 ou mais anos, em % dos empregadores", en = "Employers aged 55 or over, as % of employers" }
+measure = { pt = "% dos empregadores", en = "% of employers" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 300
+compare = true
+topics = ["empresários", "empreendedorismo", "entrepreneurs"]
+say = { pt = "a parte dos empregadores com 55 ou mais anos", en = "the share of employers aged 55 or over" }
+explain = { pt = "A percentagem dos empregadores, quem trabalha por conta própria e tem pessoal ao serviço, com 55 ou mais anos, por ano, segundo o inquérito ao emprego. Mostra a idade de quem está à frente das empresas mais pequenas. Uma proporção alta significa que muitas empresas terão de mudar de mãos nos próximos anos.", en = "The percentage of employers, those who work for themselves and have staff, aged 55 or over, yearly, from the labour force survey. It shows the age of those at the head of smaller firms. A high share means many firms will need to change hands in the coming years." }
+fetch = { source = "eurostat", dataset = "lfsa_egaps", filters = { unit = "THS_PER", sex = "T", wstatus = "SELF_S" }, share = { dim = "age", num = { "Y55-64" = 1, "Y_GE65" = 1 }, den = { "Y_GE15" = 1 } }, ea = "EA21" }
+
+[[series]]
+id = "business_investment"
+section = "firms"
+group = "investment"
+name = { pt = "Investimento das empresas", en = "Business investment" }
+note = { pt = "Formação bruta de capital fixo das sociedades não financeiras, em % do seu valor acrescentado bruto", en = "Gross fixed capital formation of non-financial corporations, as % of their gross value added" }
+measure = { pt = "% do valor acrescentado", en = "% of value added" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 300
+compare = true
+topics = ["investimento", "empresas", "investment"]
+say = { pt = "o investimento das empresas", en = "business investment" }
+explain = { pt = "O investimento das empresas não financeiras em percentagem do valor que elas próprias geram, por ano, segundo o Eurostat. Exclui o Estado e as famílias, cujo investimento é sobretudo em habitação. Mede quanto do rendimento das empresas volta a ser aplicado em capital produtivo.", en = "Investment by non-financial corporations as a percentage of the value they themselves generate, yearly, from Eurostat. It excludes government and households, whose investment is mostly in housing. It measures how much of firms' income goes back into productive capital." }
+fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", sector = "S11", na_item = "IRG_S11" }, ea = "EA21" }
+
+[[series]]
+id = "rd_gdp"
+section = "firms"
+group = "investment"
+name = { pt = "Investigação e desenvolvimento", en = "Research and development" }
+note = { pt = "Despesa em I&D das empresas, do Estado, do ensino superior e das instituições sem fins lucrativos, em % do PIB", en = "R&D spending by business, government, higher education and non-profit institutions, as % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 340
+compare = true
+topics = ["investigação e desenvolvimento", "I&D", "R&D", "research and development"]
+say = { pt = "a despesa em investigação e desenvolvimento", en = "R&D spending" }
+refs = [{ value = 3, label = { pt = "Meta da UE", en = "EU target" } }]
+explain = { pt = "A despesa em investigação e desenvolvimento feita no país, pelas empresas, pelo Estado, pelas universidades e politécnicos e por instituições sem fins lucrativos, em percentagem do PIB, segundo o Eurostat. A UE fixou como meta 3% do PIB. Mede o esforço, não o resultado: as patentes e o capital de risco, no grupo das empresas, mostram parte do que dele resulta.", en = "Spending on research and development carried out in the country, by business, government, universities and polytechnics and non-profit institutions, as % of GDP, from Eurostat. The EU's target is 3% of GDP. It measures effort, not results: patents and venture capital, in the firms group, show part of what comes of it." }
+fetch = { source = "eurostat", dataset = "rd_e_gerdtot", filters = { sectperf = "TOTAL", unit = "PC_GDP" }, ea = "EA21" }
+
+[[series]]
 id = "vc_gdp"
-section = "longrun"
-group = "firms"
+section = "firms"
+group = "investment"
 name = { pt = "Capital de risco", en = "Venture capital" }
 note = { pt = "Investimento de capital de risco em empresas localizadas no país, em % do PIB", en = "Venture capital invested in companies located in the country, as % of GDP" }
 measure = { pt = "% do PIB", en = "% of GDP" }
@@ -2080,8 +2104,8 @@ fetch = { source = "oecd", flow = "OECD.SDD.TPS,DSD_VC@DF_VC_INV,", filters = { 
 
 [[series]]
 id = "patents"
-section = "longrun"
-group = "firms"
+section = "firms"
+group = "investment"
 name = { pt = "Pedidos de patente europeia", en = "European patent applications" }
 note = { pt = "Pedidos de patente ao Instituto Europeu de Patentes por milhão de habitantes, pelo país de residência do primeiro requerente", en = "Applications to the European Patent Office per million inhabitants, by the first applicant's country of residence" }
 measure = { pt = "por milhão de habitantes", en = "per million inhabitants" }
@@ -2096,44 +2120,48 @@ explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Pat
 fetch = { source = "epo", ref = "EA" }
 
 [[series]]
-id = "courts_civil"
-section = "longrun"
-group = "institutions"
-name = { pt = "Justiça: processos cíveis e comerciais", en = "Courts: civil and commercial cases" }
-note = { pt = "Tempo estimado para resolver processos cíveis e comerciais contenciosos em primeira instância, em dias", en = "Estimated time needed to resolve litigious civil and commercial cases at first instance, in days" }
-measure = { pt = "dias, primeira instância", en = "days, first instance" }
-unit = "days"
+id = "registrations"
+section = "firms"
+group = "dynamics"
+name = { pt = "Novas empresas", en = "New businesses" }
+note = { pt = "Índice dos registos de novas empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of new business registrations, seasonally adjusted, 2019 average = 100" }
+measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
+unit = "index"
 show = "level"
-freq = "A"
-# The EU Justice Scoreboard comes out each spring or summer with data for two years earlier.
-lag = 560
+freq = "Q"
+lag = 60
 compare = true
-topics = ["morosidade", "pendências", "processos pendentes"]
-say = { pt = "o tempo de resolução dos processos cíveis", en = "the time to resolve civil cases" }
-explain = { pt = "Quanto tempo os tribunais de primeira instância levariam a resolver os processos cíveis e comerciais pendentes, ao ritmo a que os resolvem, em dias: processos pendentes no fim do ano a dividir pelos resolvidos no ano, vezes 365. Os dados são do estudo da CEPEJ, a comissão do Conselho da Europa para a eficácia da justiça, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Até 2019 há valores só de dois em dois anos. A fonte não publica uma média europeia; a linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré: metade demora mais, metade menos.", en = "How long first-instance courts would take to clear their pending civil and commercial cases at the pace they resolve them, in days: cases pending at the end of the year divided by cases resolved in it, times 365. The data come from the CEPEJ, the Council of Europe's commission on the efficiency of justice, as published in the EU Justice Scoreboard two years later. Before 2019 there are values only every two years. The source publishes no European average; the dashed line is the median of the euro-area countries with data, computed by Maré: half take longer, half less." }
-fetch = { source = "reference", file = "courts.toml", table = "civil", ref = "EAMED", manual = true }
+topics = ["criação de empresas", "novas empresas", "constituição de empresas", "business registrations", "new businesses"]
+say = { pt = "o registo de novas empresas", en = "new business registrations" }
+refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
+explain = { pt = "O número de empresas novas registadas em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. Muitas empresas novas são pequenas e algumas nunca chegam a ter actividade, por isso o índice mede a vontade de criar empresas mais do que o investimento. O Eurostat usa a base de 2021; Maré muda-a para 2019, como nas insolvências.", en = "The number of new firms registered each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Many new firms are small and some never trade, so the index measures the drive to start firms more than investment. Eurostat uses a 2021 base; Maré moves it to 2019, as for bankruptcies." }
+# Eurostat's series for EL, FI, HU and SE start in 2020-21, after the 2019 base.
+fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "REG", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["EL", "FI", "HU", "SE"] }
 
 [[series]]
-id = "courts_admin"
-section = "longrun"
-group = "institutions"
-name = { pt = "Justiça: processos administrativos", en = "Courts: administrative cases" }
-note = { pt = "Tempo estimado para resolver processos administrativos em primeira instância, em dias", en = "Estimated time needed to resolve administrative cases at first instance, in days" }
-measure = { pt = "dias, primeira instância", en = "days, first instance" }
-unit = "days"
+id = "bankruptcies"
+section = "firms"
+group = "dynamics"
+name = { pt = "Insolvências de empresas", en = "Business bankruptcies" }
+note = { pt = "Índice das declarações de insolvência de empresas, corrigido de sazonalidade, média de 2019 = 100", en = "Index of business bankruptcy declarations, seasonally adjusted, 2019 average = 100" }
+measure = { pt = "índice, 2019 = 100", en = "index, 2019 = 100" }
+unit = "index"
 show = "level"
-freq = "A"
-lag = 560
+freq = "Q"
+lag = 60
 compare = true
-topics = ["morosidade", "pendências", "tribunais administrativos"]
-say = { pt = "o tempo de resolução dos processos administrativos", en = "the time to resolve administrative cases" }
-explain = { pt = "O mesmo cálculo para os processos administrativos, os litígios com o Estado e a administração pública: quanto tempo os tribunais de primeira instância levariam a resolver os processos pendentes ao ritmo actual, em dias. Os dados são do estudo da CEPEJ, publicados no Painel de Avaliação da Justiça na UE dois anos depois. Os países sem tribunais administrativos separados não aparecem. A linha tracejada é a mediana dos países da área do euro com dados, calculada pelo Maré.", en = "The same calculation for administrative cases, disputes with the state and public administration: how long first-instance courts would take to clear pending cases at the current pace, in days. The data come from the CEPEJ's study, as published in the EU Justice Scoreboard two years later. Countries without separate administrative courts do not appear. The dashed line is the median of the euro-area countries with data, computed by Maré." }
-fetch = { source = "reference", file = "courts.toml", table = "administrative", ref = "EAMED", manual = true, missing = ["DK"] }
+topics = ["insolvências", "insolvência", "falências", "insolvency", "bankruptcies"]
+say = { pt = "as insolvências de empresas", en = "business bankruptcies" }
+refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
+explain = { pt = "O número de empresas declaradas insolventes pelos tribunais em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. As moratórias e os apoios de 2020 e 2021 adiaram muitas insolvências, por isso a base de 2021 do Eurostat exagera as subidas seguintes; Maré muda a base para 2019. O índice compara a evolução de cada país, não o número de insolvências entre países.", en = "The number of firms declared insolvent by the courts each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Moratoria and support in 2020 and 2021 delayed many insolvencies, so Eurostat's 2021 base exaggerates the rises that followed; Maré moves the base to 2019. The index compares each country's trend, not the number of insolvencies across countries." }
+# Eurostat's series for CZ, EL, FI, HU and SE start in 2020-21, after the 2019 base.
+fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "BKRT", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["CZ", "EL", "FI", "HU", "SE"] }
+
+# ---------------------------------------------------------------- demography
 
 [[series]]
 id = "old_age_dependency"
-section = "longrun"
-group = "people"
+section = "demography"
 name = { pt = "Dependência de idosos", en = "Old-age dependency" }
 note = { pt = "Pessoas com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, a 1 de Janeiro", en = "People aged 65 or over per 100 people aged 15–64, on 1 January" }
 measure = { pt = "por 100 em idade activa", en = "per 100 of working age" }
@@ -2149,8 +2177,7 @@ fetch = { source = "eurostat", dataset = "demo_pjanind", filters = { indic_de = 
 
 [[series]]
 id = "fertility"
-section = "longrun"
-group = "people"
+section = "demography"
 name = { pt = "Fecundidade", en = "Fertility" }
 note = { pt = "Índice sintético de fecundidade, filhos por mulher", en = "Total fertility rate, children per woman" }
 measure = { pt = "filhos por mulher", en = "children per woman" }
@@ -2164,109 +2191,6 @@ say = { pt = "a fecundidade", en = "fertility" }
 refs = [{ value = 2.1, label = { pt = "Substituição das gerações", en = "Replacement level" } }]
 explain = { pt = "O número médio de filhos que uma mulher teria ao longo da vida se tivesse, em cada idade, a fecundidade observada nesse ano, segundo o Eurostat. São precisos cerca de 2,1 filhos por mulher para que cada geração substitua a anterior sem migrações. O Eurostat deixou de publicar o valor da área do euro e da UE depois de 2021, por isso o gráfico não tem linha de referência.", en = "The average number of children a woman would have over her life if she had, at each age, the fertility observed that year, from Eurostat. About 2.1 children per woman are needed for each generation to replace the one before without migration. Eurostat stopped publishing the euro-area and EU values after 2021, so the chart has no reference line." }
 fetch = { source = "eurostat", dataset = "demo_find", filters = { indic_de = "TOTFERRT" }, ref = "none" }
-
-[[series]]
-id = "exports_gdp"
-section = "longrun"
-group = "trade"
-name = { pt = "Exportações", en = "Exports" }
-note = { pt = "Exportações de bens e serviços, em % do PIB", en = "Exports of goods and services, as % of GDP" }
-measure = { pt = "% do PIB", en = "% of GDP" }
-unit = "pct_gdp"
-show = "level"
-freq = "A"
-lag = 120
-compare = true
-topics = ["exportações", "exports"]
-say = { pt = "as exportações", en = "exports" }
-explain = { pt = "As vendas de bens e serviços ao estrangeiro, turismo incluído, em percentagem do PIB, por ano, segundo o Eurostat. Mede quanto da economia vende a mercados maiores do que o interno. Os países pequenos exportam naturalmente uma parte maior do que produzem, por isso a comparação mais justa é com economias de dimensão parecida.", en = "Sales of goods and services abroad, tourism included, as a percentage of GDP, yearly, from Eurostat. It measures how much of the economy sells to markets larger than the domestic one. Small countries naturally export a larger share of what they produce, so the fairest comparison is with economies of similar size." }
-fetch = { source = "eurostat", dataset = "nama_10_gdp", filters = { unit = "PC_GDP", na_item = "P6" } }
-
-# ---------------------------------------------------------------- inequality
-
-# From Eurostat's survey of living conditions (EU-SILC). The income measures are
-# dated by income year: the survey of year t, out about a year later, records
-# the income of t - 1. Deprivation is measured in the survey year itself.
-
-[[series]]
-id = "gini"
-section = "inequality"
-name = { pt = "Desigualdade de rendimento", en = "Income inequality" }
-note = { pt = "Coeficiente de Gini do rendimento disponível por adulto equivalente, de 0 (igualdade) a 100", en = "Gini coefficient of equivalised disposable income, from 0 (equality) to 100" }
-measure = { pt = "Gini, de 0 a 100", en = "Gini, 0 to 100" }
-unit = "index"
-show = "level"
-freq = "A"
-lag = 550
-compare = true
-topics = ["desigualdade", "pobreza", "inequality"]
-say = { pt = "a desigualdade de rendimento", en = "income inequality" }
-explain = { pt = "O coeficiente de Gini do rendimento disponível das famílias, ajustado à sua dimensão, segundo o inquérito às condições de vida do Eurostat: 0 se todos tivessem o mesmo rendimento, 100 se uma só família tivesse tudo. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Diferenças de um ponto entre países ou entre anos são pequenas.", en = "The Gini coefficient of household disposable income, adjusted for household size, from Eurostat's survey of living conditions: 0 if everyone had the same income, 100 if a single household had it all. Each year's survey records the previous year's income, and the chart dates it by that year. Differences of a point between countries or years are small." }
-fetch = { source = "eurostat", dataset = "ilc_di12", filters = { age = "TOTAL", statinfo = "GINI_HND" }, shift = -1 }
-
-[[series]]
-id = "s80s20"
-section = "inequality"
-name = { pt = "Rendimento dos 20% mais ricos face aos 20% mais pobres", en = "Income of the richest fifth over the poorest fifth" }
-note = { pt = "Rácio entre o rendimento total dos 20% com mais rendimento e o dos 20% com menos (S80/S20)", en = "Ratio of the total income of the top 20% to that of the bottom 20% (S80/S20)" }
-measure = { pt = "vezes, S80/S20", en = "times, S80/S20" }
-unit = "times"
-show = "level"
-freq = "A"
-lag = 550
-compare = true
-topics = ["desigualdade", "inequality"]
-say = { pt = "o rácio entre os rendimentos mais altos e os mais baixos", en = "the ratio of top to bottom incomes" }
-explain = { pt = "Quantas vezes o rendimento disponível do quinto da população com mais rendimento excede o do quinto com menos, com o rendimento ajustado à dimensão das famílias, segundo o inquérito às condições de vida do Eurostat. É mais fácil de ler do que o Gini e mais sensível ao que se passa nos extremos. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "How many times the disposable income of the fifth of the population with the most income exceeds that of the fifth with the least, with income adjusted for household size, from Eurostat's survey of living conditions. It is easier to read than the Gini and more sensitive to what happens at the extremes. Each year's survey records the previous year's income, and the chart dates it by that year." }
-fetch = { source = "eurostat", dataset = "ilc_di11", filters = { age = "TOTAL", sex = "T", unit = "RAT" }, shift = -1 }
-
-[[series]]
-id = "poverty_rate"
-section = "inequality"
-name = { pt = "Risco de pobreza", en = "At risk of poverty" }
-note = { pt = "Pessoas com rendimento abaixo de 60% da mediana nacional, depois de transferências sociais, em %", en = "People with income below 60% of the national median, after social transfers, %" }
-measure = { pt = "% da população", en = "% of the population" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 550
-compare = true
-topics = ["pobreza", "risco de pobreza", "poverty"]
-say = { pt = "a taxa de risco de pobreza", en = "the at-risk-of-poverty rate" }
-explain = { pt = "A percentagem das pessoas cujo rendimento disponível, ajustado à dimensão da família, fica abaixo de 60% da mediana do seu país, segundo o inquérito às condições de vida do Eurostat. É uma medida relativa: o limiar é mais baixo em euros nos países com rendimentos mais baixos, como Portugal, por isso a mesma taxa não significa o mesmo nível de vida. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "The percentage of people whose disposable income, adjusted for household size, falls below 60% of their country's median, from Eurostat's survey of living conditions. It is a relative measure: the threshold is lower in euros in countries with lower incomes, such as Portugal, so the same rate does not mean the same standard of living. Each year's survey records the previous year's income, and the chart dates it by that year." }
-fetch = { source = "eurostat", dataset = "ilc_li02", filters = { statinfo = "MED_EI", unit = "PC", rskpovth = "B_60", sex = "T", age = "TOTAL" }, shift = -1 }
-
-[[series]]
-id = "deprivation"
-section = "inequality"
-name = { pt = "Privação material e social severa", en = "Severe material and social deprivation" }
-note = { pt = "Pessoas que não conseguem pagar pelo menos 7 de 13 itens considerados necessários, em %", en = "People who cannot afford at least 7 of 13 items considered necessary, %" }
-measure = { pt = "% da população", en = "% of the population" }
-unit = "pct"
-show = "level"
-freq = "A"
-lag = 330
-compare = true
-topics = ["privação material", "pobreza", "poverty"]
-say = { pt = "a privação material e social severa", en = "severe material and social deprivation" }
-explain = { pt = "A percentagem das pessoas que, por falta de dinheiro, não conseguem ter pelo menos 7 de 13 coisas consideradas necessárias, como aquecer a casa, pagar uma despesa inesperada, comer carne ou peixe de dois em dois dias ou ter ligação à internet, segundo o inquérito às condições de vida do Eurostat. Ao contrário do risco de pobreza, não depende do rendimento mediano de cada país, por isso compara-se melhor entre países. Mede a situação no ano do inquérito.", en = "The percentage of people who, for lack of money, cannot have at least 7 of 13 things considered necessary, such as keeping the home warm, meeting an unexpected expense, eating meat or fish every second day or having an internet connection, from Eurostat's survey of living conditions. Unlike the poverty rate, it does not depend on each country's median income, so it compares better across countries. It measures the situation in the survey year." }
-fetch = { source = "eurostat", dataset = "ilc_mdsd11", filters = { age = "TOTAL", sex = "T", unit = "PC" } }
-
-[[series]]
-id = "wealth_top10"
-section = "inequality"
-name = { pt = "Concentração da riqueza", en = "Wealth concentration" }
-note = { pt = "Parte da riqueza líquida das famílias detida pelos 10% mais ricos, %", en = "Share of household net wealth held by the wealthiest 10%, %" }
-measure = { pt = "% da riqueza líquida", en = "% of net wealth" }
-unit = "pct"
-show = "level"
-freq = "Q"
-lag = 150
-compare = true
-topics = ["riqueza", "concentração da riqueza", "património das famílias", "wealth inequality", "wealth concentration"]
-say = { pt = "a parte da riqueza dos 10% mais ricos", en = "the wealthiest 10%'s share of wealth" }
-explain = { pt = "A parte da riqueza líquida das famílias (casas, depósitos, acções, fundos e outros bens, menos as dívidas) que pertence aos 10% de famílias mais ricas, por trimestre, nas contas distributivas da riqueza do BCE, estatísticas ainda experimentais que juntam o inquérito à riqueza das famílias às contas nacionais. A riqueza está muito mais concentrada do que o rendimento: os inquéritos captam mal as maiores fortunas, por isso a parte do topo é, se algo, subestimada. A Polónia, a Chéquia, a Dinamarca, a Suécia e a Roménia não estão cobertas.", en = "The share of household net wealth (homes, deposits, shares, funds and other assets, less debts) owned by the wealthiest 10% of households, each quarter, from the ECB's distributional wealth accounts, still experimental statistics that combine the household wealth survey with the national accounts. Wealth is far more concentrated than income: surveys capture the largest fortunes poorly, so the top's share is, if anything, understated. Poland, Czechia, Denmark, Sweden and Romania are not covered." }
-fetch = { source = "ecb", flow = "DWA", key = "Q.{geo}.S14._Z._Z.NWA.T10.PT.S.N", ea = "I9", missing = ["PL", "CZ", "DK", "SE", "RO"] }
 
 # ---------------------------------------------------------------- migration
 
@@ -2396,6 +2320,110 @@ say = { pt = "as autorizações de residência para trabalhar", en = "residence 
 explain = { pt = "As primeiras autorizações de residência que cada país emitiu num ano a cidadãos de fora da UE para trabalhar, por mil habitantes, segundo o Eurostat; as renovações não contam. Conta autorizações emitidas, não chegadas: em Portugal, nos últimos anos, muitas foram dadas a pessoas que já viviam e trabalhavam no país à espera de regularização, incluindo os processos em atraso que a AIMA tratou a partir de 2024. Um ano com muitas autorizações pode reflectir mais a capacidade de resposta dos serviços do que a imigração desse ano.", en = "The first residence permits each country issued in a year to non-EU citizens for work, per 1,000 residents, from Eurostat; renewals do not count. It counts permits issued, not arrivals: in Portugal, in recent years, many went to people already living and working in the country while they waited to be regularised, including the backlog AIMA worked through from 2024. A year with many permits may say more about how fast the services processed them than about that year's immigration." }
 fetch = { source = "eurostat", dataset = "migr_resfirst", filters = { reason = "EMP", duration = "TOTAL", citizen = "TOTAL", unit = "PER" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 1000 }, ea = "members" }
 
+# ---------------------------------------------------------------- inequality
+
+# From Eurostat's survey of living conditions (EU-SILC). The income measures are
+# dated by income year: the survey of year t, out about a year later, records
+# the income of t - 1. Deprivation is measured in the survey year itself.
+
+[[series]]
+id = "median_income"
+section = "inequality"
+name = { pt = "Rendimento mediano das famílias", en = "Median household income" }
+note = { pt = "Rendimento disponível mediano por adulto equivalente, em padrões de poder de compra, em % do da UE27", en = "Median equivalised disposable income in purchasing power standards, as % of the EU27's" }
+measure = { pt = "% da UE, poder de compra", en = "% of EU, purchasing power" }
+unit = "pct_eu"
+show = "level"
+freq = "A"
+# Dated by income year: the survey of year t, out about a year later, records the income of t - 1.
+lag = 550
+compare = true
+topics = ["rendimento", "nível de vida", "living standards"]
+say = { pt = "o rendimento mediano das famílias", en = "median household income" }
+refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
+explain = { pt = "O rendimento disponível da família típica, a meio da distribuição, ajustado à sua dimensão e às diferenças de preços entre países, em percentagem do valor da UE, segundo o inquérito às condições de vida do Eurostat. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Ao contrário do PIB per capita, mede o que chega às famílias depois de impostos e transferências.", en = "The disposable income of the typical household, at the middle of the distribution, adjusted for household size and for price differences between countries, as a percentage of the EU's, from Eurostat's survey of living conditions. Each year's survey records the previous year's income, and the chart dates it by that year. Unlike GDP per head, it measures what reaches households after taxes and transfers." }
+fetch = { source = "eurostat", dataset = "ilc_di03", filters = { age = "TOTAL", sex = "T", statinfo = "MED_EI", unit = "PPS" }, relative = "EU27_2020", shift = -1 }
+
+[[series]]
+id = "gini"
+section = "inequality"
+name = { pt = "Desigualdade de rendimento", en = "Income inequality" }
+note = { pt = "Coeficiente de Gini do rendimento disponível por adulto equivalente, de 0 (igualdade) a 100", en = "Gini coefficient of equivalised disposable income, from 0 (equality) to 100" }
+measure = { pt = "Gini, de 0 a 100", en = "Gini, 0 to 100" }
+unit = "index"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["desigualdade", "pobreza", "inequality"]
+say = { pt = "a desigualdade de rendimento", en = "income inequality" }
+explain = { pt = "O coeficiente de Gini do rendimento disponível das famílias, ajustado à sua dimensão, segundo o inquérito às condições de vida do Eurostat: 0 se todos tivessem o mesmo rendimento, 100 se uma só família tivesse tudo. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano. Diferenças de um ponto entre países ou entre anos são pequenas.", en = "The Gini coefficient of household disposable income, adjusted for household size, from Eurostat's survey of living conditions: 0 if everyone had the same income, 100 if a single household had it all. Each year's survey records the previous year's income, and the chart dates it by that year. Differences of a point between countries or years are small." }
+fetch = { source = "eurostat", dataset = "ilc_di12", filters = { age = "TOTAL", statinfo = "GINI_HND" }, shift = -1 }
+
+[[series]]
+id = "s80s20"
+section = "inequality"
+name = { pt = "Rendimento dos 20% mais ricos face aos 20% mais pobres", en = "Income of the richest fifth over the poorest fifth" }
+note = { pt = "Rácio entre o rendimento total dos 20% com mais rendimento e o dos 20% com menos (S80/S20)", en = "Ratio of the total income of the top 20% to that of the bottom 20% (S80/S20)" }
+measure = { pt = "vezes, S80/S20", en = "times, S80/S20" }
+unit = "times"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["desigualdade", "inequality"]
+say = { pt = "o rácio entre os rendimentos mais altos e os mais baixos", en = "the ratio of top to bottom incomes" }
+explain = { pt = "Quantas vezes o rendimento disponível do quinto da população com mais rendimento excede o do quinto com menos, com o rendimento ajustado à dimensão das famílias, segundo o inquérito às condições de vida do Eurostat. É mais fácil de ler do que o Gini e mais sensível ao que se passa nos extremos. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "How many times the disposable income of the fifth of the population with the most income exceeds that of the fifth with the least, with income adjusted for household size, from Eurostat's survey of living conditions. It is easier to read than the Gini and more sensitive to what happens at the extremes. Each year's survey records the previous year's income, and the chart dates it by that year." }
+fetch = { source = "eurostat", dataset = "ilc_di11", filters = { age = "TOTAL", sex = "T", unit = "RAT" }, shift = -1 }
+
+[[series]]
+id = "poverty_rate"
+section = "inequality"
+name = { pt = "Risco de pobreza", en = "At risk of poverty" }
+note = { pt = "Pessoas com rendimento abaixo de 60% da mediana nacional, depois de transferências sociais, em %", en = "People with income below 60% of the national median, after social transfers, %" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 550
+compare = true
+topics = ["pobreza", "risco de pobreza", "poverty"]
+say = { pt = "a taxa de risco de pobreza", en = "the at-risk-of-poverty rate" }
+explain = { pt = "A percentagem das pessoas cujo rendimento disponível, ajustado à dimensão da família, fica abaixo de 60% da mediana do seu país, segundo o inquérito às condições de vida do Eurostat. É uma medida relativa: o limiar é mais baixo em euros nos países com rendimentos mais baixos, como Portugal, por isso a mesma taxa não significa o mesmo nível de vida. O inquérito de cada ano regista o rendimento do ano anterior, e o gráfico data-o por esse ano.", en = "The percentage of people whose disposable income, adjusted for household size, falls below 60% of their country's median, from Eurostat's survey of living conditions. It is a relative measure: the threshold is lower in euros in countries with lower incomes, such as Portugal, so the same rate does not mean the same standard of living. Each year's survey records the previous year's income, and the chart dates it by that year." }
+fetch = { source = "eurostat", dataset = "ilc_li02", filters = { statinfo = "MED_EI", unit = "PC", rskpovth = "B_60", sex = "T", age = "TOTAL" }, shift = -1 }
+
+[[series]]
+id = "deprivation"
+section = "inequality"
+name = { pt = "Privação material e social severa", en = "Severe material and social deprivation" }
+note = { pt = "Pessoas que não conseguem pagar pelo menos 7 de 13 itens considerados necessários, em %", en = "People who cannot afford at least 7 of 13 items considered necessary, %" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["privação material", "pobreza", "poverty"]
+say = { pt = "a privação material e social severa", en = "severe material and social deprivation" }
+explain = { pt = "A percentagem das pessoas que, por falta de dinheiro, não conseguem ter pelo menos 7 de 13 coisas consideradas necessárias, como aquecer a casa, pagar uma despesa inesperada, comer carne ou peixe de dois em dois dias ou ter ligação à internet, segundo o inquérito às condições de vida do Eurostat. Ao contrário do risco de pobreza, não depende do rendimento mediano de cada país, por isso compara-se melhor entre países. Mede a situação no ano do inquérito.", en = "The percentage of people who, for lack of money, cannot have at least 7 of 13 things considered necessary, such as keeping the home warm, meeting an unexpected expense, eating meat or fish every second day or having an internet connection, from Eurostat's survey of living conditions. Unlike the poverty rate, it does not depend on each country's median income, so it compares better across countries. It measures the situation in the survey year." }
+fetch = { source = "eurostat", dataset = "ilc_mdsd11", filters = { age = "TOTAL", sex = "T", unit = "PC" } }
+
+[[series]]
+id = "wealth_top10"
+section = "inequality"
+name = { pt = "Concentração da riqueza", en = "Wealth concentration" }
+note = { pt = "Parte da riqueza líquida das famílias detida pelos 10% mais ricos, %", en = "Share of household net wealth held by the wealthiest 10%, %" }
+measure = { pt = "% da riqueza líquida", en = "% of net wealth" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 150
+compare = true
+topics = ["riqueza", "concentração da riqueza", "património das famílias", "wealth inequality", "wealth concentration"]
+say = { pt = "a parte da riqueza dos 10% mais ricos", en = "the wealthiest 10%'s share of wealth" }
+explain = { pt = "A parte da riqueza líquida das famílias (casas, depósitos, acções, fundos e outros bens, menos as dívidas) que pertence aos 10% de famílias mais ricas, por trimestre, nas contas distributivas da riqueza do BCE, estatísticas ainda experimentais que juntam o inquérito à riqueza das famílias às contas nacionais. A riqueza está muito mais concentrada do que o rendimento: os inquéritos captam mal as maiores fortunas, por isso a parte do topo é, se algo, subestimada. A Polónia, a Chéquia, a Dinamarca, a Suécia e a Roménia não estão cobertas.", en = "The share of household net wealth (homes, deposits, shares, funds and other assets, less debts) owned by the wealthiest 10% of households, each quarter, from the ECB's distributional wealth accounts, still experimental statistics that combine the household wealth survey with the national accounts. Wealth is far more concentrated than income: surveys capture the largest fortunes poorly, so the top's share is, if anything, understated. Poland, Czechia, Denmark, Sweden and Romania are not covered." }
+fetch = { source = "ecb", flow = "DWA", key = "Q.{geo}.S14._Z._Z.NWA.T10.PT.S.N", ea = "I9", missing = ["PL", "CZ", "DK", "SE", "RO"] }
+
 # ---------------------------------------------------------------- events
 
 # Portugal's EU-IMF adjustment programme: memorandum signed in May 2011, exit in May 2014.
@@ -2452,4 +2480,4 @@ id = "convergence"
 ask = { pt = "Portugal está a aproximar-se da Europa?", en = "Is Portugal catching up with Europe?" }
 series = ["gdp_pps", "productivity_hour"]
 note = { pt = "PIB per capita e produtividade por hora em padrões de poder de compra, em percentagem da média da União Europeia. Os gráficos comparam Portugal com dezasseis economias europeias e nomeiam as que trocaram de lugar com ele.", en = "GDP per head and productivity per hour in purchasing power standards, as a percentage of the EU average. The charts compare Portugal with sixteen European economies and name those that changed places with it." }
-see = "longrun"
+see = "productivity"

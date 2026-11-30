@@ -97,6 +97,12 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 72px;
 }
+/* On a desk the section bar has two rows (components/Masthead.astro). */
+@media (min-width: 1361px) {
+  html {
+    scroll-padding-top: 96px;
+  }
+}
 body {
   margin: 0;
   background: var(--paper);

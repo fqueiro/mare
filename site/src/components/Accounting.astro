@@ -1,6 +1,6 @@
 ---
-// Where Portugal's gap in GDP per head comes from, at the top of the growth
-// section (id longrun). GDP per head = GDP per hour worked x hours worked per person aged
+// Where Portugal's gap in GDP per head comes from, at the top of the
+// productivity section. GDP per head = GDP per hour worked x hours worked per person aged
 // 15-64 x the share of the population aged 15-64, each relative to the EU
 // (tracking.toml: gdp_pps, productivity_hour, hours_wa, wa_share; the last two
 // from mare/sources/accounts.py, which makes the three multiply to Eurostat's
@@ -21,7 +21,7 @@ const { data, lang } = Astro.props;
 const IDS = ["gdp_pps", "productivity_hour", "hours_wa", "wa_share"] as const;
 const series = IDS.map((id) => {
   const s = data.series.find((x) => x.id === id);
-  if (!s) throw new Error(`the growth section's split needs series ${id} in tracking.toml`);
+  if (!s) throw new Error(`the productivity section's split needs series ${id} in tracking.toml`);
   return s;
 });
 const [Y, P, H, A] = series;

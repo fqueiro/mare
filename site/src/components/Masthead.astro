@@ -8,7 +8,7 @@
 import { ARCHIVE, PATHS } from "../lib/briefings";
 import type { Data, Lang } from "../lib/data";
 import { longDate, updatedText } from "../lib/format";
-import { SECTIONS, T } from "../lib/i18n";
+import { FAMILIES, SECTIONS, T } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
@@ -18,6 +18,12 @@ interface Props {
 }
 const { lang, built, sections: present } = Astro.props;
 const tr = T[lang];
+// The families with the sections this page has, each with its sections' numbers.
+const families = FAMILIES.map((f) => ({
+  ...f,
+  label: tr.families[f.id],
+  items: f.sections.filter((s) => present.includes(s)).map((s) => ({ s, n: present.indexOf(s) + 1 })),
+})).filter((f) => f.items.length);
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const other = lang === "pt" ? `${base}en/` : base;
 ---
@@ -41,20 +47,32 @@ const other = lang === "pt" ? `${base}en/` : base;
 <nav class="secbar" data-secbar aria-label={tr.nav}>
   <div class="wrap secbar-in">
     <a class="mini display" href={base + (lang === "en" ? "en/" : "")} aria-label="Maré">Maré</a>
-    <!-- On a desk: every section in a row. Narrower: one button, naming the
-         section in view, that opens the list below (scripts/interact.ts). -->
+    <!-- On a desk: every section, in two rows, each family opened by its name.
+         Narrower: one button, naming the section in view, that opens the list
+         below (scripts/interact.ts). -->
     <div class="secnav">
-      <ul>
-        {
-          present.map((s) => (
-            <li>
-              <a href={`#${s}`} data-spy={s}>
-                {tr.sectionsShort[s]}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
+      {
+        ([1, 2] as const).map((row) => (
+          <div class="row">
+            {families
+              .filter((f) => f.row === row)
+              .map((f) => (
+                <div class="fam">
+                  <span class="fam-l">{f.label}</span>
+                  <ul>
+                    {f.items.map(({ s }) => (
+                      <li>
+                        <a href={`#${s}`} data-spy={s}>
+                          {tr.sectionsShort[s]}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+          </div>
+        ))
+      }
     </div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="secmenu" data-menu>
       <span class="cur" data-current data-default={tr.nav}>{tr.nav}</span>
@@ -81,18 +99,23 @@ const other = lang === "pt" ? `${base}en/` : base;
   </div>
   <div class="secmenu" id="secmenu" hidden>
     <div class="wrap secmenu-in">
-      <ol>
-        {
-          present.map((s, i) => (
-            <li>
-              <a href={`#${s}`} data-spy={s}>
-                <span class="n">{String(i + 1).padStart(2, "0")}</span>
-                {tr.sections[s]}
-              </a>
-            </li>
-          ))
-        }
-      </ol>
+      {
+        families.map((f) => (
+          <div class="menu-fam">
+            <p class="menu-fam-l">{f.label}</p>
+            <ol>
+              {f.items.map(({ s, n }) => (
+                <li>
+                  <a href={`#${s}`} data-spy={s}>
+                    <span class="n">{String(n).padStart(2, "0")}</span>
+                    {tr.sections[s]}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))
+      }
       <ul class="extra">
         <li><a href={base + (lang === "en" ? "en/table/" : "tabela/")}>{tr.allSeries}</a></li>
         <li><a href={base + PATHS.list[lang]}>{ARCHIVE[lang].listTitle}</a></li>
@@ -199,7 +222,7 @@ const other = lang === "pt" ? `${base}en/` : base;
     display: flex;
     align-items: center;
     gap: 1rem;
-    height: 52px;
+    min-height: 52px;
   }
   .mini {
     font-size: 1.45rem;
@@ -294,6 +317,14 @@ const other = lang === "pt" ? `${base}en/` : base;
     margin: 0;
     padding: 0;
   }
+  .menu-fam-l {
+    margin: 0.6rem 0 0;
+    font-family: var(--f-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
   .secmenu ol a {
     display: flex;
     align-items: baseline;
@@ -328,11 +359,11 @@ const other = lang === "pt" ? `${base}en/` : base;
     text-decoration: none;
     border-bottom: 1px solid var(--rule);
   }
-  /* The twelve short labels need about 966 px in Portuguese and 985 in English;
-     with the wordmark showing in the stuck bar there are about 976 (985 in
-     English) at any window from 1361 px (the bar is never wider), so they carry
-     no numbers and little padding; the menu below keeps the numbers. A new
-     section needs a shorter label somewhere (lib/i18n.ts sectionsShort). */
+  /* Each row of short labels, its family names included, must fit in the
+     about 976 px the stuck bar leaves at any window from 1361 px (the bar is
+     never wider), so they carry no numbers and little padding; the menu below
+     keeps the numbers. A new section needs room in its row or a shorter label
+     somewhere (lib/i18n.ts sectionsShort). */
   @media (max-width: 1360px) {
     .secbar .secnav,
     .secbar .to-table {
@@ -341,6 +372,30 @@ const other = lang === "pt" ? `${base}en/` : base;
     .secbar .menu-btn {
       display: inline-flex;
     }
+  }
+  .secnav {
+    display: grid;
+    gap: 0.1rem;
+    padding-block: 0.3rem;
+  }
+  .secnav .row,
+  .secnav .fam {
+    display: flex;
+    align-items: baseline;
+    min-width: 0;
+  }
+  .secnav .row {
+    gap: 1.1rem;
+  }
+  /* A family's name opens its labels, small and quiet, like a kicker. */
+  .fam-l {
+    flex: none;
+    margin-right: 0.25rem;
+    font-family: var(--f-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
   }
   .secnav ul {
     display: flex;
