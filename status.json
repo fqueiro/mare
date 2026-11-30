@@ -987,8 +987,7 @@
   "due": "2026-09-24",
   "state": "overdue",
   "message": "next value was due by 2026-09-24, latest is 2026-Q1",
-  "since": "2026-11-28T14:33:56Z",
-  "notified": true
+  "since": "2026-11-28T14:33:56Z"
  },
  "vc_gdp": {
   "changed_at": "2026-11-29T19:03:48Z",
