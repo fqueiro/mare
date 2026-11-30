@@ -1,20 +1,100 @@
 {
  "items": [
   {
+   "date": "2026-11-30T08:47:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Petróleo sobe e aproxima-se dos 92 dólares. SK Hynix brilha na Ásia e sobe 11%",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+  },
+  {
+   "date": "2026-11-30T08:40:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Impacto das greves no privado subiu para níveis da troika",
+   "url": "https://www.jornaldenegocios.pt/economia/emprego/lei-laboral/detalhe/impacto-das-greves-no-privado-subiu-para-niveis-da-troika"
+  },
+  {
+   "date": "2026-11-30T08:31:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Contribuintes têm até esta segunda para pagar o IMI de 2025",
+   "url": "https://observador.pt/2026/11/30/contribuintes-tem-ate-esta-segunda-feira-para-pagar-o-imi-de-2025-as-financas/"
+  },
+  {
+   "date": "2026-11-30T08:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa abre em alta embalada pelos pesos-pesados. EDP sobe 1,21%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-abre-em-alta-embalada-pelos-pesos-pesados-edp-sobe-1-21"
+  },
+  {
+   "date": "2026-11-30T08:11:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fundo KKR compra posição maioritária na Logoplaste",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/fundo-kkr-compra-posicao-maioritaria-na-logoplaste"
+  },
+  {
+   "date": "2026-11-30T08:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cartoon SA 30-11-2026",
+   "url": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-30-11-2026"
+  },
+  {
+   "date": "2026-11-30T08:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Em apenas nove meses, cotadas do PSI já batem lucros de todo o ano passado",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/em-apenas-nove-meses-cotadas-do-psi-ja-batem-lucros-de-todo-o-ano-passado"
+  },
+  {
+   "date": "2026-11-30T07:40:01Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo alarga apoios do programa E-Lar a bombas de calor",
+   "url": "https://eco.sapo.pt/2026/11/30/governo-alarga-apoios-do-programa-e-lar-a-bombas-de-calor/"
+  },
+  {
+   "date": "2026-11-30T07:35:32Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trabalhadores da saúde e não docentes em greve esta segunda-feira",
+   "url": "https://expresso.pt/economia/2026-11-30-trabalhadores-da-saude-e-nao-docentes-em-greve-esta-segunda-feira-1da5db00"
+  },
+  {
+   "date": "2026-11-30T07:30:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
+   "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
+  },
+  {
+   "date": "2026-11-30T07:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Hoje, o Brasil precisa menos dos Estados Unidos do que os EUA do Brasil”, diz ex-OMC",
+   "url": "https://www.publico.pt/2026/11/30/publico-brasil/entrevista/hoje-brasil-precisa-menos-estados-unidos-eua-brasil-exomc-2196713"
+  },
+  {
    "date": "2026-11-30T07:02:45Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Portugal aposta na proximidade na gestão dos fundos europeus",
    "url": "https://eco.sapo.pt/2026/11/30/portugal-aposta-na-proximidade-na-gestao-dos-fundos-europeus/"
-  },
-  {
-   "date": "2026-11-30T07:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Contratos anteriores a setembro já podem ser registados na renda acessível",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/contratos-anteriores-a-setembro-ja-podem-ser-registados-na-renda-acessivel"
   },
   {
    "date": "2026-11-30T06:54:41Z",
@@ -33,28 +113,12 @@
    "url": "https://observador.pt/programas/conferencia-de-imprensa/nunca-se-despediu-tanta-gente-em-portugal-como-em-2026/"
   },
   {
-   "date": "2026-11-30T06:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PIB e inflação nacionais e 4 outras coisas que precisa de saber para começar o dia",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/pib-e-inflacao-nacionais-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
-  },
-  {
    "date": "2026-11-30T06:30:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Antes dos efeitos positivos, a IA já está a mexer com a economia portuguesa",
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/efeitos-positivos-ia-ja-mexer-economia-portuguesa-2196629"
-  },
-  {
-   "date": "2026-11-30T06:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Maria da Graça Carvalho: “No desconto do ISP, perde-se um grau de liberdade muito grande”",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/maria-da-graca-carvalho-no-desconto-do-isp-perde-se-um-grau-de-liberdade-muito-grande"
   },
   {
    "date": "2026-11-30T04:15:23Z",
@@ -71,30 +135,6 @@
    "lang": "pt",
    "title": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos",
    "url": "https://expresso.pt/economia/2026-11-29-morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos-1c3b6de3"
-  },
-  {
-   "date": "2026-11-29T23:33:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Feijóo salienta \"mudança contundente\" e dá por certo que vai governar",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/feijoo-salienta-mudanca-contundente-e-da-por-certo-que-vai-governar"
-  },
-  {
-   "date": "2026-11-29T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lucros recorde abrem a porta a dividendos mais elevados na bolsa de Lisboa",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/lucros-recorde-abrem-a-porta-a-dividendos-mais-elevados-na-bolsa-de-lisboa"
-  },
-  {
-   "date": "2026-11-29T23:11:28Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Montenegro felicita Feijóo pela vitória do PP e espera trabalho conjunto",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/montenegro-felicita-feijoo-pela-vitoria-do-pp-e-espera-trabalho-conjunto"
   },
   {
    "date": "2026-11-29T20:54:21Z",
@@ -177,14 +217,6 @@
    "url": "https://expresso.pt/economia/2026-11-28-mb-way-bate-recorde-de-transacoes-na-black-friday-mas-multibanco-ainda-domina-b07cd9b9"
   },
   {
-   "date": "2026-11-28T17:01:12Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Açores: greve dos trabalhadores do ‘handling’ da SATA com adesão de 90%",
-   "url": "https://expresso.pt/economia/2026-11-28-acores-greve-dos-trabalhadores-do-handling-da-sata-com-adesao-de-90-b36a3d17"
-  },
-  {
    "date": "2026-11-28T14:34:21Z",
    "source": "ECO",
    "kind": "press",
@@ -193,20 +225,52 @@
    "url": "https://eco.sapo.pt/especiais/pablo-hernandez-de-cos-a-nova-coruja-que-vai-liderar-o-bce/"
   },
   {
-   "date": "2026-11-28T13:01:27Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Carneiro pressiona Montenegro a aplicar medidas do OE e aponta caminho a Seguro",
-   "url": "https://eco.sapo.pt/2026/11/28/carneiro-pressiona-montenegro-a-aplicar-medidas-do-oe-e-aponta-caminho-a-seguro/"
+   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-11-28T06:08:00Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Banco de Portugal condenado a pagar 1,8 milhões de euros por falhas de supervisão",
-   "url": "https://www.publico.pt/2026/11/28/economia/noticia/banco-portugal-condenado-pagar-18-milhoes-euros-falhas-supervisao-2196588"
+   "title": "Vendas no comércio aumentaram 4,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover increased 4.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-27T09:30:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Indicador de confiança dos Consumidores aumenta e indicador de clima económico estabiliza",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770299984&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-27T09:30:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Consumer confidence indicator increases and economic climate indicator stabilizes",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770360604&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-26T10:55:00Z",
@@ -223,6 +287,54 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3217"
+  },
+  {
+   "date": "2026-11-25T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Avaliação da habitação aumentou 12,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296433&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-25T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 12.7% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770549719&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2024, o VAB da silvicultura e da exploração florestal diminuiu 3,7% em volume e 7,7% em valor. As remoções de madeira representaram 86,8% do crescimento líquido da madeira",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935674&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Intensidade energética diminuiu 6,7% e dependência energética recuou para 61,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770298869&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Energy intensity decreased by 6.7% and energy dependency fell to 61.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771937086&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2024, forestry and logging industry GVA decreased by 3.7% in volume and 7.7% in value. Timber removals accounted for 86.8% of net increment of timber",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771936613&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-23T10:55:00Z",
@@ -353,18 +465,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-09112026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }
