@@ -2324,6 +2324,23 @@ explain = { pt = "A percentagem dos empregadores, quem trabalha por conta própr
 fetch = { source = "eurostat", dataset = "lfsa_egaps", filters = { unit = "THS_PER", sex = "T", wstatus = "SELF_S" }, share = { dim = "age", num = { "Y55-64" = 1, "Y_GE65" = 1 }, den = { "Y_GE15" = 1 } }, ea = "EA21" }
 
 [[series]]
+id = "profit_share"
+section = "firms"
+group = "investment"
+name = { pt = "Margem de lucro das empresas", en = "Profit share of firms" }
+note = { pt = "Excedente bruto de exploração das sociedades não financeiras, em % do seu valor acrescentado bruto", en = "Gross operating surplus of non-financial corporations, as % of their gross value added" }
+measure = { pt = "% do valor acrescentado", en = "% of value added" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["margens das empresas", "lucros das empresas", "profit share", "corporate margins"]
+say = { pt = "a margem de lucro das empresas", en = "the profit share of firms" }
+explain = { pt = "A parte do valor criado pelas empresas não financeiras que lhes fica depois de pagar os salários e os impostos sobre a produção, antes de juros, impostos sobre o lucro e amortizações, em % do seu valor acrescentado bruto, segundo as contas sectoriais do Eurostat. É o recurso de que as empresas dispõem para investir e pagar a dívida; é o espelho, nas empresas, da parte do trabalho no rendimento, na secção da desigualdade.", en = "The part of the value created by non-financial corporations that stays with them after wages and taxes on production, before interest, taxes on profits and depreciation, as % of their gross value added, from Eurostat's sector accounts. It is what firms have to invest and service debt; it is the firms' mirror of the labour share of income, in the inequality section." }
+fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", na_item = "B2G_B3G_RAT_S11", sector = "S11" }, ea = "EA21" }
+
+[[series]]
 id = "business_investment"
 section = "firms"
 group = "investment"
@@ -2839,6 +2856,22 @@ topics = ["riqueza", "concentração da riqueza", "património das famílias", "
 say = { pt = "a parte da riqueza dos 10% mais ricos", en = "the wealthiest 10%'s share of wealth" }
 explain = { pt = "A parte da riqueza líquida das famílias (casas, depósitos, acções, fundos e outros bens, menos as dívidas) que pertence aos 10% de famílias mais ricas, por trimestre, nas contas distributivas da riqueza do BCE, estatísticas ainda experimentais que juntam o inquérito à riqueza das famílias às contas nacionais. A riqueza está muito mais concentrada do que o rendimento: os inquéritos captam mal as maiores fortunas, por isso a parte do topo é, se algo, subestimada. A Polónia, a Chéquia, a Dinamarca, a Suécia e a Roménia não estão cobertas.", en = "The share of household net wealth (homes, deposits, shares, funds and other assets, less debts) owned by the wealthiest 10% of households, each quarter, from the ECB's distributional wealth accounts, still experimental statistics that combine the household wealth survey with the national accounts. Wealth is far more concentrated than income: surveys capture the largest fortunes poorly, so the top's share is, if anything, understated. Poland, Czechia, Denmark, Sweden and Romania are not covered." }
 fetch = { source = "ecb", flow = "DWA", key = "Q.{geo}.S14._Z._Z.NWA.T10.PT.S.N", ea = "I9", missing = ["PL", "CZ", "DK", "SE", "RO"] }
+
+[[series]]
+id = "labour_share"
+section = "inequality"
+name = { pt = "Parte do trabalho no rendimento", en = "Labour share of income" }
+note = { pt = "Remunerações do trabalho, com os trabalhadores por conta própria contados ao salário médio, em % do PIB", en = "Compensation of labour, with the self-employed counted at the average wage, as % of GDP" }
+measure = { pt = "% do PIB, ajustada", en = "% of GDP, adjusted" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 120
+compare = true
+topics = ["parte do trabalho", "peso dos salários no PIB", "labour share", "wage share"]
+say = { pt = "a parte do trabalho no rendimento", en = "the labour share of income" }
+explain = { pt = "A parte do PIB que remunera o trabalho, segundo as contas nacionais do Eurostat: as remunerações dos empregados, acrescidas de um salário médio por cada trabalhador por conta própria, cujo rendimento as contas juntam aos lucros, em % do PIB, o método da Comissão Europeia (AMECO). Sem o ajuste, a parte em Portugal pareceria cerca de 9 pontos menor. Mede como o rendimento se reparte entre o trabalho e o capital, não entre pessoas; e o ajuste exagera a parte do trabalho onde muitos trabalhadores por conta própria ganham pouco.", en = "The part of GDP that pays for labour, from Eurostat's national accounts: employees' compensation, plus an average wage for each self-employed worker, whose income the accounts count with profits, as % of GDP, the European Commission's method (AMECO). Without the adjustment, Portugal's share would look about 9 points smaller. It measures how income is split between labour and capital, not between people; and the adjustment overstates labour's part where many self-employed earn little." }
+fetch = { source = "labourshare" }
 
 # ---------------------------------------------------------------- events
 
