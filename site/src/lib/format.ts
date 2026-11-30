@@ -137,7 +137,7 @@ export function period(p: string, freq: Freq, lang: Lang, style: "long" | "short
   }
   if (freq === "S") {
     const h = p.slice(6);
-    if (lang === "en") return style === "long" ? `${h === "1" ? "first" : "second"} half of ${y}` : `H${h} ${y}`;
+    if (lang === "en") return `H${h} ${y}`;
     return style === "long" ? `${h}.º semestre de ${y}` : `${h}.º sem. ${y}`;
   }
   const m = +p.slice(5, 7) - 1;
