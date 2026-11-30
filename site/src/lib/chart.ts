@@ -35,6 +35,8 @@ export interface ChartInput {
   events: ChartEvent[];
   /** Periods where Portugal's series changed definition: its line starts again at each. */
   breaks?: string[];
+  /** The largest value the measure can take (100 for a percentage level): padding never takes the axis above it. */
+  ceiling?: number;
 }
 
 /** The vertical scale: "focus" follows Portugal, the reference line, the named
@@ -203,7 +205,10 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   if (snapped) lo = 0;
   const pad = (hi - lo) * 0.08 || 1;
   const yLo = snapped || (lo >= 0 && lo - pad < 0) ? 0 : lo - pad;
-  const y = scaleLinear().domain([yLo, hi + pad]).nice(5).range([1000, 0]);
+  // Likewise padding never takes a share near 100% above its ceiling.
+  const cap = input.ceiling !== undefined && hi <= input.ceiling ? input.ceiling : Infinity;
+  const y = scaleLinear().domain([yLo, Math.min(hi + pad, cap)]).nice(5).range([1000, 0]);
+  if (y.domain()[1] > cap) y.domain([y.domain()[0], cap]);
   const [dLo, dHi] = y.domain();
   const x = scaleLinear().domain([tStart, tEnd]).range([0, 1000]);
 

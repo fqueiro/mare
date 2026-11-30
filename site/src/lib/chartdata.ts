@@ -38,6 +38,8 @@ export function chartInput(s: Series, data: Data): ChartInput {
     // A change of definition is marked as a line on this chart only.
     events: [...data.events, ...(s.breaks ?? []).map((b) => ({ id: `break-${b.at}`, from: b.at, label: b.label }))],
     breaks: (s.breaks ?? []).map((b) => b.at),
+    // A percentage shown as a level is a share or a rate, which cannot pass 100.
+    ...(s.unit === "pct" && s.show === "level" ? { ceiling: 100 } : {}),
   };
 }
 
