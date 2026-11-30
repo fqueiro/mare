@@ -3,9 +3,7 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "bankruptcies": {
   "changed_at": "2026-11-30T00:07:12Z",
@@ -48,9 +46,7 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-11-30T10:05:55Z"
+  "state": "ok"
  },
  "cohesion_paid": {
   "changed_at": "2026-11-30T08:59:54Z",
@@ -107,7 +103,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
   "since": "2026-11-29T22:32:57Z",
   "notified": true
  },
@@ -115,7 +111,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
   "since": "2026-11-29T22:32:57Z",
   "notified": true
  },
@@ -123,7 +119,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -131,7 +127,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -139,7 +135,7 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: indicator 0014648 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
   "since": "2026-11-29T22:32:58Z",
   "notified": true
  },
@@ -174,16 +170,12 @@
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
@@ -194,9 +186,7 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011130&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-11-30T10:11:57Z"
+  "state": "ok"
  },
  "ecb_dfr": {
   "last_period": "2026-11-25",
@@ -404,9 +394,7 @@
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:57Z"
+  "state": "ok"
  },
  "gg_budget_balance": {
   "last_period": "2026-09",
@@ -479,23 +467,17 @@
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:40Z"
+  "state": "ok"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "hpi_vs_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -636,16 +618,12 @@
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:40Z"
+  "state": "ok"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:40Z"
+  "state": "ok"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -702,9 +680,7 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&Dim1=T&Dim2=PT&lang=PT)",
-  "since": "2026-11-30T10:13:41Z"
+  "state": "ok"
  },
  "retail": {
   "last_period": "2026-10",

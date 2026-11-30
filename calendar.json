@@ -154,6 +154,6 @@
   }
  ],
  "errors": [
-  "INE: ValueError: INE calendar (pt, page 1): header ['Destaques', 'Período de referência', 'Data de divulgação'] not found"
+  "INE: ValueError: INE calendar (en, page 1): header ['Press releases', 'Reference period', 'Release date'] not found"
  ]
 }

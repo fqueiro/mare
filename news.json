@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-11-30T10:40:58Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pedro Sánchez demite-se da liderança do PSOE após derrota nas eleições",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/pedro-sanchez-demite-se-da-lideranca-do-psoe-apos-derrota-nas-eleicoes"
+  },
+  {
+   "date": "2026-11-30T10:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bull & Bear: Europa, porquê!?",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/bull-bear-europa-porque"
+  },
+  {
+   "date": "2026-11-30T10:04:55Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"A confiança conquista-se\". Feijóo celebra vitória do PP nas legislativas em Espanha",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-confianca-conquista-se-feijoo-celebra-vitoria-do-pp-nas-legislativas-em-espanha"
+  },
+  {
    "date": "2026-11-30T10:03:30Z",
    "source": "ECO",
    "kind": "press",
@@ -25,6 +49,14 @@
    "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/azeite-a-4-5-euros-e-um-preco-justo-para-o-setor-diz-ceo-da-sovena"
   },
   {
+   "date": "2026-11-30T09:57:48Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ricardo Marques : “Os privados são fundamentais para se resolver o problema da habitação”",
+   "url": "https://www.publico.pt/2026/11/30/economia/podcast/ricardo-marques-privados-sao-fundamentais-resolver-problema-habitacao-2196750"
+  },
+  {
    "date": "2026-11-30T09:39:28Z",
    "source": "ECO",
    "kind": "press",
@@ -47,30 +79,6 @@
    "lang": "pt",
    "title": "Apesar do apagão, SIRESP esteve 99,8% operacional em 2025",
    "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/apesar-do-apagao-siresp-esteve-99-8-operacional-em-2025"
-  },
-  {
-   "date": "2026-11-30T09:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entre Belém, São Bento e a rua",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/antonio-moita/detalhe/entre-belem-sao-bento-e-a-rua"
-  },
-  {
-   "date": "2026-11-30T09:07:50Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Irão promete criar a \"maior crise económica do século\" se EUA voltarem a atacar",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-promete-criar-a-maior-crise-economica-do-seculo-se-eua-voltarem-a-atacar"
-  },
-  {
-   "date": "2026-11-30T09:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Um quinto dos municípios ainda tem mais de metade do PRR por receber",
-   "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/um-quinto-dos-municipios-ainda-tem-mais-de-metade-do-prr-por-receber"
   },
   {
    "date": "2026-11-30T08:43:03Z",
@@ -223,14 +231,6 @@
    "lang": "pt",
    "title": "Portugal e Espanha reúnem-se a cada três meses por causa da banca",
    "url": "https://www.publico.pt/2026/11/28/economia/noticia/portugal-espanha-reunemse-tres-meses-causa-banca-2196559"
-  },
-  {
-   "date": "2026-11-28T22:11:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Défice comercial com Espanha duplicou em dez anos",
-   "url": "https://www.publico.pt/2026/11/28/economia/noticia/defice-comercial-espanha-duplicou-dez-anos-2196593"
   },
   {
    "date": "2026-11-28T22:10:51Z",
