@@ -1339,6 +1339,22 @@ say = { pt = "o investimento público", en = "public investment" }
 explain = { pt = "O investimento das administrações públicas (Estado, regiões, autarquias e fundos) em estradas, ferrovia, hospitais, escolas, equipamento e software, em percentagem do PIB, segundo o Eurostat. Inclui o que é pago com fundos europeus, como o PRR. Em Portugal caiu muito com o programa de ajustamento e está abaixo do da área do euro todos os anos desde 2012.", en = "Investment by general government (central, regional and local government and social security funds) in roads, rail, hospitals, schools, equipment and software, as % of GDP, from Eurostat. It includes what EU funds pay for, such as the Recovery and Resilience Plan. In Portugal it fell sharply with the adjustment programme and has been below the euro area's every year since 2012." }
 fetch = { source = "eurostat", dataset = "gov_10a_main", filters = { unit = "PC_GDP", sector = "S13", na_item = "P51G" }, ea = "EA21" }
 
+[[series]]
+id = "cohesion_paid"
+section = "public"
+name = { pt = "Fundos de coesão recebidos", en = "Cohesion funds received" }
+note = { pt = "Pagamentos da UE aos programas da política de coesão de 2021–2027, acumulados, % do montante da UE previsto; o ano corrente até à última actualização", en = "EU payments to 2021–2027 cohesion policy programmes, cumulated, % of the planned EU amount; the current year to the latest update" }
+measure = { pt = "% do montante previsto", en = "% of the planned amount" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 30
+compare = true
+topics = ["fundos europeus", "Portugal 2030", "PT2030", "fundos de coesão", "EU funds", "cohesion funds"]
+say = { pt = "a parte dos fundos de coesão já paga", en = "the share of cohesion funds paid" }
+explain = { pt = "Quanto a Comissão Europeia já pagou aos programas da política de coesão de 2021 a 2027 (FEDER, Fundo de Coesão, FSE+ e Fundo para uma Transição Justa), em % do montante da UE previsto para eles, segundo a Cohesion Open Data da Comissão. Em Portugal, estes programas são o Portugal 2030, com cerca de 23 mil milhões de euros. Os pagamentos chegam à medida que os projectos apresentam despesa, por isso a percentagem sobe devagar nos primeiros anos e mostra o ritmo de execução; o período só fecha em 2029. Não inclui o PRR, que tem regras próprias.", en = "How much the European Commission has paid to the 2021–2027 cohesion policy programmes (ERDF, Cohesion Fund, ESF+ and Just Transition Fund), as % of the EU amount planned for them, from the Commission's Cohesion Open Data. In Portugal these programmes are Portugal 2030, worth about €23 billion. Payments arrive as projects declare spending, so the share rises slowly in the first years and shows the pace of execution; the period only closes in 2029. It leaves out the Recovery and Resilience Plan, which has its own rules." }
+fetch = { source = "cohesion", funds = ["ERDF", "CF", "ESF+", "JTF"] }
+
 # ---------------------------------------------------------------- public services
 #
 # The SNS transparency portal publishes one row per health unit; Maré adds them
