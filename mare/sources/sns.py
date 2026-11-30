@@ -8,7 +8,8 @@ Each part is a monthly dataset with one row per health unit (local health unit,
 hospital, group of health centres), which the portal adds up itself (select
 sum(...) group_by the period). With `den`, a value is 100 x the total of the num
 fields over the total of the den fields, a share of all units together; without
-it, the total of the num fields. A list of fields adds them; a table gives each a
+it, the total of the num fields, times `scale` (optional: 1e-6 writes euros in
+millions). A list of fields adds them; a table gives each a
 weight, -1 subtracting it. With ytd = true the portal's figures are totals
 since January: each month's own figure is its difference from the month before,
 within the year, before the share is taken. A later part replaces an earlier one
@@ -104,5 +105,5 @@ def fetch(series, geos):
                     raise ValueError(f"SNS {part['dataset']} {month}: the denominator is {den}")
                 merged[month] = 100 * num / den
             else:
-                merged[month] = num
+                merged[month] = spec.get("scale", 1) * num
     return {"PT": sorted(merged.items())}

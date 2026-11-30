@@ -569,6 +569,22 @@ explain = { pt = "O número de avisos prévios de greve comunicados à DGERT, a 
 # The November 2024 report's table is an image, with no text to read.
 fetch = { source = "dgert", since = "2021-01", skip = ["2024-11"], runner = "local" }
 
+[[series]]
+id = "labour_slack"
+section = "labour"
+name = { pt = "Folga do mercado de trabalho", en = "Labour market slack" }
+note = { pt = "Desempregados, inactivos disponíveis ou à procura de emprego e subempregados a tempo parcial, % da população activa alargada, 15 a 74 anos, corrigido de sazonalidade", en = "Unemployed, inactive people available or looking for work, and underemployed part-timers, % of the extended labour force, aged 15 to 74, seasonally adjusted" }
+measure = { pt = "% da população activa alargada", en = "% of the extended labour force" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 150
+compare = true
+topics = ["subemprego", "subutilização do trabalho", "labour market slack", "underemployment"]
+say = { pt = "a folga do mercado de trabalho", en = "labour market slack" }
+explain = { pt = "Uma medida mais larga do que o desemprego da mão-de-obra que não é aproveitada: junta aos desempregados quem não procura emprego mas está disponível, quem procura mas não pode começar já, e quem trabalha a tempo parcial e queria trabalhar mais horas, em % da população activa alargada com esses grupos, segundo o inquérito ao emprego do Eurostat. Mostra quanta gente quer trabalhar mais do que trabalha.", en = "A wider measure than unemployment of the labour that goes unused: to the unemployed it adds people available for work but not looking, people looking but not able to start yet, and part-timers who want more hours, as % of the labour force extended to these groups, from Eurostat's labour force survey. It shows how many people want to work more than they do." }
+fetch = { source = "eurostat", dataset = "lfsi_sla_q", filters = { s_adj = "SA", wstatus = "SLACK", sex = "T", age = "Y15-74", unit = "PC_ELF" }, ea = "EA21" }
+
 # ---------------------------------------------------------------- prices
 
 [[series]]
@@ -806,6 +822,38 @@ topics = ["combustíveis", "gasóleo", "gasolina", "preço dos combustíveis", "
 say = { pt = "o preço do gasóleo", en = "the price of diesel" }
 explain = { pt = "O preço médio de venda ao público do gasóleo rodoviário em Portugal, com impostos, em euros por litro, à segunda-feira, publicado no Boletim Petrolífero da Comissão Europeia. Segue os preços internacionais dos combustíveis, a taxa de câmbio do euro e os impostos, que pesam muito no preço. Como combustível dos camiões e de muitos automóveis, pesa nos custos de transporte.", en = "The average pump price of road diesel in Portugal, taxes included, in € per litre, on Mondays, as published in the European Commission's Weekly Oil Bulletin. It follows international fuel prices, the euro's exchange rate and taxes, which are a large part of the price. As the fuel of lorries and many cars, it feeds into transport costs." }
 fetch = { source = "wob", product = "diesel" }
+
+[[series]]
+id = "cold_homes"
+section = "energy"
+name = { pt = "Casas sem aquecimento adequado", en = "Homes not kept warm enough" }
+note = { pt = "Pessoas em agregados sem capacidade para manter a casa adequadamente aquecida, % da população", en = "People in households unable to keep their home adequately warm, % of the population" }
+measure = { pt = "% da população", en = "% of the population" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 300
+compare = true
+topics = ["pobreza energética", "aquecimento", "frio em casa", "energy poverty"]
+say = { pt = "a parte da população que não consegue aquecer a casa", en = "the share of people unable to keep their home warm" }
+explain = { pt = "A percentagem das pessoas que dizem viver em casas que não conseguem manter adequadamente aquecidas por falta de dinheiro, segundo o inquérito às condições de vida do Eurostat; é a medida mais usada de pobreza energética. Em Portugal pesam tanto o rendimento como as casas: muitas têm mau isolamento e pouco aquecimento, por isso a taxa fica acima da de países com invernos mais frios.", en = "The share of people who say they live in homes they cannot keep adequately warm for lack of money, from Eurostat's survey of living conditions; it is the most used measure of energy poverty. In Portugal both income and housing matter: many homes are poorly insulated and heated, so the rate is above that of countries with colder winters." }
+fetch = { source = "eurostat", dataset = "ilc_mdes01", filters = { hhcomp = "TOTAL", rskpovth = "TOTAL", unit = "PC" }, ea = "EA21" }
+
+[[series]]
+id = "bev_share"
+section = "energy"
+name = { pt = "Carros eléctricos novos", en = "New electric cars" }
+note = { pt = "Automóveis eléctricos a bateria, % dos automóveis de passageiros novos matriculados no ano", en = "Battery-electric cars, % of new passenger cars registered in the year" }
+measure = { pt = "% dos carros novos", en = "% of new cars" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 300
+compare = true
+topics = ["carros eléctricos", "carros elétricos", "veículos eléctricos", "electric cars", "electric vehicles"]
+say = { pt = "a parte dos carros eléctricos nos carros novos", en = "the electric share of new cars" }
+explain = { pt = "A percentagem dos automóveis de passageiros matriculados pela primeira vez em cada ano que são eléctricos a bateria (não inclui os híbridos), segundo o Eurostat. Mostra a rapidez com que o parque automóvel deixa os combustíveis; depende do preço dos carros, dos incentivos e da rede de carregamento. A área do euro soma os carros dos países membros.", en = "The share of passenger cars registered for the first time each year that are battery-electric (hybrids are not included), from Eurostat. It shows how fast the car fleet is moving away from fuel; it depends on car prices, incentives and the charging network. The euro area adds up its members' cars." }
+fetch = { source = "eurostat", dataset = "road_eqr_carpda", filters = { unit = "NR" }, share = { dim = "mot_nrg", num = { ELC = 1 }, den = { TOTAL = 1 } }, ea = "members" }
 
 # ---------------------------------------------------------------- housing
 
@@ -1263,6 +1311,22 @@ say = { pt = "o montante em Certificados de Aforro", en = "the amount held in sa
 explain = { pt = "O capital que as famílias têm aplicado em Certificados de Aforro, a poupança do Estado vendida nos CTT e no AforroNet, no fim de cada mês, em mil milhões de euros, segundo o Banco de Portugal; os juros já capitalizados não estão incluídos. A procura segue a diferença entre a taxa dos certificados, ligada à Euribor, e a dos depósitos bancários. Para o Estado, é dívida pública detida directamente pelas famílias.", en = "The capital households hold in savings certificates, the state savings product sold at post offices (CTT) and online (AforroNet), at the end of each month, in € billions, from Banco de Portugal; interest already capitalised is not included. Demand follows the gap between the certificates' rate, linked to Euribor, and what bank deposits pay. For the state, it is public debt held directly by households." }
 fetch = { source = "bpstat", series = 12561438, scale = 0.001 }
 
+[[series]]
+id = "household_debt"
+section = "markets"
+name = { pt = "Endividamento das famílias", en = "Household debt" }
+note = { pt = "Dívida das famílias, em % do seu rendimento disponível bruto", en = "Household debt, as % of gross disposable income" }
+measure = { pt = "% do rendimento disponível", en = "% of disposable income" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["endividamento das famílias", "dívida das famílias", "household debt"]
+say = { pt = "o endividamento das famílias", en = "household debt" }
+explain = { pt = "A dívida das famílias (sobretudo crédito à habitação, também crédito ao consumo), em % do seu rendimento disponível bruto, no fim de cada ano, segundo as contas sectoriais do Eurostat. Mede o peso da dívida face ao que as famílias ganham; caiu de 126% em 2009 para menos de 80%, com a amortização do crédito à habitação e a subida dos rendimentos.", en = "Household debt (mostly mortgages, also consumer credit), as % of gross disposable income, at the end of each year, from Eurostat's sector accounts. It measures the weight of debt against what households earn; it fell from 126% in 2009 to under 80%, as mortgages were paid down and incomes rose." }
+fetch = { source = "eurostat", dataset = "nasa_10_ki", filters = { unit = "PC", sector = "S14_S15", na_item = "DIR_S14_S15" }, ea = "EA21" }
+
 # ---------------------------------------------------------------- external accounts
 
 [[series]]
@@ -1613,6 +1677,72 @@ fetch = { source = "sns", ytd = true, parts = [
     { dataset = "consultas-em-tempo-real", period = "tempo", num = ["no_primeiras_ce_prestadas_dentro_do_tmrg"], den = ["no_primeiras_ce_realizadas_com_registo_no_cth"] },
 ] }
 
+[[series]]
+id = "sns_doctors"
+section = "health"
+name = { pt = "Médicos do SNS", en = "SNS doctors" }
+note = { pt = "Médicos que trabalham no SNS, sem os internos, fim do mês, Portugal continental", en = "Doctors working in the SNS, excluding junior doctors in training, end of month, mainland Portugal" }
+measure = { pt = "médicos, sem internos", en = "doctors, excluding interns" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 40
+topics = ["médicos", "falta de médicos", "médicos do SNS", "doctors"]
+say = { pt = "o número de médicos do SNS", en = "the number of SNS doctors" }
+explain = { pt = "Os médicos especialistas e de clínica geral que trabalham nas unidades do SNS no fim de cada mês, sem os internos ainda em formação, segundo o Portal da Transparência do SNS; Maré soma os números de todas as unidades. Conta pessoas, não horas: um médico a tempo parcial conta como um. A falta de médicos de família e de especialistas no SNS é um dos temas do debate sobre a saúde.", en = "The specialists and general practitioners working in SNS units at the end of each month, excluding junior doctors still in training, from the SNS transparency portal; Maré adds up the figures of every unit. It counts people, not hours: a part-time doctor counts as one. The shortage of family doctors and specialists in the SNS is one of the issues in the health debate." }
+fetch = { source = "sns", parts = [
+    { dataset = "trabalhadores-por-grupo-profissional", period = "periodo", num = ["medicos_s_internos"] },
+] }
+
+[[series]]
+id = "sns_arrears"
+section = "health"
+name = { pt = "Pagamentos em atraso do SNS", en = "SNS arrears" }
+note = { pt = "Dívidas das entidades do SNS a fornecedores externos vencidas há mais de 90 dias, fim do mês, milhões de euros, Portugal continental", en = "SNS bodies' debts to outside suppliers overdue by more than 90 days, end of month, € millions, mainland Portugal" }
+measure = { pt = "milhões de euros", en = "€ millions" }
+unit = "eur_m"
+show = "level"
+freq = "M"
+lag = 100
+topics = ["pagamentos em atraso", "dívida do SNS", "dívidas a fornecedores", "SNS arrears"]
+say = { pt = "os pagamentos em atraso do SNS", en = "SNS arrears" }
+explain = { pt = "As dívidas dos hospitais e outras entidades do SNS a fornecedores externos (medicamentos, material, serviços) vencidas há mais de 90 dias, o conceito legal de pagamentos em atraso, no fim de cada mês, em milhões de euros, segundo o Portal da Transparência do SNS; Maré soma as entidades. Descem de repente quando o Estado reforça o capital dos hospitais para as pagar, por isso mostram tanto as decisões de financiamento como a gestão.", en = "Debts of hospitals and other SNS bodies to outside suppliers (medicines, materials, services) overdue by more than 90 days, the legal definition of arrears, at the end of each month, in € millions, from the SNS transparency portal; Maré adds up the bodies. They drop suddenly when the state injects capital into the hospitals to pay them, so they show financing decisions as much as management." }
+fetch = { source = "sns", scale = 1e-6, parts = [
+    { dataset = "divida-total-vencida-e-pagamentos", period = "periodo", num = ["pagamentos_em_atraso"] },
+] }
+
+[[series]]
+id = "oop_health"
+section = "health"
+name = { pt = "Despesa de saúde paga pelas famílias", en = "Health spending paid by households" }
+note = { pt = "Pagamentos directos das famílias, % da despesa corrente em saúde", en = "Households' out-of-pocket payments, % of current health expenditure" }
+measure = { pt = "% da despesa em saúde", en = "% of health spending" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["despesa em saúde", "seguros de saúde", "saúde privada", "out-of-pocket"]
+say = { pt = "a parte da despesa de saúde paga pelas famílias", en = "the share of health spending paid by households" }
+explain = { pt = "A parte da despesa corrente em saúde que as famílias pagam do seu bolso, em consultas, medicamentos, exames e taxas, sem seguros nem reembolsos, segundo as contas da saúde do Eurostat. Uma parte alta mostra que o serviço público e os seguros cobrem menos, e pesa mais em quem ganha menos.", en = "The share of current health spending that households pay out of their own pocket, for consultations, medicines, tests and fees, with neither insurance nor reimbursement, from Eurostat's health accounts. A high share shows that the public service and insurance cover less, and it weighs most on those who earn least." }
+fetch = { source = "eurostat", dataset = "tepsr_sp310", filters = { unit = "PC_CHE", icha11_hf = "HF3" }, ea = "EA21" }
+
+[[series]]
+id = "unmet_medical"
+section = "health"
+name = { pt = "Necessidades de saúde por satisfazer", en = "Unmet need for medical care" }
+note = { pt = "Pessoas com 16 ou mais anos que não tiveram cuidados médicos de que precisavam, por custo, distância ou listas de espera, %", en = "People aged 16 or over who did not get medical care they needed, because of cost, distance or waiting lists, %" }
+measure = { pt = "% das pessoas com 16 ou mais anos", en = "% of people aged 16 or over" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 330
+compare = true
+topics = ["acesso à saúde", "listas de espera", "unmet medical needs"]
+say = { pt = "a parte das pessoas sem os cuidados médicos de que precisavam", en = "the share of people who went without medical care they needed" }
+explain = { pt = "A percentagem das pessoas com 16 ou mais anos que dizem ter ficado sem um exame ou tratamento médico de que precisavam no último ano porque era caro, longe ou tinha lista de espera, segundo o inquérito às condições de vida do Eurostat. É uma resposta a um inquérito, não uma contagem, mas compara o acesso à saúde entre países.", en = "The share of people aged 16 or over who say they went without a medical examination or treatment they needed in the past year because it was too expensive, too far or had a waiting list, from Eurostat's survey of living conditions. It is a survey answer, not a count, but it compares access to care across countries." }
+fetch = { source = "eurostat", dataset = "hlth_silc_08", filters = { unit = "PC", quant_inc = "TOTAL", reason = "TXP_TFAR_WLIST", age = "Y_GE16", sex = "T" }, ea = "EA21" }
+
 # ---------------------------------------------------------------- justice and security
 
 [[series]]
@@ -1693,6 +1823,22 @@ topics = ["homicídio", "homicídios", "homicide"]
 say = { pt = "a taxa de homicídios", en = "the homicide rate" }
 explain = { pt = "Os homicídios voluntários registados pela polícia em cada ano, segundo o Eurostat, que reúne os números das polícias de cada país; Maré divide-os pela população média do ano, também do Eurostat, e a área do euro soma os homicídios e a população dos países membros. É a medida de crime violento mais comparável entre países, porque quase todos os homicídios chegam ao conhecimento da polícia; com números tão pequenos, a taxa de um país pequeno muda muito de um ano para o outro.", en = "Intentional homicides recorded by the police each year, from Eurostat, which gathers each country's police figures; Maré divides them by the year's average population, also from Eurostat, and the euro area adds up its members' homicides and population. It is the most comparable measure of violent crime across countries, since almost every homicide comes to police attention; with such small numbers, a small country's rate swings from year to year." }
 fetch = { source = "eurostat", dataset = "crim_off_cat", filters = { iccs = "ICCS0101", unit = "NR" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 100000 }, ea = "members" }
+
+[[series]]
+id = "road_deaths"
+section = "justice"
+name = { pt = "Mortes na estrada", en = "Road deaths" }
+note = { pt = "Mortos em acidentes de viação, até 30 dias após o acidente, por milhão de habitantes", en = "People killed in road accidents, within 30 days of the accident, per million residents" }
+measure = { pt = "por milhão de habitantes", en = "per million residents" }
+unit = "per_mn"
+show = "level"
+freq = "A"
+lag = 700
+compare = true
+topics = ["sinistralidade rodoviária", "acidentes de viação", "mortes na estrada", "road deaths"]
+say = { pt = "a mortalidade na estrada", en = "road deaths" }
+explain = { pt = "As pessoas mortas em acidentes de viação em cada ano, contando quem morre até 30 dias depois do acidente, segundo o Eurostat; Maré divide-as pela população média do ano, e a área do euro soma as mortes e a população dos países membros. A estrada mata em Portugal muito mais do que os homicídios, e mais do que na maioria dos países da UE.", en = "People killed in road accidents each year, counting those who die within 30 days, from Eurostat; Maré divides them by the year's average population, and the euro area adds up its members' deaths and population. Roads kill far more people in Portugal than homicide does, and more than in most EU countries." }
+fetch = { source = "eurostat", dataset = "tran_sf_roadus", filters = { sex = "T", age = "TOTAL", pers_cat = "TOTAL", unit = "NR" }, per = { dataset = "demo_gind", filters = { indic_de = "AVG" }, k = 1000000 }, ea = "members" }
 
 # ---------------------------------------------------------------- productivity
 
@@ -1826,6 +1972,39 @@ show = "level"
 freq = "A"
 lag = 600
 fetch = { source = "accounts", factor = "pop_gap" }
+
+[[series]]
+id = "productivity_yoy"
+section = "productivity"
+name = { pt = "Crescimento da produtividade", en = "Productivity growth" }
+note = { pt = "Produtividade real por hora trabalhada, variação homóloga, corrigida de sazonalidade, %", en = "Real labour productivity per hour worked, change on a year earlier, seasonally adjusted, %" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 100
+compare = true
+topics = ["produtividade", "productivity"]
+say = { pt = "o crescimento da produtividade", en = "productivity growth" }
+explain = { pt = "A variação da produção real por hora trabalhada face ao mesmo trimestre do ano anterior, em %, segundo as contas nacionais trimestrais do Eurostat. É a medida de curto prazo do que decide a convergência: a produtividade tem de crescer mais depressa do que a da área do euro para Portugal se aproximar dela. Oscila com o ciclo, porque as empresas ajustam as horas mais devagar do que a produção.", en = "The change in real output per hour worked on the same quarter a year earlier, in %, from Eurostat's quarterly national accounts. It is the short-run measure of what decides convergence: productivity must grow faster than the euro area's for Portugal to catch up. It swings with the cycle, because firms adjust hours more slowly than output." }
+fetch = { source = "eurostat", dataset = "namq_10_lp_ulc", filters = { unit = "PCH_SM", s_adj = "SCA", na_item = "RLPR_HW" }, ea = "EA21" }
+
+[[series]]
+id = "reer_ulc"
+section = "productivity"
+name = { pt = "Competitividade-custo", en = "Cost competitiveness" }
+note = { pt = "Taxa de câmbio efectiva real deflacionada pelos custos unitários do trabalho, face a 37 parceiros, 2015 = 100", en = "Real effective exchange rate deflated by unit labour costs, against 37 partners, 2015 = 100" }
+measure = { pt = "índice, 2015 = 100", en = "index, 2015 = 100" }
+unit = "index"
+show = "level"
+freq = "Q"
+lag = 140
+compare = true
+refs = [{ value = 100, label = { pt = "2015", en = "2015" } }]
+topics = ["competitividade", "custos do trabalho", "custos unitários do trabalho", "competitiveness", "unit labour costs"]
+say = { pt = "a taxa de câmbio real face aos custos do trabalho", en = "the real exchange rate on unit labour costs" }
+explain = { pt = "Os custos do trabalho por unidade produzida em Portugal face aos de 37 parceiros comerciais, convertidos pela taxa de câmbio, como índice com 2015 = 100, segundo o Eurostat. Acima de 100, o trabalho ficou mais caro por unidade produzida do que nos parceiros desde 2015, o que tira competitividade às exportações; pode reflectir salários a crescer mais do que a produtividade.", en = "Unit labour costs in Portugal against those of 37 trading partners, converted at the exchange rate, as an index with 2015 = 100, from Eurostat. Above 100, labour has become dearer per unit of output than in the partners since 2015, which takes competitiveness from exports; it can reflect wages growing faster than productivity." }
+fetch = { source = "eurostat", dataset = "ert_eff_ic_q", filters = { exch_rt = "REER_IC37_ULCT", unit = "I15" }, ea = "EA21" }
 
 # ---------------------------------------------------------------- education
 
@@ -2022,6 +2201,38 @@ say = { pt = "a pontuação do PISA em matemática", en = "the PISA mathematics 
 explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matemática do PISA, o programa de avaliação da OCDE, realizado a cada três ou quatro anos. A escala foi fixada em 2003 com uma média de 500 pontos nos países da OCDE. Diferenças de poucos pontos entre países ou entre edições estão dentro da margem de erro da amostra. Dados da OCDE, republicados pelo Our World in Data; a linha da área do euro é a média dos países membros, como a OCDE calcula a sua.", en = "The mean score of 15-year-old students in the mathematics tests of PISA, the OECD's assessment programme, run every three or four years. The scale was set in 2003 with a mean of 500 points across OECD countries. Differences of a few points between countries or rounds are within the sample's margin of error. OECD data, republished by Our World in Data; the euro-area line is the mean of the member countries, the way the OECD computes its own." }
 fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "EA" }
 
+[[series]]
+id = "neet"
+section = "education"
+name = { pt = "Jovens que não estudam nem trabalham", en = "Young people not in work or education" }
+note = { pt = "Jovens de 15 a 29 anos que não estão empregados nem em educação ou formação, % da população dessa idade, corrigido de sazonalidade", en = "People aged 15 to 29 neither employed nor in education or training, % of that age group, seasonally adjusted" }
+measure = { pt = "% dos 15 aos 29 anos", en = "% of 15–29-year-olds" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 150
+compare = true
+topics = ["nem-nem", "jovens que não estudam nem trabalham", "NEET"]
+say = { pt = "a parte dos jovens que não estudam nem trabalham", en = "the share of young people not in work or education" }
+explain = { pt = "A percentagem dos jovens de 15 a 29 anos que não têm emprego nem estão a estudar ou em formação (os chamados nem-nem), por trimestre, segundo o inquérito ao emprego do Eurostat. Junta o desemprego dos jovens e o abandono escolar numa só medida de quem fica de fora da escola e do trabalho.", en = "The share of 15–29-year-olds who neither have a job nor are in education or training (known as NEET), each quarter, from Eurostat's labour force survey. It combines youth unemployment and early school leaving in one measure of who is left out of both school and work." }
+fetch = { source = "eurostat", dataset = "lfsi_neet_q", filters = { s_adj = "SA", sex = "T", age = "Y15-29", unit = "PC_POP" }, ea = "EA21" }
+
+[[series]]
+id = "teachers_50"
+section = "education"
+name = { pt = "Professores com 50 ou mais anos", en = "Teachers aged 50 or over" }
+note = { pt = "Professores do 2.º e 3.º ciclos e do secundário com 50 ou mais anos, % dos professores desses níveis", en = "Lower and upper secondary teachers aged 50 or over, % of teachers at those levels" }
+measure = { pt = "% dos professores", en = "% of teachers" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 620
+compare = true
+topics = ["professores", "falta de professores", "envelhecimento dos professores", "teachers"]
+say = { pt = "a parte dos professores com 50 ou mais anos", en = "the share of teachers aged 50 or over" }
+explain = { pt = "A percentagem dos professores do 2.º e 3.º ciclos do ensino básico e do secundário que têm 50 ou mais anos, segundo as estatísticas da educação do Eurostat; a área do euro soma os professores dos países membros. Mede quantos professores se vão reformar nos próximos 15 anos, e por isso a falta de professores que as escolas enfrentam se não entrarem novos.", en = "The share of lower and upper secondary teachers aged 50 or over, from Eurostat's education statistics; the euro area adds up its members' teachers. It measures how many teachers will retire in the next 15 years, and so the shortage schools face unless new ones come in." }
+fetch = { source = "eurostat", dataset = "educ_uoe_perp01", filters = { unit = "NR", isced11 = "ED2-4", sex = "T" }, share = { dim = "age", num = { Y_GE50 = 1 }, den = { TOTAL = 1 } }, ea = "members", missing = ["SI"] }
+
 # ---------------------------------------------------------------- firms
 
 # Cards under the sub-headings their `group` names, in this order: size,
@@ -2166,6 +2377,40 @@ explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Pat
 fetch = { source = "epo", ref = "EA" }
 
 [[series]]
+id = "ai_firms"
+section = "firms"
+group = "investment"
+name = { pt = "Empresas que usam inteligência artificial", en = "Firms using artificial intelligence" }
+note = { pt = "Empresas com 10 ou mais pessoas que usam pelo menos uma tecnologia de inteligência artificial, % das empresas, sem o sector financeiro", en = "Firms with 10 or more persons employed using at least one artificial-intelligence technology, % of firms, excluding finance" }
+measure = { pt = "% das empresas", en = "% of firms" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 200
+compare = true
+topics = ["inteligência artificial", "IA nas empresas", "artificial intelligence", "AI adoption"]
+say = { pt = "a parte das empresas que usam inteligência artificial", en = "the share of firms using artificial intelligence" }
+explain = { pt = "A percentagem das empresas com 10 ou mais pessoas que usam pelo menos uma tecnologia de inteligência artificial (análise de texto, reconhecimento de voz, geração de texto ou imagem, aprendizagem automática e outras), segundo o inquérito do Eurostat à utilização de tecnologias digitais pelas empresas. É uma medida recente e de resposta ao inquérito, mas compara a adopção entre países.", en = "The share of firms with 10 or more persons employed that use at least one artificial-intelligence technology (text mining, speech recognition, text or image generation, machine learning and others), from Eurostat's survey of digital technology use in enterprises. It is a recent, self-reported measure, but it compares adoption across countries." }
+fetch = { source = "eurostat", dataset = "isoc_eb_ai", filters = { size_emp = "GE10", nace_r2 = "C10-S951_X_K", indic_is = "E_AI_TANY", unit = "PC_ENT" } }
+
+[[series]]
+id = "firm_loan_rate"
+section = "firms"
+group = "investment"
+name = { pt = "Juro dos novos empréstimos às empresas", en = "Interest rate on new loans to firms" }
+note = { pt = "Taxa de juro dos novos empréstimos bancários às sociedades não financeiras, %", en = "Interest rate on new bank loans to non-financial corporations, %" }
+measure = { pt = "taxa de juro, %", en = "interest rate, %" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 45
+compare = true
+topics = ["juros às empresas", "crédito às empresas", "financiamento das empresas", "corporate lending rates"]
+say = { pt = "o juro dos novos empréstimos às empresas", en = "the interest rate on new loans to firms" }
+explain = { pt = "A taxa de juro média dos novos empréstimos dos bancos às empresas não financeiras em cada mês, segundo as estatísticas de taxas de juro do BCE; só cobre a área do euro, por isso não há linhas para os países fora do euro. Segue a Euribor e as taxas do BCE, mais a margem que os bancos cobram, que é maior para empresas pequenas e mais arriscadas.", en = "The average interest rate on banks' new loans to non-financial corporations each month, from the ECB's interest rate statistics; it covers only the euro area, so there are no lines for countries outside the euro. It follows Euribor and the ECB's rates, plus the margin banks charge, which is higher for small and riskier firms." }
+fetch = { source = "ecb", flow = "MIR", key = "M.{geo}.B.A2A.A.R.A.2240.EUR.N", ea = "U2", missing = ["DK", "SE", "PL", "CZ", "HU", "RO"] }
+
+[[series]]
 id = "registrations"
 section = "firms"
 group = "dynamics"
@@ -2206,6 +2451,64 @@ fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "BKR
 # ---------------------------------------------------------------- demography
 
 [[series]]
+id = "pop_growth"
+section = "demography"
+name = { pt = "Crescimento da população", en = "Population growth" }
+note = { pt = "Variação da população no ano, por mil habitantes: saldo natural mais saldo migratório", en = "Change in population over the year, per 1,000 residents: natural change plus net migration" }
+measure = { pt = "por mil habitantes", en = "per 1,000 residents" }
+unit = "per_k"
+show = "level"
+freq = "A"
+lag = 240
+compare = true
+topics = ["população", "saldo natural", "saldo migratório", "population growth"]
+say = { pt = "o crescimento da população", en = "population growth" }
+aside = { pt = "Em {pop_natural.period}, o saldo natural (nascimentos menos óbitos) foi de {pop_natural} por mil habitantes e o saldo migratório de {pop_migration}.", en = "In {pop_natural.period}, natural change (births less deaths) was {pop_natural} per 1,000 residents and net migration {pop_migration}." }
+explain = { pt = "A variação da população residente em cada ano, por mil habitantes, segundo o Eurostat: a soma do saldo natural, os nascimentos menos os óbitos, e do saldo migratório, quem chega menos quem parte, que inclui os acertos estatísticos. Em Portugal morrem mais pessoas do que nascem desde 2009; a população só cresce porque chegam mais pessoas do que partem.", en = "The change in the resident population each year, per 1,000 residents, from Eurostat: the sum of natural change, births less deaths, and net migration, arrivals less departures, which includes statistical adjustments. In Portugal more people have died than been born every year since 2009; the population grows only because more people arrive than leave." }
+fetch = { source = "eurostat", dataset = "demo_gind", filters = { indic_de = "GROWRT" }, ea = "EA21" }
+
+# The two parts of population growth, for its aside; hidden.
+[[series]]
+id = "pop_natural"
+section = "demography"
+hide = true
+name = { pt = "Saldo natural", en = "Natural change" }
+note = { pt = "Nascimentos menos óbitos, por mil habitantes", en = "Births less deaths, per 1,000 residents" }
+unit = "per_k"
+show = "level"
+freq = "A"
+lag = 240
+fetch = { source = "eurostat", dataset = "demo_gind", filters = { indic_de = "NATGROWRT" } }
+
+[[series]]
+id = "pop_migration"
+section = "demography"
+hide = true
+name = { pt = "Saldo migratório", en = "Net migration" }
+note = { pt = "Imigrantes menos emigrantes, com os acertos estatísticos, por mil habitantes", en = "Immigrants less emigrants, with statistical adjustment, per 1,000 residents" }
+unit = "per_k"
+show = "level"
+freq = "A"
+lag = 240
+fetch = { source = "eurostat", dataset = "demo_gind", filters = { indic_de = "CNMIGRATRT" } }
+
+[[series]]
+id = "life_expectancy"
+section = "demography"
+name = { pt = "Esperança de vida", en = "Life expectancy" }
+note = { pt = "Esperança de vida à nascença, anos", en = "Life expectancy at birth, years" }
+measure = { pt = "anos, à nascença", en = "years, at birth" }
+unit = "years"
+show = "level"
+freq = "A"
+lag = 520
+compare = true
+topics = ["esperança de vida", "longevidade", "life expectancy"]
+say = { pt = "a esperança de vida", en = "life expectancy" }
+explain = { pt = "O número médio de anos que viveria um bebé nascido nesse ano se, ao longo da vida, a mortalidade em cada idade fosse a desse ano, segundo o Eurostat. Caiu em 2020 e 2021 com a pandemia e recuperou depois; Portugal está acima da média da área do euro.", en = "The average number of years a baby born that year would live if mortality at each age stayed at that year's level, from Eurostat. It fell in 2020 and 2021 with the pandemic and recovered afterwards; Portugal is above the euro-area average." }
+fetch = { source = "eurostat", dataset = "demo_mlexpec", filters = { unit = "YR", sex = "T", age = "Y_LT1" }, ea = "EA21" }
+
+[[series]]
 id = "old_age_dependency"
 section = "demography"
 name = { pt = "Dependência de idosos", en = "Old-age dependency" }
@@ -2237,6 +2540,22 @@ say = { pt = "a fecundidade", en = "fertility" }
 refs = [{ value = 2.1, label = { pt = "Substituição das gerações", en = "Replacement level" } }]
 explain = { pt = "O número médio de filhos que uma mulher teria ao longo da vida se tivesse, em cada idade, a fecundidade observada nesse ano, segundo o Eurostat. São precisos cerca de 2,1 filhos por mulher para que cada geração substitua a anterior sem migrações. O Eurostat deixou de publicar o valor da área do euro e da UE depois de 2021, por isso o gráfico não tem linha de referência.", en = "The average number of children a woman would have over her life if she had, at each age, the fertility observed that year, from Eurostat. About 2.1 children per woman are needed for each generation to replace the one before without migration. Eurostat stopped publishing the euro-area and EU values after 2021, so the chart has no reference line." }
 fetch = { source = "eurostat", dataset = "demo_find", filters = { indic_de = "TOTFERRT" }, ref = "none" }
+
+[[series]]
+id = "mother_age_first"
+section = "demography"
+name = { pt = "Idade da mãe ao primeiro filho", en = "Mother's age at first birth" }
+note = { pt = "Idade média das mães no nascimento do primeiro filho, anos", en = "Mean age of women at the birth of their first child, years" }
+measure = { pt = "idade média, anos", en = "mean age, years" }
+unit = "years"
+show = "level"
+freq = "A"
+lag = 450
+compare = true
+topics = ["idade da mãe", "primeiro filho", "natalidade", "maternidade tardia", "age at first birth"]
+say = { pt = "a idade média da mãe ao primeiro filho", en = "the mean age of mothers at first birth" }
+explain = { pt = "A idade média das mulheres quando nasce o seu primeiro filho, segundo o Eurostat. Ter o primeiro filho mais tarde deixa menos anos para os seguintes, e por isso acompanha a queda da fecundidade; em Portugal subiu de 26,5 anos em 2000 para mais de 30.", en = "The mean age of women when their first child is born, from Eurostat. Having the first child later leaves fewer years for the next ones, so it goes with falling fertility; in Portugal it rose from 26.5 in 2000 to over 30." }
+fetch = { source = "eurostat", dataset = "demo_find", filters = { indic_de = "AGEMOTH1" }, ea = "EA21" }
 
 # ---------------------------------------------------------------- migration
 

@@ -89,7 +89,7 @@ export const T = {
     groups: {
       size: "Dimensão",
       owners: "Empresários",
-      investment: "Investimento e inovação",
+      investment: "Investimento, inovação e financiamento",
       dynamics: "Novas empresas e insolvências",
     },
     basis: { prev: "face ao período anterior", year: "num ano", ytd: "desde o início do ano" },
@@ -202,7 +202,7 @@ export const T = {
     groups: {
       size: "Size",
       owners: "Owners",
-      investment: "Investment and innovation",
+      investment: "Investment, innovation and finance",
       dynamics: "New firms and bankruptcies",
     },
     basis: { prev: "on the previous period", year: "on a year earlier", ytd: "since the start of the year" },
