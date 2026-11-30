@@ -362,6 +362,21 @@ explain = { pt = "A parte da electricidade abastecida a Portugal continental nos
 fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"], per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"], n = 28, since = "2024-01-01" }
 
 [[series]]
+id = "gas_industry"
+section = "activity"
+name = { pt = "Consumo de gás natural da indústria", en = "Industrial natural gas consumption" }
+note = { pt = "Gás natural consumido pelos clientes ligados à rede de alta pressão em Portugal continental nos últimos 28 dias, GWh", en = "Natural gas consumed by clients on the high-pressure grid in mainland Portugal over the last 28 days, GWh" }
+measure = { pt = "variação homóloga", en = "year-on-year change" }
+unit = "gwh"
+show = "yoy"
+freq = "D"
+lag = 8
+topics = ["gás natural", "consumo de gás", "natural gas", "gas demand"]
+say = { pt = "o consumo de gás natural da indústria", en = "industrial natural gas consumption" }
+explain = { pt = "O gás natural entregue nos últimos 28 dias aos clientes ligados directamente à rede de alta pressão, quase todos grandes indústrias (cerâmica, vidro, papel, química, refinação), em Portugal continental, em GWh, segundo a REN; mostra-se a variação homóloga, em %. Ao contrário do gás das casas, que segue o frio, depende sobretudo da actividade industrial e do preço do gás. Não inclui o gás queimado nas centrais eléctricas.", en = "The natural gas delivered over the last 28 days to clients connected directly to the high-pressure grid, nearly all large industrial plants (ceramics, glass, paper, chemicals, refining), in mainland Portugal, in GWh, from REN; the figure is the change on a year earlier, in %. Unlike household gas, which follows the cold, it depends mainly on industrial activity and the price of gas. It leaves out gas burned in power plants." }
+fetch = { source = "ren", kind = "gas", sum = ["CLIENTES_AP"], n = 28, since = "2024-01-01" }
+
+[[series]]
 id = "construction"
 section = "activity"
 name = { pt = "Produção na construção", en = "Construction output" }
@@ -2075,6 +2090,22 @@ topics = ["privação material", "pobreza", "poverty"]
 say = { pt = "a privação material e social severa", en = "severe material and social deprivation" }
 explain = { pt = "A percentagem das pessoas que, por falta de dinheiro, não conseguem ter pelo menos 7 de 13 coisas consideradas necessárias, como aquecer a casa, pagar uma despesa inesperada, comer carne ou peixe de dois em dois dias ou ter ligação à internet, segundo o inquérito às condições de vida do Eurostat. Ao contrário do risco de pobreza, não depende do rendimento mediano de cada país, por isso compara-se melhor entre países. Mede a situação no ano do inquérito.", en = "The percentage of people who, for lack of money, cannot have at least 7 of 13 things considered necessary, such as keeping the home warm, meeting an unexpected expense, eating meat or fish every second day or having an internet connection, from Eurostat's survey of living conditions. Unlike the poverty rate, it does not depend on each country's median income, so it compares better across countries. It measures the situation in the survey year." }
 fetch = { source = "eurostat", dataset = "ilc_mdsd11", filters = { age = "TOTAL", sex = "T", unit = "PC" } }
+
+[[series]]
+id = "wealth_top10"
+section = "inequality"
+name = { pt = "Concentração da riqueza", en = "Wealth concentration" }
+note = { pt = "Parte da riqueza líquida das famílias detida pelos 10% mais ricos, %", en = "Share of household net wealth held by the wealthiest 10%, %" }
+measure = { pt = "% da riqueza líquida", en = "% of net wealth" }
+unit = "pct"
+show = "level"
+freq = "Q"
+lag = 150
+compare = true
+topics = ["riqueza", "concentração da riqueza", "património das famílias", "wealth inequality", "wealth concentration"]
+say = { pt = "a parte da riqueza dos 10% mais ricos", en = "the wealthiest 10%'s share of wealth" }
+explain = { pt = "A parte da riqueza líquida das famílias (casas, depósitos, acções, fundos e outros bens, menos as dívidas) que pertence aos 10% de famílias mais ricas, por trimestre, nas contas distributivas da riqueza do BCE, estatísticas ainda experimentais que juntam o inquérito à riqueza das famílias às contas nacionais. A riqueza está muito mais concentrada do que o rendimento: os inquéritos captam mal as maiores fortunas, por isso a parte do topo é, se algo, subestimada. A Polónia, a Chéquia, a Dinamarca, a Suécia e a Roménia não estão cobertas.", en = "The share of household net wealth (homes, deposits, shares, funds and other assets, less debts) owned by the wealthiest 10% of households, each quarter, from the ECB's distributional wealth accounts, still experimental statistics that combine the household wealth survey with the national accounts. Wealth is far more concentrated than income: surveys capture the largest fortunes poorly, so the top's share is, if anything, understated. Poland, Czechia, Denmark, Sweden and Romania are not covered." }
+fetch = { source = "ecb", flow = "DWA", key = "Q.{geo}.S14._Z._Z.NWA.T10.PT.S.N", ea = "I9", missing = ["PL", "CZ", "DK", "SE", "RO"] }
 
 # ---------------------------------------------------------------- migration
 

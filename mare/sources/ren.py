@@ -1,9 +1,15 @@
-"""REN's Data Hub: the daily electricity balance of mainland Portugal, in GWh.
+"""REN's Data Hub: the daily electricity and natural-gas balances of mainland Portugal, in GWh.
 
 fetch = { source = "ren", sum = ["CONSUMO"], n = 28, since = "2024-01-01" }
 fetch = { source = "ren", sum = ["PRODUCAO_RENOVAVEL"],
           per = ["PRODUCAO_RENOVAVEL", "PRODUCAO_NAO_RENOVAVEL", "SALDO_IMPORTADOR"],
           n = 28, since = "2024-01-01" }
+fetch = { source = "ren", kind = "gas", sum = ["CLIENTES_AP"], n = 28, since = "2024-01-01" }
+
+`kind` is "electricity" (the default) or "gas". The gas balance's types are
+CONSUMO_TOTAL, MERCADO_CONVENCIONAL (all but power plants), MERCADO_ELETRICO
+(power plants), CLIENTES_AP (clients on the high-pressure grid, mostly
+industry), REDE_DISTRIBUICAO and UAG.
 
 REN's public API (https://datahub.ren.pt/pt/instrucoes-api/) gives one day per
 request: the day's totals by type, in whole GWh. Each value is the total of the
@@ -25,43 +31,58 @@ from datetime import date, timedelta
 
 from .. import net, sources
 
-URL = "https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily"
+URLS = {
+    "electricity": "https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily",
+    "gas": "https://servicebus.ren.pt/datahubapi/gas/GasConsumptionSupplyDaily",
+}
+PAGES = {
+    "electricity": "https://datahub.ren.pt/pt/eletricidade/balanco-diario/",
+    "gas": "https://datahub.ren.pt/pt/gas/balanco-diario/",
+}
 NAME = "REN"
 PAUSE = 0.1  # seconds between requests to REN
 
-_days: dict[date, dict[str, float] | None] = {}  # the days fetched in this run; None: not out yet
+# The days fetched in this run, by kind; None: not out yet.
+_days: dict[tuple[str, date], dict[str, float] | None] = {}
+
+
+def _kind(spec: dict) -> str:
+    kind = spec.get("kind", "electricity")
+    if kind not in URLS:
+        raise ValueError(f"REN kind {kind!r}: expected one of {sorted(URLS)}")
+    return kind
 
 
 def page(spec: dict) -> str:
-    return "https://datahub.ren.pt/pt/eletricidade/balanco-diario/"
+    return PAGES[_kind(spec)]
 
 
-def _day(d: date) -> dict[str, float] | None:
-    if d not in _days:
+def _day(kind: str, d: date) -> dict[str, float] | None:
+    if (kind, d) not in _days:
         time.sleep(PAUSE)
         try:
-            rows = net.get_json(URL, {"culture": "pt-PT", "date": d.isoformat()})
+            rows = net.get_json(URLS[kind], {"culture": "pt-PT", "date": d.isoformat()})
         except RuntimeError as e:
             cause = e.__cause__
             if isinstance(cause, urllib.error.HTTPError) and cause.code == 404:
-                _days[d] = None
+                _days[kind, d] = None
                 return None
             raise
         totals = {}
         for r in rows:
             t, v = r["type"], r["daily_Accumulation"]
             if t in totals or not isinstance(v, (int, float)):
-                raise ValueError(f"REN {d}: duplicate or non-numeric type {t!r}: {v!r}")
+                raise ValueError(f"REN {kind} {d}: duplicate or non-numeric type {t!r}: {v!r}")
             totals[t] = float(v)
-        _days[d] = totals
-    return _days[d]
+        _days[kind, d] = totals
+    return _days[kind, d]
 
 
-def _total(d: date, types: list[str]) -> float:
-    totals = _days[d]
+def _total(kind: str, d: date, types: list[str]) -> float:
+    totals = _days[kind, d]
     missing = [t for t in types if t not in totals]
     if missing:
-        raise ValueError(f"REN {d}: no {missing} in {sorted(totals)}")
+        raise ValueError(f"REN {kind} {d}: no {missing} in {sorted(totals)}")
     return sum(totals[t] for t in types)
 
 
@@ -80,32 +101,33 @@ def fetch(series, geos):
     if series.freq != "D":
         raise ValueError(f"{series.id}: REN values are daily; set freq = 'D'")
     spec = series.fetch
+    kind = _kind(spec)
     num, den, n = spec["sum"], spec.get("per"), spec["n"]
     old = _old(series.id)
     first = date.fromisoformat(old[-1][0]) + timedelta(days=1) if old else date.fromisoformat(spec["since"])
     last = date.today() - timedelta(days=1)
     # One request settles whether anything new is out; most runs stop here.
-    if first > last or _day(first) is None:
+    if first > last or _day(kind, first) is None:
         return {"PT": old}
     days = [first - timedelta(days=k) for k in range(n - 1, 0, -1)]
     days += [first + timedelta(days=k) for k in range((last - first).days + 1)]
     out = []
     gap = None
     for d in days:
-        if _day(d) is None:
+        if _day(kind, d) is None:
             gap = gap or d
             continue
         if gap:
-            raise ValueError(f"REN has {d} but not {gap}")
+            raise ValueError(f"REN {kind} has {d} but not {gap}")
         if d < first:
             continue
         window = [d - timedelta(days=k) for k in range(n)]
-        a = sum(_total(w, num) for w in window)
+        a = sum(_total(kind, w, num) for w in window)
         if den is None:
             out.append((d.isoformat(), a))
         else:
-            b = sum(_total(w, den) for w in window)
+            b = sum(_total(kind, w, den) for w in window)
             if b <= 0:
-                raise ValueError(f"REN {d}: the total of {den} over {n} days is {b}")
+                raise ValueError(f"REN {kind} {d}: the total of {den} over {n} days is {b}")
             out.append((d.isoformat(), 100 * a / b))
     return {"PT": old + out}
