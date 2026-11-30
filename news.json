@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "date": "2026-11-30T19:30:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ecco propõe pagar menos do que prometeu aos despedidos",
+   "url": "https://observador.pt/2026/11/30/ecco-recua-na-promessa-de-indemnizar-632-trabalhadores-com-um-mes-de-salario-por-cada-ano-trabalhado-protesto-marcado-para-quarta-feira/"
+  },
+  {
+   "date": "2026-11-30T19:24:05Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS",
+   "url": "https://eco.sapo.pt/2026/11/30/cascais-aprova-aumento-de-imi-e-reducao-para-primeira-habitacao-e-baixa-no-irs/"
+  },
+  {
+   "date": "2026-11-30T19:03:47Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "SIS alerta para ciberataques através de ferramenta de IA Artex em Portugal",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/sis-alerta-para-ciberataques-atraves-de-ferramenta-de-ia-artex-em-portugal"
+  },
+  {
+   "date": "2026-11-30T19:00:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Erro a calcular pensões. Provedora da Justiça contraria CGA",
+   "url": "https://observador.pt/2026/11/30/provedora-da-justica-considera-que-nao-existe-fundamento-juridico-para-a-correcao-que-cga-fez-em-quase-3-mil-pensoes/"
+  },
+  {
+   "date": "2026-11-30T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dezembro testa apetite pelo risco após novembro agitado",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/dezembro-testa-apetite-pelo-risco-apos-novembro-agitado"
+  },
+  {
    "date": "2026-11-30T18:27:43Z",
    "source": "ECO",
    "kind": "press",
@@ -73,14 +113,6 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/mercado-livre-de-eletricidade-ganha-5-562-clientes-em-setembro"
   },
   {
-   "date": "2026-11-30T17:43:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ventura diz que parar idade da reforma custa até 100 milhões",
-   "url": "https://observador.pt/2026/11/30/ventura-garante-que-travar-subida-da-idade-da-reforma-custaria-menos-de-100-milhoes-de-euros-por-ano/"
-  },
-  {
    "date": "2026-11-30T17:37:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -97,36 +129,12 @@
    "url": "https://expresso.pt/economia/2026-11-30-sindicatos-da-tap-recebidos-em-frankfurt-pelo-ceo-da-lufthansa-que-prepara-caminho-para-compra-de-100-23e14ba1"
   },
   {
-   "date": "2026-11-30T17:30:52Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco de Portugal mantém requisitos de almofadas aos sete maiores bancos",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-de-portugal-mantem-requisitos-de-almofadas-aos-sete-maiores-bancos"
-  },
-  {
-   "date": "2026-11-30T17:27:59Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro reúne-se com primeiro-ministro no Montijo durante Presidência Aberta",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-reune-se-com-primeiro-ministro-no-montijo-durante-presidencia-aberta"
-  },
-  {
    "date": "2026-11-30T17:17:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "“O Brasil nos manteve de pé”, diz pioneiro dos videogames da Atari e criador do E.T.",
    "url": "https://www.publico.pt/2026/11/30/publico-brasil/noticia/brasil-manteve-pe-pioneiro-videogames-atari-criador-et-2196756"
-  },
-  {
-   "date": "2026-11-30T17:03:08Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicatos da TAP exigem garantias à Lufthansa",
-   "url": "https://observador.pt/2026/11/30/sindicatos-da-tap-reuniram-com-a-lufthansa-em-frankfurt-e-exigem-garantias-nos-contratos-sobre-emprego-e-futuro-da-companhia/"
   },
   {
    "date": "2026-11-30T16:32:31Z",
@@ -177,14 +185,6 @@
    "url": "https://eco.sapo.pt/2026/11/30/investimento-direto-estrangeiro-em-portugal-sobe-163-para-54-mil-milhoes-no-terceiro-trimestre/"
   },
   {
-   "date": "2026-11-30T12:24:38Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dormidas registam maior subida desde julho de 2025",
-   "url": "https://eco.sapo.pt/2026/11/30/dormidas-registam-maior-subida-desde-julho-de-2025/"
-  },
-  {
    "date": "2026-11-30T12:23:03Z",
    "source": "Público",
    "kind": "press",
@@ -215,6 +215,70 @@
    "lang": "pt",
    "title": "Maioria das pensões aumenta 3,4% em 2027",
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/maioria-pensoes-aumenta-34-2027-2196769"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays recorded the largest growth since July 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T10:55:00Z",
@@ -255,6 +319,38 @@
    "lang": "pt",
    "title": "OPEP+ mantém inalterada oferta de petróleo nos primeiros meses de 2027",
    "url": "https://expresso.pt/economia/2026-11-29-opep--mantem-inalterada-oferta-de-petroleo-nos-primeiros-meses-de-2027-5067a83f"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas no comércio aumentaram 4,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287354&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O valor provisório da esperança de vida aos 65 anos foi estimado em 20,29 anos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771954739&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover increased 4.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588309&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-27T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The provisional value of life expectancy at age 65 was estimated at 20.29 years",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771955289&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-26T10:55:00Z",
@@ -385,18 +481,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-09112026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }

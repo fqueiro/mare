@@ -1,0 +1,15 @@
+{
+"meta": {"id": "corruption_witnessed", "freq": "A", "unit": "pct", "source": {"name": "Comissão Europeia, Eurobarómetro", "url": "https://data.europa.eu/data/datasets/s3693_105_1_sp573_eng?locale=en"}},
+"values": {
+"PT": [
+  ["2013", 5.0],
+  ["2017", 3.0],
+  ["2019", 3.0],
+  ["2022", 2.0],
+  ["2023", 4.0],
+  ["2024", 1.0],
+  ["2025", 1.0],
+  ["2026", 1.0]
+]
+}
+}
