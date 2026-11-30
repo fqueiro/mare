@@ -460,9 +460,7 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-11-30T18:49:19Z"
+  "state": "ok"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
