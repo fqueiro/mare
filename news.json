@@ -1,12 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-11-30T13:34:51Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Investimento e consumo seguraram PIB no terceiro trimestre",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/investimento-consumo-seguraram-pib-terceiro-trimestre-2196776"
+  },
+  {
+   "date": "2026-11-30T13:33:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "SIRESP: Apagão de 2025 expôs \"fragilidades\" no serviço",
+   "url": "https://observador.pt/2026/11/30/siresp-registou-em-2025-a-maior-indisponibilidade-dos-ultimos-quatro-anos-apagao-expos-fragilidades-no-servico/"
+  },
+  {
    "date": "2026-11-30T13:30:41Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Controlo da Logoplaste muda de mãos: acionistas fundadores mantém-se e querem acompanhar crescimento",
    "url": "https://expresso.pt/economia/2026-11-30-controlo-da-logoplaste-muda-de-maos-acionistas-fundadores-mantem-se-e-querem-acompanhar-crescimento-d7ca111b"
+  },
+  {
+   "date": "2026-11-30T13:30:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mais de cinco mil infrações por uso de telemóvel ao volante",
+   "url": "https://observador.pt/2026/11/30/mais-de-cinco-mil-infracoes-em-10-meses-por-uso-de-telemovel-ao-volante/"
   },
   {
    "date": "2026-11-30T13:18:17Z",
@@ -23,6 +47,14 @@
    "lang": "pt",
    "title": "Candidaturas aos apoios do Menos Ruído em Lisboa abertas até ao fim do ano",
    "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/candidaturas-aos-apoios-do-menos-ruido-em-lisboa-abertas-ate-ao-fim-do-ano"
+  },
+  {
+   "date": "2026-11-30T13:13:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. Inflação desce para 3,4% e antecipa aumento das pensões",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2520/"
   },
   {
    "date": "2026-11-30T13:12:36Z",
@@ -137,14 +169,6 @@
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/inflacao-desacelera-novembro-queda-preco-combustiveis-2196768"
   },
   {
-   "date": "2026-11-30T11:19:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação desacelera em novembro para 3,4%",
-   "url": "https://observador.pt/2026/11/30/inflacao-desacelera-em-novembro-para-34-mas-acelera-nos-produtos-alimentares/"
-  },
-  {
    "date": "2026-11-30T11:18:22Z",
    "source": "ECO",
    "kind": "press",
@@ -169,28 +193,12 @@
    "url": "https://eco.sapo.pt/2026/11/30/taxa-de-desemprego-aumenta-ligeiramente-entre-setembro-e-outubro/"
   },
   {
-   "date": "2026-11-30T11:10:12Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Maioria das pensões vai aumentar 3,4% em 2027",
-   "url": "https://observador.pt/2026/11/30/maioria-das-pensoes-vai-aumentar-34-em-2027/"
-  },
-  {
    "date": "2026-11-30T11:09:00Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "INE revê em alta crescimento da economia no terceiro trimestre",
    "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-11-30T11:05:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Crescimento do 3.º trimestre trava. Sobe 0,3% em cadeia",
-   "url": "https://observador.pt/2026/11/30/crescimento-da-economia-no-terceiro-trimestre-foi-de-03-em-cadeia-ine-confirma-crescimento-de-24-em-termos-homologos/"
   },
   {
    "date": "2026-11-30T11:00:00Z",
@@ -279,14 +287,6 @@
    "lang": "pt",
    "title": "Bons ventos económicos de Espanha?",
    "url": "https://eco.sapo.pt/opiniao/bons-ventos-economicos-de-espanha/"
-  },
-  {
-   "date": "2026-11-30T09:57:48Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ricardo Marques : “Os privados são fundamentais para se resolver o problema da habitação”",
-   "url": "https://www.publico.pt/2026/11/30/economia/podcast/ricardo-marques-privados-sao-fundamentais-resolver-problema-habitacao-2196750"
   },
   {
    "date": "2026-11-30T07:35:32Z",
