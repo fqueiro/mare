@@ -1,0 +1,8 @@
+{
+"meta": {"id": "short_term_rentals", "freq": "D", "unit": "count", "source": {"name": "Turismo de Portugal, RNAL", "url": "https://rnt.turismodeportugal.pt/RNT/RNAL.aspx"}},
+"values": {
+"PT": [
+  ["2026-11-30", 120554.0]
+]
+}
+}
