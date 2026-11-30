@@ -5,8 +5,8 @@ import type { Lang } from "./data";
 // In page order; FAMILIES below groups them into the section bar's two rows.
 export const SECTIONS = [
   "activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook",
-  "public", "health", "justice",
-  "productivity", "education", "firms", "demography", "migration", "inequality",
+  "public", "health", "justice", "education",
+  "productivity", "firms", "demography", "migration", "inequality",
 ] as const;
 type Section = (typeof SECTIONS)[number];
 
@@ -14,8 +14,8 @@ type Section = (typeof SECTIONS)[number];
  *  run on the second. */
 export const FAMILIES: { id: "now" | "state" | "long"; row: 1 | 2; sections: Section[] }[] = [
   { id: "now", row: 1, sections: ["activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook"] },
-  { id: "state", row: 2, sections: ["public", "health", "justice"] },
-  { id: "long", row: 2, sections: ["productivity", "education", "firms", "demography", "migration", "inequality"] },
+  { id: "state", row: 2, sections: ["public", "health", "justice", "education"] },
+  { id: "long", row: 2, sections: ["productivity", "firms", "demography", "migration", "inequality"] },
 ];
 
 export const T = {

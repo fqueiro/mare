@@ -12,8 +12,8 @@ TRACKING = ROOT / "tracking.toml"
 
 # In page order, by family: the economy now, the state, the long run (site/src/lib/i18n.ts FAMILIES).
 SECTIONS = ("activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook",
-            "public", "health", "justice",
-            "productivity", "education", "firms", "demography", "migration", "inequality")
+            "public", "health", "justice", "education",
+            "productivity", "firms", "demography", "migration", "inequality")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
          "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k", "per_100k", "eur_kwh")
 SHOWS = ("level", "yoy", "change", "ytd")
