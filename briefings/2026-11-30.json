@@ -1,131 +1,160 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T09:03:19+00:00",
+ "generated_at": "2026-11-30T12:08:58+00:00",
  "lead": {
   "pt": {
-   "head": "Inflação de Novembro e detalhe do PIB saem hoje",
-   "dek": "O INE divulga às 11:00 a estimativa rápida dos preços e as contas do terceiro trimestre. Em Outubro, a inflação foi de 3,8%; o PIB cresceu 0,2% em cadeia no trimestre."
+   "head": "Inflação abranda para 3,4% em Novembro, com a energia a descer",
+   "dek": "Segundo a estimativa rápida do INE, a inflação subjacente recuou para 2,4% e a energia para 14,3%. O número serve de base à actualização das pensões em 2027."
   },
   "en": {
-   "head": "November inflation and GDP detail out today",
-   "dek": "INE releases its flash price estimate and third-quarter accounts at 11:00. Inflation was 3.8% in October; GDP grew 0.2% on the quarter."
+   "head": "Inflation slows to 3.4% in November as energy prices ease",
+   "dek": "According to INE's flash estimate, core inflation fell to 2.4% and energy to 14.3%. The figure sets the basis for the 2027 pension increase."
   },
   "series": [
    "cpi",
-   "gdp_qoq"
+   "cpi_core",
+   "cpi_energy"
   ]
  },
  "topics": [
   {
-   "id": "inflation-gdp-today",
+   "id": "inflacao-novembro",
    "title": {
-    "pt": "INE divulga hoje a inflação de Novembro e o detalhe do PIB",
-    "en": "INE publishes November inflation and GDP detail today"
+    "pt": "Inflação desce para 3,4% e quebra três meses de subidas",
+    "en": "Inflation falls to 3.4%, ending three months of increases"
    },
    "body": {
-    "pt": "O INE publica hoje, às 11:00, a estimativa rápida da inflação de Novembro, o detalhe das contas do terceiro trimestre e os números do emprego de Outubro, segundo a agenda do ECO. Em Outubro, a inflação medida pelo IPC foi de 3,8% e a harmonizada de 3,9%. A energia subia 17,4% em termos homólogos e a inflação subjacente estava em 2,8%.\n\nNa estimativa rápida, o PIB cresceu 0,2% em cadeia e 2,4% em termos homólogos no terceiro trimestre, depois de 0,9% em cadeia no segundo. O detalhe mostrará que componentes da procura abrandaram. Na terça-feira, o Eurostat divulga a inflação da zona euro, que os analistas esperam que desça de 4,0% para 3,9%.",
-    "en": "INE publishes its flash estimate of November inflation at 11:00 today, along with the detail of the third-quarter accounts and October employment figures, according to ECO's diary. In October, CPI inflation was 3.8% and harmonised inflation 3.9%. Energy prices were up 17.4% on a year earlier and core inflation stood at 2.8%.\n\nThe flash estimate showed GDP growing 0.2% on the quarter and 2.4% on the year in the third quarter, after 0.9% quarter on quarter in the second. The detail will show which parts of demand slowed. On Tuesday Eurostat releases euro area inflation, which analysts expect to ease from 4.0% to 3.9%."
+    "pt": "Segundo a estimativa rápida do INE, a taxa de variação homóloga do IPC terá descido para 3,4% em Novembro, depois de 3,8% em Outubro. A inflação subjacente recuou para 2,4%, contra 2,8% no mês anterior. Os produtos energéticos abrandaram para 14,3%, de 17,4%.\n\nEm sentido contrário, os alimentares não transformados aceleraram para 4,4%, depois de 3,7% em Outubro. Face ao mês anterior, os preços terão caído 0,7%. O IHPC terá subido 3,4% em termos homólogos, abaixo dos 3,9% de Outubro. A variação média dos últimos doze meses passou para 3,0%. O INE publica os valores definitivos em Dezembro.",
+    "en": "According to INE's flash estimate, consumer price inflation fell to 3.4% in November, from 3.8% in October. Core inflation eased to 2.4%, against 2.8% the month before. Energy prices slowed to 14.3% from 17.4%.\n\nUnprocessed food went the other way, accelerating to 4.4% from 3.7% in October. On the previous month, prices are estimated to have fallen 0.7%. The harmonised index rose 3.4% on a year earlier, down from 3.9% in October. The twelve-month average rate moved to 3.0%. INE publishes the final figures in December."
    },
    "series": [
     "cpi",
-    "hicp",
-    "cpi_energy",
     "cpi_core",
-    "gdp_qoq",
-    "gdp_yoy"
+    "cpi_energy",
+    "cpi_food_unprocessed",
+    "hicp"
    ],
    "sources": [
     {
-     "publisher": "ECO",
-     "title": "ECO da Semana: Inflação, debate de urgência sobre OE2027 e emprego nos EUA",
-     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
+     "publisher": "INE",
+     "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
     },
     {
-     "publisher": "Observador",
-     "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
-     "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
+     "publisher": "INE",
+     "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
     }
    ]
   },
   {
-   "id": "collective-dismissals",
+   "id": "pensoes-2027",
    "title": {
-    "pt": "Despedimentos colectivos no nível mais alto desde a pandemia",
-    "en": "Collective dismissals at their highest since the pandemic"
+    "pt": "Inflação de Novembro aponta para pensões 3,4% mais altas",
+    "en": "November inflation points to a 3.4% rise in pensions"
    },
    "body": {
-    "pt": "Segundo dados da DGERT citados pelo DN, o número de trabalhadores abrangidos por despedimentos colectivos deve superar os sete mil em 2026, o valor mais alto desde a pandemia. Em Outubro deram entrada 57 processos, com 808 trabalhadores. Os dados excluem os Açores e a Madeira. Hoje há greves na saúde e do pessoal não docente; o Jornal de Negócios nota que a proporção de trabalhadores em greve em 2025 foi a mais alta em quinze anos.\n\nOs indicadores agregados mostram outro quadro. A taxa de desemprego estava em 5,6% em Setembro e o desemprego registado caiu 10,1% num ano. As expectativas de emprego subiram para 99,1 em Novembro.",
-    "en": "According to DGERT data cited by DN, the number of workers covered by collective dismissals should exceed seven thousand in 2026, the highest since the pandemic. In October, 57 procedures covering 808 workers were filed. The data exclude the Azores and Madeira. Health workers and non-teaching school staff are on strike today; Jornal de Negócios notes that the share of workers on strike in 2025 was the highest in fifteen years.\n\nThe aggregate indicators tell a different story. The unemployment rate was 5.6% in September and registered unemployment was down 10.1% on a year earlier. Employment expectations rose to 99.1 in November."
+    "pt": "As pensões são actualizadas todos os anos em função da inflação sem habitação de Novembro e da evolução do PIB nos dois anos terminados no terceiro trimestre. Com os dados publicados hoje pelo INE, que confirmam um crescimento homólogo do PIB de 2,4%, o Observador estima que as pensões até dois IAS subam 3,4% em 2027.\n\nAs pensões entre dois e seis IAS deverão subir 2,89% e as acima de seis IAS 2,64%. O IAS deverá aumentar também 3,4%. A inflação de Novembro é ainda provisória e terá de ser confirmada em Dezembro. O Governo publica depois a portaria que fixa os valores.",
+    "en": "Pensions are updated every year in line with November inflation excluding housing and GDP growth over the two years to the third quarter. With the data INE released today, which confirm GDP growth of 2.4% on a year earlier, Observador estimates that pensions up to two IAS units will rise 3.4% in 2027.\n\nPensions between two and six IAS units should rise 2.89%, and those above six IAS units 2.64%. The IAS reference index itself is expected to rise 3.4%. November inflation is still provisional and must be confirmed in December. The Government then publishes the order that sets the amounts."
+   },
+   "series": [
+    "gdp_yoy",
+    "cpi"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Maioria das pensões vai aumentar 3,4% em 2027",
+     "url": "https://observador.pt/2026/11/30/maioria-das-pensoes-vai-aumentar-34-em-2027/"
+    },
+    {
+     "publisher": "INE",
+     "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+    }
+   ]
+  },
+  {
+   "id": "pib-terceiro-trimestre",
+   "title": {
+    "pt": "INE revê em alta o PIB do terceiro trimestre",
+    "en": "INE revises third-quarter GDP upwards"
+   },
+   "body": {
+    "pt": "Segundo as contas trimestrais do INE, o PIB cresceu 0,3% em cadeia no terceiro trimestre, uma revisão em alta face aos 0,2% da estimativa rápida. Em termos homólogos, o crescimento foi de 2,4%, depois de 2,6% no segundo trimestre.\n\nO contributo da procura interna baixou de 4,1 p.p. para 2,8 p.p. O investimento abrandou de 6,4% para 3,9% e o consumo privado de 3,9% para 2,6%. O contributo da procura externa líquida foi menos negativo, passando de −1,5 p.p. para −0,4 p.p., com as importações a abrandarem mais do que as exportações. A próxima leitura será a estimativa rápida do quarto trimestre.",
+    "en": "According to INE's quarterly accounts, GDP grew 0.3% quarter on quarter in the third quarter, an upward revision from the 0.2% of the flash estimate. On a year earlier, growth was 2.4%, after 2.6% in the second quarter.\n\nThe contribution of domestic demand fell from 4.1 pp to 2.8 pp. Investment growth slowed from 6.4% to 3.9% and private consumption from 3.9% to 2.6%. Net external demand was less negative, moving from −1.5 pp to −0.4 pp, as imports slowed more than exports. The next reading is the fourth-quarter flash estimate."
+   },
+   "series": [
+    "gdp_growth",
+    "gdp_qoq",
+    "investment_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "INE",
+     "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+    }
+   ]
+  },
+  {
+   "id": "desemprego-outubro",
+   "title": {
+    "pt": "Taxa de desemprego sobe para 5,7% em Outubro",
+    "en": "Unemployment rate rises to 5.7% in October"
+   },
+   "body": {
+    "pt": "Segundo as estimativas mensais do INE, a taxa de desemprego situou-se em 5,7% em Outubro, acima dos 5,5% de Setembro. A taxa de subutilização do trabalho subiu para 9,7%, contra 9,6% no mês anterior.\n\nNos dados do painel, o desemprego jovem passou de 19,2% para 19,3% e o emprego recuou de 5332,7 mil para 5321,2 mil pessoas, embora continue 0,7% acima do registado um ano antes. Os valores de Outubro são provisórios e o INE prevê revê-los a 3 de Março de 2027.",
+    "en": "According to INE's monthly estimates, the unemployment rate stood at 5.7% in October, up from 5.5% in September. The labour underutilisation rate rose to 9.7%, against 9.6% the month before.\n\nIn the dashboard's data, youth unemployment moved from 19.2% to 19.3%, and employment fell from 5332.7 thousand to 5321.2 thousand people, though it remains 0.7% higher than a year earlier. The October figures are provisional, and INE expects to revise them on 3 March 2027."
    },
    "series": [
     "unemployment",
-    "registered_unemployment",
-    "employment_expectations"
+    "unemployment_youth",
+    "employment"
    ],
    "sources": [
     {
-     "publisher": "SAPO / DN",
-     "title": "Despedimentos coletivos em 2026 atingem dos piores valores de sempre",
-     "url": "https://sapo.pt/artigo/despedimentos-coletivos-em-2026-atingem-dos-piores-valores-de-sempre-6b0d33bded7962199d9b45fa"
+     "publisher": "INE",
+     "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
     },
     {
-     "publisher": "Diário de Notícias",
-     "title": "Despedimentos coletivos em 2026 atingem dos piores valores de sempre",
-     "url": "https://www.dn.pt/economia/despedimentos-coletivos-em-2026-atingem-dos-piores-valores-de-sempre"
-    },
-    {
-     "publisher": "Jornal de Negócios",
-     "title": "Impacto das greves no privado subiu para níveis da troika",
-     "url": "https://www.jornaldenegocios.pt/economia/emprego/lei-laboral/detalhe/impacto-das-greves-no-privado-subiu-para-niveis-da-troika"
-    },
-    {
-     "publisher": "Observador",
-     "title": "Trabalhadores da saúde e não docentes estão hoje em greve",
-     "url": "https://observador.pt/liveblogs/trabalhadores-da-saude-e-nao-docentes-estao-hoje-em-greve/"
+     "publisher": "INE",
+     "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
     }
    ]
   },
   {
-   "id": "oil-opec",
+   "id": "turismo-outubro",
    "title": {
-    "pt": "Petróleo perto dos 92 dólares depois de a OPEP adiar decisões",
-    "en": "Oil nears 92 dollars after OPEC postpones decisions"
+    "pt": "Residentes puxam pelas dormidas em Outubro",
+    "en": "Residents drive overnight stays in October"
    },
    "body": {
-    "pt": "O Brent subia 1,14% para 91,88 dólares por barril esta manhã, segundo o Jornal de Negócios, depois de a OPEP ter adiado duas decisões na reunião de domingo. Ainda assim, caminha para a primeira queda mensal desde Junho, e a Agência Internacional de Energia prevê um excedente global este trimestre.\n\nEm Portugal, o gasóleo custava 2,04 euros por litro na semana de 23 de Novembro, abaixo dos 2,078 euros da semana anterior. Em Outubro, os preços da energia no IPC subiam 17,4% em termos homólogos. O preço grossista da electricidade está hoje em 228,01 euros por MWh.",
-    "en": "Brent was up 1.14% at 91.88 dollars a barrel this morning, according to Jornal de Negócios, after OPEC postponed two decisions at its Sunday meeting. Even so, it is heading for its first monthly fall since June, and the International Energy Agency expects a global surplus this quarter.\n\nIn Portugal, diesel cost 2.04 euros a litre in the week of 23 November, down from 2.078 euros the week before. In October, energy prices in the CPI were up 17.4% on a year earlier. The wholesale electricity price stands at 228.01 euros per MWh today."
+    "pt": "Segundo a estimativa rápida do INE, o alojamento turístico registou 8,0 milhões de dormidas em Outubro, mais 3,3% do que um ano antes, o maior crescimento desde Julho de 2025. As dormidas de residentes cresceram 9,1%, para 2,1 milhões.\n\nAs dormidas de não residentes subiram 1,3%, para 5,8 milhões, abrandando face aos +1,4% de Setembro. No painel, a quota dos não residentes situou-se em 73,4%. Os proveitos totais ascenderam a 752,7 milhões de euros. Os dados definitivos de Outubro chegam com a publicação mensal completa da actividade turística.",
+    "en": "According to INE's flash estimate, tourist accommodation recorded 8.0 million overnight stays in October, up 3.3% on a year earlier, the largest growth since July 2025. Stays by residents rose 9.1% to 2.1 million.\n\nStays by non-residents grew 1.3% to 5.8 million, slowing slightly from +1.4% in September. On the dashboard, non-residents' share stood at 73.4%. Total revenue reached EUR 752.7 million, a rise of 9.3%. The final October figures come with INE's full monthly tourism release."
    },
    "series": [
-    "diesel",
-    "cpi_energy",
-    "power_price"
+    "tourism_stays",
+    "tourism_nonres",
+    "tourism_nonres_share"
    ],
    "sources": [
     {
-     "publisher": "Jornal de Negócios",
-     "title": "Petróleo sobe e aproxima-se dos 92 dólares. SK Hynix brilha na Ásia e sobe 11%",
-     "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
-    }
-   ]
-  },
-  {
-   "id": "psi-profits",
-   "title": {
-    "pt": "Cotadas do PSI já superam os lucros de todo o ano passado",
-    "en": "PSI companies already beat last year's full-year profits"
-   },
-   "body": {
-    "pt": "As cotadas do PSI lucraram mais de 5,8 mil milhões de euros até Setembro, contra 4,2 mil milhões no mesmo período de 2025, segundo as contas do Jornal de Negócios. O aumento é de mais de 37% e o valor já supera os 5,5 mil milhões de todo o ano passado. As energéticas lideraram os resultados, mas algumas empresas estão em dificuldades. Três cotadas ainda não reportaram.\n\nO índice fechou a 9489,66 pontos na sexta-feira, 27 de Novembro. A seguir: os resultados das três empresas em falta.",
-    "en": "Companies in the PSI earned more than 5.8 billion euros to September, against 4.2 billion in the same period of 2025, according to Jornal de Negócios. That is an increase of more than 37%, and the total already exceeds the 5.5 billion earned in the whole of last year. Energy companies led the results, though some firms are struggling. Three companies have yet to report.\n\nThe index closed at 9489.66 points on Friday 27 November. Next to watch: results from the three outstanding companies."
-   },
-   "series": [
-    "psi_daily"
-   ],
-   "sources": [
+     "publisher": "INE",
+     "title": "Dormidas registaram o maior crescimento desde julho de 2025",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+    },
     {
-     "publisher": "Jornal de Negócios",
-     "title": "Em apenas nove meses, cotadas do PSI já batem lucros de todo o ano passado",
-     "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/em-apenas-nove-meses-cotadas-do-psi-ja-batem-lucros-de-todo-o-ano-passado"
+     "publisher": "INE",
+     "title": "Overnight stays recorded the largest growth since July 2025",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626268&DESTAQUESmodo=2&xlang=en"
     }
    ]
   }
