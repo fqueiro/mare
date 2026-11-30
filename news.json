@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-11-30T15:51:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Subsídio de desemprego. Valor máximo nos 1.388 euros em 2027",
+   "url": "https://observador.pt/2026/11/30/montante-maximo-do-subsidio-de-desemprego-deve-fixar-se-nos-1-38848-euros-em-2027-referencial-de-apoios-sociais-deve-subir-34/"
+  },
+  {
+   "date": "2026-11-30T15:39:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve. Consultas com atrasos no hospital de Santa Maria",
+   "url": "https://observador.pt/2026/11/30/em-dia-de-greve-no-hospital-de-santa-maria-consultas-atrasaram-mas-maioria-dos-utentes-foi-atendida/"
+  },
+  {
+   "date": "2026-11-30T15:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolsa chinesa já tocou no fundo, diz Morgan Stanley",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-chinesa-ja-tocou-no-fundo-diz-morgan-stanley"
+  },
+  {
+   "date": "2026-11-30T15:28:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aprolep denuncia venda de leite abaixo do preço de produção",
+   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/aprolep-denuncia-venda-de-leite-abaixo-do-preco-de-producao"
+  },
+  {
+   "date": "2026-11-30T15:23:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Talento não tem idade, mas tem atitude",
+   "url": "https://observador.pt/especiais/talento-nao-tem-idade-mas-tem-atitude/"
+  },
+  {
+   "date": "2026-11-30T15:23:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Taxa de desemprego recua em outubro",
+   "url": "https://observador.pt/2026/11/30/taxa-de-desemprego-recua-para-57-em-outubro-e-menor-do-que-ha-um-ano/"
+  },
+  {
    "date": "2026-11-30T15:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -57,44 +105,12 @@
    "url": "https://eco.sapo.pt/2026/11/30/bens-ligados-a-ia-ja-representam-79-das-importacoes-nacionais/"
   },
   {
-   "date": "2026-11-30T14:16:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Porque é que quem tem casas vazias não arrenda nem vende",
-   "url": "https://observador.pt/especiais/medo-de-ma-vizinhanca-traumas-com-inquilinos-e-recordacoes-porque-e-que-quem-tem-casas-vazias-nao-as-arrenda-nem-as-vende/"
-  },
-  {
-   "date": "2026-11-30T14:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que podem as intercalares dos EUA significar para a IA",
-   "url": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-que-podem-as-intercalares-dos-eua-significar-para-a-ia"
-  },
-  {
-   "date": "2026-11-30T13:50:26Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Investimento estrangeiro sobe para 5,4 mil milhões no 3.º trimestre. Imobiliário é quase 20%",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/investimento-estrangeiro-sobe-para-5-4-mil-milhoes-no-3-trimestre-imobiliario-e-quase-20"
-  },
-  {
    "date": "2026-11-30T13:34:51Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Investimento e consumo seguraram PIB no terceiro trimestre",
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/investimento-consumo-seguraram-pib-terceiro-trimestre-2196776"
-  },
-  {
-   "date": "2026-11-30T13:33:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "SIRESP: Apagão de 2025 expôs \"fragilidades\" no serviço",
-   "url": "https://observador.pt/2026/11/30/siresp-registou-em-2025-a-maior-indisponibilidade-dos-ultimos-quatro-anos-apagao-expos-fragilidades-no-servico/"
   },
   {
    "date": "2026-11-30T13:30:41Z",
@@ -105,28 +121,12 @@
    "url": "https://expresso.pt/economia/2026-11-30-controlo-da-logoplaste-muda-de-maos-acionistas-fundadores-mantem-se-e-querem-acompanhar-crescimento-d7ca111b"
   },
   {
-   "date": "2026-11-30T13:30:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mais de cinco mil infrações por uso de telemóvel ao volante",
-   "url": "https://observador.pt/2026/11/30/mais-de-cinco-mil-infracoes-em-10-meses-por-uso-de-telemovel-ao-volante/"
-  },
-  {
    "date": "2026-11-30T13:18:17Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Investimento direto estrangeiro em Portugal sobe 16,3% para 5,4 mil milhões no terceiro trimestre",
    "url": "https://eco.sapo.pt/2026/11/30/investimento-direto-estrangeiro-em-portugal-sobe-163-para-54-mil-milhoes-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-11-30T13:13:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. Inflação desce para 3,4% e antecipa aumento das pensões",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2520/"
   },
   {
    "date": "2026-11-30T12:24:38Z",
