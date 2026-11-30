@@ -33,6 +33,8 @@ export interface ChartInput {
   named: string[];
   refs: Ref[];
   events: ChartEvent[];
+  /** Periods where Portugal's series changed definition: its line starts again at each. */
+  breaks?: string[];
 }
 
 /** The vertical scale: "focus" follows Portugal, the reference line, the named
@@ -225,6 +227,15 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   };
   const lines = others.map(([g, obs]) => mk(g, obs, false));
   const ptLine = mk("PT", pt, pt.length <= SMOOTH_UP_TO);
+  // A change of definition: Portugal's line is one path per segment, unjoined.
+  const cuts = (input.breaks ?? []).filter((b) => pt.some(([p]) => p < b) && pt.some(([p]) => p >= b)).sort();
+  if (cuts.length) {
+    const bounds = ["", ...cuts];
+    ptLine.d = bounds
+      .map((from, i) => pt.filter(([p]) => p >= from && (i + 1 >= bounds.length || p < bounds[i + 1])))
+      .map((seg) => path(seg, seg.length <= SMOOTH_UP_TO))
+      .join("");
+  }
   const outside = ([, v]: Obs) => v < dLo || v > dHi;
   const clipped = pt.some(outside) || others.some(([, o]) => o.some(outside));
   // Portugal's furthest point beyond each edge, so a reader sees how far it went.
@@ -239,7 +250,7 @@ export function chartCore(input: ChartInput, lang: Lang, years = WINDOW[input.fr
   // line when the series crosses it, else along the bottom.
   const base = dLo < 0 && dHi > 0 ? r1(y(0)) : 1000;
   const area =
-    withPeers || !ptLine.d
+    withPeers || !ptLine.d || cuts.length
       ? null
       : `${ptLine.d}L${r1(x(t(pt[pt.length - 1][0], freq)))} ${base}L${r1(x(t(pt[0][0], freq)))} ${base}Z`;
 

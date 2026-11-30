@@ -87,8 +87,18 @@ export function sparkOf(obs: Obs[], freq: Freq): Obs[] {
   return obs.filter(([p]) => t(p, freq) >= end - sparkWindow(freq));
 }
 
-export function figure(s: Series): Figure | null {
+/** Portugal's values from the series' latest change of definition on: every
+ *  figure, change, sparkline and "highest since" compares within them. */
+export function comparable(s: Series): Obs[] {
   const pt = s.values.PT ?? [];
+  const at = (s.breaks ?? []).map((b) => b.at).filter((p) => pt.length && p <= pt[pt.length - 1][0]);
+  if (!at.length) return pt;
+  const from = at.reduce((a, b) => (b > a ? b : a));
+  return pt.filter(([p]) => p >= from);
+}
+
+export function figure(s: Series): Figure | null {
+  const pt = comparable(s);
   if (!pt.length) return null;
   const last = pt.length - 1;
   if (s.show === "yoy") {

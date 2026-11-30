@@ -3,7 +3,7 @@
 import type { Lang } from "./data";
 
 export const SECTIONS = [
-  "activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration", "inequality",
+  "activity", "labour", "prices", "housing", "markets", "public", "services", "external", "longrun", "migration", "inequality",
   "outlook",
 ] as const;
 
@@ -22,6 +22,7 @@ export const T = {
       housing: "Habitação",
       markets: "Juros e mercados",
       public: "Contas públicas",
+      services: "Serviços públicos",
       external: "Contas com o exterior",
       longrun: "Crescimento",
       migration: "Migrações",
@@ -35,12 +36,13 @@ export const T = {
       prices: "Preços",
       housing: "Habitação",
       markets: "Mercados",
-      public: "Contas públicas",
+      public: "Finanças",
+      services: "Serviços",
       external: "Exterior",
       longrun: "Crescimento",
       migration: "Migrações",
       inequality: "Desigualdade",
-      outlook: "Perspectivas",
+      outlook: "Previsões",
     },
     deks: {
       activity: "Quanto cresce a economia, e o que dizem os indicadores mais rápidos.",
@@ -49,6 +51,7 @@ export const T = {
       housing: "Preços, rendas, o custo do crédito e o peso da casa no orçamento das famílias.",
       markets: "O custo da dívida, a Euribor, a bolsa e a poupança das famílias.",
       public: "Saldo orçamental, dívida, impostos e investimento público.",
+      services: "O acesso ao Serviço Nacional de Saúde: médico de família, cirurgias e consultas no hospital.",
       external: "Comércio, balança corrente e o que o país deve ao exterior.",
       longrun: "De onde vem a distância à média europeia: produtividade, capital, educação, empresas e instituições.",
       migration: "Quem chega, quem parte e com que escolaridade.",
@@ -119,6 +122,7 @@ export const T = {
       housing: "Housing",
       markets: "Rates and markets",
       public: "Public finances",
+      services: "Public services",
       external: "External accounts",
       longrun: "Growth",
       migration: "Migration",
@@ -132,6 +136,7 @@ export const T = {
       housing: "Housing",
       markets: "Markets",
       public: "Public finances",
+      services: "Services",
       external: "External",
       longrun: "Growth",
       migration: "Migration",
@@ -145,6 +150,7 @@ export const T = {
       housing: "Prices, rents, the cost of a mortgage and what a home takes from household budgets.",
       markets: "The cost of public debt, Euribor, the stock market and household saving.",
       public: "The budget balance, debt, taxes and public investment.",
+      services: "Access to the National Health Service: family doctors, surgery and hospital appointments.",
       external: "Trade, the current account and what the country owes abroad.",
       longrun: "Where the gap to the European average comes from: productivity, capital, schooling, firms and institutions.",
       migration: "Who arrives, who leaves, and with what schooling.",

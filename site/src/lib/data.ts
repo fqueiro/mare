@@ -62,6 +62,9 @@ export interface Series {
   group?: string;
   /** A sentence under the chart, {id} filled with that series' latest value (lib/aside.ts). */
   aside?: Record<Lang, string>;
+  /** Changes of definition (tracking.toml `breaks`): the chart draws a segment on
+   *  each side, and no change is computed across one (lib/calc.ts comparable). */
+  breaks?: { at: string; label: Record<Lang, string> }[];
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;

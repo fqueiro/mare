@@ -70,11 +70,12 @@ export function plotHTML(m: ChartModel, meta: PlotMeta): string {
   const yt = m.yTicks.map((tk) => `<span style="top:${tk.y}%">${num(tk.v, lang, tickDigits)}</span>`).join("");
   const xt = m.xTicks.map((tk) => `<span style="left:${tk.x}%">${tk.label}</span>`).join("");
   const refs = m.refs.map((r) => `<span class="ref-l" style="top:${r.y}%">${esc(r.label)}</span>`).join("");
-  // A band's label is kept inside the band; a line's sits to its right.
+  // A band's label is kept inside the band; a line's sits to its right, or to
+  // its left in the chart's right half, where it would run past the edge.
   const evs = m.events
     .map((e) =>
       e.x1 === null
-        ? `<span class="ev-l" style="left:${e.x0}%">${esc(e.label)}</span>`
+        ? `<span class="ev-l${e.x0 > 50 ? " left" : ""}" style="left:${e.x0}%">${esc(e.label)}</span>`
         : `<span class="ev-l band" style="left:${e.x0}%;max-width:${e.x1 - e.x0}%">${esc(e.label)}</span>`,
     )
     .join("");

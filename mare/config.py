@@ -10,7 +10,7 @@ from . import periods
 ROOT = Path(__file__).resolve().parent.parent
 TRACKING = ROOT / "tracking.toml"
 
-SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "external", "longrun", "migration",
+SECTIONS = ("activity", "labour", "prices", "housing", "markets", "public", "services", "external", "longrun", "migration",
             "inequality", "outlook")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
          "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k")
@@ -20,7 +20,7 @@ FREQS = ("D", "W", "M", "Q", "A")
 GROUPS = ("capital", "skills", "firms", "institutions", "people", "trade")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
-            "group", "aside", "crossings")
+            "group", "aside", "crossings", "breaks")
 # {id} in an aside is that series' latest value, {id.period} its latest period,
 # {id@2000} its value in that period.
 ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period|@[0-9]{4}(?:-[0-9Q]{1,2})?)?\}")
@@ -50,6 +50,16 @@ class Series:
     group: str = ""
     aside: dict = field(default_factory=dict)
     crossings: bool = False
+    # Changes of definition, [{ at = "<period>", label = { pt, en } }]: the chart
+    # draws a segment on each side and no change is computed across one.
+    breaks: list = field(default_factory=list)
+
+
+def comparable(s: Series, obs: list) -> list:
+    """Portugal's observations from the series' latest change of definition on,
+    the only ones a change or a comparison may use."""
+    cuts = [b["at"] for b in s.breaks if obs and b["at"] <= obs[-1][0]]
+    return [o for o in obs if o[0] >= max(cuts)] if cuts else obs
 
 
 @dataclass(frozen=True)
@@ -106,6 +116,12 @@ def _series(raw: dict) -> Series:
         raise ValueError(f"series {sid}: digits must be a whole number from 0 to 3")
     if "crossings" in raw and (not isinstance(raw["crossings"], bool) or not (raw.get("compare") or raw.get("peers"))):
         raise ValueError(f"series {sid}: crossings = true needs a series with comparators (compare or peers)")
+    for b in raw.get("breaks", []):
+        if set(b) != {"at", "label"} or set(b["label"]) != {"pt", "en"}:
+            raise ValueError(f"series {sid}: each break needs at and a label in pt and en")
+        if raw["freq"] != "M":
+            raise ValueError(f"series {sid}: breaks are drawn on monthly series only")
+        periods.check(b["at"], raw["freq"])
     if "group" in raw and raw["group"] not in GROUPS:
         raise ValueError(f"series {sid}: group = {raw['group']!r}, expected one of {GROUPS}")
     # What a number shown away from its chart is ("variação homóloga", "% do PIB"):

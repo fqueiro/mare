@@ -1339,6 +1339,99 @@ say = { pt = "o investimento público", en = "public investment" }
 explain = { pt = "O investimento das administrações públicas (Estado, regiões, autarquias e fundos) em estradas, ferrovia, hospitais, escolas, equipamento e software, em percentagem do PIB, segundo o Eurostat. Inclui o que é pago com fundos europeus, como o PRR. Em Portugal caiu muito com o programa de ajustamento e está abaixo do da área do euro todos os anos desde 2012.", en = "Investment by general government (central, regional and local government and social security funds) in roads, rail, hospitals, schools, equipment and software, as % of GDP, from Eurostat. It includes what EU funds pay for, such as the Recovery and Resilience Plan. In Portugal it fell sharply with the adjustment programme and has been below the euro area's every year since 2012." }
 fetch = { source = "eurostat", dataset = "gov_10a_main", filters = { unit = "PC_GDP", sector = "S13", na_item = "P51G" }, ea = "EA21" }
 
+# ---------------------------------------------------------------- public services
+#
+# The SNS transparency portal publishes one row per health unit; Maré adds them
+# up (mare/sources/sns.py). Mainland Portugal only: the Azores and Madeira run
+# their own health services.
+
+[[series]]
+id = "no_family_doctor"
+section = "services"
+name = { pt = "Utentes sem médico de família", en = "Patients without a family doctor" }
+note = { pt = "Utentes inscritos nos centros de saúde sem médico de família atribuído, % dos inscritos; desde Julho de 2026, % dos elegíveis, Portugal continental", en = "Patients registered with health centres without an assigned family doctor, % of those registered; from July 2026, % of those eligible, mainland Portugal" }
+measure = { pt = "% dos utentes", en = "% of patients" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 65
+topics = ["médico de família", "médicos de família", "centros de saúde", "cuidados de saúde primários", "family doctor", "primary care"]
+say = { pt = "a parte dos utentes sem médico de família", en = "the share of patients without a family doctor" }
+breaks = [{ at = "2026-07", label = { pt = "Nova definição", en = "New definition" } }]
+aside = { pt = "Em {no_family_doctor_n.period}, {no_family_doctor_n} utentes elegíveis não tinham médico de família atribuído.", en = "In {no_family_doctor_n.period}, {no_family_doctor_n} eligible patients had no family doctor assigned." }
+explain = { pt = "A parte dos utentes inscritos nos centros de saúde do SNS em Portugal continental que não têm médico de família atribuído, no fim de cada mês; Maré soma os números de todas as unidades locais de saúde, publicados no Portal da Transparência do SNS. Em Julho de 2026 mudaram as regras de inscrição e de elegibilidade para médico de família, e o indicador passou a contar só os utentes elegíveis, sem os que dispensaram o médico por opção: os valores antes e depois dessa data não são comparáveis, por isso o gráfico mostra duas linhas separadas.", en = "The share of patients registered with SNS health centres in mainland Portugal who have no family doctor assigned, at the end of each month; Maré adds up the figures of every local health unit, published on the SNS transparency portal. In July 2026 the rules for registration and for eligibility for a family doctor changed, and the indicator now counts only eligible patients, leaving out those who declined a doctor: values before and after that date are not comparable, so the chart shows two separate lines." }
+fetch = { source = "sns", parts = [
+    { dataset = "utentes-inscritos-em-cuidados-de-saude-primarios", period = "periodo", num = ["total_utentes_sem_mdf_atribuido"], den = ["utentes_inscritos_csp"] },
+    { dataset = "inscritoscuidadosdesaudeprimarios", period = "periodo", num = ["inscritos_em_csp_elegiveis_s_mdf_atribuido"], den = { inscritos_em_csp_elegiveis_para_mdf = 1, inscritos_em_csp_elegiveis_s_mdf_por_opcao = -1 } },
+] }
+
+# The number behind the card above, for its aside; hidden.
+[[series]]
+id = "no_family_doctor_n"
+section = "services"
+hide = true
+name = { pt = "Utentes sem médico de família", en = "Patients without a family doctor" }
+note = { pt = "Utentes inscritos sem médico de família atribuído; desde Julho de 2026, os elegíveis, Portugal continental", en = "Registered patients without an assigned family doctor; from July 2026, those eligible, mainland Portugal" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 65
+breaks = [{ at = "2026-07", label = { pt = "Nova definição", en = "New definition" } }]
+fetch = { source = "sns", parts = [
+    { dataset = "utentes-inscritos-em-cuidados-de-saude-primarios", period = "periodo", num = ["total_utentes_sem_mdf_atribuido"] },
+    { dataset = "inscritoscuidadosdesaudeprimarios", period = "periodo", num = ["inscritos_em_csp_elegiveis_s_mdf_atribuido"] },
+] }
+
+[[series]]
+id = "surgery_on_time"
+section = "services"
+name = { pt = "Espera por cirurgia dentro do prazo", en = "Surgery waits within the limit" }
+note = { pt = "Doentes inscritos para cirurgia no SNS que esperam há menos de 180 dias, % da lista de espera, fim do mês, Portugal continental", en = "Patients on the SNS surgery waiting list who have waited less than 180 days, % of the list, end of month, mainland Portugal" }
+measure = { pt = "% da lista de espera", en = "% of the waiting list" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 80
+topics = ["lista de espera para cirurgia", "listas de espera", "cirurgias", "tempos de espera", "waiting lists", "surgery waiting times"]
+say = { pt = "a parte da lista de espera para cirurgia dentro do prazo", en = "the share of the surgery waiting list within the limit" }
+aside = { pt = "Em {surgery_list.period}, {surgery_list} doentes esperavam por uma cirurgia no SNS.", en = "In {surgery_list.period}, {surgery_list} patients were waiting for surgery in the SNS." }
+explain = { pt = "Os doentes na lista de espera para cirurgia dos hospitais do SNS que, no fim do mês, esperam há menos de 180 dias desde a indicação para cirurgia, o tempo máximo de resposta garantido que o portal aplica desde 2018 (Portaria n.º 153/2017), em % de todos os inscritos; Maré soma os doentes de todos os hospitais, publicados no Portal da Transparência do SNS. Os dois últimos meses são provisórios. Uma lista mais longa pode reflectir mais doentes referenciados; a parte dentro do prazo mostra se o SNS responde a tempo.", en = "Patients on the SNS hospitals' surgery waiting lists who, at the end of the month, have waited less than 180 days since surgery was indicated, the guaranteed maximum response time the portal has applied since 2018 (Portaria 153/2017), as % of all those listed; Maré adds up the patients of every hospital, published on the SNS transparency portal. The last two months are provisional. A longer list may reflect more patients referred; the share within the limit shows whether the SNS responds in time." }
+fetch = { source = "sns", parts = [
+    { dataset = "inscritos-em-lic-dentro-do-tmrg-180-dias", period = "tempo", num = ["no_de_doentes_inscritos_dentro_do_tmrg_sigic"], den = ["no_de_doentes_inscritos_sigic"] },
+] }
+
+# The waiting list behind the card above, for its aside; hidden.
+[[series]]
+id = "surgery_list"
+section = "services"
+hide = true
+name = { pt = "Lista de espera para cirurgia", en = "Surgery waiting list" }
+note = { pt = "Doentes inscritos para cirurgia nos hospitais do SNS, fim do mês, Portugal continental", en = "Patients on the SNS hospitals' surgery waiting lists, end of month, mainland Portugal" }
+unit = "count"
+show = "level"
+freq = "M"
+lag = 80
+fetch = { source = "sns", parts = [
+    { dataset = "inscritos-em-lic-dentro-do-tmrg-180-dias", period = "tempo", num = ["no_de_doentes_inscritos_sigic"] },
+] }
+
+[[series]]
+id = "consults_on_time"
+section = "services"
+name = { pt = "Primeiras consultas no hospital a tempo", en = "First hospital appointments on time" }
+note = { pt = "Primeiras consultas de especialidade pedidas pelos centros de saúde e feitas dentro do tempo máximo de resposta garantido, % das feitas no mês, Portugal continental", en = "First specialist appointments requested by health centres and held within the guaranteed maximum response time, % of those held in the month, mainland Portugal" }
+measure = { pt = "% das primeiras consultas", en = "% of first appointments" }
+unit = "pct"
+show = "level"
+freq = "M"
+lag = 80
+topics = ["consultas de especialidade", "primeiras consultas", "consulta a tempo e horas", "tempos de espera", "hospital appointments", "waiting times"]
+say = { pt = "a parte das primeiras consultas no hospital feitas a tempo", en = "the share of first hospital appointments held on time" }
+explain = { pt = "As primeiras consultas de especialidade nos hospitais do SNS pedidas pelos centros de saúde (pelos sistemas Consulta a Tempo e Horas e SIGA) que se fizeram dentro do tempo máximo de resposta garantido para a sua prioridade, em % das primeiras consultas feitas em cada mês. O portal publica os totais desde Janeiro; Maré tira a diferença de um mês para o seguinte e soma todos os hospitais. Os dois últimos meses são provisórios.", en = "First specialist appointments in SNS hospitals requested by health centres (through the Consulta a Tempo e Horas and SIGA systems) that took place within the guaranteed maximum response time for their priority, as % of the first appointments held each month. The portal publishes totals since January; Maré takes the difference from one month to the next and adds up every hospital. The last two months are provisional." }
+fetch = { source = "sns", ytd = true, parts = [
+    { dataset = "consultas-em-tempo-real", period = "tempo", num = ["no_primeiras_ce_prestadas_dentro_do_tmrg"], den = ["no_primeiras_ce_realizadas_com_registo_no_cth"] },
+] }
+
 # ---------------------------------------------------------------- external and convergence
 
 [[series]]

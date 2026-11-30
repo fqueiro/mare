@@ -2,7 +2,7 @@
 // show (the latest value, its direction, how long since it was this high or
 // low), so they cannot misstate a figure. Each comes as a short headline and a
 // standfirst, in parts, so the page can animate the figures inside them.
-import { extremeSince, figure, yoy } from "./calc";
+import { comparable, extremeSince, figure, yoy } from "./calc";
 import type { Freq, Lang, Obs, Series } from "./data";
 import { period, withUnit } from "./format";
 
@@ -63,7 +63,7 @@ function extreme(s: Series, obs: Obs[], lang: Lang, kind: "value" | "pace"): str
 
 export function story(s: Series, lang: Lang): Story | null {
   const f = figure(s);
-  const pt = s.values.PT ?? [];
+  const pt = comparable(s);
   if (!f || pt.length < 2) return null;
   const subject = cap(say(s, lang));
   const when = period(f.period, s.freq, lang);

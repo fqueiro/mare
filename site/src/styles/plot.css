@@ -152,6 +152,11 @@
   overflow: hidden;
   text-overflow: clip;
 }
+.plot .ev-l.left {
+  transform: translateX(-100%);
+  padding-left: 0;
+  padding-right: 0.3rem;
+}
 /* A named country's label, at the end of its line, to the left. */
 .plot .nl {
   transform: translate(calc(-100% - 8px), -50%);

@@ -328,10 +328,11 @@ const other = lang === "pt" ? `${base}en/` : base;
     text-decoration: none;
     border-bottom: 1px solid var(--rule);
   }
-  /* The eleven short labels need about 960 px in Portuguese; with the wordmark
-     showing in the stuck bar there are about 976 at any window from 1361 px
-     (the bar is never wider), so they carry no numbers and little padding; the
-     menu below keeps the numbers. */
+  /* The twelve short labels need about 966 px in Portuguese and 985 in English;
+     with the wordmark showing in the stuck bar there are about 976 (985 in
+     English) at any window from 1361 px (the bar is never wider), so they carry
+     no numbers and little padding; the menu below keeps the numbers. A new
+     section needs a shorter label somewhere (lib/i18n.ts sectionsShort). */
   @media (max-width: 1360px) {
     .secbar .secnav,
     .secbar .to-table {

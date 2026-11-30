@@ -35,7 +35,9 @@ export function chartInput(s: Series, data: Data): ChartInput {
     reference,
     named: namedFor(s, data).named.map((n) => n.geo),
     refs: s.refs,
-    events: data.events,
+    // A change of definition is marked as a line on this chart only.
+    events: [...data.events, ...(s.breaks ?? []).map((b) => ({ id: `break-${b.at}`, from: b.at, label: b.label }))],
+    breaks: (s.breaks ?? []).map((b) => b.at),
   };
 }
 

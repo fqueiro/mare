@@ -172,6 +172,7 @@ def figures(data: Path, tracking, ids: set[str] | None = None) -> list[float]:
             if geo != "PT":
                 cands.append(obs[-1][1])
                 continue
+            obs = config.comparable(s, obs)
             v = obs[-1][1]
             pv = obs[-2][1] if len(obs) > 1 else None
             b = _year_before(obs, len(obs) - 1, s.freq)
@@ -196,7 +197,8 @@ def series_block(data: Path, tracking, status: dict) -> str:
         doc = _series(data, s.id)
         if not doc or not doc["values"].get("PT"):
             continue
-        obs = doc["values"]["PT"]
+        # No change is shown across a change of definition (tracking.toml `breaks`).
+        obs = config.comparable(s, doc["values"]["PT"])
         (p, v), prev = obs[-1], (obs[-2] if len(obs) > 1 else None)
         b = _year_before(obs, len(obs) - 1, s.freq)
         yoy = f"{(v / b[1] - 1) * 100:+.1f}% (y/y)" if b and b[1] and s.show == "yoy" else (
