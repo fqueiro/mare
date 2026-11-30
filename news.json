@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "date": "2026-11-30T12:24:38Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dormidas registam maior subida desde julho de 2025",
+   "url": "https://eco.sapo.pt/2026/11/30/dormidas-registam-maior-subida-desde-julho-de-2025/"
+  },
+  {
+   "date": "2026-11-30T12:23:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "30 anos de Sociedade Ponto Verde, rumo ao futuro",
+   "url": "https://observador.pt/2026/11/30/30-anos-de-sociedade-ponto-verde-rumo-ao-futuro/"
+  },
+  {
+   "date": "2026-11-30T12:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CMVM inov: compreender a inovação para melhor a acompanhar",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/cmvm-inov-compreender-a-inovacao-para-melhor-a-acompanhar"
+  },
+  {
+   "date": "2026-11-30T12:14:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Média da Euribor sobe a seis e 12 meses em novembro. Bolsas europeias negoceiam em alta",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+  },
+  {
+   "date": "2026-11-30T12:07:55Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preços das casas no Reino Unido deverão atingir em 2027 o nível mais baixo dos últimos 25 anos",
+   "url": "https://expresso.pt/economia/2026-11-30-precos-das-casas-no-reino-unido-deverao-atingir-em-2027-o-nivel-mais-baixo-dos-ultimos-25-anos-36f296f1"
+  },
+  {
+   "date": "2026-11-30T12:01:30Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dormidas turísticas crescem ao ritmo mais elevado desde julho de 2025. Residentes dão impulso",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/dormidas-turisticas-crescem-ao-ritmo-mais-elevado-desde-julho-de-2025-residentes-dao-impulso"
+  },
+  {
+   "date": "2026-11-30T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IA permite cortar mais burocracia no Estado, mas obriga a mudanças difíceis",
+   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/ia-permite-cortar-mais-burocracia-no-estado-mas-obriga-a-mudancas-dificeis"
+  },
+  {
+   "date": "2026-11-30T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Entrevista na íntegra a Maria da Graça Carvalho, ministra do Ambiente e da Energia",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/20261127-144446-entrevista-na-integra-a-maria-da-graca-carvalho-ministra-do-ambiente-e-da-energia"
+  },
+  {
+   "date": "2026-11-30T11:51:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Taxa de desemprego sobe em outubro para 5,7%. População ativa cai pelo 5.º mês",
+   "url": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/taxa-de-desemprego-sobe-em-outubro-para-5-7-populacao-ativa-cai-pelo-5-mes"
+  },
+  {
+   "date": "2026-11-30T11:50:31Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Maioria das pensões aumenta 3,4% em 2027",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/maioria-pensoes-aumenta-34-2027-2196769"
+  },
+  {
    "date": "2026-11-30T11:47:39Z",
    "source": "Observador",
    "kind": "press",
@@ -15,6 +95,14 @@
    "lang": "pt",
    "title": "Próxima revolução da IA começa na infraestrutura energética",
    "url": "https://observador.pt/2026/11/30/a-proxima-revolucao-da-ia-comeca-na-infraestrutura-energetica/"
+  },
+  {
+   "date": "2026-11-30T11:45:16Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação desacelera em Novembro com queda do preço dos combustíveis",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/inflacao-desacelera-novembro-queda-preco-combustiveis-2196768"
   },
   {
    "date": "2026-11-30T11:19:19Z",
@@ -33,12 +121,12 @@
    "url": "https://eco.sapo.pt/2026/11/30/inflacao-abranda-para-34-em-novembro-com-descida-de-combustiveis-e-hoteis/"
   },
   {
-   "date": "2026-11-30T11:12:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-11-30T11:13:46Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Inflação deverá levar maioria das pensões a aumentar 3,4%",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/inflacao-devera-levar-maioria-das-pensoes-a-aumentar-3-4"
+   "title": "Habitação: nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
+   "url": "https://www.publico.pt/2026/11/30/economia/noticia/habitacao-nove-municipios-agravaram-imi-07-predios-urbanos-2025-2196719"
   },
   {
    "date": "2026-11-30T11:10:52Z",
@@ -63,22 +151,6 @@
    "lang": "pt",
    "title": "INE revê em alta crescimento da economia no terceiro trimestre",
    "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-11-30T11:06:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Oliver Wyman nomeia novo diretor-geral para a Península Ibérica e aposta na IA para a banca",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/oliver-wyman-nomeia-novo-diretor-geral-para-a-iberia-e-aposta-na-ia-para-a-banca"
-  },
-  {
-   "date": "2026-11-30T11:05:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação abranda para 3,4% em novembro, quebra ciclo de subidas de três meses",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/inflacao-abrandou-para-3-4-em-novembro-quebra-ciclo-de-subidas-de-tres-meses"
   },
   {
    "date": "2026-11-30T11:05:00Z",
@@ -156,41 +228,9 @@
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "pt",
-   "title": "Investimento direto: nota de informação estatística de setembro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-30T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
    "lang": "en",
    "title": "Direct investment: statistical press release – September 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-30T10:53:32Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Veja o programa Negócios desta segunda-feira, 30 de novembro, no canal NOW",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-segunda-feira-30-de-novembro-no-canal-now"
-  },
-  {
-   "date": "2026-11-30T10:40:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pedro Sánchez demite-se da liderança do PSOE após derrota nas eleições",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/pedro-sanchez-demite-se-da-lideranca-do-psoe-apos-derrota-nas-eleicoes"
-  },
-  {
-   "date": "2026-11-30T10:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bull & Bear: Europa, porquê!?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/bull-bear-europa-porque"
   },
   {
    "date": "2026-11-30T10:03:30Z",
@@ -215,22 +255,6 @@
    "lang": "pt",
    "title": "Bolsa espanhola lidera ganhos na Europa após vitória da direita",
    "url": "https://eco.sapo.pt/2026/11/30/bolsa-espanhola-lidera-ganhos-na-europa-apos-vitoria-da-direita/"
-  },
-  {
-   "date": "2026-11-30T09:22:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Conferências Optimize promovem literacia financeira",
-   "url": "https://observador.pt/especiais/conferencias-optimize-reforcam-o-seu-papel-na-promocao-da-literacia-financeira-em-portugal/"
-  },
-  {
-   "date": "2026-11-30T07:40:01Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo alarga apoios do programa E-Lar a bombas de calor",
-   "url": "https://eco.sapo.pt/2026/11/30/governo-alarga-apoios-do-programa-e-lar-a-bombas-de-calor/"
   },
   {
    "date": "2026-11-30T07:35:32Z",
@@ -281,44 +305,12 @@
    "url": "https://expresso.pt/economia/2026-11-29-candidatos-a-privatizacao-da-sata-cuja-identidade-e-desconhecida-com-mais-tempo-para-avancarem-com-proposta-82a07d6e"
   },
   {
-   "date": "2026-11-29T07:35:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Protestos pela habitação alargaram-se a proprietários e pessoas mais velhas",
-   "url": "https://www.publico.pt/2026/11/29/economia/noticia/protestos-habitacao-alargaramse-proprietarios-pessoas-velhas-2196520"
-  },
-  {
-   "date": "2026-11-29T07:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Criticadas pelo poder político, acampadas são “laboratório democrático” de novas lutas",
-   "url": "https://www.publico.pt/2026/11/29/economia/noticia/criticadas-politico-acampadas-sao-laboratorio-democratico-novas-lutas-2196630"
-  },
-  {
    "date": "2026-11-28T22:43:06Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Assembleia Municipal de Ferreira do Zêzere rejeita prospeção de ouro em nome da proteção da água",
    "url": "https://expresso.pt/economia/2026-11-28-assembleia-municipal-de-ferreira-do-zezere-rejeita-prospecao-de-ouro-em-nome-da-protecao-da-agua-0f1cee01"
-  },
-  {
-   "date": "2026-11-28T22:12:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal e Espanha reúnem-se a cada três meses por causa da banca",
-   "url": "https://www.publico.pt/2026/11/28/economia/noticia/portugal-espanha-reunemse-tres-meses-causa-banca-2196559"
-  },
-  {
-   "date": "2026-11-28T22:10:51Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "MB Way bate recorde de transações na Black Friday, mas multibanco ainda domina",
-   "url": "https://expresso.pt/economia/2026-11-28-mb-way-bate-recorde-de-transacoes-na-black-friday-mas-multibanco-ainda-domina-b07cd9b9"
   },
   {
    "date": "2026-11-27T11:00:00Z",
@@ -471,6 +463,14 @@
    "lang": "en",
    "title": "GDP up by 0.4% and employment stable in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-13112026-ap"
+  },
+  {
+   "date": "2026-11-12T16:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Inflação em Portugal",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
    "date": "2026-11-09T10:00:00Z",
