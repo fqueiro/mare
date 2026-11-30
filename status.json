@@ -161,6 +161,12 @@
   "due": "2026-12-10",
   "state": "ok"
  },
+ "direct_awards": {
+  "changed_at": "2026-11-30T09:42:32Z",
+  "last_period": "2026-10",
+  "due": "2026-12-15",
+  "state": "ok"
+ },
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
@@ -334,9 +340,9 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-11-30T00:42:35Z",
-  "last_period": "2026-11-28",
-  "due": "2026-12-07",
+  "changed_at": "2026-11-30T09:36:55Z",
+  "last_period": "2026-11-29",
+  "due": "2026-12-08",
   "state": "ok"
  },
  "gdp_growth": {
@@ -696,6 +702,12 @@
  "spread10y": {
   "last_period": "2026-11-20",
   "due": "2026-12-03",
+  "state": "ok"
+ },
+ "strike_notices": {
+  "changed_at": "2026-11-30T09:38:16Z",
+  "last_period": "2026-10",
+  "due": "2027-01-14",
   "state": "ok"
  },
  "surgery_list": {
