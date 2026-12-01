@@ -76,7 +76,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-01T12:10:26Z"
  },
  "cohesion_paid": {
   "changed_at": "2026-12-01T10:12:48Z",
@@ -191,9 +193,9 @@
   "state": "ok"
  },
  "de10y": {
-  "changed_at": "2026-11-30T11:49:15Z",
-  "last_period": "2026-11-30",
-  "due": "2026-12-09",
+  "changed_at": "2026-12-01T12:16:52Z",
+  "last_period": "2026-12-01",
+  "due": "2026-12-10",
   "state": "ok"
  },
  "dei": {
@@ -378,7 +380,9 @@
   "changed_at": "2026-11-30T12:35:53Z",
   "last_period": "2026-09",
   "due": "2026-12-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.PT.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
+  "since": "2026-12-01T12:18:47Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
@@ -894,9 +898,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-11-30T10:13:44Z",
-  "last_period": "2026-11-30",
-  "due": "2026-12-08",
+  "changed_at": "2026-12-01T12:16:47Z",
+  "last_period": "2026-12-01",
+  "due": "2026-12-09",
   "state": "ok"
  },
  "sns_arrears": {
@@ -1041,7 +1045,9 @@
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/DWA/Q.EE.S14._Z._Z.NWA.T10.PT.S.N?format=jsondata&startPeriod=2000-Q1",
+  "since": "2026-12-01T12:20:49Z"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",

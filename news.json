@@ -1,20 +1,92 @@
 {
  "items": [
   {
+   "date": "2026-12-01T12:17:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pilotos da Portugália \"veem com bons olhos\" compra de 100% pela Lufthansa",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/pilotos-da-portugalia-veem-com-bons-olhos-compra-de-100-pela-lufthansa"
+  },
+  {
+   "date": "2026-12-01T11:38:14Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Christine Lagarde a caminho da liderança do Fórum Económico Mundial",
+   "url": "https://www.publico.pt/2026/12/01/economia/noticia/christine-lagarde-caminho-lideranca-forum-economico-mundial-2196861"
+  },
+  {
+   "date": "2026-12-01T11:32:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação abranda para 3,7% na Zona Euro em novembro. Energia ainda pressiona",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-abranda-para-3-7-na-zona-euro-em-novembro-energia-ainda-pressiona"
+  },
+  {
+   "date": "2026-12-01T11:32:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor cai a 3, 6 e 12 meses após novembro com subidas",
+   "url": "https://observador.pt/2026/12/01/euribor-cai-a-tres-seis-e-12-meses-apos-novembro-com-as-medias-a-subir/"
+  },
+  {
+   "date": "2026-12-01T11:28:26Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Putin aprova o orçamento até 2029 com gastos militares recorde",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/putin-aprova-o-orcamento-ate-2029-com-gastos-militares-recorde"
+  },
+  {
+   "date": "2026-12-01T11:02:03Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lagarde a dias de assumir liderança do Fórum Económico Mundial",
+   "url": "https://eco.sapo.pt/2026/12/01/lagarde-a-dias-de-assumir-lideranca-do-forum-economico-mundial/"
+  },
+  {
+   "date": "2026-12-01T11:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bitcoin perde 23% em novembro e vive pior mês em mais de quatro anos",
+   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/bitcoin-perde-23-em-novembro-e-vive-pior-mes-em-mais-de-quatro-anos"
+  },
+  {
+   "date": "2026-12-01T10:48:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro deixa recados aos partidos. \"Não podemos gastar energia em jogos partidários que nada acrescentam\"",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-deixa-recados-aos-partidos-nao-podemos-gastar-energia-em-jogos-partidarios-que-nada-acrescentam"
+  },
+  {
+   "date": "2026-12-01T10:47:25Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor cai a três, seis e 12 meses após Novembro com as médias a subir",
+   "url": "https://www.publico.pt/2026/12/01/economia/noticia/euribor-cai-tres-seis-12-meses-apos-novembro-medias-subir-2196857"
+  },
+  {
+   "date": "2026-12-01T10:33:39Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Japão reforça reservas conjuntas de petróleo após acordos com Kuwait e Emirados",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/japao-reforca-reservas-conjuntas-de-petroleo-apos-acordos-com-kuwait-e-emirados"
+  },
+  {
    "date": "2026-12-01T10:09:47Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "O dia em direto nos mercados e na economia – 1 de dezembro",
    "url": "https://eco.sapo.pt/2026/12/01/o-dia-em-direto-nos-mercados-e-na-economia-1-de-dezembro-2/"
-  },
-  {
-   "date": "2026-12-01T10:01:02Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lagarde anunciada como presidente do Fórum Econónimo Mundial na sexta. Mas só após mudança de regra",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/lagarde-anunciada-como-presidente-do-forum-econonimo-mundial-na-sexta-mas-so-apos-mudanca-de-regra"
   },
   {
    "date": "2026-12-01T10:00:00Z",
@@ -39,14 +111,6 @@
    "lang": "pt",
    "title": "9h. Bombeiros. Liga denuncia atrasos em salários e subsídios",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2548/"
-  },
-  {
-   "date": "2026-12-01T09:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Reconduzido na Nvidia, Jensen Huang responde ao Congresso sobre a China e a alegada espia",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/reconduzido-na-nvidia-jensen-huang-responde-ao-congresso-sobre-a-china-e-a-alegada-espia"
   },
   {
    "date": "2026-12-01T08:14:17Z",
@@ -89,38 +153,6 @@
    "url": "https://observador.pt/opiniao/a-estabilidade-politica-enquanto-ativo-economico/"
   },
   {
-   "date": "2026-12-01T00:08:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Telmo Protásio (1932-2002), o grande tubarão-branco da Pub",
-   "url": "https://observador.pt/opiniao/telmo-protasio-1932-2002-o-grande-tubarao-branco-da-pub-em-portugal/"
-  },
-  {
-   "date": "2026-11-30T22:22:21Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PSI recupera quase 3% em novembro e soma mais de 15% em 2026, acima do Stoxx 600",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/psi-recupera-quase-3-em-novembro-e-soma-mais-de-15-em-2026-acima-do-stoxx-600"
-  },
-  {
-   "date": "2026-11-30T22:19:53Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Incêndio em central de gás na Arábia Saudita causado por ataque dos Houthis",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/incendio-em-central-de-gas-na-arabia-saudita-causado-por-ataque-dos-houthis"
-  },
-  {
-   "date": "2026-11-30T21:22:01Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tecnológicas impulsionam Wall Street em véspera das audições de Huang. Anthropic sobe 15%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/tecnologicas-impulsionam-wall-street-em-vespera-das-audicoes-de-huang-anthropic-sobe-15"
-  },
-  {
    "date": "2026-11-30T21:08:41Z",
    "source": "ECO",
    "kind": "press",
@@ -137,14 +169,6 @@
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/provedora-justica-corte-pensoes-cga-nao-fundamento-juridico-2196842"
   },
   {
-   "date": "2026-11-30T20:33:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Provedora conclui que \"não existe fundamento jurídico\" para redução de pensões da CGA",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/provedora-conclui-que-nao-existe-fundamento-juridico-para-a-reducao-de-pensoes-da-cga"
-  },
-  {
    "date": "2026-11-30T20:26:51Z",
    "source": "ECO",
    "kind": "press",
@@ -159,14 +183,6 @@
    "lang": "pt",
    "title": "Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS",
    "url": "https://eco.sapo.pt/2026/11/30/cascais-aprova-aumento-de-imi-e-reducao-para-primeira-habitacao-e-baixa-no-irs/"
-  },
-  {
-   "date": "2026-11-30T18:27:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Excedente aumenta para 4,4 mil milhões até outubro",
-   "url": "https://eco.sapo.pt/2026/11/30/excedente-aumenta-para-44-mil-milhoes-ate-outubro/"
   },
   {
    "date": "2026-11-30T18:00:28Z",
@@ -193,28 +209,12 @@
    "url": "https://www.publico.pt/2026/11/30/publico-brasil/noticia/brasil-manteve-pe-pioneiro-videogames-atari-criador-et-2196756"
   },
   {
-   "date": "2026-11-30T13:34:51Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Investimento e consumo seguraram PIB no terceiro trimestre",
-   "url": "https://www.publico.pt/2026/11/30/economia/noticia/investimento-consumo-seguraram-pib-terceiro-trimestre-2196776"
-  },
-  {
    "date": "2026-11-30T13:30:41Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Controlo da Logoplaste muda de mãos: acionistas fundadores mantém-se e querem acompanhar crescimento",
    "url": "https://expresso.pt/economia/2026-11-30-controlo-da-logoplaste-muda-de-maos-acionistas-fundadores-mantem-se-e-querem-acompanhar-crescimento-d7ca111b"
-  },
-  {
-   "date": "2026-11-30T12:23:03Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Tem alguma casa disponível?\": a pergunta que valeu 397 habitações em Benfica",
-   "url": "https://www.publico.pt/2026/11/30/video/casa-disponivel-pergunta-valeu-397-habitacoes-benfica-20261130-121553"
   },
   {
    "date": "2026-11-30T12:07:55Z",
@@ -269,16 +269,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T11:00:00Z",
@@ -319,14 +319,6 @@
    "lang": "pt",
    "title": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos",
    "url": "https://expresso.pt/economia/2026-11-29-morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos-1c3b6de3"
-  },
-  {
-   "date": "2026-11-29T20:54:21Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OPEP+ mantém inalterada oferta de petróleo nos primeiros meses de 2027",
-   "url": "https://expresso.pt/economia/2026-11-29-opep--mantem-inalterada-oferta-de-petroleo-nos-primeiros-meses-de-2027-5067a83f"
   },
   {
    "date": "2026-11-27T11:00:00Z",
