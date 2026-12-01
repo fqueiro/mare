@@ -819,9 +819,9 @@
   "state": "ok"
  },
  "psi_daily": {
+  "changed_at": "2026-12-01T00:12:45Z",
   "last_period": "2026-11-30",
   "due": "2026-12-09",
-  "changed_at": "2026-12-01T00:12:45Z",
   "state": "ok"
  },
  "pt10y": {
@@ -912,9 +912,9 @@
   "state": "ok"
  },
  "spread10y": {
+  "changed_at": "2026-12-01T00:15:58Z",
   "last_period": "2026-11-27",
   "due": "2026-12-10",
-  "changed_at": "2026-12-01T00:15:58Z",
   "state": "ok"
  },
  "strike_notices": {
