@@ -1,36 +1,92 @@
 {
  "items": [
   {
+   "date": "2026-12-01T18:54:53Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Diabo veste... Grupo 1913. Dona da Prada muda de nome um ano após comprar a Versace",
+   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/o-diabo-veste-grupo-1913-dona-da-prada-muda-de-nome-um-ano-apos-comprar-a-versace"
+  },
+  {
+   "date": "2026-12-01T18:35:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sem vilões não há enredo",
+   "url": "https://eco.sapo.pt/especiais/sem-viloes-nao-ha-enredo/"
+  },
+  {
+   "date": "2026-12-01T18:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Combustíveis em queda. Podem baixar mais? \"Não poria o meu dinheiro\" nisso",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/combustiveis-em-queda-podem-baixar-mais-nao-poria-o-meu-dinheiro-nisso"
+  },
+  {
+   "date": "2026-12-01T18:25:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo garante prioridade no pagamento do subsídio especial",
+   "url": "https://observador.pt/2026/12/01/governo-garante-prioridade-ao-pagamento-do-subsidio-de-educacao-especial-em-atraso/"
+  },
+  {
+   "date": "2026-12-01T18:18:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCE: choques energéticos afetam bancos com atraso",
+   "url": "https://observador.pt/2026/12/01/bce-diz-que-bancos-podem-refletir-com-atraso-nos-balancos-o-impacto-da-crise-energetica/"
+  },
+  {
+   "date": "2026-12-01T18:17:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Chuck Schumer reeleito líder democrata no Senado dos EUA",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/chuck-schumer-reeleito-lider-democrata-no-senado-dos-eua"
+  },
+  {
+   "date": "2026-12-01T18:15:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Polícia brasileira desmantela rede de tráfico de droga que também atuava no aeroporto de Lisboa",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/policia-brasileira-desmantela-rede-de-trafico-de-droga-que-tambem-atuava-no-aeroporto-de-lisboa"
+  },
+  {
+   "date": "2026-12-01T18:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O oligopólio da imaginação",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-oligopolio-da-imaginacao"
+  },
+  {
+   "date": "2026-12-01T18:13:06Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump sai em defesa do CEO da Nvidia e considera declaração ao Congresso \"muito sincera\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/trump-sai-em-defesa-do-ceo-da-nvidia-e-considera-declaracao-ao-congresso-muito-sincera"
+  },
+  {
+   "date": "2026-12-01T18:01:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carneiro diz que omitir lista do IVA zero foi \"consciente\"",
+   "url": "https://observador.pt/2026/12/01/carneiro-defende-que-ps-delegou-lista-de-produtos-do-iva-zero-no-governo-de-forma-consciente/"
+  },
+  {
    "date": "2026-12-01T16:01:45Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Atual orçamento europeu tinha 10,7 mil milhões por gastar até 2025",
    "url": "https://eco.sapo.pt/2026/12/01/atual-orcamento-europeu-tem-107-mil-milhoes-por-gastar-ate-2025/"
-  },
-  {
-   "date": "2026-12-01T15:53:11Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal continua na corrida por uma gigafábrica de IA. \"Continuamos a negociar\", diz ministro",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro"
-  },
-  {
-   "date": "2026-12-01T15:47:07Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lufthansa fecha acordo com tripulantes de cabine. Não há greves até 2030",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/lufthansa-fecha-acordo-com-tripulantes-de-cabine-nao-ha-greves-ate-2030"
-  },
-  {
-   "date": "2026-12-01T15:44:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hoteleiros preocupados com taxa turística de quatro euros em Albufeira",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/hoteleiros-preocupados-com-taxa-turistica-de-quatro-euros-em-albufeira"
   },
   {
    "date": "2026-12-01T15:35:12Z",
@@ -41,36 +97,12 @@
    "url": "https://eco.sapo.pt/2026/12/01/aumento-para-quatro-euros-de-taxa-turistica-em-albufeira-preocupa-hoteleiros/"
   },
   {
-   "date": "2026-12-01T15:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Megaspeed registou 13 mil milhões em contratos de chips da Nvidia, incluindo com a Alibaba",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/megaspeed-registou-13-mil-milhoes-em-contratos-de-chips-da-nvidia-incluindo-com-a-alibaba"
-  },
-  {
    "date": "2026-12-01T15:15:22Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "15h. Seguro pede fim dos jogos partidários à classe política",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2533/"
-  },
-  {
-   "date": "2026-12-01T14:58:08Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António José Seguro diz que pobreza é uma \"chaga social que nos envergonha\"",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/antonio-jose-seguro-diz-que-pobreza-e-uma-chaga-social-que-nos-envergonha"
-  },
-  {
-   "date": "2026-12-01T14:24:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CEO da Nvidia garante que não partilhou informações sensíveis com alegada espia chinesa",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-garante-que-nao-partilhou-informacoes-sensiveis-com-alegada-espia-chinesa"
   },
   {
    "date": "2026-12-01T14:01:26Z",
@@ -113,14 +145,6 @@
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/christine-lagarde-caminho-lideranca-forum-economico-mundial-2196861"
   },
   {
-   "date": "2026-12-01T11:32:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor cai a 3, 6 e 12 meses após novembro com subidas",
-   "url": "https://observador.pt/2026/12/01/euribor-cai-a-tres-seis-e-12-meses-apos-novembro-com-as-medias-a-subir/"
-  },
-  {
    "date": "2026-12-01T11:02:03Z",
    "source": "ECO",
    "kind": "press",
@@ -161,36 +185,12 @@
    "url": "https://eco.sapo.pt/especiais/feijoo-acena-a-portugal-mudanca-em-espanha-pode-reforcar-as-relacoes-ibericas/"
   },
   {
-   "date": "2026-12-01T09:13:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "9h. Bombeiros. Liga denuncia atrasos em salários e subsídios",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2548/"
-  },
-  {
-   "date": "2026-12-01T08:14:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "8h. OE. Rui Rio: oposição deve recorrer ao TC, não Governo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2594/"
-  },
-  {
    "date": "2026-12-01T06:00:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Sem bónus, rendimento anual dos reformados com pensões até 420 euros cai em 2027",
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/bonus-rendimento-anual-reformados-pensoes-ate-420-euros-cai-2027-2196838"
-  },
-  {
-   "date": "2026-11-30T21:08:41Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Provedora de Justiça contesta decisão da CGA: redução das pensões não foi simples correção de erros",
-   "url": "https://eco.sapo.pt/2026/11/30/provedora-de-justica-contesta-decisao-da-cga-reducao-das-pensoes-nao-foi-simples-correcao-de-erros/"
   },
   {
    "date": "2026-11-30T20:41:50Z",
