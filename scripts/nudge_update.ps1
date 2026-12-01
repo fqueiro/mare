@@ -10,7 +10,7 @@
 # Started hidden through windowless-launch.vbs; windowless-self.ps1 logs each run
 # to ~/.task-logs and records a failure when the script exits non-zero.
 # Registered with (Windows PowerShell, as the owner):
-#   $a = New-ScheduledTaskAction -Execute "$env:windir\System32\wscript.exe" -Argument ('"{0}\.local\bin\windowless-launch.vbs" "{0}\Dropbox\Other\mare\scripts\nudge_update.ps1"' -f $HOME)
+#   $a = New-ScheduledTaskAction -Execute "$env:windir\System32\wscript.exe" -Argument ('"{0}\.local\bin\windowless-launch.vbs" "{0}\.local\bin\guarded-run.ps1" "{0}\Dropbox\Other\mare\scripts\nudge_update.ps1"' -f $HOME)
 #   $t = New-ScheduledTaskTrigger -Once -At (Get-Date '07:05') -RepetitionInterval (New-TimeSpan -Hours 1)
 #   $t.StartBoundary = (Get-Date '07:05').ToString('s')
 #   $s = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Minutes 5) -MultipleInstances IgnoreNew -StartWhenAvailable
