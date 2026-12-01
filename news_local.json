@@ -1,6 +1,22 @@
 {
- "checked_at": "2026-11-30T12:06:45+00:00",
+ "checked_at": "2026-12-01T12:05:13+00:00",
  "items": [
+  {
+   "date": "2026-11-30T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal realizou 11.º Fórum para a Supervisão Comportamental Bancária",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-realizou-11o-forum-para-supervisao-comportamental-bancaria"
+  },
+  {
+   "date": "2026-11-30T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Comunicado do Banco de Portugal sobre a aplicação de uma reserva de fundos próprios às instituições identificadas como “outras instituições de importância sistémica”",
+   "url": "https://www.bportugal.pt/comunicado/comunicado-do-banco-de-portugal-sobre-aplicacao-de-uma-reserva-de-fundos-proprios-2"
+  },
   {
    "date": "2026-11-20T12:00:00Z",
    "source": "Banco de Portugal",
@@ -24,14 +40,6 @@
    "lang": "pt",
    "title": "Banco de Portugal atribuiu Prémio José da Silva Lopes às melhores teses de mestrado em Economia e Gestão",
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-atribuiu-premio-jose-da-silva-lopes-melhores-teses-de-mestrado-em-0"
-  },
-  {
-   "date": "2026-11-12T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Encerramento pontual dos serviços de atendimento presencial – 19 de novembro de 2026",
-   "url": "https://www.bportugal.pt/comunicado/encerramento-pontual-dos-servicos-de-atendimento-presencial-19-de-novembro-de-2026"
   },
   {
    "date": "2026-11-11T12:00:00Z",
