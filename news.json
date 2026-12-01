@@ -1,12 +1,108 @@
 {
  "items": [
   {
-   "date": "2026-12-01T12:17:48Z",
+   "date": "2026-12-01T16:01:45Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Atual orçamento europeu tinha 10,7 mil milhões por gastar até 2025",
+   "url": "https://eco.sapo.pt/2026/12/01/atual-orcamento-europeu-tem-107-mil-milhoes-por-gastar-ate-2025/"
+  },
+  {
+   "date": "2026-12-01T15:53:11Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Pilotos da Portugália \"veem com bons olhos\" compra de 100% pela Lufthansa",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/pilotos-da-portugalia-veem-com-bons-olhos-compra-de-100-pela-lufthansa"
+   "title": "Portugal continua na corrida por uma gigafábrica de IA. \"Continuamos a negociar\", diz ministro",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-continua-na-corrida-por-uma-gigafabrica-de-ia-continuamos-a-negociar-diz-ministro"
+  },
+  {
+   "date": "2026-12-01T15:47:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lufthansa fecha acordo com tripulantes de cabine. Não há greves até 2030",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/lufthansa-fecha-acordo-com-tripulantes-de-cabine-nao-ha-greves-ate-2030"
+  },
+  {
+   "date": "2026-12-01T15:44:36Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Hoteleiros preocupados com taxa turística de quatro euros em Albufeira",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/hoteleiros-preocupados-com-taxa-turistica-de-quatro-euros-em-albufeira"
+  },
+  {
+   "date": "2026-12-01T15:35:12Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aumento para quatro euros de taxa turística em Albufeira preocupa hoteleiros",
+   "url": "https://eco.sapo.pt/2026/12/01/aumento-para-quatro-euros-de-taxa-turistica-em-albufeira-preocupa-hoteleiros/"
+  },
+  {
+   "date": "2026-12-01T15:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Megaspeed registou 13 mil milhões em contratos de chips da Nvidia, incluindo com a Alibaba",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/megaspeed-registou-13-mil-milhoes-em-contratos-de-chips-da-nvidia-incluindo-com-a-alibaba"
+  },
+  {
+   "date": "2026-12-01T15:15:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15h. Seguro pede fim dos jogos partidários à classe política",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2533/"
+  },
+  {
+   "date": "2026-12-01T14:58:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António José Seguro diz que pobreza é uma \"chaga social que nos envergonha\"",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/antonio-jose-seguro-diz-que-pobreza-e-uma-chaga-social-que-nos-envergonha"
+  },
+  {
+   "date": "2026-12-01T14:24:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Nvidia garante que não partilhou informações sensíveis com alegada espia chinesa",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-garante-que-nao-partilhou-informacoes-sensiveis-com-alegada-espia-chinesa"
+  },
+  {
+   "date": "2026-12-01T14:01:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ford encerra a produção de carros na Alemanha em 2028",
+   "url": "https://observador.pt/2026/12/01/ford-encerra-a-producao-de-carros-na-alemanha-em-2028/"
+  },
+  {
+   "date": "2026-12-01T13:53:38Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ao fim de 100 anos, Ford vai acabar com produção de automóveis na Alemanha",
+   "url": "https://www.publico.pt/2026/12/01/economia/noticia/fim-100-anos-ford-vai-acabar-producao-automoveis-alemanha-2196876"
+  },
+  {
+   "date": "2026-12-01T12:39:27Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas lança plataforma pan-europeia para mobilizar mais 100 mil milhões de euros para habitação acessível",
+   "url": "https://www.publico.pt/2026/12/01/economia/noticia/bruxelas-lanca-plataforma-paneuropeia-mobilizar-100-mil-milhoes-euros-habitacao-acessivel-2196863"
+  },
+  {
+   "date": "2026-12-01T12:25:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Christine Lagarde a caminho do Fórum Económico Mundial",
+   "url": "https://observador.pt/2026/12/01/christine-lagarde-devera-ser-confirmada-como-proxima-presidente-do-forum-economico-mundial/"
   },
   {
    "date": "2026-12-01T11:38:14Z",
@@ -17,28 +113,12 @@
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/christine-lagarde-caminho-lideranca-forum-economico-mundial-2196861"
   },
   {
-   "date": "2026-12-01T11:32:29Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação abranda para 3,7% na Zona Euro em novembro. Energia ainda pressiona",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-abranda-para-3-7-na-zona-euro-em-novembro-energia-ainda-pressiona"
-  },
-  {
    "date": "2026-12-01T11:32:10Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Euribor cai a 3, 6 e 12 meses após novembro com subidas",
    "url": "https://observador.pt/2026/12/01/euribor-cai-a-tres-seis-e-12-meses-apos-novembro-com-as-medias-a-subir/"
-  },
-  {
-   "date": "2026-12-01T11:28:26Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Putin aprova o orçamento até 2029 com gastos militares recorde",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/putin-aprova-o-orcamento-ate-2029-com-gastos-militares-recorde"
   },
   {
    "date": "2026-12-01T11:02:03Z",
@@ -49,36 +129,12 @@
    "url": "https://eco.sapo.pt/2026/12/01/lagarde-a-dias-de-assumir-lideranca-do-forum-economico-mundial/"
   },
   {
-   "date": "2026-12-01T11:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bitcoin perde 23% em novembro e vive pior mês em mais de quatro anos",
-   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/bitcoin-perde-23-em-novembro-e-vive-pior-mes-em-mais-de-quatro-anos"
-  },
-  {
-   "date": "2026-12-01T10:48:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro deixa recados aos partidos. \"Não podemos gastar energia em jogos partidários que nada acrescentam\"",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-deixa-recados-aos-partidos-nao-podemos-gastar-energia-em-jogos-partidarios-que-nada-acrescentam"
-  },
-  {
    "date": "2026-12-01T10:47:25Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Euribor cai a três, seis e 12 meses após Novembro com as médias a subir",
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/euribor-cai-tres-seis-12-meses-apos-novembro-medias-subir-2196857"
-  },
-  {
-   "date": "2026-12-01T10:33:39Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Japão reforça reservas conjuntas de petróleo após acordos com Kuwait e Emirados",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/japao-reforca-reservas-conjuntas-de-petroleo-apos-acordos-com-kuwait-e-emirados"
   },
   {
    "date": "2026-12-01T10:09:47Z",
@@ -129,30 +185,6 @@
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/bonus-rendimento-anual-reformados-pensoes-ate-420-euros-cai-2027-2196838"
   },
   {
-   "date": "2026-12-01T02:17:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2h. IVA Zero. Ferro Rodrigues diz que PM foi errático",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2485/"
-  },
-  {
-   "date": "2026-12-01T00:25:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "As razões do nosso descontentamento",
-   "url": "https://observador.pt/opiniao/as-razoes-do-nosso-descontentamento/"
-  },
-  {
-   "date": "2026-12-01T00:11:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A estabilidade política enquanto ativo económico",
-   "url": "https://observador.pt/opiniao/a-estabilidade-politica-enquanto-ativo-economico/"
-  },
-  {
    "date": "2026-11-30T21:08:41Z",
    "source": "ECO",
    "kind": "press",
@@ -169,44 +201,12 @@
    "url": "https://www.publico.pt/2026/11/30/economia/noticia/provedora-justica-corte-pensoes-cga-nao-fundamento-juridico-2196842"
   },
   {
-   "date": "2026-11-30T20:26:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Câmara do Comércio de Ponta Delgada assinala 191 anos com críticas à saída da Ryanair",
-   "url": "https://eco.sapo.pt/2026/11/30/camara-do-comercio-de-ponta-delgada-assinala-191-anos-com-criticas-a-saida-da-ryanair/"
-  },
-  {
-   "date": "2026-11-30T19:24:05Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS",
-   "url": "https://eco.sapo.pt/2026/11/30/cascais-aprova-aumento-de-imi-e-reducao-para-primeira-habitacao-e-baixa-no-irs/"
-  },
-  {
-   "date": "2026-11-30T18:00:28Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor a 12 meses já subiu 50%, mas o aumento da prestação da casa é menor",
-   "url": "https://www.publico.pt/2026/11/30/economia/noticia/euribor-12-meses-ja-subiu-50-aumento-prestacao-casa-menor-2196760"
-  },
-  {
    "date": "2026-11-30T17:34:38Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Sindicatos da TAP recebidos em Frankfurt pelo CEO da Lufthansa que prepara caminho para compra de 100%",
    "url": "https://expresso.pt/economia/2026-11-30-sindicatos-da-tap-recebidos-em-frankfurt-pelo-ceo-da-lufthansa-que-prepara-caminho-para-compra-de-100-23e14ba1"
-  },
-  {
-   "date": "2026-11-30T17:17:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“O Brasil nos manteve de pé”, diz pioneiro dos videogames da Atari e criador do E.T.",
-   "url": "https://www.publico.pt/2026/11/30/publico-brasil/noticia/brasil-manteve-pe-pioneiro-videogames-atari-criador-et-2196756"
   },
   {
    "date": "2026-11-30T13:30:41Z",
@@ -311,14 +311,6 @@
    "lang": "pt",
    "title": "Trabalhadores da saúde e não docentes em greve esta segunda-feira",
    "url": "https://expresso.pt/economia/2026-11-30-trabalhadores-da-saude-e-nao-docentes-em-greve-esta-segunda-feira-1da5db00"
-  },
-  {
-   "date": "2026-11-29T23:35:18Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Morreu o presidente da EDIA, José Pedro Salema, aos 53 anos",
-   "url": "https://expresso.pt/economia/2026-11-29-morreu-o-presidente-da-edia-jose-pedro-salema-aos-53-anos-1c3b6de3"
   },
   {
    "date": "2026-11-27T11:00:00Z",
