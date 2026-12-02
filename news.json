@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-02T12:11:49Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Produção industrial recua pelo sexto mês consecutivo em outubro",
+   "url": "https://eco.sapo.pt/2026/12/02/producao-industrial-recua-pelo-sexto-mes-consecutivo-em-outubro/"
+  },
+  {
+   "date": "2026-12-02T12:09:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve. 75 a 80% de adesão na saúde e 75% na educação",
+   "url": "https://observador.pt/2026/12/02/greve-na-administracao-publica-com-75-a-80-de-adesao-na-saude-e-75-na-educacao-segundo-sindicato/"
+  },
+  {
+   "date": "2026-12-02T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Estado não tem exército digital preparado para defender e contra-atacar\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/estado-nao-tem-exercito-digital-preparado-para-defender-e-contra-atacar"
+  },
+  {
+   "date": "2026-12-02T11:49:56Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dívida pública desce pelo quarto mês consecutivo",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/divida-publica-desce-pelo-quarto-mes-consecutivo"
+  },
+  {
+   "date": "2026-12-02T11:33:51Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "120 operários da Ecco em protesto contra indemnização",
+   "url": "https://observador.pt/2026/12/02/120-operarios-da-ecco-a-porta-da-fabrica-em-desagrado-por-so-haver-136-milhoes-de-euros-para-compensacoes/"
+  },
+  {
+   "date": "2026-12-02T11:30:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dívida pública cai 700 milhões de euros em outubro",
+   "url": "https://eco.sapo.pt/2026/12/02/divida-publica-cai-700-milhoes-de-euros-em-outubro/"
+  },
+  {
    "date": "2026-12-02T11:20:48Z",
    "source": "Observador",
    "kind": "press",
@@ -161,38 +209,6 @@
    "url": "https://observador.pt/2026/12/02/entre-a-tradicao-e-a-inovacao-a-essencia-da-the-macallan/"
   },
   {
-   "date": "2026-12-02T10:17:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Reforma. Proposta do Chega mete segurança social em causa?",
-   "url": "https://observador.pt/programas/explicador/reforma-proposta-do-chega-mete-seguranca-social-em-causa/"
-  },
-  {
-   "date": "2026-12-02T10:17:10Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Veja o programa Negócios desta quarta-feira, 02 de dezembro, no canal NOW",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quarta-feira-02-de-dezembro-no-canal-now"
-  },
-  {
-   "date": "2026-12-02T10:16:20Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "10h. Greve da Função Pública afeta sobretudo setor da Saúde",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2543/"
-  },
-  {
-   "date": "2026-12-02T10:10:32Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Liga de Futebol avança com centralização e lança concurso para a produção audiovisual",
-   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/liga-de-futebol-avanca-com-centralizacao-e-lanca-concurso-para-a-producao-audiovisual"
-  },
-  {
    "date": "2026-12-02T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -241,22 +257,6 @@
    "url": "https://eco.sapo.pt/2026/12/02/gates-obama-e-wall-street-despedem-se-de-buffett/"
   },
   {
-   "date": "2026-12-02T06:53:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consumo e exportações abrandam economia no terceiro trimestre",
-   "url": "https://eco.sapo.pt/2026/12/02/consumo-e-exportacoes-abrandam-economia-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-12-02T06:50:06Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quanto precisa de ganhar para arrendar casa em Portugal? Faça as contas com o simulador do ECO",
-   "url": "https://eco.sapo.pt/2026/12/02/quanto-precisa-de-ganhar-para-arrendar-casa-em-portugal-faca-as-contas-com-o-simulador-do-eco/"
-  },
-  {
    "date": "2026-12-02T00:38:52Z",
    "source": "Público",
    "kind": "press",
@@ -289,12 +289,20 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
-   "date": "2026-11-30T17:34:38Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Sindicatos da TAP recebidos em Frankfurt pelo CEO da Lufthansa que prepara caminho para compra de 100%",
-   "url": "https://expresso.pt/economia/2026-11-30-sindicatos-da-tap-recebidos-em-frankfurt-pelo-ceo-da-lufthansa-que-prepara-caminho-para-compra-de-100-23e14ba1"
+   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
@@ -303,22 +311,6 @@
    "lang": "pt",
    "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
