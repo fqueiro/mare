@@ -1,0 +1,20 @@
+{
+ "slug": "2026-12-02-idade-da-reforma",
+ "date": "2026-12-02",
+ "title": {
+  "pt": "Pode a Segurança Social pagar uma idade da reforma mais baixa?",
+  "en": "Can Social Security afford a lower retirement age?"
+ },
+ "dek": {
+  "pt": "O Chega propõe descer a idade da reforma para 65 anos e 7 meses e pagar a medida com metade do excedente da Segurança Social. O dinheiro chega para os primeiros anos, mas não para uma regra permanente.",
+  "en": "Chega proposes lowering the retirement age to 65 years and 7 months and paying for it with half of Social Security's surplus. The money is there for the first years, but not for a permanent rule."
+ },
+ "charts": [
+  "1_idade_legal.png",
+  "3_custo.png",
+  "6_metade_excedente.png",
+  "2_dependencia.png",
+  "4_saldo.png",
+  "5_fefss.png"
+ ]
+}
