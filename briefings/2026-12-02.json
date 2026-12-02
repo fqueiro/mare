@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T12:05:40+00:00",
+ "lead": {
+  "pt": {
+   "head": "Produção industrial cai 2,9% em Outubro, puxada pela energia",
+   "dek": "Segundo o INE, a energia recuou 8,1% e os bens de consumo 7,3% face a Outubro de 2025. Em cadeia, o índice subiu 1,3%."
+  },
+  "en": {
+   "head": "Industrial production falls 2.9% in October, led by energy",
+   "dek": "According to INE, energy output fell 8.1% and consumer goods 7.3% on October 2025. On the month, the index rose 1.3%."
+  },
+  "series": [
+   "ipi"
+  ]
+ },
+ "topics": [
+  {
+   "id": "industrial-production-october",
+   "title": {
+    "pt": "Produção industrial cai 2,9% em Outubro",
+    "en": "Industrial production falls 2.9% in October"
+   },
+   "body": {
+    "pt": "Segundo o INE, a produção industrial caiu 2,9% em Outubro face ao mesmo mês de 2025, depois de uma queda de 3,1% em Setembro. Em cadeia, o índice subiu 1,3%. A energia recuou 8,1% e os bens de consumo 7,3%, o agrupamento com o maior contributo negativo. Excluindo a energia, a queda foi de 3,4%.\n\nNo painel, o índice está em 98,1, acima do valor de Setembro. O INE publica a 10 de Dezembro os índices de volume de negócios, emprego e remunerações na indústria, e o Eurostat divulga a produção industrial europeia a 15 de Dezembro.",
+    "en": "According to INE, industrial production fell 2.9% in October on the same month of 2025, after a 3.1% fall in September. On the month, the index rose 1.3%. Energy output fell 8.1% and consumer goods 7.3%, the grouping with the largest negative contribution. Excluding energy, output fell 3.4%.\n\nOn the dashboard, the index stands at 98.1, above its September value. INE publishes turnover, employment and wage indices for industry on 10 December, and Eurostat releases European industrial production on 15 December."
+   },
+   "series": [
+    "ipi"
+   ],
+   "sources": [
+    {
+     "publisher": "Notícias ao Minuto",
+     "title": "INE aponta queda de 2,9% na produção industrial em outubro",
+     "url": "https://www.noticiasaominuto.com/economia/3093232/ine-aponta-queda-de-2-9-na-producao-industrial-em-outubro"
+    }
+   ]
+  },
+  {
+   "id": "public-debt-october",
+   "title": {
+    "pt": "Dívida pública desce pelo quarto mês seguido",
+    "en": "Public debt falls for a fourth month in a row"
+   },
+   "body": {
+    "pt": "Segundo o Banco de Portugal, a dívida pública na óptica de Maastricht diminuiu 0,7 mil milhões de euros em Outubro, para 284,2 mil milhões de euros, a quarta descida mensal consecutiva. Os depósitos das administrações públicas caíram 3,0 mil milhões de euros, para 24,8 mil milhões, pelo que a dívida líquida de depósitos subiu 2,3 mil milhões de euros, para 259,3 mil milhões.\n\nNo painel, a dívida fechou o terceiro trimestre em 88,4% do PIB. O Governo prevê um rácio de 87,5% do PIB no fim do ano.",
+    "en": "According to Banco de Portugal, Maastricht public debt fell by €0.7 billion in October to €284.2 billion, the fourth monthly fall in a row. General government deposits fell by €3.0 billion to €24.8 billion, so debt net of deposits rose by €2.3 billion to €259.3 billion.\n\nOn the dashboard, debt ended the third quarter at 88.4% of GDP. The Government expects a ratio of 87.5% of GDP at the end of the year."
+   },
+   "series": [
+    "gg_debt_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Dívida pública desce pelo quarto mês consecutivo",
+     "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/divida-publica-desce-pelo-quarto-mes-consecutivo"
+    }
+   ]
+  },
+  {
+   "id": "deposit-rates-october",
+   "title": {
+    "pt": "Juros dos novos depósitos chegam aos 2%",
+    "en": "Rates on new deposits reach 2%"
+   },
+   "body": {
+    "pt": "Segundo dados do Banco de Portugal citados pelo Jornal de Negócios, a taxa média dos novos depósitos a prazo de particulares subiu para 2% em Outubro, de 1,82% em Setembro, a nona subida consecutiva. Na área do euro, a média foi de 2,53%, e Portugal tem a sétima taxa mais baixa.\n\nDo lado do crédito, os números do painel mostram a taxa dos novos empréstimos a empresas a subir para 4,33% em Outubro, de 4,23% em Setembro. A Euribor a 12 meses ficou em 3,24% no mês, e a taxa de depósito do BCE mantém-se em 2,5%.",
+    "en": "According to Banco de Portugal data reported by Jornal de Negócios, the average rate on new term deposits by households rose to 2% in October, from 1.82% in September, the ninth rise in a row. The euro area average was 2.53%, and Portugal has the seventh-lowest rate.\n\nOn the lending side, the dashboard shows the rate on new loans to firms rising to 4.33% in October, from 4.23% in September. The 12-month Euribor averaged 3.24% in the month, and the ECB deposit facility rate stays at 2.5%."
+   },
+   "series": [
+    "firm_loan_rate",
+    "euribor_12m",
+    "ecb_dfr"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Juros dos depósitos dão novo salto e atingem os 2%. Portugal continua abaixo da média europeia",
+     "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/juros-dos-depositos-dao-novo-salto-e-atingem-os-2-portugal-continua-abaixo-da-media-europeia"
+    }
+   ]
+  }
+ ]
+}
