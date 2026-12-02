@@ -1,0 +1,29 @@
+# What the routine copies, read-only, into each run's {context} folder in the sealed environment
+# (analysis/method.md): the owner's rules and notes that an analysis needs, in their current versions.
+# Paths are on the owner's machine. A file that is missing, or a section that is not found, stops the
+# run rather than letting it go on without it.
+
+[rules]
+# The sections of the owner's global guide that apply to an analysis: how to write, and how code fails.
+source = "~/Dropbox/claude/global.md"
+sections = ["Writing style", "Code"]
+dest = "rules.md"
+
+# Notes on data sources, research limits and econometric pitfalls, copied to {context}/notes/.
+[[notes]]
+source = "~/.claude/memory/web_research_limits.md"
+[[notes]]
+source = "~/.claude/memory/eurostat-deleted-table-recovery.md"
+[[notes]]
+source = "~/.claude/memory/handling_zeros_in_logs.md"
+[[notes]]
+source = "~/.claude/memory/rd-bandwidth-window-sensitivity.md"
+
+# The owner's notes on the default packages, copied to {context}/packages/; figtools ships its own
+# guide (`{python} -m figtools`).
+[[packages]]
+source = "~/Dropbox/claude/packages/registry.toml"
+[[packages]]
+source = "~/Dropbox/claude/packages/xhdfe.md"
+[[packages]]
+source = "~/Dropbox/claude/packages/maketables.md"

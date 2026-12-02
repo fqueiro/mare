@@ -7,7 +7,7 @@ Read only ../principles.md, {folder}/issue.md and the {folder}/data/dossier_*.md
 
 ## Step 2, the review
 1. Relevance: does the analysis answer each question on your list? Which are missing or underweighted?
-2. The method: copy {folder} to a scratch folder, re-run analysis.py there, and confirm it reproduces figures.json. Judge the assumptions that drive the results: which are defensible, which bias the answer and in which direction, and whether the central case is the most defensible one. Check the calibration against the published estimates. Re-run variants where a fix's effect needs a number.
+2. The method: copy {folder} to a scratch folder, re-run analysis.py there with `{python}`, and confirm it reproduces figures.json. Judge the assumptions that drive the results: which are defensible, which bias the answer and in which direction, and whether the central case is the most defensible one. Check the calibration against the published estimates. Re-run variants where a fix's effect needs a number.
 3. Do the findings follow from the model and the evidence? Are the caveats proportionate?
 4. Accuracy: the legal facts, the official figures, what each published estimate prices, the research papers (open each and check setting and finding).
 5. Fairness: are each side's strongest arguments given with their evidence? Findings that follow from the evidence must not be stripped; recommendations and verdicts on parties are out.

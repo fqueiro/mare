@@ -4,7 +4,7 @@ Once a week Maré publishes an in-depth analysis of an issue in public debate, i
 
 ## Stages and their hand-offs
 
-Each piece lives in its own folder; each stage reads what earlier stages wrote there and writes its own files, so a run can resume from the last completed stage. The briefs in [stages/](stages/) are the prompts each stage runs with; `{folder}`, `{date}` and similar placeholders are filled by the routine.
+Each piece lives in its own folder; each stage reads what earlier stages wrote there and writes its own files, so a run can resume from the last completed stage. The briefs in [stages/](stages/) are the prompts each stage runs with; `{folder}`, `{date}` and similar placeholders are filled by the routine. Two matter for every stage that runs code or reads the owner's conventions: `{python}`, an interpreter with the owner's default tools (polars, xhdfe, maketables, figtools, plus pandas, statsmodels and openpyxl), and `{context}`, a folder the routine fills at the start of each run, read-only, with the owner's rules and notes listed in [context.toml](context.toml), so that the sealed environment works from their current versions without access to the owner's files.
 
 | Stage | Brief | Who | Writes |
 |---|---|---|---|

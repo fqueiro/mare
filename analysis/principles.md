@@ -16,7 +16,7 @@ Every stage of a weekly analysis reads these. They decide what a piece contains 
 
 - Portuguese is the primary language: the spelling before the 1990 Orthographic Agreement (actual, actividade, sector, projecto, direcção, objectivo, efectivo, perspectiva, excepção, óptimo, factura, facto, contracção, selecção, projecção; months capitalised). Quoted titles and quotations stay as published. Numbers: decimal comma, "mil milhões", a space as thousands separator for five or more digits.
 - The English version is a faithful translation made after the Portuguese is approved: British spelling, decimal point, "billion", the same impersonal voice. Its numbers come from the same figures.json, rendered in English by code.
-- Charts are PNG files drawn by the analysis script, labelled in the piece's language, readable on a phone, with honest scales and projections marked as such. They are credited "Gráfico: Maré" / "Chart: Maré".
+- Charts are PNG files drawn by the analysis script with the owner's figtools package, labelled in the piece's language, readable on a phone, with honest scales and projections marked as such. They are credited "Gráfico: Maré" / "Chart: Maré".
 - Pieces are credited to AI and approved by the owner before publication.
 
 ## What never leaves the analysis folder
