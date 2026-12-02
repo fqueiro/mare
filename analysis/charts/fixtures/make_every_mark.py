@@ -10,13 +10,14 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from mare_charts import Plot, T, fmt  # noqa: E402
+from mare_charts import Plot, T, fmt
 
 years = list(range(2000, 2031))
 a = [2 + 1.5 * math.sin(i / 4) for i in range(len(years))]
 b = [v - 0.4 for v in a]
 c = [v + 0.3 if y >= 2020 else None for v, y in zip(a, years, strict=True)]
-v = lambda x: fmt(x, 1, "%")  # noqa: E731
+def v(x):
+    return fmt(x, 1, "%")
 
 p = Plot(T("Todos os elementos, com nomes compridos de propósito", "Every mark, with deliberately long names"),
          subtitle=T("Dados inventados para os testes dos gráficos; nunca publicados", "Invented data for the chart tests; never published"),

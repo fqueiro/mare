@@ -53,7 +53,9 @@ def main() -> int:
     paths = a.paths or [FIXTURES]
     problems = check([str(p) for p in paths], a.out, shots=a.shots, engines=ENGINES)
     errors = [x for x in problems if x["level"] == "error"]
-    keys = lambda x: (x["chart"], x.get("width"), x.get("lang"), x["what"], x.get("text"))  # noqa: E731
+    def keys(x):
+        return x["chart"], x.get("width"), x.get("lang"), x["what"], x.get("text")
+
     in_chromium = {keys(x) for x in errors if x.get("engine") in ("chromium", None)}
     elsewhere = [x for x in errors if x.get("engine") not in ("chromium", None) and keys(x) not in in_chromium]
     if elsewhere:
