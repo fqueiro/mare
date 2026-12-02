@@ -139,6 +139,6 @@
   }
  ],
  "errors": [
-  "INE: URLError: <urlopen error timed out>"
+  "INE: ValueError: INE calendar (pt, page 4): header ['Destaques', 'Período de referência', 'Data de divulgação'] not found"
  ]
 }
