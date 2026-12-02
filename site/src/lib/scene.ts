@@ -16,7 +16,7 @@
 // story in steps (marks carry a step number; the steps play in turn when the
 // chart comes into view); a map may hold frames (one colouring per period,
 // played in turn, with a slider).
-import { area as d3area, curveMonotoneX, line as d3line } from "d3-shape";
+import { area as d3area, curveMonotoneX, curveStepAfter, line as d3line } from "d3-shape";
 import type { Lang } from "./data";
 
 export type Text = Record<Lang, string>;
@@ -44,7 +44,8 @@ export interface Label {
   at?: "end" | "start" | [number, number];
   place?: Place;
 }
-export type Place = "above" | "below" | "left" | "right" | "center";
+/** Beside the anchor; "above-start" sits above it, starting at it (a name over its bar). */
+export type Place = "above" | "below" | "left" | "right" | "center" | "above-start";
 
 interface MarkBase {
   /** The step at which the mark appears (0, the default, is there from the start). */
@@ -61,6 +62,8 @@ export interface LineMark extends MarkBase {
   dash?: boolean;
   weight?: "thin" | "normal" | "bold";
   smooth?: boolean;
+  /** A staircase: each value held until the next point (a legal age, a tax rate). */
+  stairs?: boolean;
 }
 export interface AreaMark extends MarkBase {
   type: "area";
@@ -261,7 +264,7 @@ function label(v: unknown, where: string): Label {
   const at = v.at === undefined || v.at === "end" || v.at === "start" ? (v.at as Label["at"]) : pair(v.at, `${where}.at`);
   return { text: text(v.text, `${where}.text`), at, place: opt(v, "place", (p, w) => oneOf(p, PLACES, w), where) };
 }
-const PLACES = ["above", "below", "left", "right", "center"] as const;
+const PLACES = ["above", "below", "left", "right", "center", "above-start"] as const;
 
 function mark(v: unknown, where: string, steps: number): Mark {
   if (!isObj(v)) bad(where, "must be an object");
@@ -274,12 +277,13 @@ function mark(v: unknown, where: string, steps: number): Mark {
   const common = ["type", "step", "tip"];
   switch (type) {
     case "line": {
-      onlyKeys(v, [...common, "role", "points", "label", "dash", "weight", "smooth"], where);
+      onlyKeys(v, [...common, "role", "points", "label", "dash", "weight", "smooth", "stairs"], where);
       const points = list(v.points, `${where}.points`, LIMITS.points).map((p, i) => (p === null ? null : pair(p, `${where}.points[${i}]`)));
       if (points.filter(Boolean).length < 2) bad(where, "a line needs at least two points");
       return {
         type, ...base, role: role(), points, label: opt(v, "label", label, where), dash: opt(v, "dash", bool, where),
         weight: opt(v, "weight", (s, w) => oneOf(s, ["thin", "normal", "bold"] as const, w), where), smooth: opt(v, "smooth", bool, where),
+        stairs: opt(v, "stairs", bool, where),
       };
     }
     case "area": {
@@ -467,7 +471,8 @@ function markSVG(m: Mark, c: Ctx): string {
         .defined((p) => p !== null)
         .x((p) => c.sx(p![0]))
         .y((p) => c.sy(p![1]));
-      if (m.smooth) gen.curve(curveMonotoneX);
+      if (m.stairs) gen.curve(curveStepAfter);
+      else if (m.smooth) gen.curve(curveMonotoneX);
       const d = (gen(m.points) ?? "").replace(/(\d+\.\d{2,})/g, (s) => f1(+s));
       return `<path class="sc-ln r-${m.role} w-${m.weight ?? "normal"}${m.dash ? " dash" : ""}" d="${d}"${tipAttr(m.tip, L)}/>`;
     }

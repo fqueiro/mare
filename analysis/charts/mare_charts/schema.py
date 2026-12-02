@@ -13,7 +13,7 @@ from pathlib import Path
 
 FORMAT = "mare-scene/1"
 ROLES = ("main", "accent-1", "accent-2", "accent-3", "accent-4", "context", "reference", "neutral")
-PLACES = ("above", "below", "left", "right", "center")
+PLACES = ("above", "below", "left", "right", "center", "above-start")
 LIMITS = {"marks": 400, "points": 5000, "text": 400, "steps": 8, "frames": 80, "ticks": 40, "legend": 12, "labels": 80, "bytes": 2_000_000}
 
 
@@ -161,7 +161,7 @@ def _mark(v, where, steps):
     def role():
         return _one(o.get("role"), ROLES, f"{where}.role")
     if kind == "line":
-        _only(o, (*common, "role", "points", "label", "dash", "weight", "smooth"), where)
+        _only(o, (*common, "role", "points", "label", "dash", "weight", "smooth", "stairs"), where)
         role()
         pts = _list(o.get("points"), f"{where}.points", LIMITS["points"])
         for i, p in enumerate(pts):
@@ -173,6 +173,7 @@ def _mark(v, where, steps):
         _opt(o, "dash", _bool, where)
         _opt(o, "weight", _choice(("thin", "normal", "bold")), where)
         _opt(o, "smooth", _bool, where)
+        _opt(o, "stairs", _bool, where)
     elif kind == "area":
         _only(o, (*common, "role", "x", "y0", "y1", "label"), where)
         role()

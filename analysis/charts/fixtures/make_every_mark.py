@@ -27,7 +27,7 @@ p.y(-1, 4.5, ticks=[-1, 0, 1, 2, 3, 4], title=T("% do PIB", "% of GDP"))
 p.steps(T("Base", "Baseline"), T("Alternativa", "Alternative"), T("Projecção", "Projection"))
 p.span("x", 2008, 2013, label=T("crise", "crisis"))
 p.rule("y", 0)
-p.rule("y", 3.5, role="reference", dash=True, label=T("meta de longo prazo", "long-run target"))
+p.rule("y", -0.45, role="reference", dash=True, label=T("meta de longo prazo", "long-run target"))
 p.readout_at(years)
 p.band(years, [x - 0.5 for x in a], [x + 0.5 for x in a], role="main")
 p.line(years, a, role="main", label=T("Série principal com um nome comprido", "Main series with a long name"), weight="bold", readout=(T("Principal", "Main"), v))
@@ -38,6 +38,12 @@ for y, val in ((2004, -0.6), (2012, 1.2), (2018, -0.3)):
 p.point(2016, a[16], role="accent-1", label=(T("ponto marcado", "a marked point"), "end", "above"))
 p.interval(2026, 1.0, 2026, 3.8, role="accent-3", tip=T("intervalo de 95%", "95% interval"))
 p.note(2026, 4.1, T("incerteza", "uncertainty"), role="accent-3", place="above")
+# A staircase, a value on two lines, and a note placed where it must move (a line back to its point).
+p.line([2000, 2006, 2013, 2021, 2030], [3.0, 3.25, 3.25, 3.75, 3.75], role="accent-4", stairs=True, weight="thin",
+       label=T("idade legal", "legal age"))
+p.bar(2022 - 0.4, 2022 + 0.4, 0, 1.6, role="context", value=T("+1,6\n(+0,04%)", "+1.6\n(+0.04%)"))
+p.note(2003, a[3], T("nota no meio das linhas", "a note among the lines"), role="accent-1", place="center")
+p.readout(T("Barras", "Bars"), [2004, 2012, 2018], [-0.6, 1.2, -0.3], lambda x: fmt(x, 1, sign=True), role="context")
 p.save(HERE / "every_mark.json")
 
 r = Plot(T("Barras em linhas, com valores negativos", "Bars in rows, with negative values"), source=T("Teste.", "Test."),
@@ -48,4 +54,11 @@ r.rows([T(n, n) for n in names], vals, value=lambda x: fmt(x, 1, "M€"), roles=
 r.x(-6, 15, ticks=[-5, 0, 5, 10, 15])
 r.rule("x", 0)
 r.save(HERE / "every_row.json")
-print("wrote", HERE / "every_mark.json", HERE / "every_row.json")
+
+a2 = Plot(T("Barras em linhas, com os nomes por cima", "Bars in rows, names above"), source=T("Teste.", "Test."),
+          alt=T("Barras de teste.", "Test bars."))
+a2.rows([T(n, n) for n in names], vals, value=lambda x: fmt(x, 1, "M€"), names="above")
+a2.x(-6, 15, ticks=[-5, 0, 5, 10, 15])
+a2.rule("x", 0)
+a2.save(HERE / "every_row_above.json")
+print("wrote", HERE / "every_mark.json", HERE / "every_row.json", HERE / "every_row_above.json")

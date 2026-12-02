@@ -181,8 +181,9 @@ figure.scene {
   right: calc(100% + 0.55rem);
   transform: translateY(-50%);
   text-align: right;
-  /* Category names wrap within the width scripts/scene.ts allows them. */
-  white-space: normal;
+  /* Category names wrap within the width scripts/scene.ts allows them, and keep
+     the scene's own line breaks. */
+  white-space: pre-line;
   width: max-content;
 }
 .sc-xt span {
@@ -212,8 +213,10 @@ figure.scene {
   border-radius: 2px;
   width: max-content;
   max-width: 12rem;
+  white-space: pre-line;   /* a value on two lines: "+124\n(+0,04%)" */
 }
 .sc-l[data-place="above"] { transform: translate(-50%, calc(-100% - 5px)); }
+.sc-l[data-place="above-start"] { transform: translate(0, calc(-100% - 4px)); }
 .sc-l[data-place="below"] { transform: translate(-50%, 5px); }
 .sc-l[data-place="left"] { transform: translate(calc(-100% - 7px), -50%); }
 .sc-l[data-place="right"] { transform: translate(7px, -50%); }
@@ -238,6 +241,15 @@ figure.scene {
 /* Placed by scripts/scene.ts: its left and top are the box's corner. */
 .sc-l[data-laid] {
   transform: none;
+}
+/* A moved note's line back to its point (scripts/scene.ts). */
+.sc-leader {
+  position: absolute;
+  height: 1px;
+  background: var(--ink-3);
+  opacity: 0.7;
+  transform-origin: 0 50%;
+  pointer-events: none;
 }
 .sc-dot {
   position: absolute;

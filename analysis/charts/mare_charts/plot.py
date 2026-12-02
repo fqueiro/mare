@@ -91,14 +91,16 @@ class Plot:
         self.s["marks"].append(_clean(m))
         return self
 
-    def line(self, x, y, role="main", label=None, dash=None, weight=None, smooth=None, step=None, tip=None, readout=None):
-        """A line through (x, y); None or NaN in y leaves a gap. readout=(name T, v -> T) adds it to the tap readout."""
+    def line(self, x, y, role="main", label=None, dash=None, weight=None, smooth=None, step=None, tip=None, readout=None,
+             stairs=None):
+        """A line through (x, y); None or NaN in y leaves a gap. stairs=True holds each value until the next
+        point (a legal age, a tax rate). readout=(name T, v -> T) adds it to the tap readout."""
         pts = []
         for a, b in zip(x, y, strict=True):
             ok = b is not None and not (isinstance(b, float) and math.isnan(b))
             pts.append([_finite(a, "line x"), _finite(b, "line y")] if ok else None)
         self._add({"type": "line", "role": _role(role), "points": pts, "label": _label(label), "dash": dash, "weight": weight,
-                   "smooth": smooth, "step": step, "tip": tip})
+                   "smooth": smooth, "stairs": stairs, "step": step, "tip": tip})
         if readout is not None:
             name, f = readout
             self._series(name, role, list(x), list(y), f)
@@ -151,16 +153,27 @@ class Plot:
                      value=value(v) if value else None, step=step, tip=tips[i] if tips else None)
         return self
 
-    def rows(self, labels, values, role="main", value=None, roles=None, gap=0.32, step=None, tips=None, base=0.0):
-        """Horizontal bars, one per category, top to bottom, labelled on the y axis."""
+    def rows(self, labels, values, role="main", value=None, roles=None, gap=None, step=None, tips=None, base=0.0,
+             names="axis"):
+        """Horizontal bars, one per category, top to bottom. names="axis" labels them on the y axis;
+        names="above" writes each name above its bar, which leaves a phone's width to the bars."""
         n = len(labels)
         if len(values) != n:
             raise ValueError("rows: one value per label")
-        self._axis("y", 0, n, [n - i - 0.5 for i in range(n)], labels, None, None, False)
+        if names not in ("axis", "above"):
+            raise ValueError('rows: names is "axis" or "above"')
+        gap = gap if gap is not None else (0.55 if names == "above" else 0.32)
+        if names == "axis":
+            self._axis("y", 0, n, [n - i - 0.5 for i in range(n)], labels, None, None, False)
+        else:
+            self._axis("y", 0, n, [], [], None, None, False)
         for i, v in enumerate(values):
-            top = n - i - gap / 2
+            # With names above, the bar sits low in its slot and its name in the space above it.
+            top = n - i - (gap * 0.75 if names == "above" else gap / 2)
             self.bar(base, v, top - (1 - gap), top, role=(roles[i] if roles else role), dir="right",
                      value=value(v) if value else None, step=step, tip=tips[i] if tips else None)
+            if names == "above":
+                self.note(base, top, labels[i], role="neutral", place="above-start", step=step)
         return self
 
     def grouped_columns(self, labels, series, value=None, gap=0.28, step=None):
@@ -187,6 +200,13 @@ class Plot:
         """Where a tap snaps (x values), with their labels (default: years)."""
         xs = [_finite(v, "readout x") for v in x]
         self._readout = {"x": xs, "xLabels": labels or [year(v) for v in xs], "series": []}
+        return self
+
+    def readout(self, name, x, values, fmt, role="main"):
+        """Add any series to the tap readout (bars, half a total, a series not drawn as a line):
+        its name, its values at x, and fmt(v) -> T; the x values a tap snaps to come from
+        readout_at (or, failing that, from this series)."""
+        self._series(name, role, list(x), list(values), fmt)
         return self
 
     def _series(self, name, role, x, y, f):

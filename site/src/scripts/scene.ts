@@ -26,6 +26,8 @@ function boxFor(place: string, ax: number, ay: number, w: number, h: number): Bo
       return { x: ax - w - 7, y: ay - h / 2, w, h };
     case "right":
       return { x: ax + 7, y: ay - h / 2, w, h };
+    case "above-start":
+      return { x: ax, y: ay - h - 4, w, h };
     default:
       return { x: ax - w / 2, y: ay - h / 2, w, h };
   }
@@ -36,7 +38,26 @@ const ALTERNATIVES: Record<string, string[]> = {
   left: ["left", "right", "above", "below"],
   right: ["right", "left", "above", "below"],
   center: ["center", "above", "below", "right", "left"],
+  "above-start": ["above-start", "above", "below", "right"],
 };
+
+/** A note the layout moved away from its point gets a thin line back to it. */
+const LEADER_PX = 18;
+
+function leader(host: HTMLElement, ax: number, ay: number, b: Box) {
+  const tx = Math.max(b.x, Math.min(ax, b.x + b.w)), ty = Math.max(b.y, Math.min(ay, b.y + b.h));
+  const len = Math.hypot(tx - ax, ty - ay);
+  if (len < LEADER_PX) return;
+  const marks = host.querySelector<HTMLElement>(".sc-marks");
+  if (!marks) return;
+  const el = document.createElement("span");
+  el.className = "sc-leader";
+  el.style.left = `${ax.toFixed(1)}px`;
+  el.style.top = `${ay.toFixed(1)}px`;
+  el.style.width = `${(len - 3).toFixed(1)}px`;
+  el.style.transform = `rotate(${Math.atan2(ty - ay, tx - ax).toFixed(4)}rad)`;
+  marks.prepend(el);
+}
 
 function setBox(el: HTMLElement, b: Box) {
   el.style.left = `${b.x.toFixed(1)}px`;
@@ -46,6 +67,7 @@ function setBox(el: HTMLElement, b: Box) {
 
 /** Lay out one chart's labels at its current size. */
 export function layoutScene(fig: HTMLElement) {
+  fig.querySelectorAll(".sc-leader").forEach((e) => e.remove());
   const plot = fig.querySelector<HTMLElement>(".sc-plot");
   if (plot) layoutPlot(fig, plot);
   const map = fig.querySelector<HTMLElement>(".sc-mapbox");
@@ -136,14 +158,16 @@ function layoutFree(host: HTMLElement, labels: HTMLElement[], placed: Box[], fra
   const W = host.clientWidth, H = host.clientHeight;
   for (const l of labels) {
     if (l.classList.contains("k-rule")) {
-      // A rule's label: above its line at the right end, then the left end, then below.
+      // A rule's label: above its line at the right end, then the left end, then the
+      // middle, then below at each.
       const r = l.getBoundingClientRect();
       const [w, h] = [r.width, r.height];
       const across = l.dataset.axis !== "x";
       const ax = (+l.dataset.x! / 100) * W, ay = (+l.dataset.y! / 100) * H;
+      const xs = [W - w - 4, 4, (W - w) / 2], ys = [2, H - h - 2, (H - h) / 2];
       const spots: Box[] = across
-        ? [{ x: W - w - 4, y: ay - h - 2, w, h }, { x: 4, y: ay - h - 2, w, h }, { x: W - w - 4, y: ay + 2, w, h }, { x: 4, y: ay + 2, w, h }]
-        : [{ x: ax + 5, y: 2, w, h }, { x: ax - w - 5, y: 2, w, h }, { x: ax + 5, y: H - h - 2, w, h }, { x: ax - w - 5, y: H - h - 2, w, h }];
+        ? [...xs.map((x) => ({ x, y: ay - h - 2, w, h })), ...xs.map((x) => ({ x, y: ay + 2, w, h }))]
+        : [...ys.map((y) => ({ x: ax + 5, y, w, h })), ...ys.map((y) => ({ x: ax - w - 5, y, w, h }))];
       const free = spots.find((b) => b.x >= frame.x && !placed.some((q) => overlap(q, b)));
       if (!free) l.dataset.clash = "1";
       const b = free ?? spots[0];
@@ -179,6 +203,7 @@ function layoutFree(host: HTMLElement, labels: HTMLElement[], placed: Box[], fra
     }
     setBox(l, chosen);
     placed.push(chosen);
+    if (l.classList.contains("k-note")) leader(host, ax, ay, chosen);
   }
 }
 
@@ -199,7 +224,7 @@ function thinTicks(plot: HTMLElement) {
       const px = (slot / 100) * plot.clientWidth - 6;
       for (const t of ticks) {
         t.style.maxWidth = `${Math.max(40, Math.floor(px))}px`;
-        t.style.whiteSpace = "normal";
+        t.style.whiteSpace = "pre-line";
         t.style.textAlign = "center";
       }
     }
