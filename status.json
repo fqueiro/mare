@@ -858,8 +858,9 @@
   "state": "ok"
  },
  "registered_unemployment": {
-  "last_period": "2026-09",
-  "due": "2026-12-07",
+  "last_period": "2026-10",
+  "due": "2027-01-06",
+  "changed_at": "2026-12-02T20:24:47Z",
   "state": "ok"
  },
  "registrations": {
@@ -876,7 +877,9 @@
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-02T20:22:37Z"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
