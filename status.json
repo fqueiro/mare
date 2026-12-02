@@ -222,9 +222,7 @@
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
-  "state": "error",
-  "message": "RuntimeError: HTTP 404 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012098&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-12-02T16:33:54Z"
+  "state": "ok"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
@@ -341,9 +339,7 @@
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007978&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-02T16:27:58Z"
+  "state": "ok"
  },
  "employment_expectations": {
   "changed_at": "2026-11-30T00:09:24Z",
