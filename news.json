@@ -141,8 +141,8 @@
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Porto ultrapassa Oeiras no ranking da competitividade municipal. Lisboa continua a liderar",
-   "url": "https://eco.sapo.pt/2026/12/02/porto-ultrapassa-oeiras-no-ranking-da-competitividade-municipal-lisboa-continua-a-liderar/"
+   "title": "Porto à frente de Oeiras no ranking da competitividade municipal. Lisboa continua a liderar",
+   "url": "https://eco.sapo.pt/2026/12/02/porto-frente-oeiras-no-ranking-da-competitividade-municipal-lisboa-continua-a-liderar/"
   },
   {
    "date": "2026-12-02T16:52:59Z",
@@ -341,24 +341,24 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Dormidas registaram o maior crescimento desde julho de 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
