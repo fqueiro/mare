@@ -463,9 +463,7 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-02T21:20:01Z"
+  "state": "ok"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
@@ -705,7 +703,7 @@
   "state": "ok"
  },
  "niip_gdp": {
-  "changed_at": "2026-12-02T21:26:16Z",
+  "changed_at": "2026-12-02T21:35:26Z",
   "last_period": "2026-Q3",
   "due": "2027-02-26",
   "state": "ok"
