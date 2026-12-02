@@ -10,6 +10,11 @@ dependencies = [
     "tzdata>=2026.6",
 ]
 
+[dependency-groups]
+# The chart tests on the owner's machine (scripts/test_charts.py): Playwright at the
+# version whose Chromium, Firefox and WebKit are installed there.
+charts = ["playwright==1.65.2"]
+
 [tool.uv]
 package = false
 

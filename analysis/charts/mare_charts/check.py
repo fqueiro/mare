@@ -85,9 +85,26 @@ def _shot(page, path: Path):
                     clip={"x": max(0, box["x"] - pad), "y": max(0, box["y"] - pad), "width": box["width"] + 2 * pad, "height": box["height"] + 2 * pad})
 
 
-def check(paths, out=None, widths=WIDTHS, langs=("pt", "en"), shots=True) -> list[dict]:
-    """Test every scene in paths; write report.txt and pictures to out (default: a
-    check/ folder beside the first path); return the problems found."""
+ENGINES = ("chromium", "firefox", "webkit")
+
+
+def _launch(p, engine):
+    if engine == "chromium":
+        return p.chromium.launch(args=CHROMIUM_ARGS)
+    if engine in ENGINES:
+        return getattr(p, engine).launch()
+    raise ValueError(f"engine {engine!r} is not one of {ENGINES}")
+
+
+def check(paths, out=None, widths=WIDTHS, langs=("pt", "en"), shots=True, engines=("chromium",)) -> list[dict]:
+    """Test every scene in paths in each engine; write report.txt and pictures (from
+    the first engine) to out (default: a check/ folder beside the first path); return
+    the problems found, each with its engine.
+
+    Inside the sealed environment only Chromium starts (Firefox's sandbox cannot nest
+    in Claude's), so the analyst tests there in Chromium; the owner's machine tests in
+    all three (scripts/test_charts.py), where a problem found in Firefox or WebKit
+    (Safari) alone is the drawing code's, not the scene's."""
     from playwright.sync_api import Error as BrowserError
     from playwright.sync_api import sync_playwright
 
@@ -103,47 +120,54 @@ def check(paths, out=None, widths=WIDTHS, langs=("pt", "en"), shots=True) -> lis
             validate(s, sid)
             valid.append((sid, s))
         except SceneError as e:
-            problems.append({"chart": sid, "level": "error", "what": f"the site would reject it: {e}", "width": None, "lang": None})
+            problems.append({"chart": sid, "level": "error", "what": f"the site would reject it: {e}", "width": None, "lang": None,
+                             "engine": None})
     with sync_playwright() as p:
-        browser = p.chromium.launch(args=CHROMIUM_ARGS)
-        try:
-            for w in widths:
-                page = _page(browser, w, harness)
-                for sid, s in valid:
-                    for lang in langs:
-                        try:
-                            page.evaluate("async ([s, l, id]) => { await window.renderScene(s, l, id); }", [s, lang, sid])
-                        except BrowserError as e:  # the site's own parser refused it
-                            problems.append({"chart": sid, "level": "error", "what": f"the site's renderer refused it: {e}", "width": w, "lang": lang})
-                            continue
-                        for pr in page.evaluate("window.checkScene()"):
-                            problems.append({"chart": sid, "width": w, "lang": lang, **pr})
-                        if shots and w in SHOT_WIDTHS:
-                            _shot(page, out / f"{sid}.{lang}.{w}.png")
-                            if lang == "pt":
-                                # Colours fade between themes (a map's regions in 0.45 s): wait them out.
-                                page.evaluate("document.documentElement.dataset.theme = 'dark'")
-                                page.wait_for_timeout(700)
-                                _shot(page, out / f"{sid}.{lang}.{w}.dark.png")
-                                page.evaluate("document.documentElement.dataset.theme = 'light'")
-                                page.wait_for_timeout(700)
-                page.context.close()
-        finally:
-            browser.close()
+        for engine in engines:
+            _run_engine(p, engine, engine == engines[0] and shots, valid, widths, langs, harness, out, problems, BrowserError)
     lines = []
     for sid, _, _ in scenes:
         mine = [x for x in problems if x["chart"] == sid]
         errs = [x for x in mine if x["level"] == "error"]
         lines.append(f"{sid}: {len(errs)} errors, {len(mine) - len(errs)} warnings")
         for x in mine:
-            at = f"{x['width']}px {x['lang']}" if x.get("width") else "scene"
+            at = f"{x.get('engine') or ''} {x['width']}px {x['lang']}".strip() if x.get("width") else "scene"
             other = f" / {x['other']!r}" if x.get("other") else ""
-            lines.append(f"  {x['level']:7} {at:12} {x['what']}: {x.get('text', '')!r}{other}")
-    report = "\n".join(lines) + "\n"
+            lines.append(f"  {x['level']:7} {at:21} {x['what']}: {x.get('text', '')!r}{other}")
+    report = f"engines: {', '.join(engines)}\n" + "\n".join(lines) + "\n"
     (out / "report.txt").write_text(report, encoding="utf-8")
     (out / "report.json").write_text(json.dumps(problems, ensure_ascii=False, indent=1), encoding="utf-8")
     print(report + f"pictures and report in {out}")
     return problems
+
+
+def _run_engine(p, engine, shots, valid, widths, langs, harness, out, problems, BrowserError):
+    browser = _launch(p, engine)
+    try:
+        for w in widths:
+            page = _page(browser, w, harness)
+            for sid, s in valid:
+                for lang in langs:
+                    try:
+                        page.evaluate("async ([s, l, id]) => { await window.renderScene(s, l, id); }", [s, lang, sid])
+                    except BrowserError as e:  # the site's own parser refused it
+                        problems.append({"chart": sid, "level": "error", "what": f"the site's renderer refused it: {e}", "width": w,
+                                         "lang": lang, "engine": engine})
+                        continue
+                    for pr in page.evaluate("window.checkScene()"):
+                        problems.append({"chart": sid, "width": w, "lang": lang, "engine": engine, **pr})
+                    if shots and w in SHOT_WIDTHS:
+                        _shot(page, out / f"{sid}.{lang}.{w}.png")
+                        if lang == "pt":
+                            # Colours fade between themes (a map's regions in 0.45 s): wait them out.
+                            page.evaluate("document.documentElement.dataset.theme = 'dark'")
+                            page.wait_for_timeout(700)
+                            _shot(page, out / f"{sid}.{lang}.{w}.dark.png")
+                            page.evaluate("document.documentElement.dataset.theme = 'light'")
+                            page.wait_for_timeout(700)
+            page.context.close()
+    finally:
+        browser.close()
 
 
 def preview(scene_path, png, width=390, lang="pt", theme="light"):

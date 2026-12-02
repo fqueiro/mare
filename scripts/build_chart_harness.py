@@ -14,7 +14,9 @@ the Python library, into the sealed runner's tools environment
 (analysis/runner/README.md): the harness to /home/runner/chart-harness, the
 library to the environment's site-packages. The runner reads both, never writes
 them. Run it again after any change to lib/scene.ts, scripts/scene.ts,
-styles/scene.css, the base maps or the library.
+styles/scene.css, the base maps or the library: before installing, it draws the
+reference charts (analysis/charts/fixtures) in Chromium, Firefox and WebKit
+(scripts/test_charts.py) and installs nothing if any fails.
 """
 
 import argparse
@@ -84,11 +86,22 @@ def install() -> None:
     print(f"installed in {DISTRO}: {RUNNER_HARNESS}, {SITE_PACKAGES}/mare_charts with {len(maps)} base maps")
 
 
+def test() -> None:
+    """The reference charts in Chromium, Firefox and WebKit (scripts/test_charts.py)."""
+    r = subprocess.run(["uv", "run", "--group", "charts", "python", str(ROOT / "scripts" / "test_charts.py")], cwd=ROOT,
+                       check=False)
+    if r.returncode:
+        sys.exit(f"the chart test failed (exit {r.returncode}): see ~/.local/share/mare/chart-test/report.txt")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-install", action="store_true", help="build only")
+    ap.add_argument("--no-test", action="store_true", help="skip the three-engine test of the reference charts")
     a = ap.parse_args()
     build()
+    if not a.no_test:
+        test()
     if not a.no_install:
         install()
 

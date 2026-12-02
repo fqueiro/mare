@@ -15,6 +15,7 @@ def main() -> int:
     c.add_argument("--out")
     c.add_argument("--no-shots", action="store_true")
     c.add_argument("--widths", default=",".join(map(str, WIDTHS)))
+    c.add_argument("--engines", default="chromium", help="comma-separated: chromium, firefox, webkit (default chromium)")
     p = sub.add_parser("preview", help="one picture of one chart")
     p.add_argument("scene")
     p.add_argument("png")
@@ -23,7 +24,8 @@ def main() -> int:
     p.add_argument("--theme", default="light", choices=["light", "dark"])
     a = ap.parse_args()
     if a.cmd == "check":
-        probs = check(a.paths, a.out, widths=tuple(int(w) for w in a.widths.split(",")), shots=not a.no_shots)
+        probs = check(a.paths, a.out, widths=tuple(int(w) for w in a.widths.split(",")), shots=not a.no_shots,
+                      engines=tuple(a.engines.split(",")))
         return 1 if any(x["level"] == "error" for x in probs) else 0
     preview(a.scene, a.png, a.width, a.lang, a.theme)
     return 0

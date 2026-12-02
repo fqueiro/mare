@@ -13,9 +13,8 @@ import { gsap } from "gsap";
 import { fillFor } from "../lib/scene";
 
 type Box = { x: number; y: number; w: number; h: number };
-const PAD = 2;
-const overlap = (a: Box, b: Box) =>
-  a.x < b.x + b.w - PAD && b.x < a.x + a.w - PAD && a.y < b.y + b.h - PAD && b.y < a.y + a.h - PAD;
+// Any overlap counts: the legibility test (site/harness) allows none beyond a pixel.
+const overlap = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 function boxFor(place: string, ax: number, ay: number, w: number, h: number): Box {
   switch (place) {
@@ -64,12 +63,15 @@ function layoutPlot(fig: HTMLElement, plot: HTMLElement) {
   }
   // Gutters: the y ticks' widest, and the line labels' widest (capped).
   const yt = [...plot.querySelectorAll<HTMLElement>(".sc-yt span")];
+  const figW = fig.clientWidth;
+  // Long y labels (categories in rows) wrap within 42% of a phone's width, 30% of a desk's.
+  const ylCap = Math.max(48, figW * (figW < 560 ? 0.42 : 0.3));
+  for (const s of yt) s.style.maxWidth = `${Math.floor(ylCap)}px`;
   // Set as margins directly: a custom property's change was not always applied
   // before the size below was read (Firefox), which misplaced every label.
   const gl = Math.max(0, ...yt.map((s) => s.getBoundingClientRect().width));
   plot.style.marginLeft = `${Math.ceil(gl + 12)}px`;
   const ends = labels.filter((l) => l.classList.contains("k-end"));
-  const figW = fig.clientWidth;
   if (ends.length) {
     // On a phone the labels wrap into a quarter of the width, leaving the plot room.
     const cap = Math.max(72, figW * (figW < 560 ? 0.26 : 0.36));
@@ -133,8 +135,24 @@ function layoutPlot(fig: HTMLElement, plot: HTMLElement) {
 function layoutFree(host: HTMLElement, labels: HTMLElement[], placed: Box[], frame: Box) {
   const W = host.clientWidth, H = host.clientHeight;
   for (const l of labels) {
-    if (l.classList.contains("k-rule") || l.classList.contains("k-span")) {
-      // Rule and span labels keep their CSS place; their box still counts.
+    if (l.classList.contains("k-rule")) {
+      // A rule's label: above its line at the right end, then the left end, then below.
+      const r = l.getBoundingClientRect();
+      const [w, h] = [r.width, r.height];
+      const across = l.dataset.axis !== "x";
+      const ax = (+l.dataset.x! / 100) * W, ay = (+l.dataset.y! / 100) * H;
+      const spots: Box[] = across
+        ? [{ x: W - w - 4, y: ay - h - 2, w, h }, { x: 4, y: ay - h - 2, w, h }, { x: W - w - 4, y: ay + 2, w, h }, { x: 4, y: ay + 2, w, h }]
+        : [{ x: ax + 5, y: 2, w, h }, { x: ax - w - 5, y: 2, w, h }, { x: ax + 5, y: H - h - 2, w, h }, { x: ax - w - 5, y: H - h - 2, w, h }];
+      const free = spots.find((b) => b.x >= frame.x && !placed.some((q) => overlap(q, b)));
+      if (!free) l.dataset.clash = "1";
+      const b = free ?? spots[0];
+      setBox(l, b);
+      placed.push(b);
+      continue;
+    }
+    if (l.classList.contains("k-span")) {
+      // A span's label keeps its CSS place, inside the span's top; its box still counts.
       const r = l.getBoundingClientRect(), hr = host.getBoundingClientRect();
       const b = { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height };
       if (placed.some((p) => overlap(p, b))) l.dataset.clash = "1";
@@ -164,10 +182,29 @@ function layoutFree(host: HTMLElement, labels: HTMLElement[], placed: Box[], fra
   }
 }
 
-/** Hide every other x tick (then two of three...) until none collide. */
+/** Numbers and years: hide every other x tick (then two of three...) until none
+ *  collide. Category names are never hidden: each wraps within its slot, and the
+ *  legibility test reports any that still collide. */
 function thinTicks(plot: HTMLElement) {
   const ticks = [...plot.querySelectorAll<HTMLElement>(".sc-xt span")];
-  ticks.forEach((t) => delete t.dataset.thinned);
+  ticks.forEach((t) => {
+    delete t.dataset.thinned;
+    t.style.maxWidth = "";
+    t.style.whiteSpace = "";
+  });
+  if (ticks.some((t) => /\p{L}{2}/u.test(t.textContent ?? ""))) {
+    const xs = ticks.map((t) => parseFloat(t.style.left));
+    const slot = Math.min(...xs.slice(1).map((x, i) => x - xs[i]), Infinity);
+    if (Number.isFinite(slot)) {
+      const px = (slot / 100) * plot.clientWidth - 6;
+      for (const t of ticks) {
+        t.style.maxWidth = `${Math.max(40, Math.floor(px))}px`;
+        t.style.whiteSpace = "normal";
+        t.style.textAlign = "center";
+      }
+    }
+    return;
+  }
   for (let every = 1; every <= ticks.length; every++) {
     ticks.forEach((t, i) => (i % every === 0 ? delete t.dataset.thinned : (t.dataset.thinned = "1")));
     const shown = ticks.filter((t) => !t.dataset.thinned).map((t) => t.getBoundingClientRect());

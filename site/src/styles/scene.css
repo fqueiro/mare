@@ -181,6 +181,9 @@ figure.scene {
   right: calc(100% + 0.55rem);
   transform: translateY(-50%);
   text-align: right;
+  /* Category names wrap within the width scripts/scene.ts allows them. */
+  white-space: normal;
+  width: max-content;
 }
 .sc-xt span {
   top: calc(100% + 0.5rem);
