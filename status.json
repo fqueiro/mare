@@ -59,8 +59,9 @@
   "state": "ok"
  },
  "ca_gdp": {
-  "last_period": "2026-Q2",
-  "due": "2027-01-08",
+  "last_period": "2026-Q3",
+  "due": "2027-04-10",
+  "changed_at": "2026-12-02T21:09:08Z",
   "state": "ok"
  },
  "car_registrations": {
@@ -241,9 +242,9 @@
   "state": "ok"
  },
  "ecb_dfr": {
+  "changed_at": "2026-12-02T20:37:42Z",
   "last_period": "2026-12-01",
   "due": "2026-12-12",
-  "changed_at": "2026-12-02T20:37:42Z",
   "state": "ok"
  },
  "edu_low_2534": {
@@ -418,8 +419,9 @@
   "state": "ok"
  },
  "gdp_nominal_q": {
-  "last_period": "2026-Q2",
-  "due": "2027-01-08",
+  "last_period": "2026-Q3",
+  "due": "2027-04-10",
+  "changed_at": "2026-12-02T21:07:05Z",
   "state": "ok"
  },
  "gdp_pps": {
@@ -701,9 +703,9 @@
   "state": "ok"
  },
  "niip_gdp": {
+  "changed_at": "2026-12-02T20:37:50Z",
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "changed_at": "2026-12-02T20:37:50Z",
   "state": "ok"
  },
  "no_family_doctor": {
@@ -863,7 +865,9 @@
   "changed_at": "2026-12-02T20:24:47Z",
   "last_period": "2026-10",
   "due": "2027-01-06",
-  "state": "ok"
+  "state": "error",
+  "message": "ValueError: registered_unemployment: latest period went back from 2026-10 to 2026-09",
+  "since": "2026-12-02T21:03:58Z"
  },
  "registrations": {
   "changed_at": "2026-11-30T00:07:13Z",
