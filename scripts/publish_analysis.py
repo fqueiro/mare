@@ -5,8 +5,10 @@
         [--checked-in-sandbox]
 
 The piece folder is the analysis's working folder (analysis/method.md), which must
-hold piece.md, piece.en.md, charts/, charts/en/, check_piece.py and
-check_piece_en.py. The script
+hold piece.md, piece.en.md, the charts they show, check_piece.py and
+check_piece_en.py. A chart is a scene, charts/<name>.json, shown by both pieces
+(analysis/charts/README.md), or an image the owner approved as an exception,
+charts/<file>.png in Portuguese and charts/en/<file>.png in English. The script
 
 1. runs check_piece.py and check_piece_en.py in the folder, with Python in
    isolated mode, and refuses to publish if either fails. With
@@ -20,9 +22,10 @@ check_piece_en.py. The script
    stricter than it wherever the two could differ, since a piece the build
    rejects stops the whole site updating: a "# " title line first, equal to the
    title given, and no other top-level heading; no raw HTML; every link https;
-   every image one of the folder's charts, charts/<file>.png in Portuguese and
-   charts/en/<file>.png in English, the two pieces showing the same charts in
-   the same order; no task-list boxes;
+   every image one of the folder's charts, the two pieces showing the same
+   charts in the same order; a scene alone in its paragraph and accepted by the
+   format's rules (analysis/charts/mare_charts/schema.py, which mirrors the
+   site's); no task-list boxes;
 3. copies piece.md (as piece.pt.md), piece.en.md and the charts the pieces show,
    and nothing else, into <data>/analyses/<slug>/, writes meta.json there, and
    prints what it wrote. data/, archive/, the scripts and the research copies
@@ -47,6 +50,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis" / "charts"))
+from mare_charts.schema import SceneError, validate  # the repository's own library
+
 OUT = Path.home() / ".local" / "share" / "mare"
 REPO = "fqueiro/mare"
 LISBON = ZoneInfo("Europe/Lisbon")
@@ -58,6 +64,8 @@ PREFIX = {"pt": "charts/", "en": "charts/en/"}
 # The same patterns as site/src/lib/analyses.ts.
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 CHART = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*\.png")
+SCENE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*\.json")
+ALONE = re.compile(r"[ \t]*!\[[^\]\n]*\]\(\s*charts/[A-Za-z0-9_-]+\.json\s*\)[ \t]*")
 # Characters XML does not allow: the site's feeds would refuse a title or dek holding one.
 NOT_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff￾￿]")
 
@@ -151,9 +159,12 @@ def check_piece(text: str, lang: str, title: str, folder: Path) -> tuple[list[st
             if not https(target):
                 problems.append(f"{where}: a link that is not https: {target!r}")
             continue
+        if target.endswith(".json"):
+            problems += scene_problems(text, d.start(), target, where, folder, charts)
+            continue
         file = target[len(PREFIX[lang]):]
         if not target.startswith(PREFIX[lang]) or not CHART.fullmatch(file):
-            problems.append(f"{where}: an image must be {PREFIX[lang]}<file>.png, not {target!r}")
+            problems.append(f"{where}: an image must be charts/<name>.json or {PREFIX[lang]}<file>.png, not {target!r}")
         elif not (folder / PREFIX[lang] / file).is_file():
             problems.append(f"{where}: {target} is missing from the folder")
         elif not png(folder / PREFIX[lang] / file):
@@ -163,6 +174,28 @@ def check_piece(text: str, lang: str, title: str, folder: Path) -> tuple[list[st
         else:
             charts.append(file)
     return problems, charts
+
+
+def scene_problems(text: str, at: int, target: str, where: str, folder: Path, charts: list[str]) -> list[str]:
+    """A scene chart: charts/<name>.json, alone in its paragraph, present, accepted by the format's rules."""
+    file = target[len("charts/"):]
+    if not target.startswith("charts/") or not SCENE.fullmatch(file):
+        return [f"{where}: a native chart must be charts/<name>.json, not {target!r}"]
+    lines = text.split("\n")
+    n = line_of(text, at) - 1
+    if not ALONE.fullmatch(lines[n]) or (n > 0 and lines[n - 1].strip()) or (n + 1 < len(lines) and lines[n + 1].strip()):
+        return [f"{where}: {target} must stand alone in its paragraph, with blank lines around it"]
+    path = folder / "charts" / file
+    if not path.is_file():
+        return [f"{where}: {target} is missing from the folder"]
+    if file in charts:
+        return [f"{where}: {target} is shown twice"]
+    try:
+        validate(json.loads(path.read_text(encoding="utf-8")), target)
+    except (json.JSONDecodeError, SceneError) as e:
+        return [f"{where}: the site would reject {target}: {e}"]
+    charts.append(file)
+    return []
 
 
 def png(path: Path) -> bool:
@@ -221,9 +254,6 @@ def main() -> None:
     for need in [*SOURCE.values(), *([] if a.checked_in_sandbox else CHECK.values())]:
         if not (folder / need).is_file():
             problems.append(f"{folder / need} is missing")
-    for need in PREFIX.values():
-        if not (folder / need).is_dir():
-            problems.append(f"{folder / need} is missing")
     if not (a.data / "status.json").is_file():
         problems.append(f"{a.data} has no status.json: it is not the data branch's folder")
     if problems:
@@ -261,15 +291,20 @@ def main() -> None:
         if not a.replace:
             sys.exit(f"refused: {dest} exists; give --replace to publish over it")
         shutil.rmtree(dest)
-    (dest / "charts" / "en").mkdir(parents=True)
     written = []
     for lang in LANGS:
         target = dest / f"piece.{lang}.md"
+        target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(folder / SOURCE[lang], target)
         written.append(target)
         for c in charts[lang]:
-            target = dest / PREFIX[lang] / c
-            shutil.copyfile(folder / PREFIX[lang] / c, target)
+            # A scene holds both languages: copied once, from charts/.
+            sub = "charts/" if SCENE.fullmatch(c) else PREFIX[lang]
+            target = dest / sub / c
+            if target.exists():
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(folder / sub / c, target)
             written.append(target)
     meta = {"slug": a.slug, "date": a.date, "title": title, "dek": dek, "charts": charts["pt"]}
     target = dest / "meta.json"
