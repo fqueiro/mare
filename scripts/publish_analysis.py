@@ -287,9 +287,15 @@ def main() -> None:
             sys.exit(f"{a.data} is not a git checkout of the data branch")
         git(a.data, "pull", "-q", "--rebase")
     dest = a.data / "analyses" / a.slug
+    # When it was first published, which orders two pieces of one day on the site: a
+    # republication keeps the original time, so correcting a piece does not move it.
+    published = datetime.now(LISBON).isoformat(timespec="seconds")
     if dest.exists():
         if not a.replace:
             sys.exit(f"refused: {dest} exists; give --replace to publish over it")
+        old = dest / "meta.json"
+        if old.is_file():
+            published = json.loads(old.read_text(encoding="utf-8")).get("published") or published
         shutil.rmtree(dest)
     written = []
     for lang in LANGS:
@@ -306,7 +312,7 @@ def main() -> None:
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(folder / sub / c, target)
             written.append(target)
-    meta = {"slug": a.slug, "date": a.date, "title": title, "dek": dek, "charts": charts["pt"]}
+    meta = {"slug": a.slug, "date": a.date, "published": published, "title": title, "dek": dek, "charts": charts["pt"]}
     target = dest / "meta.json"
     target.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     written.append(target)

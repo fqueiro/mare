@@ -2,7 +2,7 @@
 // owner has approved a piece, scripts/publish_analysis.py writes its folder
 // into the data branch:
 //
-//   analyses/<slug>/meta.json     slug, date, title and dek in each language, chart file names
+//   analyses/<slug>/meta.json     slug, date, when first published, title and dek in each language, chart file names
 //   analyses/<slug>/piece.pt.md   the piece, beginning with its "# " title line;
 //                                 charts as ![Gráfico n](charts/<name>.json)
 //   analyses/<slug>/piece.en.md   the English translation, with the same charts
@@ -41,6 +41,8 @@ export interface Analysis {
   slug: string;
   /** YYYY-MM-DD, the day it was published. */
   date: string;
+  /** When it was first published (ISO 8601 with offset), which orders two pieces of one day; "" if unknown. */
+  published: string;
   title: Record<Lang, string>;
   /** One or two sentences for the archive, the front page and the feeds. */
   dek: Record<Lang, string>;
@@ -319,6 +321,14 @@ function readAnalysis(dir: string, name: string): Analysis {
   const slug = str(m.slug, `${metaFile}: slug`);
   if (slug !== name) fail(metaFile, `slug ${JSON.stringify(slug)} does not match the folder's name`);
   const date = calendarDate(m.date, `${metaFile}: date`);
+  let published = "";
+  if (m.published !== undefined) {
+    published = str(m.published, `${metaFile}: published`);
+    const t = Date.parse(published);
+    if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/.test(published) || Number.isNaN(t))
+      fail(metaFile, `published ${JSON.stringify(published)} is not a time like 2026-12-02T20:04:31+00:00`);
+    published = new Date(t).toISOString();
+  }
   const title = perLang(m.title, `${metaFile}: title`);
   const dek = perLang(m.dek, `${metaFile}: dek`);
   const charts = arr(m.charts, `${metaFile}: charts`).map((c, i) => {
@@ -358,7 +368,7 @@ function readAnalysis(dir: string, name: string): Analysis {
     if (!fs.existsSync(f)) fail(f, "is missing");
     html[l] = renderPiece(fs.readFileSync(f, "utf8"), f, l, slug, charts, dir, scenes);
   }
-  return { slug, date, title, dek, charts, scenes, html, dir };
+  return { slug, date, published, title, dek, charts, scenes, html, dir };
 }
 
 let cache: Analysis[] | null = null;
@@ -377,7 +387,8 @@ export function allAnalyses(): Analysis[] {
     if (!SLUG.test(name)) throw new Malformed(`${d}: a piece's folder name must be lower-case letters, digits and hyphens`);
     out.push(readAnalysis(d, name));
   }
-  return (cache = out.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug)));
+  // Newest first: by day, then, for two of one day, by the time each was first published.
+  return (cache = out.sort((a, b) => b.date.localeCompare(a.date) || b.published.localeCompare(a.published) || a.slug.localeCompare(b.slug)));
 }
 
 /** The piece pages' static paths, each with the analyses either side (newest first:
