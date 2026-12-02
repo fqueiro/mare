@@ -1,0 +1,392 @@
+/* The analyses' native charts (lib/scene.ts writes them, scripts/scene.ts lays
+   out their labels, animates them and answers taps). Every colour is one of the
+   site's tokens, through a mark's role, so the charts hold in both themes.
+   Global: the piece's body is set as HTML. */
+
+figure.scene {
+  margin: 2.4em 0;
+  font-size: 1rem;
+}
+@media (min-width: 1100px) {
+  figure.scene {
+    margin-inline: -3.5rem;
+  }
+}
+
+/* Roles: the colour a mark takes, as --c. */
+.scene .r-main { --c: var(--azul); }
+.scene .r-accent-1 { --c: var(--coral); }
+.scene .r-accent-2 { --c: var(--sea); }
+.scene .r-accent-3 { --c: var(--sun); }
+.scene .r-accent-4 { --c: var(--ink-2); }
+.scene .r-context { --c: var(--ink-3); }
+.scene .r-reference { --c: var(--ink); }
+.scene .r-neutral { --c: var(--ink-2); }
+
+.sc-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 0.9rem;
+}
+.sc-title {
+  font-family: var(--f-display);
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 0, "WONK" 0;
+  font-size: var(--step-1);
+  font-weight: 480;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.sc-sub {
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+.sc-src {
+  margin-top: 0.7rem;
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+
+/* Steps: one button a step; a step's marks are shown up to the one pressed. */
+.sc-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+.sc-steps button {
+  font: 500 0.74rem/1.3 var(--f-mono);
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+.sc-steps button b {
+  font-weight: 700;
+  color: var(--azul);
+  margin-right: 0.2em;
+}
+.sc-steps button[aria-pressed="false"] {
+  opacity: 0.5;
+}
+.sc-steps button.now {
+  border-color: var(--azul);
+}
+
+/* ---------------------------------------------------------------- plots */
+
+.sc-frame {
+  position: relative;
+}
+.sc-ytitle {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+  margin: 0 0 0.6rem;
+}
+.sc-xtitle {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+  text-align: right;
+  margin-top: 0.2rem;
+}
+.sc-plot {
+  position: relative;
+  aspect-ratio: 1 / var(--ar-desk);
+  /* The gutters: y ticks on the left, line labels on the right; scripts/scene.ts
+     sizes both to their labels. */
+  margin: 0.3rem var(--sc-gr, 0.6rem) 1.9rem var(--sc-gl, 2.8rem);
+  touch-action: pan-y;
+}
+.sc-plot[data-endlabels] {
+  --sc-gr: 7.5rem;
+}
+@media (max-width: 520px) {
+  .sc-plot {
+    aspect-ratio: 1 / var(--ar-phone);
+  }
+}
+.sc-base,
+.sc-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  /* Marks beyond the axes stop at the plot's edge. */
+  clip-path: inset(-1% -0.6% -1% -0.6%);
+}
+.sc-grid {
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 2 3;
+}
+.sc-ln {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2.2;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.sc-ln.w-thin { stroke-width: 1.2; }
+.sc-ln.w-bold { stroke-width: 3; }
+.sc-ln.dash { stroke-dasharray: 6 4; }
+.sc-ln.r-context { opacity: 0.5; }
+.sc-ln.r-reference { opacity: 0.8; }
+.sc-area {
+  fill: var(--c);
+  fill-opacity: 0.16;
+  stroke: none;
+}
+.sc-bar {
+  fill: var(--c);
+}
+.sc-bar.r-context { fill-opacity: 0.45; }
+.sc-int {
+  stroke: var(--c);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.sc-rule {
+  stroke: var(--c);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+.sc-rule.dash { stroke-dasharray: 5 4; }
+.sc-span {
+  fill: var(--ink);
+  opacity: 0.06;
+}
+.sc-yt span,
+.sc-xt span {
+  position: absolute;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.sc-yt span {
+  right: calc(100% + 0.55rem);
+  transform: translateY(-50%);
+  text-align: right;
+}
+.sc-xt span {
+  top: calc(100% + 0.5rem);
+  transform: translateX(-50%);
+}
+.sc-xt span[data-thinned] {
+  visibility: hidden;
+}
+
+/* Labels: at their anchor, beside it as data-place says; scripts/scene.ts
+   moves them apart and into the frame. */
+.sc-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.sc-l {
+  position: absolute;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  color: color-mix(in oklab, var(--c) 72%, var(--ink));
+  background: color-mix(in oklab, var(--paper) 84%, transparent);
+  padding: 0 0.25em;
+  border-radius: 2px;
+  width: max-content;
+  max-width: 12rem;
+}
+.sc-l[data-place="above"] { transform: translate(-50%, calc(-100% - 5px)); }
+.sc-l[data-place="below"] { transform: translate(-50%, 5px); }
+.sc-l[data-place="left"] { transform: translate(calc(-100% - 7px), -50%); }
+.sc-l[data-place="right"] { transform: translate(7px, -50%); }
+.sc-l[data-place="center"] { transform: translate(-50%, -50%); }
+.sc-l.k-end {
+  font-weight: 600;
+}
+.sc-l.k-value {
+  color: var(--ink);
+  font-weight: 600;
+}
+.sc-l.k-rule {
+  transform: translate(-100%, calc(-100% - 2px));
+}
+.sc-l.k-rule[data-axis="x"] {
+  transform: translate(5px, 2px);
+}
+.sc-l.k-span {
+  color: var(--ink-3);
+  transform: translate(5px, 3px);
+}
+/* Placed by scripts/scene.ts: its left and top are the box's corner. */
+.sc-l[data-laid] {
+  transform: none;
+}
+.sc-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--c);
+  box-shadow: 0 0 0 2px var(--paper);
+}
+.sc-dot.s-s { width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; }
+.sc-dot.s-l { width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+.sc-cap {
+  position: absolute;
+  background: var(--c);
+}
+.sc-cap.v { width: 10px; height: 2px; transform: translate(-50%, -50%); }
+.sc-cap.h { width: 2px; height: 10px; transform: translate(-50%, -50%); }
+
+/* A step not yet shown. */
+.scene [data-step].sc-off {
+  opacity: 0;
+}
+
+/* Taps and pointers: a rule and a box of values (plots), a box (maps, bars). */
+.sc-hover {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.scene .hovering > .sc-hover,
+.scene .hovering .sc-hover {
+  opacity: 1;
+}
+.sc-hover .rule {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ink);
+  opacity: 0.35;
+}
+.sc-hover .tip {
+  position: absolute;
+  top: 0;
+  max-width: min(18rem, 80vw);
+  padding: 0.5rem 0.65rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.sc-hover .tip p {
+  margin: 0;
+  white-space: nowrap;
+}
+.sc-hover .tip .x {
+  color: var(--ink-3);
+}
+.sc-hover .tip i {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  margin-right: 0.4em;
+  background: var(--c);
+}
+
+/* ---------------------------------------------------------------- maps */
+
+.sc-mapbox {
+  position: relative;
+  width: 100%;
+  max-width: 40rem;
+  margin-inline: auto;
+}
+.sc-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.sc-rg {
+  stroke: var(--paper);
+  stroke-width: 0.7;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  transition: fill 0.45s;
+}
+.sc-rg:hover,
+.sc-rg.near {
+  stroke: var(--ink);
+  stroke-width: 1.4;
+}
+.sc-inset {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 3 3;
+}
+.sc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  color: var(--ink-2);
+}
+.sc-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.sc-legend i {
+  display: inline-block;
+  width: 1.1rem;
+  height: 0.75rem;
+  border-radius: 2px;
+}
+.sc-play {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--ink-2);
+}
+.sc-play button {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+  color: var(--azul);
+  cursor: pointer;
+}
+.sc-play input {
+  flex: 1;
+  accent-color: var(--azul);
+}
+.sc-play output {
+  min-width: 4.5rem;
+  font-weight: 600;
+  color: var(--ink);
+}

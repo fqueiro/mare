@@ -2,9 +2,12 @@
 // One weekly analysis in full, set for long reading in one column: the date,
 // title and standfirst from meta.json, the credit line, the piece's body
 // (rendered and checked in lib/analyses.ts, which explains why set:html is safe
-// there), and links to the analyses either side. The charts are PNGs on white,
-// so each sits in a white frame that also holds in the dark theme. Used by
+// there), and links to the analyses either side. Native charts are drawn in the
+// page (lib/scene.ts, styles/scene.css) and laid out, animated and answer taps
+// through scripts/scene.ts; a chart approved as an image is a PNG on white, so
+// it sits in a white frame that also holds in the dark theme. Used by
 // pages/analises/[slug].astro and pages/en/analyses/[slug].astro.
+import "../styles/scene.css";
 import Base from "../layouts/Base.astro";
 import { ANALYSES, APATHS, piecePath, type Analysis } from "../lib/analyses";
 import { base, other } from "../lib/briefings";
@@ -60,6 +63,9 @@ const S = ANALYSES[lang];
     }
   </main>
   <Footer lang={lang} />
+  <script>
+    import "../scripts/scene";
+  </script>
 </Base>
 
 <style>
@@ -205,8 +211,9 @@ const S = ANALYSES[lang];
     text-align: left;
   }
 
-  /* A chart: the PNG is drawn on white, so it sits in a white frame in both
-     themes, with a hairline in the light one and none needed in the dark. */
+  /* A chart approved as an image: the PNG is drawn on white, so it sits in a
+     white frame in both themes, with a hairline in the light one and none
+     needed in the dark. Native charts: styles/scene.css. */
   .p-body :global(figure.chart) {
     margin: 2.2em 0;
     padding: clamp(6px, 1.4vw, 14px);

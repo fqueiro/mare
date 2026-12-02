@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maré chart harness</title>
+    <script>
+      // The layout script must not start the site's own pass: the harness drives it.
+      window.__sceneHarness = true;
+      var t = new URLSearchParams(location.search).get("theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    </script>
+    <script type="module" src="./entry.ts"></script>
+  </head>
+  <body>
+    <main class="wrap">
+      <article class="piece">
+        <div class="p-body" id="root"></div>
+      </article>
+    </main>
+  </body>
+</html>

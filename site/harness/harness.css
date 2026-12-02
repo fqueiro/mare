@@ -1,0 +1,16 @@
+/* The analysis page's column (components/AnalysisPiece.astro), as far as a chart sees it. */
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+.wrap {
+  padding-inline: var(--gutter);
+}
+.piece {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+.p-body {
+  padding-block: 24px;
+}

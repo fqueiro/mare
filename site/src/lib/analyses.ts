@@ -4,14 +4,18 @@
 //
 //   analyses/<slug>/meta.json     slug, date, title and dek in each language, chart file names
 //   analyses/<slug>/piece.pt.md   the piece, beginning with its "# " title line;
-//                                 images as ![Gráfico n](charts/<file>.png)
-//   analyses/<slug>/piece.en.md   the English translation; images as ![Chart n](charts/en/<file>.png)
-//   analyses/<slug>/charts/<file>.png, charts/en/<file>.png
+//                                 charts as ![Gráfico n](charts/<name>.json)
+//   analyses/<slug>/piece.en.md   the English translation, with the same charts
+//   analyses/<slug>/charts/<name>.json   a native chart: a scene, both languages in one file (lib/scene.ts)
+//   analyses/<slug>/charts/<file>.png, charts/en/<file>.png   a chart the scenes cannot draw, an
+//                                 image the owner approved as an exception; in the pieces as
+//                                 ![Gráfico n](charts/<file>.png) and ![Chart n](charts/en/<file>.png)
 //
 // The archive pages and the feeds read every piece; the front page leads with
 // the newest for LEAD_DAYS days. A missing field or file, raw HTML, a link that
-// is not https or an image that is not one of the piece's charts stops the
-// build with a message naming the file: a published piece is never skipped.
+// is not https, a chart that is not one of the piece's or a scene the format
+// rejects stops the build with a message naming the file: a published piece is
+// never skipped.
 //
 // The Markdown is parsed at build time by satteri, the parser behind Astro's
 // own Markdown support (a dependency of astro, pinned in package-lock.json).
@@ -26,6 +30,12 @@ import { hastToHtml, markdownToHast } from "satteri";
 import { arr, base, FEED_ITEMS, htmlEscape, obj, perLang, str, xmlEscape } from "./briefings";
 import { load, type Lang } from "./data";
 import { lisbonDay } from "./format";
+import { parseScene, sceneHTML, SceneError, type MapGeo, type Scene } from "./scene";
+
+// The base maps the scenes' maps draw on (src/data/maps, made by scripts/maps/make_maps.py).
+const MAP_FILES = import.meta.glob("../data/maps/*.json", { eager: true, import: "default" }) as Record<string, MapGeo>;
+const MAPS = new Map(Object.values(MAP_FILES).map((m) => [m.id, m]));
+const baseMap = (id: string) => MAPS.get(id) ?? null;
 
 export interface Analysis {
   slug: string;
@@ -34,8 +44,10 @@ export interface Analysis {
   title: Record<Lang, string>;
   /** One or two sentences for the archive, the front page and the feeds. */
   dek: Record<Lang, string>;
-  /** The charts' file names, as in meta.json: "1_idade_legal.png". */
+  /** The charts' file names, as in meta.json: "saldo.json" (a scene) or "1_idade_legal.png" (an image). */
   charts: string[];
+  /** The scenes among them, by name ("saldo"), checked. */
+  scenes: Record<string, Scene>;
   /** The piece's body as HTML, without its title line (renderPiece). */
   html: Record<Lang, string>;
   /** The piece's folder in the data branch. */
@@ -52,6 +64,7 @@ function fail(where: string, msg: string): never {
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const CHART = /^[A-Za-z0-9][A-Za-z0-9_-]*\.png$/;
+const SCENE = /^[A-Za-z0-9][A-Za-z0-9_-]*\.json$/;
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 // ------------------------------------------------------------------ paths and text
@@ -199,15 +212,19 @@ function httpsUrl(v: unknown, where: string): string {
 /**
  * A piece's Markdown as HTML, without its "# " title line, which must come
  * first (the page shows meta.json's title). Images must be the piece's charts,
- * charts/<file>.png in Portuguese and charts/en/<file>.png in English, listed in
- * meta.json; they point to where the site serves them, with their pixel size,
- * and one standing alone becomes a framed figure that links to the full-size
- * image. The piece's own links must be https and open in a new tab, as
+ * listed in meta.json. A scene, charts/<name>.json in both languages, stands
+ * alone in its paragraph and becomes the chart itself (lib/scene.ts writes it,
+ * escaping every text). An image, charts/<file>.png in Portuguese and
+ * charts/en/<file>.png in English, points to where the site serves it, with its
+ * pixel size, and one standing alone becomes a framed figure that links to the
+ * full-size image. The piece's own links must be https and open in a new tab, as
  * the briefing's sources do. The last section headed "Fontes" / "Sources" is
  * wrapped in <section class="p-sources">, to be set smaller.
  */
-function renderPiece(src: string, file: string, lang: Lang, slug: string, charts: string[], dir: string): string {
+function renderPiece(src: string, file: string, lang: Lang, slug: string, charts: string[], dir: string, scenes: Record<string, Scene>): string {
   const prefix = lang === "pt" ? "charts/" : "charts/en/";
+  const SLOT = (name: string) => `<figure class="scene-slot" data-scene="${name}"></figure>`;
+  const placed = new Set<string>();
   const at = (n: HNode) => (n.position ? `${file}, line ${n.position.start.line}` : file);
   const tree = markdownToHast(src, { features: FEATURES }) as unknown as HNode;
   const top = tree.children ?? [];
@@ -230,6 +247,8 @@ function renderPiece(src: string, file: string, lang: Lang, slug: string, charts
       props.rel = ["noopener", "nofollow"];
       props.target = "_blank";
     }
+    if (tag === "img" && typeof props.src === "string" && props.src.endsWith(".json"))
+      fail(at(n), `the chart ${props.src} must stand alone in its paragraph`);
     if (tag === "img") {
       const s = typeof props.src === "string" ? props.src : "";
       const name = s.slice(prefix.length);
@@ -238,6 +257,18 @@ function renderPiece(src: string, file: string, lang: Lang, slug: string, charts
       if (!charts.includes(name)) fail(at(n), `${prefix}${name} is not among meta.json's charts`);
       const { width, height } = pngSize(chartSource(dir, lang, name));
       Object.assign(props, { src: `${base}${chartPath(lang, slug, name)}`, width, height, loading: "lazy", decoding: "async" });
+    }
+    // A scene standing alone in its paragraph: a slot, filled with the chart below.
+    if (tag === "p") {
+      const real = (n.children ?? []).filter((k) => !blank(k));
+      const src = real.length === 1 && real[0].tagName === "img" ? real[0].properties?.src : undefined;
+      if (typeof src === "string" && src.endsWith(".json")) {
+        const name = src.startsWith("charts/") ? src.slice("charts/".length) : "";
+        if (!SCENE.test(name)) fail(at(n), `a native chart must be charts/<name>.json, not ${JSON.stringify(src)}`);
+        if (!charts.includes(name)) fail(at(n), `charts/${name} is not among meta.json's charts`);
+        placed.add(name);
+        return el("figure", { className: ["scene-slot"], dataScene: name.slice(0, -".json".length) }, []);
+      }
     }
     const kids = (n.children ?? []).map(build);
     const solid = kids.filter((k) => !blank(k));
@@ -254,7 +285,14 @@ function renderPiece(src: string, file: string, lang: Lang, slug: string, charts
   let i = body.length - 1;
   while (i >= 0 && !(body[i].tagName === "h2" && textOf(body[i]).trim() === label)) i--;
   const out = i < 0 ? body : [...body.slice(0, i), el("section", { className: ["p-sources"] }, body.slice(i))];
-  return hastToHtml({ type: "root", children: out } as never);
+  let html = hastToHtml({ type: "root", children: out } as never);
+  for (const name of placed) {
+    const id = name.slice(0, -".json".length);
+    const slot = SLOT(id);
+    if (!html.includes(slot)) fail(file, `the chart ${name} lost its place in the rendered HTML`);
+    html = html.split(slot).join(sceneHTML(scenes[id], lang, id, baseMap));
+  }
+  return html;
 }
 
 // ------------------------------------------------------------------ reading
@@ -285,23 +323,42 @@ function readAnalysis(dir: string, name: string): Analysis {
   const dek = perLang(m.dek, `${metaFile}: dek`);
   const charts = arr(m.charts, `${metaFile}: charts`).map((c, i) => {
     const s = str(c, `${metaFile}: charts[${i}]`);
-    if (!CHART.test(s)) fail(metaFile, `charts[${i}] ${JSON.stringify(s)} must be a file name ending in .png`);
+    if (!CHART.test(s) && !SCENE.test(s)) fail(metaFile, `charts[${i}] ${JSON.stringify(s)} must be a file name ending in .json or .png`);
     return s;
   });
   if (new Set(charts).size !== charts.length) fail(metaFile, "charts lists a file twice");
-  for (const l of LANGS)
-    for (const c of charts) {
+  const scenes: Record<string, Scene> = {};
+  for (const c of charts) {
+    if (SCENE.test(c)) {
+      const f = path.join(dir, "charts", c);
+      if (!fs.existsSync(f)) fail(f, "is missing (listed in meta.json's charts)");
+      let raw: unknown;
+      try {
+        raw = JSON.parse(fs.readFileSync(f, "utf8"));
+      } catch (e) {
+        fail(f, `not valid JSON (${(e as Error).message})`);
+      }
+      try {
+        scenes[c.slice(0, -".json".length)] = parseScene(raw, f, baseMap);
+      } catch (e) {
+        if (e instanceof SceneError) fail(f, e.message);
+        throw e;
+      }
+      continue;
+    }
+    for (const l of LANGS) {
       const f = chartSource(dir, l, c);
       if (!fs.existsSync(f)) fail(f, "is missing (listed in meta.json's charts)");
       pngSize(f);
     }
+  }
   const html = {} as Record<Lang, string>;
   for (const l of LANGS) {
     const f = path.join(dir, `piece.${l}.md`);
     if (!fs.existsSync(f)) fail(f, "is missing");
-    html[l] = renderPiece(fs.readFileSync(f, "utf8"), f, l, slug, charts, dir);
+    html[l] = renderPiece(fs.readFileSync(f, "utf8"), f, l, slug, charts, dir, scenes);
   }
-  return { slug, date, title, dek, charts, html, dir };
+  return { slug, date, title, dek, charts, scenes, html, dir };
 }
 
 let cache: Analysis[] | null = null;
@@ -333,10 +390,12 @@ export function pieceRoutes() {
   }));
 }
 
-/** The charts' static paths in one language: <list>/<slug>/charts/<file>.png. */
+/** The image charts' static paths in one language: <list>/<slug>/charts/<file>.png (scenes are drawn in the page). */
 export function chartRoutes(lang: Lang) {
   return allAnalyses().flatMap((a) =>
-    a.charts.map((c) => ({ params: { slug: a.slug, file: c.slice(0, -".png".length) }, props: { src: chartSource(a.dir, lang, c) } })),
+    a.charts
+      .filter((c) => CHART.test(c))
+      .map((c) => ({ params: { slug: a.slug, file: c.slice(0, -".png".length) }, props: { src: chartSource(a.dir, lang, c) } })),
   );
 }
 
