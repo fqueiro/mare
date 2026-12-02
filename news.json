@@ -1,12 +1,124 @@
 {
  "items": [
   {
-   "date": "2026-12-02T07:08:51Z",
+   "date": "2026-12-02T09:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Do milagre do rio Han aos desafios de Portugal",
+   "url": "https://www.jornaldenegocios.pt/opiniao/deans-corner/pedro-oliveira/detalhe/do-milagre-do-rio-han-aos-desafios-de-portugal"
+  },
+  {
+   "date": "2026-12-02T09:13:04Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Nvidia testemunhou durante 12 horas. Republicanos falam em \"cegueira voluntária\" face à China",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-testemunhou-durante-12-horas-republicanos-falam-em-cegueira-voluntaria-face-a-china"
+  },
+  {
+   "date": "2026-12-02T09:03:50Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve deverá afetar escolas e unidades de saúde e tribunais",
-   "url": "https://observador.pt/liveblogs/greve-na-administracao-publica-devera-afetar-hoje-escolas-unidades-de-saude-e-tribunais-seguro-e-montenegro-reunem-se-no-montijo/"
+   "title": "UE. Expansão dos centros de dados afeta segurança energética",
+   "url": "https://observador.pt/2026/12/02/expansao-dos-centros-de-dados-na-uniao-europeia-pode-afetar-seguranca-energetica/"
+  },
+  {
+   "date": "2026-12-02T09:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mesquita Nunes: \"Comprar sistemas com custos de substituição ocultos é financiar a nossa própria dependência\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/mesquita-nunes-comprar-sistemas-com-custos-de-substituicao-ocultos-e-financiar-a-nossa-propria-dependencia"
+  },
+  {
+   "date": "2026-12-02T08:56:15Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China deixa alerta ao FMI: \"Concentração de capital está a gerar acumulação de riscos sistémicos\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/china-deixa-alerta-ao-fmi-concentracao-de-capital-esta-a-gerar-acumulacao-de-riscos-sistemicos"
+  },
+  {
+   "date": "2026-12-02T08:52:18Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo reúne-se com parceiros sociais para discutir Fundo de Compensação do Trabalho",
+   "url": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/governo-reune-se-com-parceiros-sociais-para-discutir-fundo-de-compensacao-do-trabalho"
+  },
+  {
+   "date": "2026-12-02T08:50:30Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Start Campus cria fundação para explorar potencial da inteligência artificial",
+   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/start-campus-cria-fundacao-para-explorar-potencial-da-inteligencia-artificial"
+  },
+  {
+   "date": "2026-12-02T08:41:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Warren Buffett, o rapaz que vendeu cedo demais",
+   "url": "https://observador.pt/opiniao/warren-buffett-o-rapaz-que-vendeu-cedo-demais/"
+  },
+  {
+   "date": "2026-12-02T08:25:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "La está: a política já não é só “it’s the economy, stupid!”",
+   "url": "https://observador.pt/programas/contra-corrente/la-esta-a-politica-ja-nao-e-so-its-the-economy-stupid/"
+  },
+  {
+   "date": "2026-12-02T08:18:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China. Embaixador português alerta para dependência europeia",
+   "url": "https://observador.pt/2026/12/02/embaixador-portugues-na-china-alerta-para-dependencia-europeia-de-fornecedores-chineses/"
+  },
+  {
+   "date": "2026-12-02T08:06:16Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O adeus a Warren Buffett",
+   "url": "https://observador.pt/programas/no-se-fala-de-outra-coisa/o-adeus-a-warren-buffett/"
+  },
+  {
+   "date": "2026-12-02T07:59:16Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Transportes públicos gratuitos em Bragança",
+   "url": "https://observador.pt/2026/12/02/transportes-publicos-gratuitos-a-partir-de-hoje-em-todo-o-concelho-de-braganca/"
+  },
+  {
+   "date": "2026-12-02T07:45:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Entre duas “margens”, empresário português leva tempero luso a Florianópolis",
+   "url": "https://www.publico.pt/2026/12/02/publico-brasil/noticia/duas-margens-empresario-portugues-leva-tempero-luso-florianopolis-2196900"
+  },
+  {
+   "date": "2026-12-02T07:35:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Há 2,7 milhões de habitações em Portugal sem seguro para riscos climáticos",
+   "url": "https://www.publico.pt/2026/12/02/economia/noticia/ha-27-milhoes-habitacoes-portugal-seguro-riscos-climaticos-2196612"
+  },
+  {
+   "date": "2026-12-02T07:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro de recheio da casa vai subir 13,75% com empurrão do ouro",
+   "url": "https://www.publico.pt/2026/12/02/economia/noticia/seguro-recheio-casa-vai-subir-1375-empurrao-ouro-2196591"
   },
   {
    "date": "2026-12-02T07:06:22Z",
@@ -25,22 +137,6 @@
    "url": "https://eco.sapo.pt/2026/12/02/gates-obama-e-wall-street-despedem-se-de-buffett/"
   },
   {
-   "date": "2026-12-02T07:02:19Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Presidente da Venezuela quer renegociar gigantesca dívida externa",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/presidente-da-venezuela-quer-renegociar-gigantesca-divida-externa"
-  },
-  {
-   "date": "2026-12-02T07:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Famílias sinalizam menos gastos e regresso à poupança em 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/familias-sinalizam-menos-gastos-e-regresso-a-poupanca-em-2027"
-  },
-  {
    "date": "2026-12-02T06:53:36Z",
    "source": "ECO",
    "kind": "press",
@@ -57,84 +153,12 @@
    "url": "https://eco.sapo.pt/2026/12/02/quanto-precisa-de-ganhar-para-arrendar-casa-em-portugal-faca-as-contas-com-o-simulador-do-eco/"
   },
   {
-   "date": "2026-12-02T06:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desemprego na Zona Euro e 4 outras coisas que precisa de saber para começar o dia",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/20261201-161517-desemprego-na-zona-euro-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
-  },
-  {
-   "date": "2026-12-02T06:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sete em cada dez cotadas já deixam os acionistas votarem à distância",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/sete-em-cada-dez-cotadas-ja-deixam-os-acionistas-votarem-a-distancia"
-  },
-  {
-   "date": "2026-12-02T05:15:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "5h. Administração pública em greve por 24 horas",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1588/"
-  },
-  {
-   "date": "2026-12-02T05:04:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Jogo: o vício silencioso que destrói vidas",
-   "url": "https://observador.pt/programas/a-hist-ria-do-dia/jogo-o-vicio-silencioso-que-destroi-vidas/"
-  },
-  {
    "date": "2026-12-02T00:38:52Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Warren Buffett (1930-2026), o investidor de origem humilde que acumulou uma vasta fortuna",
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/warren-buffett-19302026-investidor-origem-humilde-acumulou-vasta-fortuna-2196922"
-  },
-  {
-   "date": "2026-12-02T00:16:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "00h. Warren Buffett morreu aos 96 anos",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2488/"
-  },
-  {
-   "date": "2026-12-02T00:06:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Braga exporta, o Governo corta",
-   "url": "https://observador.pt/opiniao/braga-exporta-o-governo-corta/"
-  },
-  {
-   "date": "2026-12-02T00:03:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O Orçamento e a oposição",
-   "url": "https://observador.pt/opiniao/o-orcamento-e-a-oposicao/"
-  },
-  {
-   "date": "2026-12-02T00:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Só metade das empresas da bolsa tem uma comissão para escolher gestores",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/so-metade-das-empresas-da-bolsa-tem-uma-comissao-para-escolher-gestores"
-  },
-  {
-   "date": "2026-12-01T23:54:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Oráculo de Omaha\" preencheu primeira declaração fiscal aos 14 anos. Era fã de bridge e sandes de presunto",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/oraculo-de-omaha-preencheu-primeira-declaracao-fiscal-aos-14-anos-era-fa-de-bridge-e-sandes-de-presunto"
   },
   {
    "date": "2026-12-01T23:30:03Z",
@@ -167,30 +191,6 @@
    "lang": "pt",
    "title": "Ao fim de 100 anos, Ford vai acabar com produção de automóveis na Alemanha",
    "url": "https://www.publico.pt/2026/12/01/economia/noticia/fim-100-anos-ford-vai-acabar-producao-automoveis-alemanha-2196876"
-  },
-  {
-   "date": "2026-12-01T12:39:27Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas lança plataforma pan-europeia para mobilizar mais 100 mil milhões de euros para habitação acessível",
-   "url": "https://www.publico.pt/2026/12/01/economia/noticia/bruxelas-lanca-plataforma-paneuropeia-mobilizar-100-mil-milhoes-euros-habitacao-acessivel-2196863"
-  },
-  {
-   "date": "2026-12-01T11:38:14Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Christine Lagarde a caminho da liderança do Fórum Económico Mundial",
-   "url": "https://www.publico.pt/2026/12/01/economia/noticia/christine-lagarde-caminho-lideranca-forum-economico-mundial-2196861"
-  },
-  {
-   "date": "2026-12-01T10:47:25Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor cai a três, seis e 12 meses após Novembro com as médias a subir",
-   "url": "https://www.publico.pt/2026/12/01/economia/noticia/euribor-cai-tres-seis-12-meses-apos-novembro-medias-subir-2196857"
   },
   {
    "date": "2026-12-01T10:00:00Z",
@@ -253,16 +253,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T11:00:00Z",
