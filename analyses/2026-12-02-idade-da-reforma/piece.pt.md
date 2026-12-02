@@ -18,7 +18,7 @@ Antes, o Chega levou ao Parlamento duas iniciativas sobre a idade, ambas rejeita
 
 Como não há texto, custeiam-se três versões, sempre face à lei actual (Gráfico 1). A primeira é a de 30 de Novembro, lida como uma descida de dois meses por ano, de 66 anos e 9 meses em 2026 para 65 anos e 7 meses em 2033, com a idade mantida aí depois. Essa manutenção é uma hipótese, a leitura mais simples de uma regra desconhecida. Admite-se também que, a partir de 2030, quem tenha 40 anos de descontos se possa reformar sem penalização, como no projecto de lei. A segunda versão é igual até 2033 e volta depois a ligar a idade à esperança de vida. A terceira é o projecto de lei 679, cujo ponto de chegada, 65 anos de idade ou 40 de descontos, é o que o Chega quer pôr na Constituição.
 
-![Gráfico 1](charts/1_idade_legal.png)
+![Gráfico 1](charts/1_idade_legal.json)
 
 O gráfico mostra porque é que o custo não pára em 2033. A lei actual sobe a idade em dois terços do ganho de esperança de vida aos 65 anos: oito meses por cada ano a mais. Essa esperança de vida passou de 17,1 anos em 2000–2002 para 20,3 anos em 2024–2026, segundo o INE, e o Eurostat projecta mais 4,1 anos entre 2025 e 2070. Com estas projecções, a fórmula da lei leva a idade a 68 anos e 4 meses em 2050 e a 69 anos e 6 meses em 2070. Com a idade parada nos 65 anos e 7 meses, a distância face à lei actual passa de 21 meses em 2033 para 47 meses em 2070. Para cada pessoa que se reforma, cada mês de distância é um mês a mais de pensão e um mês a menos de contribuições.
 
@@ -32,7 +32,7 @@ O modelo parte da única estimativa publicada com método. A pedido do Chega, a 
 
 Na versão de 30 de Novembro, o custo para o sistema previdencial da Segurança Social, sem a CGA, sobe de 0,1% do PIB em 2027 para 0,4% em 2033, 0,8% em 2050 e 1,1% em 2070 (Gráfico 2). Em 2033, somando a CGA, são 2,1 mil milhões de euros, no limite inferior dos 2 a 3 mil milhões anunciados pelo Chega. O número do partido para o fim da primeira fase está, portanto, na ordem de grandeza certa. O que não mostra é que o custo não estabiliza: continua a subir enquanto a distância para a lei actual aumentar. O projecto de lei 679, que desce mais e mais depressa, custa 0,4% do PIB já em 2030 e 1,2% em 2070.
 
-![Gráfico 2](charts/3_custo.png)
+![Gráfico 2](charts/3_custo.json)
 
 Uma parte do custo não sai da Segurança Social. A CGA, o regime dos funcionários públicos mais antigos, está fechada a novos subscritores desde 2006, mas nos primeiros anos ainda pesa: em 2030, representa 43% do custo da versão de 30 de Novembro. O défice da CGA é coberto pelo Orçamento do Estado, que paga essa parte do custo desde o primeiro ano. A UTAO nota que a sua contagem de reformas na CGA é um limite superior, pelo que esta parcela pode ser menor.
 
@@ -50,7 +50,7 @@ O modelo também não mede o efeito de haver menos pessoas a trabalhar sobre o P
 
 A regra anunciada compara o custo de cada ano com metade do excedente do sistema previdencial. Na projecção do Governo, metade do excedente vale 3,5 mil milhões de euros em 2027, mas só 1,8 mil milhões em 2033. O excedente encolhe porque a despesa com pensões cresce mais depressa do que as contribuições, à medida que se reformam gerações mais numerosas. O custo da proposta faz o caminho inverso (Gráfico 3).
 
-![Gráfico 3](charts/6_metade_excedente.png)
+![Gráfico 3](charts/6_metade_excedente.json)
 
 A regra cobre o custo da versão de 30 de Novembro para a Segurança Social até 2034. Se tiver de pagar também a parte da CGA, só até 2032. No projecto de lei 679, até 2033 e 2030, respectivamente. Para a primeira fase anunciada, até 2032 ou 2033, o dinheiro existe. O custo acumulado para a Segurança Social entre 2027 e 2032 é de 3,7 mil milhões de euros, pouco face aos 58,5 mil milhões que o fundo de reserva deverá ter no fim de 2027. É o argumento mais forte da proposta, e as contas confirmam-no. O problema está no que vem a seguir: a partir de 2035, o custo anual passa a exceder metade do excedente, e a diferença alarga-se todos os anos.
 
@@ -58,17 +58,17 @@ A regra cobre o custo da versão de 30 de Novembro para a Segurança Social até
 
 O excedente de hoje não dura porque a população envelhece. Em 2025 havia 39 pessoas com 65 ou mais anos por cada 100 entre os 15 e os 64; em 2050 serão 63, segundo as projecções do Eurostat que o Governo usa, contra 51 na área do euro (Gráfico 4). O número de pessoas que fazem 65 anos em cada ano sobe de 149 mil em 2025 para 165 mil em 2041, segundo o INE. São estas as gerações que a proposta deixaria reformar mais cedo.
 
-![Gráfico 4](charts/2_dependencia.png)
+![Gráfico 4](charts/2_dependencia.json)
 
 A projecção do Governo, anexa ao Orçamento para 2027, já conta com este envelhecimento e com a idade a subir como manda a lei actual. Nela, o excedente do sistema previdencial vai diminuindo até dar lugar a um défice em 2042, que não passa de cerca de 0,4% do PIB. O fundo de reserva, o Fundo de Estabilização Financeira da Segurança Social (FEFSS), continua a crescer: de 17,2% do PIB em 2027 para 44,5% em 2070, o equivalente a 4,8 anos de pensões, quando o objectivo legal é de dois.
 
 Com a versão de 30 de Novembro e a idade mantida depois de 2033, o défice chega em 2038 (entre 2037 e 2039, consoante as hipóteses) e vai crescendo até estabilizar perto de 1,3% do PIB por ano, em vez de ficar pelos 0,4% (Gráfico 5). Com o projecto de lei 679, o défice começa em 2037.
 
-![Gráfico 5](charts/4_saldo.png)
+![Gráfico 5](charts/4_saldo.json)
 
 Em percentagem do PIB, o fundo atinge o máximo em 2041, perto de 35%. Até ao primeiro défice, ainda recebe o que sobra dos excedentes; nos primeiros anos de défice, os rendimentos das suas aplicações chegam para os pagar. Depois, os défices crescem e o fundo desce até 9% do PIB em 2070, ou 18% com as hipóteses mais favoráveis. A partir de 2061, fica abaixo dos dois anos de pensões que a lei fixa como objectivo (Gráfico 6). No cenário central, não se esgota até 2070. Esgota-se em 2068 ou 2069 se o custo estiver no topo do intervalo, ou nos cenários oficiais de produtividade ou de imigração mais baixas. Com o projecto de lei 679, o fundo chega a 2070 com 2% do PIB.
 
-![Gráfico 6](charts/5_fefss.png)
+![Gráfico 6](charts/5_fefss.json)
 
 Estas contas fazem render o fundo à taxa que o relatório do Orçamento lhe atribui: 4,56% ao ano, cerca de 2,5% acima da inflação. A taxa que reproduz o caminho do fundo publicado pelo Governo é mais baixa depois de 2035. Com ela, o que a proposta retira ao fundo pesa menos ao longo do tempo, e o fundo chega a 2070 com 11% do PIB.
 

@@ -10,11 +10,11 @@
   "en": "Chega proposes lowering the retirement age to 65 years and 7 months and paying for it with half of Social Security's surplus. The money is there for the first years, but not for a permanent rule."
  },
  "charts": [
-  "1_idade_legal.png",
-  "3_custo.png",
-  "6_metade_excedente.png",
-  "2_dependencia.png",
-  "4_saldo.png",
-  "5_fefss.png"
+  "1_idade_legal.json",
+  "3_custo.json",
+  "6_metade_excedente.json",
+  "2_dependencia.json",
+  "4_saldo.json",
+  "5_fefss.json"
  ]
 }

@@ -18,7 +18,7 @@ Chega had already taken two initiatives on the age to Parliament, and both were 
 
 With no text, three versions are costed, each against current law (Chart 1). The first is the 30 November version, read as a cut of two months a year, from 66 years and 9 months in 2026 to 65 years and 7 months in 2033, with the age held there afterwards. Holding it there is a hypothesis, the simplest reading of an unknown rule. It is also assumed that, from 2030, people with 40 years of contributions can retire without penalty, as in the bill. The second version is the same until 2033 and then links the age to life expectancy again. The third is PL 679, whose end point, 65 years of age or 40 years of contributions, is what Chega wants to put in the Constitution.
 
-![Chart 1](charts/en/1_idade_legal.png)
+![Chart 1](charts/1_idade_legal.json)
 
 The chart shows why the cost does not stop in 2033. Current law raises the age by two thirds of the gain in life expectancy at 65: eight months for each extra year. That life expectancy rose from 17.1 years in 2000–2002 to 20.3 years in 2024–2026, according to Statistics Portugal (INE), and Eurostat projects a further 4.1 years between 2025 and 2070. With these projections, the law's formula takes the age to 68 years and 4 months in 2050 and to 69 years and 6 months in 2070. With the age frozen at 65 years and 7 months, the gap with current law grows from 21 months in 2033 to 47 months in 2070. For each person who retires, each month of the gap means one month more of pension and one month less of contributions.
 
@@ -32,7 +32,7 @@ The model starts from the only published estimate that sets out its method. At C
 
 In the 30 November version, the cost to Social Security's contributory system, excluding the CGA, rises from 0.1% of GDP in 2027 to 0.4% in 2033, 0.8% in 2050 and 1.1% in 2070 (Chart 2). In 2033, adding the CGA, it comes to €2.1 billion, at the lower end of the €2–3 billion announced by Chega. The party's figure for the end of the first phase is therefore of the right order of magnitude. What it does not show is that the cost does not stabilise: it keeps rising as long as the gap with current law widens. PL 679, which cuts the age further and faster, costs 0.4% of GDP as early as 2030 and 1.2% in 2070.
 
-![Chart 2](charts/en/3_custo.png)
+![Chart 2](charts/3_custo.json)
 
 Part of the cost does not fall on Social Security. The CGA, the scheme for longer-serving civil servants, has been closed to new members since 2006, but in the early years it still matters: in 2030 it accounts for 43% of the cost of the 30 November version. The CGA's deficit is covered by the State Budget, which pays that part of the cost from the first year. UTAO notes that its count of CGA retirements is an upper bound, so this share may be smaller.
 
@@ -50,7 +50,7 @@ Nor does the model measure the effect of fewer people working on GDP, income tax
 
 The announced rule compares each year's cost with half the contributory system's surplus. In the Government's projection, half the surplus is worth €3.5 billion in 2027, but only €1.8 billion in 2033. The surplus shrinks because spending on pensions grows faster than contributions as larger generations retire. The cost of the proposal moves the other way (Chart 3).
 
-![Chart 3](charts/en/6_metade_excedente.png)
+![Chart 3](charts/6_metade_excedente.json)
 
 The rule covers the cost of the 30 November version to Social Security until 2034. If it must also pay the CGA's share, only until 2032. For PL 679, until 2033 and 2030 respectively. For the first phase announced, to 2032 or 2033, the money is there. The cumulative cost to Social Security between 2027 and 2032 is €3.7 billion, little next to the €58.5 billion the reserve fund is expected to hold at the end of 2027. This is the proposal's strongest argument, and the numbers bear it out. The problem lies in what comes next: from 2035, the annual cost exceeds half the surplus, and the gap widens every year.
 
@@ -58,17 +58,17 @@ The rule covers the cost of the 30 November version to Social Security until 203
 
 Today's surplus does not last because the population is ageing. In 2025 there were 39 people aged 65 or over for every 100 aged 15 to 64; in 2050 there will be 63, according to the Eurostat projections the Government uses, against 51 in the euro area (Chart 4). The number of people turning 65 each year rises from 149,000 in 2025 to 165,000 in 2041, according to INE. These are the generations the proposal would allow to retire earlier.
 
-![Chart 4](charts/en/2_dependencia.png)
+![Chart 4](charts/2_dependencia.json)
 
 The Government's projection, annexed to the 2027 Budget, already allows for this ageing and for the age rising as current law requires. In it, the contributory system's surplus dwindles until it gives way to a deficit in 2042, which never exceeds about 0.4% of GDP. The reserve fund, the Fundo de Estabilização Financeira da Segurança Social (FEFSS), keeps growing: from 17.2% of GDP in 2027 to 44.5% in 2070, the equivalent of 4.8 years of pensions, against a legal target of two.
 
 With the 30 November version and the age held after 2033, the deficit arrives in 2038 (between 2037 and 2039, depending on the assumptions) and keeps growing until it settles near 1.3% of GDP a year, instead of staying at 0.4% (Chart 5). With PL 679, the deficit begins in 2037.
 
-![Chart 5](charts/en/4_saldo.png)
+![Chart 5](charts/4_saldo.json)
 
 As a share of GDP, the fund peaks in 2041, at close to 35%. Until the first deficit, it still receives what is left of the surpluses; in the first years of deficit, the income from its investments is enough to cover them. After that, the deficits grow and the fund falls to 9% of GDP in 2070, or 18% under the most favourable assumptions. From 2061, it is below the two years of pensions that the law sets as its target (Chart 6). In the central scenario, it is not exhausted by 2070. It runs out in 2068 or 2069 if the cost is at the top of the range, or in the official scenarios of lower productivity or lower immigration. With PL 679, the fund ends 2070 at 2% of GDP.
 
-![Chart 6](charts/en/5_fefss.png)
+![Chart 6](charts/5_fefss.json)
 
 These calculations let the fund earn the rate that the Budget report assigns to it: 4.56% a year, about 2.5% above inflation. The rate that reproduces the fund path published by the Government is lower after 2035. At that rate, what the proposal takes from the fund weighs less over time, and the fund ends 2070 at 11% of GDP.
 
