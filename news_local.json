@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T12:05:13+00:00",
+ "checked_at": "2026-12-02T12:03:38+00:00",
  "items": [
   {
    "date": "2026-11-30T12:00:00Z",
@@ -26,22 +26,6 @@
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-altera-instrucoes-no-32015-e-no-72012-relativas-implementacao-da"
   },
   {
-   "date": "2026-11-18T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal inicia procedimento para revogar as Instruções n.º 8/2010, n.º 24/2010 e n.º 24/2023",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-inicia-procedimento-para-revogar-instrucoes-no-82010-no-242010-e-no"
-  },
-  {
-   "date": "2026-11-18T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal atribuiu Prémio José da Silva Lopes às melhores teses de mestrado em Economia e Gestão",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-atribuiu-premio-jose-da-silva-lopes-melhores-teses-de-mestrado-em-0"
-  },
-  {
    "date": "2026-11-11T12:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -56,14 +40,6 @@
    "lang": "en",
    "title": "Construction in Portugal: what has changed over the last 20 years?",
    "url": "https://www.bportugal.pt/en/comunicado/construction-portugal-what-has-changed-over-last-20-years"
-  },
-  {
-   "date": "2026-10-29T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Banco de Portugal publishes information on the State guarantee for housing loans",
-   "url": "https://www.bportugal.pt/en/comunicado/banco-de-portugal-publishes-information-state-guarantee-housing-loans-8"
   }
  ],
  "errors": []
