@@ -46,7 +46,8 @@ function fail(where: string, msg: string): never {
 // rejected here, so the error names the file rather than the feed.
 const NOT_XML = /[^\t\n\r -퟿-�\u{10000}-\u{10FFFF}]/u;
 
-function str(v: unknown, where: string, empty = false): string {
+// str, obj, arr and perLang also check the analyses' meta.json (lib/analyses.ts).
+export function str(v: unknown, where: string, empty = false): string {
   if (typeof v !== "string") fail(where, "must be a string");
   if (!empty && !v.trim()) fail(where, "must not be empty");
   const bad = v.match(NOT_XML);
@@ -54,17 +55,17 @@ function str(v: unknown, where: string, empty = false): string {
   return v;
 }
 
-function obj(v: unknown, where: string): Record<string, unknown> {
+export function obj(v: unknown, where: string): Record<string, unknown> {
   if (typeof v !== "object" || v === null || Array.isArray(v)) fail(where, "must be an object");
   return v as Record<string, unknown>;
 }
 
-function arr(v: unknown, where: string): unknown[] {
+export function arr(v: unknown, where: string): unknown[] {
   if (!Array.isArray(v)) fail(where, "must be an array");
   return v;
 }
 
-function perLang(v: unknown, where: string): Record<Lang, string> {
+export function perLang(v: unknown, where: string): Record<Lang, string> {
   const o = obj(v, where);
   return { pt: str(o.pt, `${where}.pt`), en: str(o.en, `${where}.en`) };
 }
@@ -268,7 +269,7 @@ export function xmlEscape(s: string): string {
 }
 
 /** Escape text for HTML; same rules, kept apart for clarity at the call sites. */
-const htmlEscape = (s: string) =>
+export const htmlEscape = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
 export const FEED_ITEMS = 30;

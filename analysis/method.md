@@ -29,6 +29,6 @@ Each piece lives in its own folder; each stage reads what earlier stages wrote t
 ## Running it
 
 - Weekly, Mondays at 08:00, unattended, in a sealed Linux environment that holds no credentials beyond the model's own token and cannot publish; the owner's machine sends the draft by email and publishes after the owner's reply.
-- Nothing is pushed to GitHub before approval; on approval the piece's text, charts and sources are published in both languages, and the newest piece leads the front page for 7 days.
+- Nothing is pushed to GitHub before approval; on approval the piece's text, charts and sources are published in both languages, and the newest piece leads the front page for 7 days. [`scripts/publish_analysis.py`](../scripts/publish_analysis.py) publishes: it runs both checks, holds the pieces to the site's rules (no raw HTML, https links only, the charts they show), and copies only the pieces and their charts to the data branch, where the site's section [Análises](https://fqueiro.github.io/mare/analises/) reads them.
 - A stage that fails is retried once from its saved inputs; a second failure reaches Hal as a `[mare]` alert.
 - A full run costs about 2.5 million tokens and three hours of agent time; the parallel lookups are the largest part.

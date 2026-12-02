@@ -1,0 +1,19 @@
+---
+// One weekly analysis (components/AnalysisPiece.astro); the English page is
+// en/analyses/[slug].astro.
+import AnalysisPiece from "../../components/AnalysisPiece.astro";
+import { pieceRoutes, type Analysis } from "../../lib/analyses";
+
+export function getStaticPaths() {
+  return pieceRoutes();
+}
+
+interface Props {
+  a: Analysis;
+  newer: Analysis | null;
+  older: Analysis | null;
+}
+const { a, newer, older } = Astro.props;
+---
+
+<AnalysisPiece lang="pt" a={a} newer={newer} older={older} />

@@ -3,7 +3,11 @@
 // screen or so on a phone. With a daily commentary: its headline and
 // standfirst, a link to the commentary's own page, and its topics, each a link
 // to its place there. Without one: the rule-written sentence on the most
-// recent release among the headline series, a link to its chart.
+// recent release among the headline series, a link to its chart. For
+// LEAD_DAYS days after a weekly analysis is published (lib/analyses.ts), its
+// title and standfirst take the commentary's place, with a link to it; the
+// commentary's topics stay beside it.
+import { ANALYSES, piecePath, type Analysis } from "../lib/analyses";
 import { ARCHIVE, base, detailPath } from "../lib/briefings";
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { ago } from "../lib/format";
@@ -15,12 +19,16 @@ interface Props {
   data: Data;
   built: Date;
   briefing: Briefing | null;
+  /** The newest analysis while it leads (latestAnalysis), else null. */
+  analysis: Analysis | null;
 }
-const { lang, data, built, briefing } = Astro.props;
+const { lang, data, built, briefing, analysis: an } = Astro.props;
 const bl = briefing?.lead?.[lang];
 const tr = T[lang];
 const A = ARCHIVE[lang];
 const page = briefing ? `${base}${detailPath(lang, briefing.date)}` : "";
+const anPage = an ? `${base}${piecePath(lang, an.slug)}` : "";
+const showTopics = !!briefing && briefing.topics.length > 0 && (!!an || !!bl);
 
 const order = (s: Series) => data.series.indexOf(s);
 // Without a commentary the front page leads with the headline series released most recently.
@@ -36,10 +44,29 @@ const pick = [...candidates].sort((a, b) => {
 const st = pick ? story(pick, lang) : null;
 ---
 
-<section class:list={["lead wrap", { split: bl && briefing!.topics.length }]} id="top">
+<section class:list={["lead wrap", { split: showTopics }]} id="top">
   <div class="lead-story">
     {
-      bl && (
+      an && (
+        <>
+          <p class="kicker lead-kicker" data-reveal="fade">
+            <span class="pulse" aria-hidden="true" />
+            {ANALYSES[lang].kicker} · <time data-ago datetime={`${an.date}T12:00:00Z`}>{ago(`${an.date}T12:00:00Z`, built, lang)}</time>
+          </p>
+          <a class="lead-link" href={anPage} aria-labelledby="lead-h">
+            <h2 id="lead-h" class:list={["lead-title display", { long: an.title[lang].length > 48 }]} data-split="lead">
+              {an.title[lang]}
+            </h2>
+            <p class="lead-dek" data-reveal="fade">{an.dek[lang]}</p>
+          </a>
+          <p class="lead-more" data-reveal="fade">
+            <a href={anPage}>{ANALYSES[lang].read} <span aria-hidden="true">→</span></a>
+          </p>
+        </>
+      )
+    }
+    {
+      !an && bl && (
         <>
           <p class="kicker lead-kicker" data-reveal="fade">
             <span class="pulse" aria-hidden="true" />
@@ -57,7 +84,7 @@ const st = pick ? story(pick, lang) : null;
       )
     }
     {
-      !bl && pick && st && (
+      !an && !bl && pick && st && (
         <>
           <p class="kicker lead-kicker" data-reveal="fade">
             <span class="pulse" aria-hidden="true" />
@@ -84,7 +111,7 @@ const st = pick ? story(pick, lang) : null;
     }
   </div>
   {
-    bl && briefing!.topics.length > 0 && (
+    showTopics && (
       <nav class="lead-topics" aria-label={A.topics} data-reveal="fade">
         <h3 class="kicker">{A.topics}</h3>
         <ol>
@@ -156,6 +183,22 @@ const st = pick ? story(pick, lang) : null;
   .lead-dek b {
     font-weight: 560;
     color: var(--ink);
+  }
+  .lead-more {
+    margin-top: 1.4rem;
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .lead-more a {
+    color: var(--azul);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+  }
+  .lead-more a:hover {
+    color: var(--azul-2);
   }
   .lead-title {
     font-size: var(--step-5);

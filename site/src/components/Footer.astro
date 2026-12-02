@@ -1,4 +1,5 @@
 ---
+import { APATHS } from "../lib/analyses";
 import { ARCHIVE, base, PATHS } from "../lib/briefings";
 import type { Lang } from "../lib/data";
 import { T } from "../lib/i18n";
@@ -15,7 +16,7 @@ const about = {
     p: [
       "A Maré acompanha a economia portuguesa a partir das fontes oficiais: o INE, o Banco de Portugal, o Eurostat, o BCE e outras, citadas em cada gráfico. Os dados são recolhidos automaticamente várias vezes por dia e a página é refeita sempre que um valor muda.",
       "Cada série mostra a data do último valor publicado. Quando uma fonte falha ou se atrasa, a série mantém o último valor conhecido e fica marcada como em atraso até voltar a estar em dia.",
-      "As frases sob os números são escritas por regras a partir dos dados. O comentário diário é escrito com apoio de um modelo de IA a partir das notícias e dos dados; antes de ser publicado, cada número que cita é confrontado com os dados do painel ou com as fontes que indica.",
+      "As frases sob os números são escritas por regras a partir dos dados. O comentário diário é escrito com apoio de um modelo de IA a partir das notícias e dos dados; antes de ser publicado, cada número que cita é confrontado com os dados do painel ou com as fontes que indica. A análise semanal, um tema em debate público analisado a fundo, também é escrita com apoio de um modelo de IA, e cada número que cita é verificado contra os dados da análise e as fontes que indica antes de ser publicada.",
       "Os gráficos comparam Portugal com a área do euro, que o Maré calcula a partir dos países membros quando a fonte não a publica, e com dezasseis economias europeias: Alemanha, Chéquia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, Grécia, Hungria, Itália, Lituânia, Países Baixos, Polónia, Roménia e Suécia. Cada uma é uma linha cinzenta; passe o cursor ou toque numa linha para ver qual é. A escala segue Portugal, a linha de referência e as 80% centrais, e nos gráficos mensais e trimestrais deixa de fora os meses da pandemia (de Março de 2020 ao fim de 2021, ou a meados de 2022 nas variações homólogas) quando estes a esticariam; um país extremo, ou Portugal nesses meses, pode sair do gráfico, e o ponto mais afastado de Portugal fica assinalado na margem. O botão «Escala completa», onde aparece, mostra tudo. Só no PIB per capita e na produtividade se nomeiam os países que trocaram de lugar com Portugal.",
     ],
   },
@@ -24,7 +25,7 @@ const about = {
     p: [
       "Maré follows the Portuguese economy from official sources: INE, Banco de Portugal, Eurostat, the ECB and others, credited on each chart. The data are collected automatically several times a day and the page is rebuilt whenever a value changes.",
       "Each series shows the date of its latest published value. When a source fails or runs late, the series keeps its last known value and is marked overdue until it is current again.",
-      "The sentences under the figures are written by rule from the data. The daily commentary is written with the help of an AI model from the news and the data; before it is published, every figure it quotes is checked against the dashboard's data or the sources it cites.",
+      "The sentences under the figures are written by rule from the data. The daily commentary is written with the help of an AI model from the news and the data; before it is published, every figure it quotes is checked against the dashboard's data or the sources it cites. The weekly analysis, an issue in public debate analysed in depth, is also written with the help of an AI model, and every figure it quotes is checked against the analysis's data and the sources it cites before it is published.",
       "The charts compare Portugal with the euro area, which Maré computes from the member countries where the source does not publish it, and with sixteen European economies: Czechia, Denmark, Estonia, Finland, Germany, Greece, Hungary, Italy, Lithuania, the Netherlands, Poland, Romania, Slovakia, Slovenia, Spain and Sweden. Each is a grey line; point at a line or tap it to see which. The scale follows Portugal, the reference line and the middle 80%, and on monthly and quarterly charts it leaves out the pandemic months (March 2020 to the end of 2021, or to mid-2022 for changes on a year earlier) where they would stretch it; an extreme country, or Portugal in those months, may leave the chart, and Portugal's furthest point is marked at the edge. The \"Full scale\" button, where it appears, shows everything. Only GDP per head and productivity name the countries that changed places with Portugal.",
     ],
   },
@@ -44,6 +45,7 @@ const about = {
     </div>
     <p class="foot-links">
       <a href={`${base}${lang === "en" ? "en/table/" : "tabela/"}`}>{tr.allSeries}</a>
+      <a href={`${base}${APATHS.list[lang]}`}>{tr.analyses}</a>
       <a href={`${base}${PATHS.list[lang]}`}>{ARCHIVE[lang].earlier}</a>
       <a href={`${base}${PATHS.feed[lang]}`} type="application/rss+xml">RSS</a>
       <a href="https://github.com/fqueiro/mare">{tr.code}</a>

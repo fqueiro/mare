@@ -5,6 +5,7 @@
 // the header, not inside it: a sticky element sticks only within its parent's
 // box, and the header ends just below the bar. The whole bar is the navigation
 // landmark, so the small wordmark and the tools sit inside a landmark too.
+import { APATHS } from "../lib/analyses";
 import { ARCHIVE, PATHS } from "../lib/briefings";
 import type { Data, Lang } from "../lib/data";
 import { longDate, updatedText } from "../lib/format";
@@ -102,6 +103,7 @@ const other = lang === "pt" ? `${base}en/` : base;
       </ol>
       <ul class="extra">
         <li><a href={base + (lang === "en" ? "en/table/" : "tabela/")}>{tr.allSeries}</a></li>
+        <li><a href={base + APATHS.list[lang]}>{tr.analyses}</a></li>
         <li><a href={base + PATHS.list[lang]}>{ARCHIVE[lang].listTitle}</a></li>
         <li><a href="#agenda">{tr.calendar}</a></li>
       </ul>

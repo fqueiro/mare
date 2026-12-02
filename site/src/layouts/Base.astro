@@ -4,6 +4,7 @@ import "@fontsource-variable/fraunces/full-italic.css";
 import "@fontsource-variable/instrument-sans/wdth.css";
 import "@fontsource-variable/geist-mono/wght.css";
 import "../styles/global.css";
+import { ANALYSES, APATHS } from "../lib/analyses";
 import { ARCHIVE, PATHS } from "../lib/briefings";
 import type { Lang } from "../lib/data";
 import { T } from "../lib/i18n";
@@ -25,12 +26,12 @@ const ptUrl = `${site}${base}${paths.pt}`;
 const enUrl = `${site}${base}${paths.en}`;
 const fullTitle = title ? `${title} · Maré` : `Maré · ${tr.tagline}`;
 const desc = description ?? tr.description;
-// The commentary feeds, the page's language first.
-const feeds = (lang === "pt" ? (["pt", "en"] as const) : (["en", "pt"] as const)).map((l) => ({
-  title: ARCHIVE[l].feedTitle,
-  href: `${site}${base}${PATHS.feed[l]}`,
-  hreflang: ARCHIVE[l].feedLang,
-}));
+// The commentary feeds, then the analyses' feeds, the page's language first.
+const order = lang === "pt" ? (["pt", "en"] as const) : (["en", "pt"] as const);
+const feeds = [
+  ...order.map((l) => ({ title: ARCHIVE[l].feedTitle, href: `${site}${base}${PATHS.feed[l]}`, hreflang: ARCHIVE[l].feedLang })),
+  ...order.map((l) => ({ title: ANALYSES[l].feedTitle, href: `${site}${base}${APATHS.feed[l]}`, hreflang: ANALYSES[l].feedLang })),
+];
 ---
 
 <!doctype html>

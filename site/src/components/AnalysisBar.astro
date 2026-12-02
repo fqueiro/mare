@@ -1,0 +1,88 @@
+---
+// The bar atop the analyses' pages, as on the commentary archive: the wordmark
+// home, the section's name, the same page in the other language and the theme
+// switch.
+import { ANALYSES, APATHS } from "../lib/analyses";
+import { ARCHIVE, base, other } from "../lib/briefings";
+import type { Lang } from "../lib/data";
+import { T } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+  /** This page's path after the base in the other language. */
+  otherPath: string;
+  /** Whether this page is the archive itself. */
+  current?: boolean;
+}
+const { lang, otherPath, current = false } = Astro.props;
+const ol = other(lang);
+const tr = T[lang];
+---
+
+<header class="ah">
+  <div class="wrap ah-bar">
+    <a class="ah-mark display" href={`${base}${lang === "en" ? "en/" : ""}`} aria-label={ARCHIVE[lang].home}>Maré</a>
+    <a class="ah-crumb kicker" href={`${base}${APATHS.list[lang]}`} aria-current={current ? "page" : undefined}>{ANALYSES[lang].archive}</a>
+    <div class="ah-tools">
+      <a class="ah-pill" href={`${base}${otherPath}`} hreflang={ANALYSES[ol].feedLang} title={ARCHIVE[lang].otherLang}>{ol.toUpperCase()}</a>
+      <button class="ah-pill" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+          <path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<style>
+  .ah {
+    border-bottom: 1px solid var(--ink);
+  }
+  .ah-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 64px;
+  }
+  .ah-mark {
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    font-variation-settings: "SOFT" 100, "WONK" 1;
+  }
+  .ah-crumb {
+    padding-left: 1rem;
+    border-left: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .ah-crumb:hover {
+    color: var(--azul);
+  }
+  .ah-tools {
+    margin-left: auto;
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+  }
+  .ah-pill {
+    display: inline-grid;
+    place-items: center;
+    height: 34px;
+    min-width: 34px;
+    padding: 0 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink);
+    font: 600 0.78rem/1 var(--f-mono);
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .ah-pill:hover {
+    border-color: var(--azul);
+    color: var(--azul);
+  }
+</style>

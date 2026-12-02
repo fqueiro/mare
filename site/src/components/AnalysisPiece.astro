@@ -1,0 +1,306 @@
+---
+// One weekly analysis in full, set for long reading in one column: the date,
+// title and standfirst from meta.json, the credit line, the piece's body
+// (rendered and checked in lib/analyses.ts, which explains why set:html is safe
+// there), and links to the analyses either side. The charts are PNGs on white,
+// so each sits in a white frame that also holds in the dark theme. Used by
+// pages/analises/[slug].astro and pages/en/analyses/[slug].astro.
+import Base from "../layouts/Base.astro";
+import { ANALYSES, APATHS, piecePath, type Analysis } from "../lib/analyses";
+import { base, other } from "../lib/briefings";
+import type { Lang } from "../lib/data";
+import { period } from "../lib/format";
+import AnalysisBar from "./AnalysisBar.astro";
+import Footer from "./Footer.astro";
+
+interface Props {
+  lang: Lang;
+  a: Analysis;
+  newer: Analysis | null;
+  older: Analysis | null;
+}
+const { lang, a, newer, older } = Astro.props;
+const S = ANALYSES[lang];
+---
+
+<Base lang={lang} title={a.title[lang]} description={a.dek[lang]} paths={{ pt: piecePath("pt", a.slug), en: piecePath("en", a.slug) }}>
+  <AnalysisBar lang={lang} otherPath={piecePath(other(lang), a.slug)} />
+
+  <main class="wrap">
+    <article class="piece">
+      <header class="p-head">
+        <p class="p-back"><a href={`${base}${APATHS.list[lang]}`}>← {S.all}</a></p>
+        <p class="kicker p-kicker">{S.kicker} · <time datetime={a.date}>{period(a.date, "D", lang)}</time></p>
+        <h1 class="p-title display">{a.title[lang]}</h1>
+        <p class="p-dek">{a.dek[lang]}</p>
+        <p class="p-credit">{S.credit}</p>
+      </header>
+      <div class="p-body" set:html={a.html[lang]} />
+    </article>
+
+    {
+      (older || newer) && (
+        <nav class="p-pager" aria-label={S.pager}>
+          {older ? (
+            <a class="pg pg-old" rel="prev" href={`${base}${piecePath(lang, older.slug)}`}>
+              <span class="kicker">← {S.older} · {period(older.date, "D", lang, "short")}</span>
+              <span class="pg-h display">{older.title[lang]}</span>
+            </a>
+          ) : (
+            <span />
+          )}
+          {newer && (
+            <a class="pg pg-new" rel="next" href={`${base}${piecePath(lang, newer.slug)}`}>
+              <span class="kicker">{S.newer} · {period(newer.date, "D", lang, "short")} →</span>
+              <span class="pg-h display">{newer.title[lang]}</span>
+            </a>
+          )}
+        </nav>
+      )
+    }
+  </main>
+  <Footer lang={lang} />
+</Base>
+
+<style>
+  /* One column of about 70 characters; the charts may run wider on a desk. */
+  .piece,
+  .p-pager {
+    max-width: 44rem;
+    margin-inline: auto;
+  }
+  .p-head {
+    padding-block: clamp(28px, 5vw, 64px) clamp(20px, 3vw, 32px);
+    border-bottom: 2px solid var(--ink);
+  }
+  .p-back {
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: clamp(24px, 4vw, 48px);
+  }
+  .p-back a {
+    text-decoration: none;
+  }
+  .p-kicker {
+    color: var(--azul);
+    margin-bottom: 1rem;
+  }
+  .p-title {
+    font-size: var(--step-4);
+    line-height: 1.02;
+    font-weight: 380;
+    letter-spacing: -0.03em;
+    font-variation-settings: "SOFT" 0, "WONK" 1, "opsz" 144;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+  .p-dek {
+    margin-top: 1.3rem;
+    font-family: var(--f-display);
+    font-size: var(--step-2);
+    line-height: 1.3;
+    font-weight: 340;
+    color: var(--ink-2);
+    font-variation-settings: "SOFT" 50, "opsz" 36;
+  }
+  .p-credit {
+    margin-top: 1.4rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--ink-3);
+    font-style: italic;
+  }
+
+  /* The body is HTML from lib/analyses.ts, outside this component's scope:
+     its elements are reached with :global() under .p-body. */
+  .p-body {
+    padding-top: clamp(24px, 3.5vw, 40px);
+    overflow-wrap: break-word;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--ink-2);
+  }
+  .p-body :global(p),
+  .p-body :global(ul),
+  .p-body :global(ol),
+  .p-body :global(blockquote),
+  .p-body :global(table),
+  .p-body :global(pre) {
+    margin: 0 0 1.15em;
+  }
+  .p-body :global(h2) {
+    margin: 2.2em 0 0.7em;
+    font-family: var(--f-display);
+    font-size: var(--step-2);
+    line-height: 1.12;
+    font-weight: 460;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    font-variation-settings: "SOFT" 30, "WONK" 1, "opsz" 72;
+    text-wrap: balance;
+  }
+  .p-body :global(h3),
+  .p-body :global(h4) {
+    margin: 1.8em 0 0.6em;
+    font-family: var(--f-display);
+    font-size: var(--step-1);
+    line-height: 1.2;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .p-body :global(strong) {
+    font-weight: 620;
+    color: var(--ink);
+  }
+  .p-body :global(a) {
+    color: var(--azul);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+  .p-body :global(a:hover) {
+    color: var(--azul-2);
+  }
+  .p-body :global(ul),
+  .p-body :global(ol) {
+    padding-left: 1.3em;
+  }
+  .p-body :global(li + li) {
+    margin-top: 0.4em;
+  }
+  .p-body :global(blockquote) {
+    padding-left: 1rem;
+    border-left: 2px solid var(--azul);
+    font-family: var(--f-display);
+    font-style: italic;
+  }
+  .p-body :global(hr) {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 2em 0;
+  }
+  .p-body :global(code) {
+    font-family: var(--f-mono);
+    font-size: 0.88em;
+  }
+  .p-body :global(pre) {
+    overflow-x: auto;
+    padding: 0.8rem 1rem;
+    background: var(--paper-2);
+    border-radius: 8px;
+  }
+  .p-body :global(table) {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .p-body :global(th),
+  .p-body :global(td) {
+    padding: 0.4rem 0.8rem 0.4rem 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+  }
+
+  /* A chart: the PNG is drawn on white, so it sits in a white frame in both
+     themes, with a hairline in the light one and none needed in the dark. */
+  .p-body :global(figure.chart) {
+    margin: 2.2em 0;
+    padding: clamp(6px, 1.4vw, 14px);
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+  }
+  .p-body :global(figure.chart a) {
+    display: block;
+  }
+  .p-body :global(figure.chart img) {
+    width: 100%;
+    height: auto;
+  }
+  @media (min-width: 1100px) {
+    .p-body :global(figure.chart) {
+      margin-inline: -3.5rem;
+    }
+  }
+
+  /* The sources list, the piece's last section: smaller, one entry a row. */
+  .p-body :global(.p-sources) {
+    margin-top: 3em;
+    padding-top: 0.2rem;
+    border-top: 2px solid var(--ink);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .p-body :global(.p-sources h2) {
+    margin: 0.8rem 0 0.4rem;
+    font-family: var(--f-mono);
+    font-size: var(--step--1);
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+  .p-body :global(.p-sources h3) {
+    margin: 1.6em 0 0.4em;
+    font-family: var(--f-display);
+    font-size: 1.05rem;
+  }
+  .p-body :global(.p-sources ul) {
+    list-style: none;
+    padding: 0;
+  }
+  .p-body :global(.p-sources li) {
+    margin: 0;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--rule-2);
+  }
+
+  .p-pager {
+    margin-top: clamp(36px, 5vw, 64px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(20px, 4vw, 48px);
+  }
+  .pg {
+    display: grid;
+    gap: 0.5rem;
+    align-content: start;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .pg-new {
+    grid-column: 2;
+    text-align: right;
+  }
+  .pg:hover .pg-h {
+    color: var(--azul);
+  }
+  .pg-h {
+    font-size: var(--step-1);
+    line-height: 1.2;
+    font-weight: 420;
+    text-wrap: balance;
+  }
+  @media (max-width: 640px) {
+    .p-body {
+      font-size: 1.04rem;
+      line-height: 1.66;
+    }
+    .p-pager {
+      grid-template-columns: 1fr;
+    }
+    .p-pager > span:empty {
+      display: none;
+    }
+    .pg-new {
+      grid-column: 1;
+      text-align: left;
+    }
+  }
+</style>

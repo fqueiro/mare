@@ -8,7 +8,7 @@ Maré is a public dashboard of the Portuguese economy, in Portuguese and English
 - `mare/`: the Python fetchers, one module per source in `mare/sources/`, and the run check.
 - `site/`: the Astro site; `src/lib` computes figures, charts and sentences at build time (`lib/chart.ts` and `lib/plot.ts` also run in the browser, which redraws a chart for another time range from `chart/<id>.json`), `src/scripts` holds motion and interactions.
 - `analysis/`: the weekly analysis's method, principles and stage briefs (the `mare-analysis` skill points there); pieces are worked on outside the repository and published only after the owner approves them.
-- The `data` branch holds the fetched series, `status.json` and the briefings, and is never merged into `main`; locally it is checked out at `~/.local/share/mare/data`.
+- The `data` branch holds the fetched series, `status.json`, the briefings and the published analyses (`analyses/<slug>/`, written by `scripts/publish_analysis.py`), and is never merged into `main`; locally it is checked out at `~/.local/share/mare/data`.
 
 # Conventions
 
