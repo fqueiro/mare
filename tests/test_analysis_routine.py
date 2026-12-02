@@ -277,6 +277,65 @@ def test_publication_problems(tmp_path):
     assert "the pieces show different charts" in problems
 
 
+# ---------------------------------------------------------------- native charts
+
+SCENE = {"format": "mare-scene/1", "kind": "plot", "title": {"pt": "Saldo", "en": "Balance"},
+         "source": {"pt": "Fonte.", "en": "Source."}, "alt": {"pt": "Uma linha.", "en": "A line."},
+         "x": {"min": 0, "max": 1, "ticks": []}, "y": {"min": 0, "max": 1, "ticks": []},
+         "marks": [{"type": "line", "role": "main", "points": [[0, 0], [1, 1]]}]}
+SCENE_PIECE = GOOD_PIECE + "\nO saldo.\n\n![Gráfico 2](charts/2_saldo.json)\n"
+
+
+def scene_draft(tmp_path, piece=SCENE_PIECE, scene=SCENE, **kw):
+    out = draft(tmp_path, piece, **kw)
+    (out / "charts" / "2_saldo.json").write_text(json.dumps(scene), encoding="utf-8")
+    return out
+
+
+def test_draft_with_a_scene(tmp_path):
+    assert ar.draft_problems(scene_draft(tmp_path), "2026-12-07") == []
+
+
+@pytest.mark.parametrize("piece, scene, fragment", [
+    (SCENE_PIECE.replace("\n\n![Gráfico 2]", "\nVer ![Gráfico 2]"), SCENE, "stand alone"),
+    (SCENE_PIECE.replace("2_saldo.json", "3_falta.json"), SCENE, "missing"),
+    (SCENE_PIECE, {**SCENE, "colour": "red"}, "would reject"),
+    (SCENE_PIECE, {**SCENE, "marks": [{"type": "line", "role": "red", "points": [[0, 0], [1, 1]]}]}, "would reject"),
+])
+def test_draft_with_a_bad_scene(tmp_path, piece, scene, fragment):
+    problems = ar.draft_problems(scene_draft(tmp_path, piece, scene), "2026-12-07")
+    assert any(fragment in p for p in problems), problems
+
+
+def test_publication_with_a_scene(tmp_path):
+    out = scene_draft(tmp_path, meta={**META, "dek_en": "One sentence that answers."})
+    (out / "charts" / "en").mkdir()
+    (out / "charts" / "en" / "1_custo.png").write_bytes(PNG)
+    en = ("# Can retirement wait?\n\nThe text.\n\n![Chart 1](charts/en/1_custo.png)\n\nThe balance.\n\n"
+          "![Chart 2](charts/2_saldo.json)\n")
+    (out / "piece.en.md").write_text(en, encoding="utf-8")
+    problems, _, _ = ar.publication_problems(out, "2026-12-07", META["slug"])
+    assert problems == []
+
+
+def test_approval_email_shows_chart_pictures_and_requests(tmp_path):
+    out = scene_draft(tmp_path)
+    (out / "charts" / "check").mkdir()
+    (out / "charts" / "check" / "2_saldo.pt.390.png").write_bytes(PNG)
+    (out / "chart_requests.md").write_text("- Uma linha em degraus para a idade legal.\n", encoding="utf-8")
+    msg = ar.approval_email(out, "owner@example.org", "Para aprovação", "Intro.\n", type("C", (), {"run": "2026-12-07"}))
+    html = msg.get_payload()[1].get_payload()[0].get_content()
+    assert html.count('src="cid:') == 2 and "charts/" not in html
+    assert "Chart requests" in html and "degraus" in html
+    names = [p.get_filename() for p in msg.get_payload()[1].iter_attachments()]
+    assert sorted(names) == ["1_custo.png", "2_saldo.pt.390.png"]
+
+
+def test_approval_email_refuses_a_scene_without_its_picture(tmp_path):
+    with pytest.raises(ar.RoutineError, match="pictures missing"):
+        ar.approval_email(scene_draft(tmp_path), "o@example.org", "S", "I.\n", type("C", (), {"run": "r"}))
+
+
 # ---------------------------------------------------------------- the owner's replies
 
 def b64(s: str) -> str:

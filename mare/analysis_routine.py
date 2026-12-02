@@ -514,6 +514,8 @@ def draft_problems(out: Path, run_date: str) -> list[str]:
     p, _ = pa.check_piece(piece, "pt", str(meta.get("title_pt", "")).strip(), out)
     problems += p
     problems += markup_problems((out / "summary.md").read_text(encoding="utf-8"), "summary.md")
+    if (out / "chart_requests.md").is_file():
+        problems += markup_problems((out / "chart_requests.md").read_text(encoding="utf-8"), "chart_requests.md")
     return problems
 
 
@@ -949,10 +951,11 @@ else:
 '''
 
 
-def fetch(ctx: Run, files, lists=(), *, suffix: str = ".png"):
-    """Files of the piece folder as data: ({rel: bytes, or None if missing or refused}, {dir:
-    [file names ending in `suffix`] or None}, {rel: why refused})."""
-    r = helper(READER, {"base": ctx.piece, "files": list(files), "lists": list(lists), "max": MAX_FILE,
+def fetch(ctx: Run, files, lists=(), *, suffix: str = ".png", base: str | None = None):
+    """Files of the piece folder (or of `base`, a folder in the distribution) as data:
+    ({rel: bytes, or None if missing or refused}, {dir: [file names ending in `suffix`] or
+    None}, {rel: why refused})."""
+    r = helper(READER, {"base": base or ctx.piece, "files": list(files), "lists": list(lists), "max": MAX_FILE,
                         "data": True, "suffix": suffix}, "reading the piece folder")
     got, refused = {}, {}
     for rel, e in r["files"].items():
@@ -1021,6 +1024,36 @@ def jail_check(ctx: Run, script: str) -> list[str]:
     if r.returncode == 0:
         return []
     return [f"{script} failed in the sealed environment (exit {r.returncode}); its output: {log}"]
+
+
+HARNESS = f"{RUNNER_HOME}/chart-harness"          # scripts/build_chart_harness.py installs it
+BROWSERS = f"{RUNNER_HOME}/.cache/ms-playwright"
+
+
+def chart_check_dir(ctx: Run) -> str:
+    return f"{ctx.work}/chartcheck"
+
+
+def jail_charts(ctx: Run) -> list[str]:
+    """The legibility test of the piece's charts (mare_charts check), in the jail of
+    jail_check, with the chart harness and the browsers read-only and its pictures and report
+    written to chart_check_dir: Chromium, the one engine that starts in the distribution."""
+    out = chart_check_dir(ctx)
+    sh(f"{unlock_rm(out)}; mkdir -p {out}", "preparing the chart check's folder")
+    inner = (f"mkdir /tmp/p && tar -C {ctx.piece} --exclude=./data --exclude=./charts/check -cf - . | tar -C /tmp/p -xf - "
+             f"&& cd /tmp/p && exec {PYTHON} -I -B -X utf8 -m mare_charts check charts --out /tmp/check")
+    extra = ["--ro-bind", HARNESS, HARNESS, "--ro-bind", BROWSERS, BROWSERS, "--bind", out, "/tmp/check",
+             "--setenv", "PLAYWRIGHT_BROWSERS_PATH", BROWSERS]
+    secs = CHECK_MINUTES * 60
+    r = wsl("/usr/bin/timeout", "-k", "10", str(secs), "/usr/bin/bwrap", *JAIL, *extra, "/bin/sh", "-c", inner,
+            timeout=secs + 120)
+    ctx.logs.mkdir(parents=True, exist_ok=True)
+    log = ctx.logs / f"check-charts-{now_utc():%Y%m%dT%H%M%SZ}.txt"
+    log.write_bytes(r.stdout + b"\n--- stderr\n" + r.stderr)
+    say(f"the chart test in the sealed environment: exit {r.returncode}")
+    if r.returncode == 0:
+        return []
+    return [f"the charts fail the legibility test (exit {r.returncode}); its report: {log}"]
 
 
 # ---------------------------------------------------------------- sessions
@@ -1205,13 +1238,43 @@ def step_2(ctx: Run) -> bool:
 
 
 def _check_analysis(ctx: Run) -> list[str]:
+    """analysis.py, figures.json and findings.md written; the charts scenes the site accepts
+    (or images, the approved exception), passing the legibility test."""
     names = ["analysis.py", "figures.json", "findings.md"]
-    files, lists, refused = fetch(ctx, names, ["charts"])
+    files, _, refused = fetch(ctx, names)
     problems = require(files, names, refused)
     if not problems:
         problems += figures_problems(files["figures.json"])
-    if not lists.get("charts"):
-        problems.append("charts/ holds no PNG chart")
+    scenes, images = chart_names(ctx)
+    if not scenes and not images:
+        problems.append("charts/ holds no chart (charts/<name>.json, or an image as the approved exception)")
+    problems += scene_problems(ctx, scenes)
+    if scenes and not problems:
+        problems += jail_charts(ctx)
+    return problems
+
+
+def chart_names(ctx: Run) -> tuple[list[str], list[str]]:
+    """The scenes and the images in charts/ whose names the site accepts."""
+    _, js, _ = fetch(ctx, [], ["charts"], suffix=".json")
+    _, ps, _ = fetch(ctx, [], ["charts"], suffix=".png")
+    return ([n for n in js.get("charts") or [] if pa.SCENE.fullmatch(n)],
+            [n for n in ps.get("charts") or [] if pa.CHART.fullmatch(n)])
+
+
+def scene_problems(ctx: Run, scenes: list[str]) -> list[str]:
+    """Each scene read as data and checked against the format's rules (mare_charts.schema)."""
+    if not scenes:
+        return []
+    files, _, refused = fetch(ctx, [f"charts/{n}" for n in scenes])
+    problems = require(files, list(files), refused)
+    for rel, raw in files.items():
+        if raw is None:
+            continue
+        try:
+            pa.validate(json.loads(raw), rel)
+        except (json.JSONDecodeError, pa.SceneError) as e:
+            problems.append(f"{rel}: the site would reject it: {str(e)[:300]}")
     return problems
 
 
@@ -1219,7 +1282,7 @@ def step_3(ctx: Run) -> bool:
     """The analysis; or blocked.md, when a fact issue.md lists as blocking was not verified at its
     primary source, which ends the run with an email to the owner (stages/3_analysis.md)."""
     def check():
-        files, _, refused = fetch(ctx, ["blocked.md"])
+        files, _, _ = fetch(ctx, ["blocked.md"])
         if files.get("blocked.md") is not None:
             ctx.state["blocked"] = True
             return []
@@ -1325,15 +1388,27 @@ def step_7_2(ctx: Run) -> bool:
     return True
 
 
-def copy_out(ctx: Run, names: list[str], optional: list[str], chart_dirs: list[str]) -> list[str]:
+def copy_out(ctx: Run, names: list[str], optional: list[str], chart_dirs: list[str], pictures: bool = False) -> list[str]:
     """Copy the publishable files out of the piece folder, as data, into runs/<run>/out/,
-    replacing what was there: the named files, and the PNG charts in `chart_dirs` whose
-    names the site accepts."""
+    replacing what was there: the named files, the PNG charts in `chart_dirs` and the scenes
+    in charts/ whose names the site accepts, and with `pictures` the legibility test's
+    picture of each scene at phone width (from jail_charts, into charts/check/)."""
     files, lists, refused = fetch(ctx, names + optional, chart_dirs)
     problems = require(files, names, refused)
     problems += [f"{n}: {why}" for n, why in refused.items() if n in optional]
-    charts = [f"{d}/{c}" for d in chart_dirs for c in (lists.get(d) or []) if pa.CHART.fullmatch(c)]
+    # Only the charts the pieces show: drafts' leftovers (an old PNG, a debug image) stay behind.
+    shown = {m for p in ("piece.md", "piece.en.md") if files.get(p)
+             for m in re.findall(r"\]\(\s*(charts/[^)\s]+)\s*\)", files[p].decode("utf-8", "replace"))}
+    charts = [f"{d}/{c}" for d in chart_dirs for c in (lists.get(d) or []) if pa.CHART.fullmatch(c) and f"{d}/{c}" in shown]
+    scenes = [n for n in chart_names(ctx)[0] if f"charts/{n}" in shown] if "charts" in chart_dirs else []
+    charts += [f"charts/{n}" for n in scenes]
     cfiles, _, crefused = fetch(ctx, charts) if charts else ({}, {}, {})
+    if pictures and scenes:
+        want = [f"{n.removesuffix('.json')}.pt.390.png" for n in scenes]
+        pics, _, prefused = fetch(ctx, want, base=chart_check_dir(ctx))
+        problems += [f"the legibility test's picture {n} is missing" for n in want if pics.get(n) is None]
+        cfiles |= {f"charts/check/{n}": d for n, d in pics.items()}
+        crefused |= prefused
     tmp = ctx.dir / "out.new"
     shutil.rmtree(tmp, ignore_errors=True)
     for rel, data in [*files.items(), *cfiles.items()]:
@@ -1356,14 +1431,56 @@ def copy_out(ctx: Run, names: list[str], optional: list[str], chart_dirs: list[s
 
 
 def step_copy_out(ctx: Run) -> bool:
-    problems = copy_out(ctx, ["piece.md", "summary.md", "writer_notes.md", "meta.json"], [], ["charts"])
+    """The draft out, with fresh pictures of its charts; then its charts in all three browser
+    engines on this machine. A problem in Firefox or WebKit alone is the drawing code's: Hal
+    is told and the draft still goes, saying so; any other stops the email."""
+    problems = jail_charts(ctx) if chart_names(ctx)[0] else []
+    problems = problems or copy_out(ctx, ["piece.md", "summary.md", "writer_notes.md", "meta.json"],
+                                    ["chart_requests.md"], ["charts"], pictures=True)
     problems = problems or draft_problems(ctx.out, ctx.state["date"])
     if problems:
         fail(ctx, "copy_out", problems, status="needs_attention", quote=False,
              headline=(f"Maré's weekly analysis, run {ctx.run}: the draft breaks the site's rules (raw HTML, "
-                       "a link that is not https, a missing chart or a bad meta.json), so it was not emailed."))
+                       "a link that is not https, a missing or rejected chart, charts failing the legibility "
+                       "test, or a bad meta.json), so it was not emailed."))
+        return False
+    code, report = engine_test(ctx, ctx.out)
+    ctx.state["engine_note"] = None
+    if code == ENGINES_ONLY:
+        alert(f"analysis run {ctx.run}: a chart problem in Firefox or WebKit only",
+              f"The draft of run {ctx.run} passes the legibility test in Chromium, but not in Firefox or WebKit "
+              f"(Safari): a problem in the site's drawing code (site/src/scripts/scene.ts, lib/scene.ts), not in the "
+              f"analyst's charts. The draft was emailed; it must be fixed before publication, which runs the test "
+              f"again.\n\nThe report: {report}\nRebuild and test the harness after a fix:\n"
+              f"  cd ~/Dropbox/Other/mare && uv run python scripts/build_chart_harness.py\n")
+        ctx.state["engine_note"] = ("Some charts do not yet draw correctly in Firefox or Safari; the site's code "
+                                    "will be fixed before publication.")
+    elif code:
+        fail(ctx, "copy_out", [f"the charts fail the test on this machine (exit {code}): {report}"],
+             status="needs_attention",
+             headline=f"Maré's weekly analysis, run {ctx.run}: the draft's charts fail the legibility test.")
         return False
     return True
+
+
+ENGINES_ONLY = 3   # scripts/test_charts.py: errors in Firefox or WebKit alone
+
+
+def engine_test(ctx: Run, folder: Path) -> tuple[int, Path | None]:
+    """The scenes in folder/charts drawn in Chromium, Firefox and WebKit on this machine
+    (scripts/test_charts.py): (exit status, the report). Scenes are data; the harness is the
+    site's own code."""
+    scenes = sorted((folder / "charts").glob("*.json"))
+    if not scenes:
+        return 0, None
+    out = ctx.dir / "chart-test"
+    r = subprocess.run(["uv", "run", "--group", "charts", "python", str(ROOT / "scripts" / "test_charts.py"),
+                        *map(str, scenes), "--out", str(out)], cwd=ROOT, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", creationflags=NO_WINDOW, check=False)
+    ctx.logs.mkdir(parents=True, exist_ok=True)
+    (ctx.logs / f"chart-test-{now_utc():%Y%m%dT%H%M%SZ}.txt").write_text(r.stdout + r.stderr, encoding="utf-8")
+    say(f"the charts in Chromium, Firefox and WebKit on this machine: exit {r.returncode}")
+    return r.returncode, out / "report.txt"
 
 
 def step_notify_no_issue(ctx: Run) -> bool:
@@ -1495,6 +1612,14 @@ def step_publish(ctx: Run) -> bool:
         say(f"analyses/{slug} reached the data branch before the routine stopped")
         rebuild_site()
         return True
+    code, report = engine_test(ctx, ctx.out)
+    if code:
+        fail(ctx, "publish", [f"the charts fail the test in Chromium, Firefox or WebKit (exit {code}): {report}"],
+             status="needs_attention",
+             headline=(f"Maré's weekly analysis, run {ctx.run}: approved, but its charts do not yet draw correctly "
+                       "in every browser, so it was not published. Fix the site's drawing code, rebuild the harness "
+                       "(scripts/build_chart_harness.py), then resume."))
+        return False
     leftover = (DATA / "analyses" / slug).exists()
     if leftover and not attempted:
         raise RoutineError(f"analyses/{slug} exists in the local data checkout, from something other than this run")
@@ -1688,27 +1813,38 @@ def approval_intro(ctx: Run) -> str:
     t = json.loads(p.read_text(encoding="utf-8"))["totals"] if p.exists() else None
     cost = (f" The run took {t['wall_hours']:.1f} hours of agent time and {t['tokens'] / 1e6:.1f} million tokens."
             if t else "")
+    note = f"\n\n{ctx.state['engine_note']}" if ctx.state.get("engine_note") else ""
     return (f"**For approval: Maré's analysis of the week ({ctx.state['date']}).** The final check's summary comes "
-            "first, then the piece in Portuguese as it would appear on the site; the English version is made after "
-            "you approve, and nothing is published before.\n\nReply in this thread to approve the piece, to approve "
-            f"it with changes (say which), or to reject it.{cost}\n")
+            "first, then the piece in Portuguese as it would appear on the site, its charts as a phone shows them; "
+            "the English version is made after you approve, and nothing is published before.\n\nReply in this "
+            f"thread to approve the piece, to approve it with changes (say which), or to reject it.{cost}{note}\n")
+
+
+CHART_REQUESTS_INTRO = ("**Chart requests.** The analyst needed something the chart format lacks, and drew the "
+                        "nearest it could. Nothing changes unless you ask: to have one built, ask for it in a "
+                        "session, which adds it to the site's drawing code and tests it in every browser.")
 
 
 def approval_email(out: Path, to: str, subject: str, intro: str, ctx: Run) -> EmailMessage:
-    """The approval email, as built by hand so far: an English intro, summary.md, then the
-    Portuguese piece with its charts inline."""
+    """The approval email: an English intro, summary.md, the Portuguese piece with a picture
+    of each chart as a phone shows it (the legibility test's, for a scene; the image itself,
+    for an approved exception), then the analyst's chart requests, if any."""
     summary = (out / "summary.md").read_text(encoding="utf-8").strip()
     summary = re.sub(r"\n+Files: .*\Z", "", summary, flags=re.DOTALL)   # local file links mean nothing in a mail
     source = (out / "piece.md").read_text(encoding="utf-8").strip()
     piece = source
-    charts = sorted(set(re.findall(r"charts/([\w.-]+\.png)", piece)))
-    missing = [n for n in charts if not (out / "charts" / n).is_file()]
+    pics = {f"charts/{n}": out / "charts" / n for n in sorted(set(re.findall(r"charts/([\w.-]+\.png)", piece)))}
+    pics |= {f"charts/{s}.json": out / "charts" / "check" / f"{s}.pt.390.png"
+             for s in sorted(set(re.findall(r"charts/([\w-]+)\.json", piece)))}
+    missing = [k for k, p in pics.items() if not p.is_file()]
     if missing:
-        raise RoutineError(f"charts missing from the copy-out: {missing}")
-    cids = {name: make_msgid(domain="mare.local") for name in charts}
-    for name, cid in cids.items():
-        piece = piece.replace(f"charts/{name}", f"cid:{cid[1:-1]}")
-    body = html_of(intro) + html_of(summary) + "<hr>" + html_of(piece)
+        raise RoutineError(f"charts or their pictures missing from the copy-out: {missing}")
+    cids = {k: make_msgid(domain="mare.local") for k in pics}
+    for k, cid in cids.items():
+        piece = piece.replace(f"({k})", f"(cid:{cid[1:-1]})")
+    requests = (out / "chart_requests.md").read_text(encoding="utf-8").strip() if (out / "chart_requests.md").is_file() else ""
+    tail = f"\n\n----\n\n{CHART_REQUESTS_INTRO}\n\n{requests}" if requests else ""
+    body = html_of(intro) + html_of(summary) + "<hr>" + html_of(piece) + (html_of(tail) if tail else "")
     body = body.replace("<img ", '<img style="max-width:100%;height:auto" ')
     page = ('<!doctype html><html><body style="font-family:Georgia,serif;font-size:16px;line-height:1.5;'
             f'max-width:680px;color:#1f2933">{body}</body></html>')
@@ -1718,12 +1854,11 @@ def approval_email(out: Path, to: str, subject: str, intro: str, ctx: Run) -> Em
     msg["Subject"] = subject
     msg["Date"] = formatdate(localtime=True)
     msg[OWN_HEADER] = f"{ctx.run} draft"
-    msg.set_content(intro + "\n\n" + summary + "\n\n----\n\n" + source)
+    msg.set_content(intro + "\n\n" + summary + "\n\n----\n\n" + source + tail)
     msg.add_alternative(page, subtype="html")
     html_part = msg.get_payload()[1]
-    for name, cid in cids.items():
-        html_part.add_related((out / "charts" / name).read_bytes(), maintype="image", subtype="png",
-                              cid=cid, filename=name)
+    for k, cid in cids.items():
+        html_part.add_related(pics[k].read_bytes(), maintype="image", subtype="png", cid=cid, filename=pics[k].name)
     return msg
 
 

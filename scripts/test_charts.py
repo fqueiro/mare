@@ -11,8 +11,8 @@ a draft's charts before the approval email and again before publishing.
 
 The analyst can only test in Chromium inside the sealed environment, so a
 problem found here in Firefox or WebKit alone is the drawing code's, not the
-scene's: the report says so, and the exit status is 2 for those, 1 for any
-other error. The scenes are data and the harness is the site's own code, so
+scene's: the report says so, and the exit status is 3 for those (2 is a
+command-line error), 1 for any other error. The scenes are data and the harness is the site's own code, so
 nothing written by an agent runs here.
 
 The browsers run in a Windows job held below normal priority (headless browsers
@@ -63,7 +63,7 @@ def main() -> int:
               f"({', '.join(sorted({x['engine'] for x in elsewhere}))}).")
     if len(errors) > len(elsewhere):
         return 1
-    return 2 if elsewhere else 0
+    return 3 if elsewhere else 0
 
 
 if __name__ == "__main__":

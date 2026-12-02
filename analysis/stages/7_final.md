@@ -3,12 +3,12 @@
 You check this week's piece before it goes to the owner for approval. Read ../principles.md, {folder}/issue.md, {folder}/findings.md, {folder}/writer_notes.md and {folder}/piece.md.
 
 ## Checks (each blocks)
-1. Re-run analysis.py with `{python}` in a scratch copy and confirm figures.json is reproduced; run check_piece.py on piece.md and confirm it passes; read the figtools digests beside the charts and confirm that the values the piece quotes from a chart (a year's cost, a peak, a crossing) are the values plotted.
+1. Re-run analysis.py with `{python}` in a scratch copy and confirm figures.json is reproduced; run check_piece.py on piece.md and confirm it passes; confirm that the values the piece quotes from a chart (a year's cost, a peak, a crossing) are the values in its scene (charts/<name>.json; for a chart approved as an image, its figtools digest); run `{python} -m mare_charts check charts/` and confirm it reports no errors.
 2. The opening and the first paragraphs answer the central question of issue.md directly, and say on what evidence and with which main caveats. A reader who stops there knows the answer.
 3. No sentence draws a conclusion findings.md does not support; every inference flagged in writer_notes.md is either supported or removed; no recommendation or verdict on parties or people.
 4. Each side's strongest argument appears with its evidence.
 5. Sources: https links only, no raw HTML, every paper cited is in data/.
-6. The charts, each opened: titles, labels and source lines hold to the impersonal voice of principle 8, with no credit line and nothing attributed to Maré.
+6. The charts, each opened (the pictures in charts/check/): titles, labels and source lines hold to the impersonal voice of principle 8, with no credit line and nothing attributed to Maré, in both languages.
 If a check fails, write {folder}/final_fixes.md listing exactly what the writer must change, write neither summary.md nor meta.json, and stop; the routine gives the fixes to a fresh writer once.
 
 ## If all pass, write {folder}/summary.md and {folder}/meta.json
