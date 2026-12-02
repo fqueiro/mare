@@ -79,7 +79,7 @@
   "state": "ok"
  },
  "cohesion_paid": {
-  "changed_at": "2026-12-01T10:12:48Z",
+  "changed_at": "2026-12-02T07:16:40Z",
   "last_period": "2026",
   "due": "2028-01-30",
   "state": "ok"
@@ -294,15 +294,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-01T05:56:38Z",
-  "last_period": "2026-11-30",
-  "due": "2026-12-09",
+  "changed_at": "2026-12-02T07:10:44Z",
+  "last_period": "2026-12-01",
+  "due": "2026-12-10",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-01T06:00:14Z",
-  "last_period": "2026-11-30",
-  "due": "2026-12-09",
+  "changed_at": "2026-12-02T07:15:10Z",
+  "last_period": "2026-12-01",
+  "due": "2026-12-10",
   "state": "ok"
  },
  "emigration": {
@@ -405,7 +405,7 @@
   "state": "ok"
  },
  "gdp_growth": {
-  "changed_at": "2026-12-01T00:05:51Z",
+  "changed_at": "2026-12-02T07:05:54Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -452,7 +452,7 @@
   "state": "ok"
  },
  "gdp_qoq_eu": {
-  "changed_at": "2026-12-01T00:05:43Z",
+  "changed_at": "2026-12-02T07:05:43Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -588,15 +588,15 @@
   "state": "ok"
  },
  "investment_rate": {
-  "changed_at": "2026-12-01T00:05:50Z",
-  "last_period": "2026-Q2",
-  "due": "2026-12-09",
+  "changed_at": "2026-12-02T07:05:53Z",
+  "last_period": "2026-Q3",
+  "due": "2027-03-11",
   "state": "ok"
  },
  "investment_yoy": {
-  "changed_at": "2026-12-01T00:05:44Z",
-  "last_period": "2026-Q2",
-  "due": "2026-12-09",
+  "changed_at": "2026-12-02T07:05:44Z",
+  "last_period": "2026-Q3",
+  "due": "2027-03-11",
   "state": "ok"
  },
  "ipi": {
@@ -605,7 +605,7 @@
   "state": "ok"
  },
  "labour_share": {
-  "changed_at": "2026-11-30T13:33:30Z",
+  "changed_at": "2026-12-02T07:19:32Z",
   "last_period": "2025",
   "due": "2027-04-30",
   "state": "ok"
@@ -801,15 +801,15 @@
   "state": "ok"
  },
  "productivity_hour": {
-  "changed_at": "2026-11-29T13:29:27Z",
+  "changed_at": "2026-12-02T07:16:58Z",
   "last_period": "2025",
   "due": "2027-07-19",
   "state": "ok"
  },
  "productivity_yoy": {
-  "changed_at": "2026-12-01T00:13:58Z",
-  "last_period": "2026-Q2",
-  "due": "2027-01-08",
+  "changed_at": "2026-12-02T07:17:10Z",
+  "last_period": "2026-Q3",
+  "due": "2027-04-10",
   "state": "ok"
  },
  "profit_share": {
