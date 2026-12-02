@@ -358,6 +358,8 @@ STAGES_TO_EMAIL = ["prepare", "1", "2", "3", "4", "5", "6", "7", "copy_out", "em
     (state(done=["prepare", "1"], no_issue=True), "notify_no_issue"),
     (state(done=["prepare", "1", "notify_no_issue"], no_issue=True), None),
     (state(done=["prepare", "1", "2", "3"]), "4"),
+    (state(done=["prepare", "1", "2", "3"], blocked=True), "notify_blocked"),
+    (state(done=["prepare", "1", "2", "3", "notify_blocked"], blocked=True), None),
     (state(done=["prepare", "1", "2", "3", "4", "5", "6", "7"], fixes=True), "6.2"),
     (state(done=["prepare", "1", "2", "3", "4", "5", "6", "7", "6.2"], fixes=True), "7.2"),
     (state(done=["prepare", "1", "2", "3", "4", "5", "6", "7", "6.2", "7.2"], fixes=True), "copy_out"),
@@ -377,6 +379,7 @@ def test_resume_point(st, expected):
 
 @pytest.mark.parametrize("st, expected", [
     (state(no_issue=True), "no_issue"),
+    (state(blocked=True), "blocked"),
     (state(decision="reject"), "rejected"),
     (state(decision="approve"), "published"),
     (state(decision="approve_with_changes"), "published"),
@@ -387,7 +390,7 @@ def test_settled_status(st, expected):
 
 
 def test_every_planned_step_has_a_function_and_a_name():
-    for st in [state(), state(no_issue=True), state(fixes=True, decision="approve_with_changes"),
+    for st in [state(), state(no_issue=True), state(blocked=True), state(fixes=True, decision="approve_with_changes"),
                state(decision="reject")]:
         for step in ar.plan(st):
             assert step in ar.STEPS and step in ar.STEP_NAMES

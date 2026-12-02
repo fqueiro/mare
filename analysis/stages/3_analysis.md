@@ -2,6 +2,9 @@
 
 You are the analyst of this week's piece on Maré, a public dashboard of the Portuguese economy, and the sole owner of its numbers. Read ../principles.md, {folder}/issue.md and every {folder}/data/dossier_*.md with the files they list. You do not write the piece; a separate writer will, from what you produce.
 
+## First: are the blocking facts in hand?
+issue.md lists the facts without which the piece cannot be written (the primary text of a proposal, the official projection the central question needs, what each published estimate prices). Check each against the dossiers: it must be verified at its primary source, not taken from press reports or search snippets. If one is not, do not analyse: write {folder}/blocked.md naming the fact, what the lookups tried and where it should be found, and stop. A piece built on press reports of a text nobody read is worse than no piece; the owner is told, and the analysis can be run once the fact can be had.
+
 ## What to do
 - Answer the central question of issue.md and its supporting questions with the evidence, adding Maré's own analysis where it gives insight: a transparent model (for example a cost model by cohort, a projection laid on the official baseline, a decomposition), or a causal design (difference-in-differences, event study, regression discontinuity, synthetic control) where a credible one exists. Choose the method by what answers the question.
 - Calibrate before going further: reproduce the published estimates your model should match (an official costing, a projection's printed table), explain what each published estimate prices, and investigate before writing if your results land far from all of them.

@@ -107,6 +107,7 @@ TOKEN_VAR = "MARE_CLAUDE_OAUTH_TOKEN"
 TOKEN_DAYS = 365          # `claude setup-token` makes a one-year token
 TOKEN_WARN_DAYS = 30      # Hal is warned this long before it runs out
 
+MODEL = "claude-opus-5-5"  # every session's model; without it the runner falls back to its default, a lighter one
 RESUME_ANALYST = True     # stage 5 continues stage 3's session, so the analyst revises with its memory
 SESSION_HOURS = 3         # a stage session's time limit
 REPLY_MINUTES = 15        # the reply classifier's
@@ -137,6 +138,7 @@ STEP_NAMES = {
     "prepare": "the copy-in",
     "1": "stage 1 (the issue)",
     "notify_no_issue": "the no-issue email",
+    "notify_blocked": "the blocked-analysis email",
     "2": "stage 2 (the lookups)",
     "3": "stage 3 (the analysis)",
     "4": "stage 4 (the referee)",
@@ -616,7 +618,10 @@ def plan(state: dict) -> list[str]:
     steps = ["prepare", "1"]
     if state.get("no_issue"):
         return steps + ["notify_no_issue"]
-    steps += ["2", "3", "4", "5", "6", "7"]
+    steps += ["2", "3"]
+    if state.get("blocked"):
+        return steps + ["notify_blocked"]
+    steps += ["4", "5", "6", "7"]
     if state.get("fixes"):
         steps += ["6.2", "7.2"]
     steps += ["copy_out", "email"]
@@ -638,6 +643,8 @@ def settled_status(state: dict) -> str:
     """The status of a run with no step left to take."""
     if state.get("no_issue"):
         return "no_issue"
+    if state.get("blocked"):
+        return "blocked"
     if state.get("decision") == "reject":
         return "rejected"
     if state.get("decision") in APPROVALS:
@@ -1049,7 +1056,7 @@ def session(ctx: Run, key: str, prompt: str, *, resume: str | None = None, tools
     secs = int(hours * 3600)
     args = ["/usr/bin/timeout", "-k", "60", str(secs), CLAUDE, "-p",
             "--output-format", "json" if schema else "stream-json",
-            "--setting-sources", "", "--strict-mcp-config"]
+            "--setting-sources", "", "--strict-mcp-config", "--model", MODEL]
     if not schema:
         args.append("--verbose")
     if resume:
@@ -1209,7 +1216,15 @@ def _check_analysis(ctx: Run) -> list[str]:
 
 
 def step_3(ctx: Run) -> bool:
-    return run_stage(ctx, "3", lambda: brief(ctx, "3_analysis.md"), lambda: _check_analysis(ctx))
+    """The analysis; or blocked.md, when a fact issue.md lists as blocking was not verified at its
+    primary source, which ends the run with an email to the owner (stages/3_analysis.md)."""
+    def check():
+        files, _, refused = fetch(ctx, ["blocked.md"])
+        if files.get("blocked.md") is not None:
+            ctx.state["blocked"] = True
+            return []
+        return _check_analysis(ctx)
+    return run_stage(ctx, "3", lambda: brief(ctx, "3_analysis.md"), check)
 
 
 def step_4(ctx: Run) -> bool:
@@ -1369,6 +1384,24 @@ def step_notify_no_issue(ctx: Run) -> bool:
     return True
 
 
+def step_notify_blocked(ctx: Run) -> bool:
+    problems = copy_out(ctx, ["blocked.md", "issue.md"], [], [])
+    if problems:
+        raise RoutineError("; ".join(problems))
+    text = (ctx.out / "blocked.md").read_text(encoding="utf-8").strip()
+    intro = (f"This week's analysis (run {ctx.run}) stopped before writing: a fact the piece depends on could not "
+             "be verified at its primary source, so there is no draft this week.")
+    if markup_problems(text, "blocked.md"):
+        body = f"{intro} The analyst's note is in {ctx.out / 'blocked.md'}; it holds markup or links the routine does not email.\n"
+    else:
+        body = f"{intro} The analyst's note:\n\n{text}\n"
+    to = owner_address()
+    msg = plain_message(to, f"[Maré] Análise bloqueada esta semana ({ctx.state['date']})", body, ctx, "blocked")
+    send_once(ctx, "blocked", msg, thread_id=None)
+    drop_snapshot(ctx)
+    return True
+
+
 def step_email(ctx: Run) -> bool:
     meta = json.loads((ctx.out / "meta.json").read_text(encoding="utf-8"))
     to = owner_address()
@@ -1512,7 +1545,8 @@ def step_acknowledge(ctx: Run) -> bool:
     return True
 
 
-STEPS = {"prepare": step_prepare, "1": step_1, "notify_no_issue": step_notify_no_issue, "2": step_2, "3": step_3,
+STEPS = {"prepare": step_prepare, "1": step_1, "notify_no_issue": step_notify_no_issue,
+         "notify_blocked": step_notify_blocked, "2": step_2, "3": step_3,
          "4": step_4, "5": step_5, "6": step_6, "7": step_7, "6.2": step_6_2, "7.2": step_7_2,
          "copy_out": step_copy_out, "email": step_email, "8a": step_8a, "8b": step_8b,
          "copy_out_en": step_copy_out_en, "publish": step_publish, "confirm": step_confirm,

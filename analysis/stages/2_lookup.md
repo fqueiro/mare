@@ -7,7 +7,8 @@ You do one separable lookup for an in-depth analysis on Maré, a public dashboar
 
 ## Rules
 - Primary sources first: the legal text in Diário da República, the Assembleia da República's records, the official report or dataset, the paper itself. Press only for what was said, and say so. PORDATA is not an allowed source; it may only point to a primary one.
-- Mark every fact verified (read at the primary source, with page, table or article) or unverified (search snippet, secondary report).
+- Mark every fact verified (read at the primary source, with page, table or article) or unverified (search snippet, secondary report). A fact issue.md lists as blocking must be verified, or the analysis stops: try every route to its primary source before settling for a report of it.
+- Primary texts that sit behind JavaScript pages often have a plain route: the Assembleia da República publishes its initiatives, votes and budget amendments as open data (JSON and XML, linked from its "Dados Abertos" page) and its documents as PDFs at app.parlamento.pt; Diário da República has PDF and plain-text versions. For a page that only renders with JavaScript, `{python} -m mare_browser <url> <folder>/data/<slug>/<name>` saves the rendered HTML and text through a headless Chromium (some sites, the Parliament's among them, still show it nothing).
 - Research papers: open each one (publisher, NBER, IZA, SSRN, RePEc, authors' pages) and record its setting, design, main finding with magnitude, and page. Cite nothing you did not open.
 - Do not presume what an official projection or statistic shows: report what it says and what it assumes.
 - Save every file you rely on under {folder}/data/{slug}/, as fetched, with a sources.md giving each file's URL and fetch date. Do not log or keep personal data from registers.
