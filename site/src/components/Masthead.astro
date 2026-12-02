@@ -78,6 +78,7 @@ const other = lang === "pt" ? `${base}en/` : base;
         </svg>
         <span class="tt">{tr.table}</span>
       </a>
+      <a class="lang to-analyses" href={base + APATHS.list[lang]}>{tr.analyses}</a>
       <a class="lang" href={other} hreflang={lang === "pt" ? "en" : "pt-PT"}>{lang === "pt" ? "EN" : "PT"}</a>
       <button class="theme" type="button" data-theme-toggle aria-label={tr.theme} title={tr.theme}>
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -411,6 +412,10 @@ const other = lang === "pt" ? `${base}en/` : base;
     display: inline-flex;
     align-items: center;
     gap: 0.45em;
+  }
+  /* The weekly analyses' archive: a section of its own, always in view. */
+  .to-analyses {
+    text-transform: uppercase;
   }
 
   @media (max-width: 760px) {

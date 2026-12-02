@@ -7,7 +7,7 @@
 // LEAD_DAYS days after a weekly analysis is published (lib/analyses.ts), its
 // title and standfirst take the commentary's place, with a link to it; the
 // commentary's topics stay beside it.
-import { ANALYSES, piecePath, type Analysis } from "../lib/analyses";
+import { ANALYSES, APATHS, piecePath, type Analysis } from "../lib/analyses";
 import { ARCHIVE, base, detailPath } from "../lib/briefings";
 import { shownState, type Briefing, type Data, type Lang, type Series } from "../lib/data";
 import { ago } from "../lib/format";
@@ -61,6 +61,7 @@ const st = pick ? story(pick, lang) : null;
           </a>
           <p class="lead-more" data-reveal="fade">
             <a href={anPage}>{ANALYSES[lang].read} <span aria-hidden="true">→</span></a>
+            <a class="all" href={`${base}${APATHS.list[lang]}`}>{ANALYSES[lang].all}</a>
           </p>
         </>
       )
@@ -199,6 +200,19 @@ const st = pick ? story(pick, lang) : null;
   }
   .lead-more a:hover {
     color: var(--azul-2);
+  }
+  /* The archive, quieter than the piece's own link, beside it or below it. */
+  .lead-more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.6rem;
+  }
+  .lead-more a.all {
+    color: var(--ink-3);
+    border-bottom-color: var(--rule);
+  }
+  .lead-more a.all:hover {
+    color: var(--azul);
   }
   .lead-title {
     font-size: var(--step-5);
