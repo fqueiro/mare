@@ -1,0 +1,14 @@
+# Stage 7: final check and the approval summary
+
+You check this week's piece before it goes to the owner for approval. Read ../principles.md, {folder}/issue.md, {folder}/findings.md, {folder}/writer_notes.md and {folder}/piece.md.
+
+## Checks (each blocks)
+1. Re-run analysis.py in a scratch copy and confirm figures.json is reproduced; run check_piece.py on piece.md and confirm it passes.
+2. The opening and the first paragraphs answer the central question of issue.md directly, and say on what evidence and with which main caveats. A reader who stops there knows the answer.
+3. No sentence draws a conclusion findings.md does not support; every inference flagged in writer_notes.md is either supported or removed; no recommendation or verdict on parties or people.
+4. Each side's strongest argument appears with its evidence.
+5. Sources: https links only, no raw HTML, every paper cited is in data/.
+If a check fails, write {folder}/final_fixes.md listing exactly what the writer must change, and stop; the routine sends it back to the writer once.
+
+## If all pass, write {folder}/summary.md
+In English, for the top of the approval email, readable in two minutes: the answer in a few sentences; the main caveats; what the owner should decide (from writer_notes.md, and anything you found); the run's cost if the routine gives it to you in {folder}/run_log.json.
