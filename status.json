@@ -865,9 +865,7 @@
   "changed_at": "2026-12-02T20:24:47Z",
   "last_period": "2026-10",
   "due": "2027-01-06",
-  "state": "error",
-  "message": "ValueError: registered_unemployment: latest period went back from 2026-10 to 2026-09",
-  "since": "2026-12-02T21:03:58Z"
+  "state": "ok"
  },
  "registrations": {
   "changed_at": "2026-11-30T00:07:13Z",
