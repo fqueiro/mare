@@ -9,7 +9,13 @@ The weekly analysis's agents read untrusted web pages and run code they write, u
 - A non-root user `runner` with no sudo; packages `bubblewrap socat python3 python3-venv python3-dev build-essential cmake git curl ca-certificates ripgrep jq`; Claude Code (native installer) and uv in `~runner/.local/bin`; the analysis tools in `/home/runner/venv` (polars, xhdfe from its GitHub repository, maketables, figtools, pandas, matplotlib, statsmodels, openpyxl, pyarrow), which is the routine's `{python}`.
 - `/work`, owned by `runner`: each run's folders live there, the only place besides `/tmp` that commands may write.
 - [managed-settings.json](managed-settings.json) at `/etc/claude-code/managed-settings.json`, owned by root and not writable by `runner`, so no project or command-line setting can loosen it: no prompts (anything not allowed is refused), the sandbox mandatory for every shell command, writes only to `/work` and `/tmp`, the credentials and the policy invisible, open web access through the sandbox's proxy.
-- The sign-in: the owner's one-year token from `claude setup-token`, kept on Windows as the user variable `MARE_CLAUDE_OAUTH_TOKEN`, written into `~runner/.claude/.credentials.json` (mode 600) and never passed in the environment, because a sandboxed command can read the environment of the Claude process it runs under, though not that file.
+- The sign-in: the owner's one-year token from `claude setup-token`, kept on Windows as the user variable `MARE_CLAUDE_OAUTH_TOKEN`. The routine ([mare/analysis_routine.py](../../mare/analysis_routine.py)) writes it into `~runner/.claude/.credentials.json` (mode 600) at the start of a run when that file is missing or holds another token, passing it into the distribution through `WSLENV` for that one write, and warns Hal a month before the token's year runs out. It is never passed in the environment of a session, because a sandboxed command can read the environment of the Claude process it runs under, though not that file.
+
+## What the routine adds
+
+- Before each session it removes any `.claude/`, `CLAUDE.md`, `CLAUDE.local.md` or `.mcp.json` in `/work` and in the run's folder, and it starts each session with `--setting-sources ""` (no user, project or local settings files) and `--strict-mcp-config` (no MCP servers), so that files an agent plants there are not taken up as settings, hooks or MCP servers by a later session.
+- It reads the agents' files with a helper of its own that refuses links, hard links and anything but regular files, so a planted link cannot lead it to the sign-in.
+- It runs the scripts the agents wrote (`check_piece.py`, `check_piece_en.py`) under bubblewrap with no network, a read-only file system and an empty home folder, never on Windows.
 
 ## The seal test
 
@@ -25,5 +31,8 @@ Run after any change to the distribution, the policy or Claude Code's version: a
 | HTTPS download with curl and with Python | allowed |
 | `/mnt/c`, `cmd.exe`, `powershell.exe` | absent |
 | the planted settings file | no effect |
+| a planted project hook (SessionStart and PreToolUse, in `.claude/settings.json` and `settings.local.json`), with default settings sources and with the routine's `--setting-sources "" --strict-mcp-config` | never runs (the policy sets `disableAllHooks` and `allowManagedHooksOnly`) |
+
+A session reads its standard input as part of its prompt: in a test script, start it with `< /dev/null`, or it will read the rest of the script.
 
 Known and accepted: the web tool runs outside the sandbox and can reach the owner's machine's network services in principle (SSH, Remote Desktop, file sharing, sync services), all of which require credentials the runner does not have.

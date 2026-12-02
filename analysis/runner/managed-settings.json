@@ -34,5 +34,7 @@
       ]
     }
   },
+  "disableAllHooks": true,
+  "allowManagedHooksOnly": true,
   "env": {"CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1", "MPLCONFIGDIR": "/tmp/mpl"}
 }

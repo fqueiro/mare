@@ -2,13 +2,19 @@
 
     uv run python scripts/publish_analysis.py <piece folder> --slug SLUG --date YYYY-MM-DD
         --title-pt TITLE --title-en TITLE --dek-pt DEK --dek-en DEK [--data DIR] [--replace] [--commit]
+        [--checked-in-sandbox]
 
 The piece folder is the analysis's working folder (analysis/method.md), which must
 hold piece.md, piece.en.md, charts/, charts/en/, check_piece.py and
 check_piece_en.py. The script
 
 1. runs check_piece.py and check_piece_en.py in the folder, with Python in
-   isolated mode, and refuses to publish if either fails;
+   isolated mode, and refuses to publish if either fails. With
+   --checked-in-sandbox, which the weekly routine (mare/analysis_routine.py)
+   alone uses, it runs neither and does not require them: the routine ran both
+   in the sealed environment, since the scripts were written by agents and the
+   owner's machine never runs them, and its folder holds only the pieces,
+   charts and meta.json it copied out;
 2. checks both pieces against the site's rules (site/src/lib/analyses.ts), with
    regular expressions standing in for the build's Markdown parser and so
    stricter than it wherever the two could differ, since a piece the build
@@ -191,6 +197,9 @@ def main() -> None:
     ap.add_argument("--data", type=Path, default=OUT / "data", help="the data branch's folder (default %(default)s)")
     ap.add_argument("--replace", action="store_true", help="replace an analysis already published under this slug")
     ap.add_argument("--commit", action="store_true", help="pull first, then commit and push the data branch")
+    ap.add_argument("--checked-in-sandbox", action="store_true",
+                    help="for the weekly routine only: the piece checks ran in the sealed environment, so neither "
+                         "is run nor required here")
     a = ap.parse_args()
     folder = a.folder.resolve()
     title = {lang: getattr(a, f"title_{lang}").strip() for lang in LANGS}
@@ -209,7 +218,7 @@ def main() -> None:
         problems.append(f"date {a.date!r} is not a calendar date YYYY-MM-DD")
     for lang in LANGS:
         problems += text_field(title[lang], f"--title-{lang}") + text_field(dek[lang], f"--dek-{lang}")
-    for need in [*SOURCE.values(), *CHECK.values()]:
+    for need in [*SOURCE.values(), *([] if a.checked_in_sandbox else CHECK.values())]:
         if not (folder / need).is_file():
             problems.append(f"{folder / need} is missing")
     for need in PREFIX.values():
@@ -222,6 +231,9 @@ def main() -> None:
 
     # 1. The piece's own checks: every number traced to figures.json, spelling and voice.
     for lang in LANGS:
+        if a.checked_in_sandbox:
+            print(f"{CHECK[lang]}: run in the sealed environment by the weekly routine")
+            continue
         r = subprocess.run([sys.executable, "-I", "-X", "utf8", CHECK[lang]], cwd=folder,
                            capture_output=True, text=True, encoding="utf-8", check=False)
         out = (r.stdout + r.stderr).strip()

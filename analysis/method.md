@@ -8,14 +8,14 @@ Each piece lives in its own folder; each stage reads what earlier stages wrote t
 
 | Stage | Brief | Who | Writes |
 |---|---|---|---|
-| 1. Choose and map the issue | [1_issue.md](stages/1_issue.md) | one agent | `issue.md`: the issue, why now, the central question, the supporting questions, the variants or claims to test, the facts that block the piece |
+| 1. Choose and map the issue | [1_issue.md](stages/1_issue.md) | one agent | `issue.md`: the issue, why now, the central question, the supporting questions, the variants or claims to test, the facts that block the piece; `lookups.json`, the lookup topics for the routine; or `no_issue.md` alone, when no issue clears the bar |
 | 2. Look up the blocking facts | [2_lookup.md](stages/2_lookup.md) | one agent per separable lookup, in parallel | `data/<topic>/` with `sources.md`, and `data/dossier_<topic>.md` |
 | 3. Analyse | [3_analysis.md](stages/3_analysis.md) | one analyst, the sole owner of the numbers | `analysis.py`, `figures.json`, yearly results, `charts/`, `findings.md` |
 | 4. Referee | [4_referee.md](stages/4_referee.md) | a fresh agent | `referee.md` |
 | 5. Revise | [5_revision.md](stages/5_revision.md) | the analyst of stage 3 | updated analysis, `findings.md` |
 | 6. Write | [6_writer.md](stages/6_writer.md) | a fresh writer that never sees earlier drafts | `piece.md`, `check_piece.py` |
-| 7. Final check and approval email | [7_final.md](stages/7_final.md) | the routine, with one checking agent | `summary.md`; the email to the owner |
-| 8. Changes and translation | [8_after_approval.md](stages/8_after_approval.md) | an editor; a fresh translator | `piece.md` revised; `piece.en.md`, English charts |
+| 7. Final check and approval email | [7_final.md](stages/7_final.md) | the routine, with one checking agent | `summary.md` and `meta.json` (address, title, dek), or `final_fixes.md`, which goes to a fresh writer once; the email to the owner |
+| 8. Changes and translation | [8_after_approval.md](stages/8_after_approval.md) | an editor; a fresh translator | `piece.md` revised; `piece.en.md`, English charts, the English dek in `meta.json` |
 
 ## Why it is built this way
 
@@ -28,7 +28,8 @@ Each piece lives in its own folder; each stage reads what earlier stages wrote t
 
 ## Running it
 
-- Weekly, Mondays at 08:00, unattended, in a sealed Linux environment that holds no credentials beyond the model's own token and cannot publish; the owner's machine sends the draft by email and publishes after the owner's reply.
-- Nothing is pushed to GitHub before approval; on approval the piece's text, charts and sources are published in both languages, and the newest piece leads the front page for 7 days. [`scripts/publish_analysis.py`](../scripts/publish_analysis.py) publishes: it runs both checks, holds the pieces to the site's rules (no raw HTML, https links only, the charts they show), and copies only the pieces and their charts to the data branch, where the site's section [Análises](https://fqueiro.github.io/mare/analises/) reads them.
-- A stage that fails is retried once from its saved inputs; a second failure reaches Hal as a `[mare]` alert.
+- [`mare/analysis_routine.py`](../mare/analysis_routine.py) runs it from the owner's machine: `start` weekly, Mondays at 08:00, unattended; `check-replies` every 30 minutes; `resume <run>` after a failure; `status`. Every agent session runs in a sealed Linux environment ([runner/README.md](runner/README.md)) that holds no credentials beyond the model's own token and cannot publish. The routine copies each run's inputs in, copies the publishable files out as data, and never runs on the owner's machine a script an agent wrote: the pieces' checks run inside the sealed environment.
+- The draft goes to the owner by email: the final check's summary, then the Portuguese piece with its charts. The owner replies in the thread. A short session with no tools ([stages/reply.md](stages/reply.md)) reads only the owner's own replies and classifies them as approval, approval with changes, or rejection; a reply it cannot read gets one question in the thread.
+- Nothing is pushed to GitHub before approval; on approval the piece's text, charts and sources are published in both languages, and the newest piece leads the front page for 7 days. [`scripts/publish_analysis.py`](../scripts/publish_analysis.py) publishes: it runs both checks (from the routine, `--checked-in-sandbox` relies on their run in the sealed environment instead), holds the pieces to the site's rules (no raw HTML, https links only, the charts they show), and copies only the pieces and their charts to the data branch, where the site's section [Análises](https://fqueiro.github.io/mare/analises/) reads them. The routine holds a draft to the same rules before emailing it.
+- A stage that fails is retried once from its saved inputs; a second failure reaches Hal as a `[mare]` alert, and `resume <run>` continues from that stage.
 - A full run costs about 2.5 million tokens and three hours of agent time; the parallel lookups are the largest part.
