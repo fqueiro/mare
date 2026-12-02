@@ -241,8 +241,9 @@
   "state": "ok"
  },
  "ecb_dfr": {
-  "last_period": "2026-11-25",
-  "due": "2026-12-06",
+  "last_period": "2026-12-01",
+  "due": "2026-12-12",
+  "changed_at": "2026-12-02T20:37:42Z",
   "state": "ok"
  },
  "edu_low_2534": {
@@ -702,6 +703,7 @@
  "niip_gdp": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
+  "changed_at": "2026-12-02T20:37:50Z",
   "state": "ok"
  },
  "no_family_doctor": {
@@ -858,9 +860,9 @@
   "state": "ok"
  },
  "registered_unemployment": {
+  "changed_at": "2026-12-02T20:24:47Z",
   "last_period": "2026-10",
   "due": "2027-01-06",
-  "changed_at": "2026-12-02T20:24:47Z",
   "state": "ok"
  },
  "registrations": {
@@ -877,9 +879,7 @@
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-02T20:22:37Z"
+  "state": "ok"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
