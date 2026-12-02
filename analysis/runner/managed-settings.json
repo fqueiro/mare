@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "disableBypassPermissionsMode": "disable",
+    "disableAutoMode": "disable",
+    "blockWritesOutsideWorkingDirectories": true,
+    "allow": ["Bash", "Read", "Write", "Edit", "Glob", "Grep", "WebFetch", "WebSearch", "Agent", "TodoWrite"],
+    "deny": [
+      "Read(//proc/**)", "Read(//sys/**)", "Read(//etc/claude-code/**)", "Read(//etc/shadow)", "Read(//etc/gshadow)",
+      "Read(//root/**)", "Read(//mnt/**)",
+      "Read(~/.claude/**)", "Read(~/.claude.json)", "Read(~/.config/**)", "Read(~/.bash_history)",
+      "Edit(~/.claude/**)", "Edit(~/.claude.json)", "Edit(~/.bashrc)", "Edit(~/.profile)", "Edit(//etc/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "filesystem": {
+      "allowWrite": ["/work", "/tmp"],
+      "denyWrite": ["/home/runner", "/var/tmp", "/dev/shm"],
+      "denyRead": ["/home/runner/.claude", "/home/runner/.claude.json", "/etc/claude-code"]
+    },
+    "network": {"allowedDomains": ["*"], "allowLocalBinding": false},
+    "credentials": {
+      "files": [
+        {"path": "/home/runner/.claude/.credentials.json", "mode": "deny"},
+        {"path": "/home/runner/.claude.json", "mode": "deny"}
+      ],
+      "envVars": [
+        {"name": "CLAUDE_CODE_OAUTH_TOKEN", "mode": "deny"},
+        {"name": "ANTHROPIC_API_KEY", "mode": "deny"}
+      ]
+    }
+  },
+  "env": {"CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1", "MPLCONFIGDIR": "/tmp/mpl"}
+}
