@@ -676,9 +676,9 @@
   "state": "ok"
  },
  "mortgage_rate": {
+  "changed_at": "2026-12-02T12:52:54Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "changed_at": "2026-12-02T12:52:54Z",
   "state": "ok"
  },
  "mother_age_first": {

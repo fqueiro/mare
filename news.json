@@ -1,28 +1,108 @@
 {
  "items": [
   {
-   "date": "2026-12-02T12:47:07Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-02T14:23:13Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Benfica antecipa perdas até 20 milhões por ano com modelo de centralização",
-   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/benfica-antecipa-perdas-ate-20-milhoes-por-ano-com-modelo-de-centralizacao"
+   "title": "Azeite português a exportar para o Brasil ganha certificação",
+   "url": "https://observador.pt/2026/12/02/azeite-portugues-a-exportar-para-o-brasil-ganha-certificacao/"
   },
   {
-   "date": "2026-12-02T12:45:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-02T14:17:09Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Dívida ESG é menos volátil, mas custo não passou imune ao “sell-off” global",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/detalhe/divida-esg-e-menos-volatil-mas-custo-nao-passou-imune-ao-sell-off-global"
+   "title": "A energia do Natal está no ar, com a Iberdrola",
+   "url": "https://observador.pt/especiais/a-energia-do-natal-esta-no-ar-com-a-iberdrola/"
   },
   {
-   "date": "2026-12-02T12:43:12Z",
+   "date": "2026-12-02T14:14:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "14h. Greve na função pública afeta Saúde e Educação",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2551/"
+  },
+  {
+   "date": "2026-12-02T14:05:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UpScrolled. \"Não queremos os utilizadores viciados\"",
+   "url": "https://observador.pt/especiais/rede-social-upscrolled-nao-quer-ser-como-concorrentes-e-contraprodutivo-mas-nao-queremos-os-utilizadores-viciados/"
+  },
+  {
+   "date": "2026-12-02T14:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Seguro pede que política \"resolva problemas\". Montenegro diz-se de acordo com avisos do Presidente",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-que-politica-resolva-problemas-montenegro-diz-se-de-acordo-com-avisos-do-presidente"
+   "title": "Chips demasiado grandes para falir",
+   "url": "https://www.jornaldenegocios.pt/opiniao/economistas/harold-james/detalhe/chips-demasiado-grandes-para-falir"
+  },
+  {
+   "date": "2026-12-02T13:59:28Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pobreza em França atinge níveis recorde antes das eleições presidenciais",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/zona-euro/detalhe/pobreza-em-franca-atinge-niveis-recorde-antes-das-eleicoes-presidenciais"
+  },
+  {
+   "date": "2026-12-02T13:53:57Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal quer lançar primeiro leilão de capacidade elétrica até ao final de 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/portugal-quer-lancar-primeiro-leilao-de-capacidade-eletrica-ate-ao-final-de-2027"
+  },
+  {
+   "date": "2026-12-02T13:49:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Negócios pergunta. Maioria discorda do regresso do IVA Zero",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/o-negocios/detalhe/o-negocios-pergunta-maioria-discorda-do-regresso-do-iva-zero"
+  },
+  {
+   "date": "2026-12-02T13:45:37Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cazador Resources desiste de prospeção de ouro em Ferreira do Zêzere",
+   "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/detalhe/cazador-resources-desiste-de-prospecao-de-ouro-em-ferreira-do-zezere"
+  },
+  {
+   "date": "2026-12-02T13:38:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BE pede audição urgente do presidente da IP no parlamento",
+   "url": "https://observador.pt/2026/12/02/be-pede-audicao-urgente-do-presidente-da-infraestruturas-de-portugal-no-parlamento/"
+  },
+  {
+   "date": "2026-12-02T13:32:34Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Casa Branca deu \"orientações\" para testemunho de Huang",
+   "url": "https://observador.pt/2026/12/02/nvidia-casa-branca-tera-dado-orientacoes-a-jensen-huang-para-ser-ponderado-nas-respostas-ao-congresso/"
+  },
+  {
+   "date": "2026-12-02T13:17:18Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Novos contratos de empréstimos à habitação recuam 1,8% em outubro e prestação média mensal atinge um novo máximo histórico",
+   "url": "https://expresso.pt/economia/2026-12-02-novos-contratos-de-emprestimos-a-habitacao-recuam-18-em-outubro-e-prestacao-media-mensal-atinge-um-novo-maximo-historico-460fb0a9"
+  },
+  {
+   "date": "2026-12-02T12:57:01Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE lança estratégia para energia de fusão nuclear para ter centrais depois de 2030",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/ue-lanca-estrategia-para-energia-de-fusao-nuclear-para-ter-centrais-depois-de-2030"
   },
   {
    "date": "2026-12-02T12:32:04Z",
@@ -41,38 +121,6 @@
    "url": "https://eco.sapo.pt/2026/12/02/producao-industrial-recua-pelo-sexto-mes-consecutivo-em-outubro/"
   },
   {
-   "date": "2026-12-02T12:09:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve. 75 a 80% de adesão na saúde e 75% na educação",
-   "url": "https://observador.pt/2026/12/02/greve-na-administracao-publica-com-75-a-80-de-adesao-na-saude-e-75-na-educacao-segundo-sindicato/"
-  },
-  {
-   "date": "2026-12-02T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Estado não tem exército digital preparado para defender e contra-atacar\"",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/estado-nao-tem-exercito-digital-preparado-para-defender-e-contra-atacar"
-  },
-  {
-   "date": "2026-12-02T11:49:56Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dívida pública desce pelo quarto mês consecutivo",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/divida-publica-desce-pelo-quarto-mes-consecutivo"
-  },
-  {
-   "date": "2026-12-02T11:33:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "120 operários da Ecco em protesto contra indemnização",
-   "url": "https://observador.pt/2026/12/02/120-operarios-da-ecco-a-porta-da-fabrica-em-desagrado-por-so-haver-136-milhoes-de-euros-para-compensacoes/"
-  },
-  {
    "date": "2026-12-02T11:30:00Z",
    "source": "ECO",
    "kind": "press",
@@ -81,44 +129,12 @@
    "url": "https://eco.sapo.pt/2026/12/02/divida-publica-cai-700-milhoes-de-euros-em-outubro/"
   },
   {
-   "date": "2026-12-02T11:20:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Grupo SER prevê atingir as 1.400 camas até ao início de 2027",
-   "url": "https://observador.pt/2026/12/02/grupo-ser-preve-atingir-as-1-400-camas-ate-ao-inicio-de-2027/"
-  },
-  {
-   "date": "2026-12-02T11:17:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Juros dos depósitos dão novo salto e atingem os 2%. Portugal continua abaixo da média europeia",
-   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/juros-dos-depositos-dao-novo-salto-e-atingem-os-2-portugal-continua-abaixo-da-media-europeia"
-  },
-  {
-   "date": "2026-12-02T11:16:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "FMI em Moçambique para discussão sobre novo programa",
-   "url": "https://observador.pt/2026/12/02/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa/"
-  },
-  {
    "date": "2026-12-02T11:12:45Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Desemprego sobe em Portugal, mas mantém-se abaixo da média da UE",
    "url": "https://eco.sapo.pt/2026/12/02/desemprego-sobe-em-portugal-mas-mantem-se-abaixo-da-media-da-ue/"
-  },
-  {
-   "date": "2026-12-02T11:07:20Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Angolano BNA exige capital adicional a 6 bancos sistémicos",
-   "url": "https://observador.pt/2026/12/02/angolano-bna-determina-reserva-de-capital-adicional-a-seis-bancos-sistemicos/"
   },
   {
    "date": "2026-12-02T11:06:26Z",
@@ -241,14 +257,6 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
   },
   {
-   "date": "2026-12-02T10:23:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entre a tradição e a inovação: a essência da The Macallan",
-   "url": "https://observador.pt/2026/12/02/entre-a-tradicao-e-a-inovacao-a-essencia-da-the-macallan/"
-  },
-  {
    "date": "2026-12-02T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -325,24 +333,24 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Dormidas registaram o maior crescimento desde julho de 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
