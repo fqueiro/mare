@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-02T22:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O tempo nunca volta para trás, Tony",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/carlos-albuquerque/detalhe/o-tempo-nunca-volta-para-tras-tony"
+  },
+  {
+   "date": "2026-12-02T21:55:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quase metade da população rural da UE vive em casas com pelo menos dois carros",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/quase-metade-da-populacao-rural-da-ue-vive-em-casas-com-pelo-menos-dois-carros"
+  },
+  {
    "date": "2026-12-02T21:36:57Z",
    "source": "Observador",
    "kind": "press",
@@ -15,6 +31,14 @@
    "lang": "pt",
    "title": "Bolsas e casinos",
    "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/bolsas-e-casinos"
+  },
+  {
+   "date": "2026-12-02T21:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão",
+   "url": "https://www.jornaldenegocios.pt/o-poder-de-fazer-acontecer/entrevistas/detalhe/os-estados-unidos-ja-nao-tem-as-cartas-na-mao"
   },
   {
    "date": "2026-12-02T21:13:00Z",
@@ -41,14 +65,6 @@
    "url": "https://observador.pt/2026/12/02/empresas-podem-recorrer-ao-fundo-de-compensacao-do-trabalho-ate-setembro-de-2027-diz-governo/"
   },
   {
-   "date": "2026-12-02T20:50:49Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro remete decisão sobre normas do Orçamento do Estado para quando receber decreto",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-remete-decisao-sobre-normas-do-orcamento-do-estado-para-quando-receber-decreto"
-  },
-  {
    "date": "2026-12-02T20:33:55Z",
    "source": "Público",
    "kind": "press",
@@ -57,28 +73,12 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/warren-buffett-tambem-cometia-erros-custaram-milhoes-dolares-2197020"
   },
   {
-   "date": "2026-12-02T20:30:49Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prazos de pagamento das empresas: Média sobe para 62 dias, 21% demoram mais de 180 dias",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/prazos-de-pagamento-das-empresas-media-sobe-para-62-dias-21-demoram-mais-de-180-dias"
-  },
-  {
    "date": "2026-12-02T20:24:58Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Carros elétricos ganham terreno, Tesla consolida liderança e mercado em geral cresce 8,7% em novembro",
    "url": "https://expresso.pt/economia/2026-12-02-carros-eletricos-ganham-terreno-tesla-consolida-lideranca-e-mercado-em-geral-cresce-87-em-novembro-afd30596"
-  },
-  {
-   "date": "2026-12-02T20:02:34Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UTAO vai avaliar 342 propostas de alteração ao OE 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/utao-vai-avaliar-342-propostas-de-alteracao-ao-oe-2027"
   },
   {
    "date": "2026-12-02T19:15:19Z",
