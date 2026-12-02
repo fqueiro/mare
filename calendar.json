@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "source": "Eurostat",
-   "title_pt": "Flash estimate inflation euro area (November 2026)",
-   "title_en": "Flash estimate inflation euro area (November 2026)",
-   "lang_missing": "pt"
-  },
-  {
    "date": "2026-12-02",
    "time": "10:00",
    "source": "Eurostat",
@@ -147,6 +139,6 @@
   }
  ],
  "errors": [
-  "INE: URLError: <urlopen error timed out>"
+  "INE: ValueError: INE calendar (pt, page 2): header ['Destaques', 'Período de referência', 'Data de divulgação'] not found"
  ]
 }
