@@ -1,0 +1,18 @@
+{
+ "slug": "2026-12-02-iva-zero-alimentos",
+ "date": "2026-12-02",
+ "title": {
+  "pt": "IVA zero nos alimentos em 2027: os preços descem, a conta depende de quantas vezes se renova",
+  "en": "Zero VAT on food in 2027: prices fall, the bill depends on how often it is renewed"
+ },
+ "dek": {
+  "pt": "A experiência de 2023 mostra que o IVA zero chega às prateleiras, e um trimestre com a lista de 2023 custaria entre 115 e 186 milhões de euros, menos do que diz o Governo e mais do que diz o PS. Um trimestre deixa ainda um pequeno excedente em 2027; renovar a medida o ano inteiro põe as contas em défice.",
+  "en": "The 2023 experience shows that zero VAT reaches the shelves, and one quarter with the 2023 list would cost between €115 million and €186 million, less than the Government says and more than the PS says. One quarter still leaves a small surplus in 2027; renewing the measure for the whole year puts the accounts in deficit."
+ },
+ "charts": [
+  "custo_trimestre.json",
+  "poupanca_quintis.json",
+  "saldo_2027.json",
+  "inflacao_trajectoria.json"
+ ]
+}
