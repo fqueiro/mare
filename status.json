@@ -59,9 +59,9 @@
   "state": "ok"
  },
  "ca_gdp": {
+  "changed_at": "2026-12-02T21:09:08Z",
   "last_period": "2026-Q3",
   "due": "2027-04-10",
-  "changed_at": "2026-12-02T21:09:08Z",
   "state": "ok"
  },
  "car_registrations": {
@@ -419,9 +419,9 @@
   "state": "ok"
  },
  "gdp_nominal_q": {
+  "changed_at": "2026-12-02T21:07:05Z",
   "last_period": "2026-Q3",
   "due": "2027-04-10",
-  "changed_at": "2026-12-02T21:07:05Z",
   "state": "ok"
  },
  "gdp_pps": {
@@ -463,7 +463,9 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-02T21:20:01Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
@@ -703,7 +705,7 @@
   "state": "ok"
  },
  "niip_gdp": {
-  "changed_at": "2026-12-02T20:37:50Z",
+  "changed_at": "2026-12-02T21:26:16Z",
   "last_period": "2026-Q3",
   "due": "2027-02-26",
   "state": "ok"
