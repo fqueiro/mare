@@ -1,108 +1,140 @@
 {
  "items": [
   {
+   "date": "2026-12-02T20:02:34Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UTAO vai avaliar 342 propostas de alteração ao OE 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/utao-vai-avaliar-342-propostas-de-alteracao-ao-oe-2027"
+  },
+  {
+   "date": "2026-12-02T19:41:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo já tem proposta para mexer na lei da mediação imobiliária",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/governo-ja-tem-proposta-para-mexer-na-lei-da-mediacao-imobiliaria"
+  },
+  {
+   "date": "2026-12-02T19:36:52Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "S&P atribui novo rating que exclui apoio governamental a vários bancos portugueses",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/s-p-atribui-novo-rating-que-exclui-apoio-governamental-a-varios-bancos-portugueses"
+  },
+  {
+   "date": "2026-12-02T19:15:19Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metade dos reformados afectados por corte nas pensões já devolveu o dinheiro à CGA",
+   "url": "https://www.publico.pt/2026/12/02/economia/noticia/metade-reformados-afectados-corte-pensoes-ja-devolveu-dinheiro-cga-2197033"
+  },
+  {
+   "date": "2026-12-02T19:12:55Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PS quer duplicar garantias a investidores para 50 mil euros",
+   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/ps-quer-duplicar-garantias-a-investidores-para-50-mil-euros"
+  },
+  {
+   "date": "2026-12-02T19:10:21Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pensões: Chega ignorou as contas, diz especialista",
+   "url": "https://observador.pt/2026/12/02/baixar-idade-da-reforma-signfica-reduzir-valor-das-pensoes-ou-aumentar-impostos-diz-jorge-bravo/"
+  },
+  {
+   "date": "2026-12-02T19:08:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IVA zero cada vez mais perto de morrer na praia",
+   "url": "https://observador.pt/2026/12/02/psd-trava-iniciativas-do-chega-e-ps-sobre-iva-zero-e-medida-esta-cada-vez-mais-perto-de-morrer-na-praia/"
+  },
+  {
+   "date": "2026-12-02T18:59:12Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Motoristas da Uber já podem gravar viagens de TVDE",
+   "url": "https://www.publico.pt/2026/12/02/economia/noticia/motoristas-uber-ja-podem-gravar-viagens-tvde-2197003"
+  },
+  {
+   "date": "2026-12-02T18:57:19Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PR considera inaceitável haver trabalhadores pobres e defende aumento da produtividade",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pr-considera-inaceitavel-haver-trabalhadores-pobres-e-defende-aumento-da-produtividade"
+  },
+  {
+   "date": "2026-12-02T18:47:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump confirma presença russa no G20 mas mantém dúvidas sobre presença de Putin",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-confirma-presenca-russa-no-g20-mas-mantem-duvidas-sobre-presenca-de-putin"
+  },
+  {
+   "date": "2026-12-02T18:38:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Que partidos eram os alvos do Presidente da República?",
+   "url": "https://observador.pt/programas/explicador/que-partidos-eram-os-alvos-do-presidente-da-republica/"
+  },
+  {
+   "date": "2026-12-02T18:20:27Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresas podem resgatar verbas do Fundo de Compensação do Trabalho até Setembro de 2027",
+   "url": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021"
+  },
+  {
+   "date": "2026-12-02T18:17:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "18h. Reforma. Min. Trabalho rejeita proposta do Chega",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2203/"
+  },
+  {
+   "date": "2026-12-02T18:07:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Os triângulos amorosos consentidos pela mulher de Buffett",
+   "url": "https://observador.pt/programas/o-esplendor-e-a-infamia/os-triangulos-amorosos-consentidos-pela-mulher-de-warren-buffett/"
+  },
+  {
+   "date": "2026-12-02T18:04:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Descontos na troca de eletrodomésticos ainda vão demorar",
+   "url": "https://observador.pt/2026/12/02/incentivos-diretos-em-troca-de-eletrodomesticos-vao-demorar-ate-chegar-aos-consumidores-diz-ministra-do-ambiente-e-energia/"
+  },
+  {
+   "date": "2026-12-02T17:50:44Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Porto ultrapassa Oeiras no ranking da competitividade municipal. Lisboa continua a liderar",
+   "url": "https://eco.sapo.pt/2026/12/02/porto-ultrapassa-oeiras-no-ranking-da-competitividade-municipal-lisboa-continua-a-liderar/"
+  },
+  {
    "date": "2026-12-02T16:52:59Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Governo dá mais nove meses para empresas resgatarem verbas do Fundo de Compensação do Trabalho",
    "url": "https://eco.sapo.pt/2026/12/02/governo-da-mais-nove-meses-para-empresas-resgatarem-verbas-do-fundo-de-compensacao-do-trabalho/"
-  },
-  {
-   "date": "2026-12-02T16:46:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vendas automóveis aceleram 8,7% em novembro",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/vendas-automoveis-aceleram-8-7-em-novembro"
-  },
-  {
-   "date": "2026-12-02T16:32:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Barroso. Associação pede prolongamento da consulta pública",
-   "url": "https://observador.pt/2026/12/02/associacao-pede-60-dias-para-consulta-publica-da-mina-do-barroso-e-denuncia-falta-de-documentos-essenciais/"
-  },
-  {
-   "date": "2026-12-02T16:24:24Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Portugal devia rasgar acordo de 50 anos com o monopólio da Vinci\", defende Ryanair",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/portugal-devia-rasgar-acordo-de-50-anos-com-o-monopolio-da-vinci-defende-ryanair"
-  },
-  {
-   "date": "2026-12-02T16:18:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Petróleo sobe impulsionado por receios no Médio Oriente",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-fecham-em-terreno-misto-nvidia-agita-setor-da-ia"
-  },
-  {
-   "date": "2026-12-02T16:14:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como preservar o legado de uma casa com séculos de história?",
-   "url": "https://observador.pt/programas/negocios-de-familia/como-preservar-o-legado-de-uma-casa-com-seculos-de-historia/"
-  },
-  {
-   "date": "2026-12-02T16:09:40Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rubio exige apuramento de responsabilidades caso \"chips\" tenham sido desviados para a China",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/rubio-exige-apuramento-de-responsabilidades-caso-chips-tenham-sido-desviados-para-a-china"
-  },
-  {
-   "date": "2026-12-02T16:01:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Idade legal da reforma sobe para 67 anos em 2028",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/idade-legal-da-reforma-sobe-para-67-anos-em-2028/"
-  },
-  {
-   "date": "2026-12-02T15:59:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prestação da casa volta a subir em Dezembro",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/prestacao-da-casa-volta-a-subir-em-dezembr/"
-  },
-  {
-   "date": "2026-12-02T15:56:11Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Polícia vê indícios de envolvimento de Sánchez em caso que atinge PSOE e pede investigação",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/policia-ve-indicios-de-envolvimento-de-sanchez-em-caso-que-atinge-psoe-e-pede-investigacao"
-  },
-  {
-   "date": "2026-12-02T15:43:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como preservar o legado de uma casa com séculos de história?",
-   "url": "https://observador.pt/programas/negocios-de-familia/fundacao-casa-de-mateus-como-preservar-o-legado-de-uma-casa-com-seculos-de-historia/"
-  },
-  {
-   "date": "2026-12-02T15:42:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. Ministra da Saúde preocupada com impacto das greves",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2534/"
-  },
-  {
-   "date": "2026-12-02T15:34:50Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Galp integra projeto europeu para recuperar terras raras de turbinas eólicas",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/galp-integra-projeto-europeu-para-recuperar-terras-raras-de-turbinas-eolicas"
   },
   {
    "date": "2026-12-02T13:17:18Z",
@@ -143,14 +175,6 @@
    "lang": "pt",
    "title": "Desemprego sobe em Portugal, mas mantém-se abaixo da média da UE",
    "url": "https://eco.sapo.pt/2026/12/02/desemprego-sobe-em-portugal-mas-mantem-se-abaixo-da-media-da-ue/"
-  },
-  {
-   "date": "2026-12-02T11:06:26Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal com três regiões entre as que têm mais dificuldade em aquecer a casa na Europa",
-   "url": "https://eco.sapo.pt/2026/12/02/portugal-com-tres-regioes-entre-as-que-tem-mais-dificuldade-em-aquecer-a-casa-na-europa/"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -297,30 +321,6 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/seguro-recheio-casa-vai-subir-1375-empurrao-ouro-2196591"
   },
   {
-   "date": "2026-12-02T00:38:52Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Warren Buffett (1930-2026), o investidor de origem humilde que acumulou uma vasta fortuna",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/warren-buffett-19302026-investidor-origem-humilde-acumulou-vasta-fortuna-2196922"
-  },
-  {
-   "date": "2026-12-01T23:30:03Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Morreu Warren Buffett, o “oráculo de Omaha”, aos 96 anos",
-   "url": "https://www.publico.pt/2026/12/01/economia/noticia/morreu-warren-buffett-oraculo-omaha-96-anos-2196920"
-  },
-  {
-   "date": "2026-12-01T13:53:38Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ao fim de 100 anos, Ford vai acabar com produção de automóveis na Alemanha",
-   "url": "https://www.publico.pt/2026/12/01/economia/noticia/fim-100-anos-ford-vai-acabar-producao-automoveis-alemanha-2196876"
-  },
-  {
    "date": "2026-12-01T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -333,24 +333,24 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Dormidas registaram o maior crescimento desde julho de 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
