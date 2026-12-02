@@ -98,7 +98,7 @@ In one respect, the numbers support the proposal: today, the money is there. The
 
 The difficulty lies in how long the commitment lasts. A lower retirement age is not a cost that lasts one year. It is a cost that grows as long as the age current law would set keeps rising, and that weighs more once the surplus is gone. With the age held at 65 years and 7 months, the contributory system runs deficits from 2038, growing to about 1.3% of GDP a year, and the reserve fund, which in the Government's projection ends 2070 with 4.8 years of pensions, is left with 0.9 years. Part of the cost, the CGA's, is paid by the State Budget from the start.
 
-Two things could change the answer. If, after 2033, the age went back to tracking life expectancy, the long-run cost would be lower and the fund would reach 2070 far from running out; a constitutional guarantee of 65 would close off that path. And if the projections keep improving, or fewer people bring their retirement forward, the cost weighs less; the effects left uncounted, and the European Commission's estimate, point the other way. What these calculations do not measure is the effect on employment, GDP and tax revenue of fewer people working.
+If, after 2033, the age went back to tracking life expectancy, the long-run cost would be lower and the fund would reach 2070 far from running out; a constitutional guarantee of 65 would close off that path. And if the projections keep improving, or fewer people bring their retirement forward, the cost weighs less; the effects left uncounted, and the European Commission's estimate, point the other way. What these calculations do not measure is the effect on employment, GDP and tax revenue of fewer people working.
 
 ## Sources
 
