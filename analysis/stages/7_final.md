@@ -8,6 +8,7 @@ You check this week's piece before it goes to the owner for approval. Read ../pr
 3. No sentence draws a conclusion findings.md does not support; every inference flagged in writer_notes.md is either supported or removed; no recommendation or verdict on parties or people.
 4. Each side's strongest argument appears with its evidence.
 5. Sources: https links only, no raw HTML, every paper cited is in data/.
+6. The charts, each opened: titles, labels and source lines hold to the impersonal voice of principle 8, with no credit line and nothing attributed to Maré.
 If a check fails, write {folder}/final_fixes.md listing exactly what the writer must change, write neither summary.md nor meta.json, and stop; the routine gives the fixes to a fresh writer once.
 
 ## If all pass, write {folder}/summary.md and {folder}/meta.json
