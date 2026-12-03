@@ -1,44 +1,132 @@
 {
  "items": [
   {
-   "date": "2026-12-03T13:32:37Z",
+   "date": "2026-12-03T17:54:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Bruxelas acompanha de \"muito perto\" situação da Nvidia",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/bruxelas-acompanha-de-muito-perto-situacao-da-nvidia"
+   "title": "Europa fecha em alta moderada. Stoxx 600 com maior sequência de subidas desde agosto",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-com-nova-sessao-forte-impulsionada-pela-ia-sk-hynix-sobe-mais-de-3"
   },
   {
-   "date": "2026-12-03T13:19:00Z",
+   "date": "2026-12-03T17:33:15Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Dono da Livraria Lello vai pagar salário mínimo espanhol: “Código postal não devia servir para justificar salários mais baixos”",
-   "url": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/dono-da-livraria-lello-vai-pagar-salario-minimo-espanhol-codigo-postal-nao-devia-servir-para-justificar-salarios-mais-baixos"
+   "title": "Governo garante fundos do PT 2030 a projetos que ficam de fora do PRR",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-garante-fundos-do-pt-2030-a-projetos-que-ficam-de-fora-do-prr"
   },
   {
-   "date": "2026-12-03T13:15:00Z",
+   "date": "2026-12-03T17:29:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Teremos sempre a Constituição!",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/teremos-sempre-a-constituicao"
+   "title": "\"Fraco apetite\" pelo risco e \"calvário\" de ir à banca travam \"salto\" de escala das empresas",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fraco-apetite-pelo-risco-e-calvario-de-ir-a-banca-travam-salto-de-escala-das-empresas"
   },
   {
-   "date": "2026-12-03T13:09:00Z",
+   "date": "2026-12-03T17:22:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Proliferação da IA na música? \"Não sabemos consumir as coisas até onde elas nos fazem bem\"",
-   "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/incursao-da-ia-na-musica-nao-sabemos-consumir-as-coisas-ate-onde-elas-nos-fazem-bem"
+   "title": "Negócios distingue Maria Cândida Rocha e Silva com Prémio Carreira",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/negocios-distingue-maria-candida-rocha-e-silva-com-premio-carreira"
   },
   {
-   "date": "2026-12-03T13:08:14Z",
+   "date": "2026-12-03T17:19:03Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "UE. Costa apresenta na próxima semana proposta de orçamento",
-   "url": "https://observador.pt/2026/12/03/costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-uniao-europeia-ate-2034/"
+   "title": "Garantia pública para jovens na habitação renovada",
+   "url": "https://observador.pt/2026/12/03/garantia-publica-para-jovens-comprarem-casa-vai-ser-prorrogada-por-mais-um-ano-anuncia-secretario-de-estado/"
+  },
+  {
+   "date": "2026-12-03T17:18:23Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Governo insiste que não precisa de cumprir IVA Zero",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2352/"
+  },
+  {
+   "date": "2026-12-03T17:18:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Guterres apela à proteção de marinheiros civis e portuários",
+   "url": "https://observador.pt/2026/12/03/guterres-pede-ao-conselho-de-seguranca-que-proteja-marinheiros-civis-dezenas-mortos-em-2026-em-conflitos-de-que-nao-fazem-parte/"
+  },
+  {
+   "date": "2026-12-03T17:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolsa de Lisboa fecha no vermelho. Jerónimo Martins tomba quase 5%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-de-lisboa-fecha-no-vermelho-jeronimo-martins-tomba-quase-5"
+  },
+  {
+   "date": "2026-12-03T16:54:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Caixa Geral de Depósitos entra na corrida pela compra do Cetelem em Portugal",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/caixa-geral-de-depositos-entra-na-corrida-pela-compra-das-operacoes-do-cetelem-em-portugal"
+  },
+  {
+   "date": "2026-12-03T16:28:34Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15h. Debate de urgência do Chega arranca no Parlamento",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2535/"
+  },
+  {
+   "date": "2026-12-03T16:24:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro. IL quer ouvir CP sobre supressão de comboio",
+   "url": "https://observador.pt/2026/12/03/il-quer-ouvir-presidente-da-cp-sobre-supressao-de-comboio-para-assegurar-viagem-de-seguro/"
+  },
+  {
+   "date": "2026-12-03T16:23:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EPIS destina cerca de um milhão de euros a bolsas de estudo",
+   "url": "https://observador.pt/2026/12/03/empresarios-pela-inclusao-destinam-cerca-de-um-milhao-de-euros-a-bolsas-de-estudo/"
+  },
+  {
+   "date": "2026-12-03T16:12:28Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Número de multimilionários é o maior de sempre e as suas fortunas cresceram 25% num ano",
+   "url": "https://expresso.pt/economia/2026-12-03-numero-de-multimilionarios-e-o-maior-de-sempre-e-as-suas-fortunas-cresceram-25-num-ano-dd8e463f"
+  },
+  {
+   "date": "2026-12-03T16:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Consulte o PIB na ótica da despesa para o terceiro trimestre de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
+  },
+  {
+   "date": "2026-12-03T14:39:51Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo fala em “trapalhada incompetente contra Constituição”. Medidas “saem da função parlamentar”",
+   "url": "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
+  },
+  {
+   "date": "2026-12-03T14:23:22Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banca aposta na IA, reforça defesas contra ciberataques e alerta para falta de planeamento na habitação",
+   "url": "https://expresso.pt/economia/2026-12-03-banca-aposta-na-ia-reforca-defesas-contra-ciberataques-e-alerta-para-falta-de-planeamento-na-habitacao-7ede2454"
   },
   {
    "date": "2026-12-03T13:08:09Z",
@@ -57,14 +145,6 @@
    "url": "https://eco.sapo.pt/2026/12/03/data-centers-podem-contribuir-com-57-mil-milhoes-para-a-economia-nacional-e-criar-13-mil-empregos-ate-2032/"
   },
   {
-   "date": "2026-12-03T12:56:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BNP Paribas corta \"target\" da Jerónimo Martins. Passa a recomendar \"vender\" os títulos da cotada",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/bnp-paribas-corta-target-da-jeronimo-martins-passa-a-recomendar-vender-os-titulos-da-cotada"
-  },
-  {
    "date": "2026-12-03T12:49:23Z",
    "source": "ECO",
    "kind": "press",
@@ -73,60 +153,12 @@
    "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
   },
   {
-   "date": "2026-12-03T12:44:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicato dos guardas prisionais acusa Igreja de hipocrisia",
-   "url": "https://observador.pt/2026/12/03/sindicato-dos-guardas-prisionais-acusa-igreja-de-hipocrisia-por-pedir-que-greve-nao-seja-dupla-sentenca-para-presos/"
-  },
-  {
-   "date": "2026-12-03T12:44:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cabaz alimentar desce 2,56 euros mas cabaz de Natal aumenta",
-   "url": "https://observador.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
-  },
-  {
-   "date": "2026-12-03T12:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
-  },
-  {
-   "date": "2026-12-03T12:24:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Os melhores e os piores investimentos de Buffett",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/os-melhores-e-os-piores-investimentos-de-buffett/"
-  },
-  {
-   "date": "2026-12-03T12:22:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Warren Buffet foi o melhor do capitalismo? — Debate",
-   "url": "https://observador.pt/programas/contra-corrente/warren-buffet-foi-o-melhor-do-capitalismo-debate/"
-  },
-  {
    "date": "2026-12-03T12:09:15Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Ceia de Natal mais cara: subida do preço do bacalhau agrava custo do cabaz",
    "url": "https://expresso.pt/economia/2026-12-03-ceia-de-natal-mais-cara-subida-do-preco-do-bacalhau-agrava-custo-do-cabaz-553f383b"
-  },
-  {
-   "date": "2026-12-03T11:54:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A viagem (excecional) do Presidente pelo Portugal real",
-   "url": "https://observador.pt/programas/reportagem-observador/a-viagem-excecional-do-presidente-pelo-portugal-real/"
   },
   {
    "date": "2026-12-03T11:41:19Z",
@@ -143,6 +175,22 @@
    "lang": "pt",
    "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
    "url": "https://expresso.pt/economia/2026-12-03-garantia-publica-aos-jovens-sera-renovada-por-mais-um-ano-anuncia-o-secretario-de-estado-do-tesouro-e-das-financas-d2f7ac97"
+  },
+  {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-03T10:56:37Z",
@@ -167,14 +215,6 @@
    "lang": "pt",
    "title": "Bairrada cresce 15% nas vendas de vinho e enoturismo vale 28 milhões de euros",
    "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
-  },
-  {
-   "date": "2026-12-03T06:58:48Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 3 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/03/o-dia-em-direto-nos-mercados-e-na-economia-3-de-dezembro-3/"
   },
   {
    "date": "2026-12-03T06:38:00Z",
@@ -225,28 +265,60 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021"
   },
   {
-   "date": "2026-12-02T13:17:18Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Novos contratos de empréstimos à habitação recuam 1,8% em outubro e prestação média mensal atinge um novo máximo histórico",
-   "url": "https://expresso.pt/economia/2026-12-02-novos-contratos-de-emprestimos-a-habitacao-recuam-18-em-outubro-e-prestacao-media-mensal-atinge-um-novo-maximo-historico-460fb0a9"
+   "title": "INE lança podcast para dar voz às estatísticas oficiais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção Industrial diminuiu 2,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Index change rate was -2.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "INE launches podcast to give a voice to official statistics",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Quer saber mais sobre crédito aos consumidores? O Banco de Portugal publica esta informação",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dívida pública: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+   "title": "Quer saber mais sobre as taxas de juro dos empréstimos à habitação em Portugal? O Banco de Portugal publica esta informação",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -261,8 +333,16 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Quer saber mais sobre as taxas de juro dos empréstimos à habitação em Portugal? O Banco de Portugal publica esta informação",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
+   "title": "Dívida pública: nota de informação estatística de outubro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+  },
+  {
+   "date": "2026-12-02T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Quer saber mais sobre crédito aos consumidores? O Banco de Portugal publica esta informação",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -313,6 +393,38 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -327,14 +439,6 @@
    "lang": "en",
    "title": "Direct investment: statistical press release – September 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-26T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Empréstimos e depósitos bancários: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3217"
   },
   {
    "date": "2026-11-26T10:55:00Z",
@@ -369,18 +473,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
