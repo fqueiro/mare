@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T12:09:37+00:00",
+ "lead": {
+  "pt": {
+   "head": "INE: casas mais caras e fosso maior face às zonas pouco povoadas",
+   "dek": "Um estudo do INE sobre as cidades mostra a subida dos preços entre 2021 e 2025 e um fosso maior face às zonas pouco povoadas. Os preços da habitação sobem 16,5% em termos homólogos."
+  },
+  "en": {
+   "head": "INE: dearer homes and a wider gap with sparsely populated areas",
+   "dek": "An INE study of cities shows how house prices rose between 2021 and 2025 and how the gap with sparsely populated areas widened. House prices are up 16.5% on a year earlier."
+  },
+  "series": [
+   "house_prices"
+  ]
+ },
+ "topics": [
+  {
+   "id": "ine-auditoria-urbana-habitacao",
+   "title": {
+    "pt": "Preços da habitação: fosso entre cidades e zonas pouco povoadas aumenta",
+    "en": "House prices: the gap between cities and sparsely populated areas widens"
+   },
+   "body": {
+    "pt": "Segundo um estudo do INE sobre cidades e áreas urbanas funcionais, divulgado hoje, o preço mediano de venda das habitações familiares e a renda mediana dos novos contratos subiram de forma acentuada entre 2021 e 2025. O preço nas zonas densamente povoadas, que já era mais do dobro do das zonas pouco povoadas, passou a ser quase o triplo.\n\nEntre as cidades, Setúbal teve a maior subida do preço de venda e Lisboa a renda mediana mais alta. O estudo é um exercício experimental feito com o Eurostat. Os dados do painel mostram que a subida não parou: os preços da habitação aumentavam 16,5% em termos homólogos no segundo trimestre de 2026, e a renda mediana dos novos contratos chegava a 9,76 €/m².",
+    "en": "According to an INE study of cities and functional urban areas, released today, the median sale price of family dwellings and the median rent on new leases rose sharply between 2021 and 2025. Prices in densely populated areas, already more than double those in sparsely populated areas, came to almost three times as much.\n\nAmong cities, Setúbal saw the largest rise in sale prices and Lisbon had the highest median rent. The study is a feasibility exercise carried out with Eurostat. The dashboard's figures show the rise has not stopped: house prices were up 16.5% on a year earlier in the second quarter of 2026, and the median rent on new leases reached 9.76 €/m²."
+   },
+   "series": [
+    "house_prices",
+    "rent"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
+    }
+   ]
+  },
+  {
+   "id": "garantia-publica-jovens-2027",
+   "title": {
+    "pt": "Garantia pública para jovens comprarem casa prolongada até 2027",
+    "en": "Public guarantee for young home buyers extended to the end of 2027"
+   },
+   "body": {
+    "pt": "O secretário de Estado do Tesouro e das Finanças, João Silva Lopes, anunciou hoje que a garantia pública no crédito à habitação para jovens até 35 anos será prolongada até ao final de 2027. O regime, que terminaria no fim deste ano, permite ao Estado garantir até 15% do valor da transacção. Segundo o governante, foram celebrados cerca de 50 mil contratos com este mecanismo.\n\nO crédito fica mais caro: segundo o Banco de Portugal, a taxa de juro dos novos empréstimos à habitação subiu para 3,14% em Outubro. A portaria que prorroga o regime deverá ser publicada nos próximos dias.",
+    "en": "The Secretary of State for the Treasury and Finance, João Silva Lopes, announced today that the public guarantee on mortgages for young people aged up to 35 will be extended to the end of 2027. The scheme, due to end this year, lets the State guarantee up to 15% of the transaction value. According to the minister, about fifty thousand contracts have used it.\n\nCredit is getting dearer: according to Banco de Portugal, the interest rate on new mortgage loans rose to 3.14% in October. The order extending the scheme is due to be published in the coming days."
+   },
+   "series": [
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "TSF",
+     "title": "Crédito à habitação: mais um ano para a garantia pública aos jovens",
+     "url": "https://www.tsf.pt/economia/artigo/credito-a-habitacao-mais-um-ano-para-a-garantia-publica-aos-jovens/18154943"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Governo renova garantia jovem para 2027 nos próximos dias",
+     "url": "https://eco.sapo.pt/2026/12/03/governo-publica-portaria-que-renova-garantia-jovem-para-2027-nos-proximos-dias/"
+    }
+   ]
+  },
+  {
+   "id": "cip-iseg-crescimento",
+   "title": {
+    "pt": "CIP e ISEG esperam crescimento de 2,3% em 2026",
+    "en": "CIP and ISEG expect 2.3% growth in 2026"
+   },
+   "body": {
+    "pt": "Segundo o barómetro da Confederação Empresarial de Portugal (CIP) e do ISEG, citado pelo Observador, o PIB deverá crescer 2,3% este ano. As duas instituições esperam que o crescimento em cadeia acelere no quarto trimestre, apoiado pela procura interna, pelos fundos do PRR, pela devolução do IRS e pelo suplemento das pensões, mas que o crescimento homólogo abrande.\n\nSegundo o INE, o PIB cresceu 0,3% em cadeia e 2,4% em termos homólogos no terceiro trimestre. O indicador coincidente de actividade do Banco de Portugal desceu para 1,9% em Outubro. O director-geral da CIP alerta para um início de 2027 difícil. O Eurostat publica o detalhe do PIB do terceiro trimestre a 7 de Dezembro.",
+    "en": "According to the barometer of the Confederation of Portuguese Business (CIP) and ISEG, reported by Observador, GDP should grow 2.3% this year. The two institutions expect quarter-on-quarter growth to pick up in the fourth quarter, supported by domestic demand, Recovery Plan funds, income tax refunds and the pension supplement, while annual growth slows.\n\nAccording to INE, GDP grew 0.3% on the quarter and 2.4% on a year earlier in the third quarter. Banco de Portugal's coincident indicator of activity eased to 1.9% in October. CIP's director-general warns of a hard start to 2027. Eurostat publishes the third-quarter GDP detail on 7 December."
+   },
+   "series": [
+    "gdp_qoq",
+    "gdp_yoy",
+    "coinc_activity"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Economia deve crescer em cadeia com PRR, devolução do IRS e suplemento das pensões",
+     "url": "https://observador.pt/2026/12/03/economia-deve-crescer-em-cadeia-com-prr-devolucao-do-irs-e-suplemento-das-pensoes/"
+    }
+   ]
+  },
+  {
+   "id": "precos-producao-outubro",
+   "title": {
+    "pt": "Preços na produção industrial sobem 10,5% num ano",
+    "en": "Industrial producer prices up 10.5% on a year earlier"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, os preços na produção industrial em Portugal subiram 1,2% em Outubro face a Setembro e 10,5% face ao mesmo mês de 2025. Na área do euro, a subida anual foi de 13,1%, puxada pela energia, cujos preços aumentaram 36,7% num ano; sem energia, os preços subiram 3,9%.\n\nOs preços na produção antecipam em parte os preços no consumidor. A inflação harmonizada em Portugal desceu para 3,4% em Novembro, segundo a estimativa rápida. O Eurostat publica os dados finais da inflação de Novembro a 17 de Dezembro.",
+    "en": "According to Eurostat, industrial producer prices in Portugal rose 1.2% in October on September and 10.5% on the same month of 2025. In the euro area the annual rise was 13.1%, driven by energy, whose prices rose 36.7% in a year; excluding energy, prices rose 3.9%.\n\nProducer prices partly lead consumer prices. Harmonised inflation in Portugal fell to 3.4% in November, according to the flash estimate. Eurostat publishes final November inflation figures on 17 December."
+   },
+   "series": [
+    "ppi_domestic",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
+     "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
+    }
+   ]
+  }
+ ]
+}
