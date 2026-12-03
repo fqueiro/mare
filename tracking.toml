@@ -1659,7 +1659,8 @@ fetch = { source = "ine", geo = "PT", parts = [{ code = "0011127", where = { dim
 # General-government employment (persons) over total employment: the sector
 # accounts publish no total for ES, HU, NL, PL and SE, so every country's
 # denominator comes from nama_10_a10_e. The euro area needs 20 of its 21 members
-# (Bulgaria publishes none): Finland, ten points above it, came out a year late.
+# (Bulgaria publishes none): the members' shares lie far apart (Finland's is ten
+# points above the euro area's), so a year that misses one would move the line.
 [[series]]
 id = "gg_employment"
 section = "public"
