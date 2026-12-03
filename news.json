@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-03T12:24:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Os melhores e os piores investimentos de Buffett",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/os-melhores-e-os-piores-investimentos-de-buffett/"
+  },
+  {
+   "date": "2026-12-03T12:22:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Warren Buffet foi o melhor do capitalismo? — Debate",
+   "url": "https://observador.pt/programas/contra-corrente/warren-buffet-foi-o-melhor-do-capitalismo-debate/"
+  },
+  {
+   "date": "2026-12-03T12:17:16Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rússia deixa aviso à Polónia por abate de drones na Ucrânia",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-deixa-aviso-a-polonia-por-abate-de-drones-na-ucrania"
+  },
+  {
+   "date": "2026-12-03T12:09:15Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ceia de Natal mais cara: subida do preço do bacalhau agrava custo do cabaz",
+   "url": "https://expresso.pt/economia/2026-12-03-ceia-de-natal-mais-cara-subida-do-preco-do-bacalhau-agrava-custo-do-cabaz-553f383b"
+  },
+  {
+   "date": "2026-12-03T11:54:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A viagem (excecional) do Presidente pelo Portugal real",
+   "url": "https://observador.pt/programas/reportagem-observador/a-viagem-excecional-do-presidente-pelo-portugal-real/"
+  },
+  {
+   "date": "2026-12-03T11:41:19Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço do petróleo recua e negoceia na fasquia dos 94 dólares",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/preco-petroleo-recua-negoceia-fasquia-94-dolares-2197066"
+  },
+  {
+   "date": "2026-12-03T11:32:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Anne Applebaum: “A melhor oportunidade para desenvolver sociedades prósperas está na Europa”",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/anne-applebaum-a-melhor-oportunidade-para-desenvolver-sociedades-prosperas-esta-na-europa"
+  },
+  {
+   "date": "2026-12-03T11:25:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Beirute com nova noite de confrontos entre apoiantes do Hezbollah e forças de segurança",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/beirute-com-nova-noite-de-confrontos-entre-apoiantes-do-hezbollah-e-forcas-de-seguranca"
+  },
+  {
    "date": "2026-12-03T11:14:09Z",
    "source": "Expresso",
    "kind": "press",
@@ -15,6 +79,14 @@
    "lang": "pt",
    "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-03T10:56:37Z",
@@ -65,60 +137,12 @@
    "url": "https://www.jornaldenegocios.pt/economia/mundo/africa/detalhe/mineira-chinesa-anuncia-projeto-de-760-milhoes-para-explorar-ouro-em-mocambique"
   },
   {
-   "date": "2026-12-03T10:34:51Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Irão reclama ataque contra petroleiro no estreito de Ormuz",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-reclama-ataque-contra-petroleiro-no-estreito-de-ormuz"
-  },
-  {
    "date": "2026-12-03T10:34:38Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "O que vai fazer Seguro com o OE? \"Decisão será política\"",
    "url": "https://observador.pt/programas/explicador/o-que-vai-fazer-seguro-com-o-oe-decisao-sera-politica/"
-  },
-  {
-   "date": "2026-12-03T10:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Habitação\" é palavra do ano em votação promovida por Porto Editora",
-   "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/habitacao-e-palavra-do-ano"
-  },
-  {
-   "date": "2026-12-03T10:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresa de Braga junta-se a gigante global para acelerar representação digital de ações",
-   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/empresa-de-braga-junta-se-a-gigante-global-para-acelerar-representacao-digital-de-acoes"
-  },
-  {
-   "date": "2026-12-03T10:16:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António Saraiva: \"Na lei laboral todos estiveram mal\"",
-   "url": "https://observador.pt/programas/comissao-de-inquerito/antonio-saraiva-na-lei-laboral-todos-estiveram-mal/"
-  },
-  {
-   "date": "2026-12-03T10:14:58Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "10h. Duodécimos. António Nogueira Leite desdramatiza cenário",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2544/"
-  },
-  {
-   "date": "2026-12-03T10:10:34Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Economia deve crescer em cadeia com PRR e devolução do IRS",
-   "url": "https://observador.pt/2026/12/03/economia-deve-crescer-em-cadeia-com-prr-devolucao-do-irs-e-suplemento-das-pensoes/"
   },
   {
    "date": "2026-12-03T10:00:00Z",
@@ -229,6 +253,14 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
+   "title": "INE lança podcast para dar voz às estatísticas oficiais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
    "title": "Produção Industrial diminuiu 2,9%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
   },
@@ -244,9 +276,25 @@
    "date": "2026-12-02T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
+   "lang": "en",
+   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Index change rate was -2.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "INE launches podcast to give a voice to official statistics",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -321,20 +369,20 @@
    "url": "https://ec.europa.eu/eurostat/product?code=3-02122026-ap"
   },
   {
-   "date": "2026-12-02T07:45:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entre duas “margens”, empresário português leva tempero luso a Florianópolis",
-   "url": "https://www.publico.pt/2026/12/02/publico-brasil/noticia/duas-margens-empresario-portugues-leva-tempero-luso-florianopolis-2196900"
-  },
-  {
    "date": "2026-12-01T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Euro area annual inflation down to 3.7%",
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
@@ -348,9 +396,17 @@
    "date": "2026-11-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+   "lang": "en",
+   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T10:55:00Z",
@@ -409,12 +465,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }

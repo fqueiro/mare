@@ -3,21 +3,25 @@
   "changed_at": "2026-11-30T12:35:03Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "appraisal": {
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "bankruptcies": {
   "changed_at": "2026-11-30T00:07:12Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "bev_share": {
   "changed_at": "2026-12-02T22:08:59Z",
@@ -30,7 +34,7 @@
   "last_period": "2026-09",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
   "since": "2026-12-03T07:25:59Z"
  },
  "births_12m": {
@@ -55,7 +59,9 @@
   "changed_at": "2026-11-29T16:39:16Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "ca_balance_q": {
   "last_period": "2026-Q3",
@@ -81,7 +87,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-03T12:12:30Z"
  },
  "cohesion_paid": {
   "changed_at": "2026-12-03T11:13:44Z",
@@ -120,7 +128,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-03T12:14:36Z"
  },
  "core_hicp": {
   "changed_at": "2026-12-01T10:10:08Z",
@@ -168,35 +178,35 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:52Z"
  },
  "cpi_core": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:52Z"
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:59Z"
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:59Z"
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:59Z"
  },
  "crimes_registered": {
@@ -206,21 +216,24 @@
   "state": "ok"
  },
  "de10y": {
-  "changed_at": "2026-12-02T12:15:51Z",
-  "last_period": "2026-12-02",
-  "due": "2026-12-11",
+  "changed_at": "2026-12-03T12:22:03Z",
+  "last_period": "2026-12-03",
+  "due": "2026-12-12",
   "state": "ok"
  },
  "dei": {
-  "last_period": "2026-11-19",
-  "due": "2026-12-10",
+  "last_period": "2026-11-26",
+  "due": "2026-12-17",
+  "changed_at": "2026-12-03T12:10:23Z",
   "state": "ok"
  },
  "deprivation": {
   "changed_at": "2026-11-29T19:03:54Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "diesel": {
   "changed_at": "2026-12-02T16:52:20Z",
@@ -238,27 +251,29 @@
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:33Z"
  },
  "ecb_dfr": {
@@ -289,7 +304,9 @@
   "changed_at": "2026-11-29T19:03:40Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "edu_tert_2534": {
   "changed_at": "2026-11-29T19:03:36Z",
@@ -331,38 +348,48 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "emigration_all": {
   "changed_at": "2026-11-29T19:39:14Z",
   "last_period": "2024",
   "due": "2027-02-24",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "emigration_graduates": {
   "changed_at": "2026-11-29T19:39:16Z",
   "last_period": "2024",
   "due": "2027-02-24",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "employers_55": {
   "changed_at": "2026-11-29T16:39:21Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "employers_tertiary": {
   "changed_at": "2026-11-29T16:39:20Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "employment": {
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:32Z"
  },
  "employment_expectations": {
@@ -396,41 +423,47 @@
   "changed_at": "2026-11-30T00:15:47Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "firm_loan_rate": {
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.EE.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
   "since": "2026-12-03T07:25:59Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
   "last_period": "2024",
   "due": "2027-10-12",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "foreign_born_share": {
   "changed_at": "2026-11-29T19:03:56Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "foreign_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "gas_industry": {
-  "changed_at": "2026-12-02T09:25:33Z",
-  "last_period": "2026-12-01",
-  "due": "2026-12-10",
-  "state": "error",
-  "message": "RuntimeError: HTTP 500 from https://servicebus.ren.pt/datahubapi/gas/GasConsumptionSupplyDaily?culture=pt-PT&date=2026-12-02",
-  "since": "2026-12-03T11:12:40Z"
+  "changed_at": "2026-12-03T12:20:08Z",
+  "last_period": "2026-12-02",
+  "due": "2026-12-11",
+  "state": "ok"
  },
  "gdp_growth": {
   "changed_at": "2026-12-02T07:05:54Z",
@@ -460,7 +493,9 @@
   "changed_at": "2026-11-29T16:39:14Z",
   "last_period": "2024",
   "due": "2027-08-23",
-  "state": "ok"
+  "state": "error",
+  "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "since": "2026-12-03T12:28:54Z"
  },
  "gdp_pps_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -472,7 +507,9 @@
   "changed_at": "2026-11-29T17:01:48Z",
   "last_period": "2024",
   "due": "2027-08-23",
-  "state": "ok"
+  "state": "error",
+  "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "since": "2026-12-03T12:28:57Z"
  },
  "gdp_qoq": {
   "changed_at": "2026-11-30T14:31:02Z",
@@ -495,7 +532,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "gg_budget_balance": {
@@ -520,7 +557,9 @@
   "changed_at": "2026-11-29T16:39:29Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "goods_exports": {
   "last_period": "2026-09",
@@ -596,21 +635,21 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_vs_earnings": {
@@ -623,7 +662,9 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "investment_rate": {
   "changed_at": "2026-12-02T07:05:53Z",
@@ -642,14 +683,16 @@
   "last_period": "2026-10",
   "due": "2027-01-09",
   "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:09:10Z"
  },
  "labour_share": {
   "changed_at": "2026-12-02T07:19:32Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "labour_slack": {
   "changed_at": "2026-11-30T12:33:42Z",
@@ -667,7 +710,9 @@
   "changed_at": "2026-11-30T12:35:57Z",
   "last_period": "2024",
   "due": "2027-06-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "loans_households": {
   "last_period": "2026-10",
@@ -683,19 +728,25 @@
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "manuf_250": {
   "changed_at": "2026-11-29T19:03:47Z",
   "last_period": "2024",
   "due": "2027-10-12",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "median_income": {
   "changed_at": "2026-11-29T16:39:28Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "min_wage_median": {
   "last_period": "2026",
@@ -724,19 +775,25 @@
   "changed_at": "2026-11-30T12:35:59Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "native_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "neet": {
   "changed_at": "2026-11-30T12:34:52Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "niip_gdp": {
   "changed_at": "2026-12-02T21:35:26Z",
@@ -765,7 +822,9 @@
   "changed_at": "2026-11-29T16:39:27Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "oop_health": {
   "changed_at": "2026-11-30T12:34:26Z",
@@ -777,7 +836,9 @@
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2025",
   "due": "2027-03-31",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "pending_cases": {
   "changed_at": "2026-11-30T11:49:58Z",
@@ -789,7 +850,9 @@
   "changed_at": "2026-11-29T19:03:43Z",
   "last_period": "2025",
   "due": "2031-02-08",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "pop_gap": {
   "changed_at": "2026-11-29T16:39:15Z",
@@ -801,25 +864,33 @@
   "changed_at": "2026-11-30T12:35:55Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "pop_migration": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "pop_natural": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "poverty_rate": {
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "power_price": {
   "changed_at": "2026-12-03T02:37:26Z",
@@ -831,14 +902,14 @@
   "last_period": "2026-10",
   "due": "2026-12-25",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:59Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:59Z"
  },
  "productivity_ea": {
@@ -863,7 +934,9 @@
   "changed_at": "2026-11-30T13:31:37Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "psi_daily": {
   "changed_at": "2026-12-03T02:38:37Z",
@@ -887,7 +960,9 @@
   "changed_at": "2026-11-30T00:15:35Z",
   "last_period": "2025",
   "due": "2027-12-06",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "real_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -911,20 +986,22 @@
   "changed_at": "2026-11-30T00:07:13Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:17Z"
  },
  "road_deaths": {
@@ -937,7 +1014,9 @@
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "savings_certificates": {
   "changed_at": "2026-11-30T00:15:06Z",
@@ -946,9 +1025,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-02T12:15:48Z",
-  "last_period": "2026-12-02",
-  "due": "2026-12-10",
+  "changed_at": "2026-12-03T12:21:58Z",
+  "last_period": "2026-12-03",
+  "due": "2026-12-11",
   "state": "ok"
  },
  "sns_arrears": {
@@ -1009,26 +1088,32 @@
   "changed_at": "2026-11-30T12:34:53Z",
   "last_period": "2024",
   "due": "2027-09-12",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "tertiary_adults": {
   "changed_at": "2026-11-29T17:48:59Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "tertiary_young": {
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "tourism_nonres": {
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:20Z"
  },
  "tourism_nonres_share": {
@@ -1042,7 +1127,7 @@
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:20Z"
  },
  "unemployment": {
@@ -1050,7 +1135,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:29Z"
  },
  "unemployment_eu": {
@@ -1064,7 +1149,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T11:11:32Z"
  },
  "unmet_medical": {
@@ -1089,7 +1174,9 @@
   "changed_at": "2026-11-29T19:03:48Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "wa_share": {
   "changed_at": "2026-11-29T16:39:13Z",
@@ -1101,12 +1188,16 @@
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",
   "last_period": "2025",
   "due": "2027-12-06",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-03T12:29:55Z"
  }
 }

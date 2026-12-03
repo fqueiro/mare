@@ -117,6 +117,6 @@
   }
  ],
  "errors": [
-  "INE: HTTPError: HTTP Error 503: Service Unavailable"
+  "INE: TimeoutError: The read operation timed out"
  ]
 }
