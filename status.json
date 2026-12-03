@@ -243,9 +243,9 @@
   "state": "ok"
  },
  "ecb_dfr": {
-  "changed_at": "2026-12-02T20:37:42Z",
-  "last_period": "2026-12-01",
-  "due": "2026-12-12",
+  "changed_at": "2026-12-03T22:12:27Z",
+  "last_period": "2026-12-03",
+  "due": "2026-12-14",
   "state": "ok"
  },
  "edu_low_2534": {
@@ -351,19 +351,21 @@
   "state": "ok"
  },
  "euribor_12m": {
-  "last_period": "2026-10",
-  "due": "2026-12-10",
+  "last_period": "2026-11",
+  "due": "2027-01-10",
+  "changed_at": "2026-12-03T22:12:23Z",
   "state": "ok"
  },
  "euribor_3m": {
+  "changed_at": "2026-12-03T18:10:57Z",
   "last_period": "2026-11",
   "due": "2027-01-10",
-  "changed_at": "2026-12-03T18:10:57Z",
   "state": "ok"
  },
  "euribor_6m": {
-  "last_period": "2026-10",
-  "due": "2026-12-10",
+  "last_period": "2026-11",
+  "due": "2027-01-10",
+  "changed_at": "2026-12-03T22:12:24Z",
   "state": "ok"
  },
  "exports_gdp": {
@@ -409,7 +411,7 @@
   "state": "ok"
  },
  "gdp_growth": {
-  "changed_at": "2026-12-02T07:05:54Z",
+  "changed_at": "2026-12-03T22:05:48Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -457,7 +459,7 @@
   "state": "ok"
  },
  "gdp_qoq_eu": {
-  "changed_at": "2026-12-02T07:05:43Z",
+  "changed_at": "2026-12-03T22:05:40Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -606,13 +608,13 @@
   "state": "ok"
  },
  "investment_rate": {
-  "changed_at": "2026-12-02T07:05:53Z",
+  "changed_at": "2026-12-03T22:05:46Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
   "state": "ok"
  },
  "investment_yoy": {
-  "changed_at": "2026-12-02T07:05:44Z",
+  "changed_at": "2026-12-03T22:05:42Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
   "state": "ok"
@@ -846,9 +848,9 @@
   "state": "ok"
  },
  "pt10y": {
-  "changed_at": "2026-12-01T00:12:25Z",
-  "last_period": "2026-11-27",
-  "due": "2026-12-10",
+  "changed_at": "2026-12-03T22:12:17Z",
+  "last_period": "2026-12-02",
+  "due": "2026-12-15",
   "state": "ok"
  },
  "public_investment": {
@@ -934,9 +936,9 @@
   "state": "ok"
  },
  "spread10y": {
-  "changed_at": "2026-12-01T00:15:58Z",
-  "last_period": "2026-11-27",
-  "due": "2026-12-10",
+  "changed_at": "2026-12-03T22:17:16Z",
+  "last_period": "2026-12-02",
+  "due": "2026-12-15",
   "state": "ok"
  },
  "strike_notices": {

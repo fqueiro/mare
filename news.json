@@ -1,100 +1,140 @@
 {
  "items": [
   {
-   "date": "2026-12-03T17:54:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Europa fecha em alta moderada. Stoxx 600 com maior sequência de subidas desde agosto",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-com-nova-sessao-forte-impulsionada-pela-ia-sk-hynix-sobe-mais-de-3"
-  },
-  {
-   "date": "2026-12-03T17:33:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo garante fundos do PT 2030 a projetos que ficam de fora do PRR",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-garante-fundos-do-pt-2030-a-projetos-que-ficam-de-fora-do-prr"
-  },
-  {
-   "date": "2026-12-03T17:29:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Fraco apetite\" pelo risco e \"calvário\" de ir à banca travam \"salto\" de escala das empresas",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fraco-apetite-pelo-risco-e-calvario-de-ir-a-banca-travam-salto-de-escala-das-empresas"
-  },
-  {
-   "date": "2026-12-03T17:22:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Negócios distingue Maria Cândida Rocha e Silva com Prémio Carreira",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/negocios-distingue-maria-candida-rocha-e-silva-com-premio-carreira"
-  },
-  {
-   "date": "2026-12-03T17:19:03Z",
+   "date": "2026-12-03T22:02:42Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Garantia pública para jovens na habitação renovada",
-   "url": "https://observador.pt/2026/12/03/garantia-publica-para-jovens-comprarem-casa-vai-ser-prorrogada-por-mais-um-ano-anuncia-secretario-de-estado/"
+   "title": "Ex-presidente do INEM admite que greve foi um \"dia negro\"",
+   "url": "https://observador.pt/2026/12/03/ex-presidente-do-inem-admite-que-greve-culminou-num-dia-negro-da-historia-do-instituto/"
   },
   {
-   "date": "2026-12-03T17:18:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Governo insiste que não precisa de cumprir IVA Zero",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2352/"
-  },
-  {
-   "date": "2026-12-03T17:18:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Guterres apela à proteção de marinheiros civis e portuários",
-   "url": "https://observador.pt/2026/12/03/guterres-pede-ao-conselho-de-seguranca-que-proteja-marinheiros-civis-dezenas-mortos-em-2026-em-conflitos-de-que-nao-fazem-parte/"
-  },
-  {
-   "date": "2026-12-03T17:15:00Z",
+   "date": "2026-12-03T21:40:38Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Bolsa de Lisboa fecha no vermelho. Jerónimo Martins tomba quase 5%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-de-lisboa-fecha-no-vermelho-jeronimo-martins-tomba-quase-5"
+   "title": "Gestavia/Aviapartner e grupo AXS entre os concorrentes à venda da SATA Handling",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/gestavia-aviapartner-e-grupo-axs-entre-os-concorrentes-a-venda-da-sata-handling"
   },
   {
-   "date": "2026-12-03T16:54:00Z",
+   "date": "2026-12-03T21:30:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Caixa Geral de Depósitos entra na corrida pela compra do Cetelem em Portugal",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/caixa-geral-de-depositos-entra-na-corrida-pela-compra-das-operacoes-do-cetelem-em-portugal"
+   "title": "O imobiliário e o impacto na economia",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-imobiliario-e-o-impacto-na-economia"
   },
   {
-   "date": "2026-12-03T16:28:34Z",
+   "date": "2026-12-03T21:16:19Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "15h. Debate de urgência do Chega arranca no Parlamento",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2535/"
+   "title": "21h. PS disponível para substituir IVA zero por outra medida",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1835/"
   },
   {
-   "date": "2026-12-03T16:24:57Z",
+   "date": "2026-12-03T21:14:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Riscos de cibersegurança e IA deixam Wall Street sem rumo. Nvidia perde menos de 1%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/alertas-sobre-ciberseguranca-e-ia-deixam-wall-street-sem-rumo-nvidia-perde-menos-de-1"
+  },
+  {
+   "date": "2026-12-03T21:00:13Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Centros de dados em Portugal podem aumentar 26 vezes a sua capacidade até 2032",
+   "url": "https://www.publico.pt/2026/12/03/azul/noticia/centros-dados-portugal-podem-aumentar-26-vezes-capacidade-ate-2032-2197163"
+  },
+  {
+   "date": "2026-12-03T20:50:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lucros da Vista Alegre aumentam 39,1% para 3,4 milhões até setembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/lucros-da-vista-alegre-aumentam-39-1-para-3-4-milhoes-ate-setembro"
+  },
+  {
+   "date": "2026-12-03T20:50:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O erro de Carneiro no OE",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/armando-esteves-pereira/detalhe/o-erro-de-carneiro-no-oe"
+  },
+  {
+   "date": "2026-12-03T20:40:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Senadores confrontam Huang com ligações à China. “Totalmente inaceitável”",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/senadores-confrontam-huang-com-ligacoes-a-china-totalmente-inaceitavel"
+  },
+  {
+   "date": "2026-12-03T20:21:06Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Seguro. IL quer ouvir CP sobre supressão de comboio",
-   "url": "https://observador.pt/2026/12/03/il-quer-ouvir-presidente-da-cp-sobre-supressao-de-comboio-para-assegurar-viagem-de-seguro/"
+   "title": "Ministro acusa PS e Chega de bloquearem governação",
+   "url": "https://observador.pt/2026/12/03/leitao-amaro-acusa-ps-e-chega-de-se-casarem-no-oe2027-para-criar-defice-e-aumentar-impostos-sobre-habitacao/"
   },
   {
-   "date": "2026-12-03T16:23:43Z",
+   "date": "2026-12-03T19:31:11Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD e Caixabank querem crescer no crédito ao consumo e concorrem à compra da Cetelem",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/cgd-caixabank-querem-crescer-credito-consumo-concorrem-compra-cetelem-2197164"
+  },
+  {
+   "date": "2026-12-03T19:29:13Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "EPIS destina cerca de um milhão de euros a bolsas de estudo",
-   "url": "https://observador.pt/2026/12/03/empresarios-pela-inclusao-destinam-cerca-de-um-milhao-de-euros-a-bolsas-de-estudo/"
+   "title": "Governo diz estar \"em plena sintonia\" com Seguro",
+   "url": "https://observador.pt/2026/12/03/oe2027-governo-em-plena-sintonia-com-seguro-sobre-importancia-da-aprovacao-e-entrada-em-vigor/"
+  },
+  {
+   "date": "2026-12-03T19:16:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "19h. TdC. PR espera que nova lei combata burocracia",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2238/"
+  },
+  {
+   "date": "2026-12-03T19:12:17Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Miguel Maya afasta interferência do Estado na gestão do BCP mas não enjeita entrada no capital: \"não sou eu que escolho os acionistas\"",
+   "url": "https://expresso.pt/economia/2026-12-03-miguel-maya-afasta-interferencia-do-estado-na-gestao-do-bcp-mas-nao-enjeita-entrada-no-capital-nao-sou-eu-que-escolho-os-acionistas-35404f32"
+  },
+  {
+   "date": "2026-12-03T19:06:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo autoriza promoção de 1.451 polícias da PSP",
+   "url": "https://observador.pt/2026/12/03/governo-autoriza-promocao-de-1-451-policias-da-psp-maioria-sao-agentes-mas-ha-tambem-oficiais-e-chefes/"
+  },
+  {
+   "date": "2026-12-03T16:35:34Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banqueiros já sabem que vão sofrer um ciberataque, querem é recuperar rapidamente",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/banqueiros-ja-sabem-vao-sofrer-ciberataque-querem-recuperar-rapidamente-2197109"
+  },
+  {
+   "date": "2026-12-03T16:13:15Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Excesso de calor em 2026 pode custar 112 mil milhões à economia da União Europeia",
+   "url": "https://www.publico.pt/2026/12/03/azul/noticia/verao-quente-custar-112-mil-milhoes-economia-uniao-europeia-2197024"
   },
   {
    "date": "2026-12-03T16:12:28Z",
@@ -105,11 +145,27 @@
    "url": "https://expresso.pt/economia/2026-12-03-numero-de-multimilionarios-e-o-maior-de-sempre-e-as-suas-fortunas-cresceram-25-num-ano-dd8e463f"
   },
   {
+   "date": "2026-12-03T16:08:40Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EDP fica de fora de leilão de baterias que permitirá ao Brasil “estocar vento”",
+   "url": "https://www.publico.pt/2026/12/03/publico-brasil/noticia/edp-fica-leilao-baterias-permitira-brasil-estocar-vento-2197113"
+  },
+  {
    "date": "2026-12-03T16:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
    "title": "Consulte o PIB na ótica da despesa para o terceiro trimestre de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
+  },
+  {
+   "date": "2026-12-03T16:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "See the GDP (expenditure approach) for the third quarter of 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
@@ -127,6 +183,14 @@
    "lang": "pt",
    "title": "Banca aposta na IA, reforça defesas contra ciberataques e alerta para falta de planeamento na habitação",
    "url": "https://expresso.pt/economia/2026-12-03-banca-aposta-na-ia-reforca-defesas-contra-ciberataques-e-alerta-para-falta-de-planeamento-na-habitacao-7ede2454"
+  },
+  {
+   "date": "2026-12-03T13:58:54Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Garantia para jovens continua em 2027 e Caixa já sinalizou que precisa de mais verbas",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/garantia-jovens-continua-2027-caixa-ja-sinalizou-precisa-verbas-2197084"
   },
   {
    "date": "2026-12-03T13:08:09Z",
@@ -159,14 +223,6 @@
    "lang": "pt",
    "title": "Ceia de Natal mais cara: subida do preço do bacalhau agrava custo do cabaz",
    "url": "https://expresso.pt/economia/2026-12-03-ceia-de-natal-mais-cara-subida-do-preco-do-bacalhau-agrava-custo-do-cabaz-553f383b"
-  },
-  {
-   "date": "2026-12-03T11:41:19Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preço do petróleo recua e negoceia na fasquia dos 94 dólares",
-   "url": "https://www.publico.pt/2026/12/03/economia/noticia/preco-petroleo-recua-negoceia-fasquia-94-dolares-2197066"
   },
   {
    "date": "2026-12-03T11:14:09Z",
@@ -217,52 +273,12 @@
    "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
   },
   {
-   "date": "2026-12-03T06:38:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco de Portugal atrasa-se na compensação aos credores do BES e não dá novo prazo",
-   "url": "https://www.publico.pt/2026/12/03/economia/noticia/banco-portugal-atrasase-compensacao-credores-bes-nao-novo-prazo-2196958"
-  },
-  {
-   "date": "2026-12-02T20:33:55Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Warren Buffett também cometia erros. E alguns custaram milhões de dólares",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/warren-buffett-tambem-cometia-erros-custaram-milhoes-dolares-2197020"
-  },
-  {
    "date": "2026-12-02T20:24:58Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Carros elétricos ganham terreno, Tesla consolida liderança e mercado em geral cresce 8,7% em novembro",
    "url": "https://expresso.pt/economia/2026-12-02-carros-eletricos-ganham-terreno-tesla-consolida-lideranca-e-mercado-em-geral-cresce-87-em-novembro-afd30596"
-  },
-  {
-   "date": "2026-12-02T19:15:19Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Metade dos reformados afectados por corte nas pensões já devolveu o dinheiro à CGA",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/metade-reformados-afectados-corte-pensoes-ja-devolveu-dinheiro-cga-2197033"
-  },
-  {
-   "date": "2026-12-02T18:59:12Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Motoristas da Uber já podem gravar viagens de TVDE",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/motoristas-uber-ja-podem-gravar-viagens-tvde-2197003"
-  },
-  {
-   "date": "2026-12-02T18:20:27Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresas podem resgatar verbas do Fundo de Compensação do Trabalho até Setembro de 2027",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -349,16 +365,8 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Do you want to know more about consumer credit? The Banco de Portugal publishes this data",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Public debt: statistical press release – October 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+   "title": "Do you want to know more about interest rates of loans for house purchase in Portugal? Banco de Portugal publishes this data",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -373,8 +381,16 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Do you want to know more about interest rates of loans for house purchase in Portugal? Banco de Portugal publishes this data",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
+   "title": "Public debt: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+  },
+  {
+   "date": "2026-12-02T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Do you want to know more about consumer credit? The Banco de Portugal publishes this data",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
   },
   {
    "date": "2026-12-02T10:00:00Z",
@@ -439,14 +455,6 @@
    "lang": "en",
    "title": "Direct investment: statistical press release – September 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-26T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank loans and deposits: statistical press release – October 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3217"
   },
   {
    "date": "2026-11-19T10:00:00Z",
