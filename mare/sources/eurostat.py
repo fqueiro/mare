@@ -18,6 +18,9 @@ Optional keys:
               table that has none, which only a share or a per ratio allows:
               the members' numerators added up over their denominators added
               up, in the periods that cover at least MEMBERS_SHARE of the members
+    ea_share  that fraction for this series, where a member with a value far from
+              the others' would make the euro area jump in a period it misses:
+              0.95 needs 20 of the 21
     ref_code  the code to request for the reference when it is neither of those;
               stored under the ref's key
     missing   comparator countries the table does not publish; they are not
@@ -187,9 +190,10 @@ def fetch(series, geos, url: str = URL, time: str = "time", country_dim: str = "
         merged = pairs if members else {c: {p: k * n / d for p, (n, d) in obs.items()} for c, obs in pairs.items()}
     if members:
         ea = {}
+        need = spec.get("ea_share", MEMBERS_SHARE) * len(geo.EA21)
         for p in sorted({p for m in geo.EA21 for p in merged[m]}):
             have = [m for m in geo.EA21 if p in merged[m]]
-            if len(have) >= MEMBERS_SHARE * len(geo.EA21):
+            if len(have) >= need:
                 ea[p] = k * sum(merged[m][p][0] for m in have) / sum(merged[m][p][1] for m in have)
         merged = {c: {p: k * n / d for p, (n, d) in obs.items()} for c, obs in merged.items()}
         merged["EA (members)"] = ea

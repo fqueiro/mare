@@ -1641,6 +1641,42 @@ say = { pt = "o investimento público", en = "public investment" }
 explain = { pt = "O investimento das administrações públicas (Estado, regiões, autarquias e fundos) em estradas, ferrovia, hospitais, escolas, equipamento e software, em percentagem do PIB, segundo o Eurostat. Inclui o que é pago com fundos europeus, como o PRR. Em Portugal caiu muito com o programa de ajustamento e está abaixo do da área do euro todos os anos desde 2012.", en = "Investment by general government (central, regional and local government and social security funds) in roads, rail, hospitals, schools, equipment and software, as % of GDP, from Eurostat. It includes what EU funds pay for, such as the Recovery and Resilience Plan. In Portugal it fell sharply with the adjustment programme and has been below the euro area's every year since 2012." }
 fetch = { source = "eurostat", dataset = "gov_10a_main", filters = { unit = "PC_GDP", sector = "S13", na_item = "P51G" }, ea = "EA21" }
 
+# INE's count of general-government jobs from Social Security and CGA records,
+# for gg_employment's aside; hidden. INE's "setor público" is the general-
+# government sector (S13). The CAE Rev.4 table carries it on from 2025.
+[[series]]
+id = "gg_jobs"
+section = "public"
+hide = true
+name = { pt = "Postos de trabalho nas administrações públicas", en = "General government jobs" }
+note = { pt = "Postos de trabalho por conta de outrem nas administrações públicas no trimestre terminado no mês, registos da Segurança Social e da CGA, milhares", en = "Employee jobs in general government in the quarter ending in the month, Social Security and CGA records, thousands" }
+unit = "thousand"
+show = "level"
+freq = "M"
+lag = 118
+fetch = { source = "ine", geo = "PT", parts = [{ code = "0011127", where = { dim_3 = "1", dim_4 = "TOT" } }, { code = "0014749", where = { dim_3 = "1", dim_4 = "TOT" } }] }
+
+# General-government employment (persons) over total employment: the sector
+# accounts publish no total for ES, HU, NL, PL and SE, so every country's
+# denominator comes from nama_10_a10_e. The euro area needs 20 of its 21 members
+# (Bulgaria publishes none): Finland, ten points above it, came out a year late.
+[[series]]
+id = "gg_employment"
+section = "public"
+name = { pt = "Emprego nas administrações públicas", en = "General government employment" }
+note = { pt = "Pessoas empregadas nas administrações públicas, % do emprego total, contas nacionais, anual", en = "People employed in general government, % of total employment, national accounts, annual" }
+measure = { pt = "% do emprego", en = "% of employment" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 335
+compare = true
+topics = ["emprego público", "função pública", "funcionários públicos", "administração pública", "trabalhadores do Estado", "public employment", "civil servants", "public sector"]
+say = { pt = "o peso das administrações públicas no emprego", en = "general government's share of employment" }
+aside = { pt = "No trimestre terminado em {gg_jobs.period}, as administrações públicas tinham {gg_jobs} mil postos de trabalho por conta de outrem, segundo o INE, com os registos da Segurança Social e da Caixa Geral de Aposentações.", en = "In the quarter to {gg_jobs.period}, general government had {gg_jobs} thousand jobs, according to INE's figures from Social Security and civil service pension (CGA) records." }
+explain = { pt = "As pessoas empregadas nas administrações públicas (Estado, regiões autónomas, autarquias e fundos da Segurança Social, incluindo os hospitais do SNS e as outras empresas públicas que as contas nacionais classificam no Estado), em % de todas as pessoas empregadas, por ano, segundo as contas nacionais do Eurostat; a área do euro soma os seus membros. Ficam de fora as empresas públicas que vivem sobretudo das suas vendas, como a Caixa Geral de Depósitos. O peso depende muito de quanto da educação, da saúde e dos cuidados é prestado directamente pelo Estado: na Dinamarca e na Suécia passa de um quarto do emprego. A DGAEP publica todos os trimestres uma medida próxima, que conta postos de trabalho e divide pela população empregada do inquérito ao emprego do INE; as duas diferem até meio ponto.", en = "People employed in general government (central government, the autonomous regions, local authorities and social security funds, including the National Health Service's hospitals and the other public corporations the national accounts classify as government), as % of everyone in employment, yearly, from Eurostat's national accounts; the euro area adds up its members. Public corporations that live mainly off their sales, such as the state bank Caixa Geral de Depósitos, are left out. The share depends heavily on how much of education, health and care the state provides itself: in Denmark and Sweden it is over a quarter of employment. DGAEP, the public administration directorate, publishes a close measure every quarter, which counts jobs and divides by the employed population in INE's labour force survey; the two differ by up to half a point." }
+fetch = { source = "eurostat", dataset = "nasa_10_nf_tr", filters = { unit = "CP_MNAC", direct = "PAID", na_item = "EMP_PS_DC", sector = "S13" }, per = { dataset = "nama_10_a10_e", filters = { nace_r2 = "TOTAL", na_item = "EMP_DC", unit = "THS_PER" }, k = 100 }, ea = "members", ea_share = 0.95 }
+
 [[series]]
 id = "cohesion_paid"
 section = "public"
