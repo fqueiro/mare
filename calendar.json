@@ -1,35 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-02",
-   "time": "10:00",
-   "source": "Eurostat",
-   "title_pt": "Unemployment (October 2026)",
-   "title_en": "Unemployment (October 2026)",
-   "lang_missing": "pt"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Dívida das administrações públicas - mensal",
-   "title_en": "General government debt - monthly"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Taxas de juro - mensal",
-   "title_en": "Interest rates - monthly"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Crédito à habitação - mensal",
-   "title_en": "Loans for house purchase - monthly"
-  },
-  {
    "date": "2026-12-03",
    "time": null,
    "source": "INE",
@@ -608,6 +579,45 @@
    "lang": "en",
    "title_pt": "Regional statistical yearbooks (2025)",
    "title_en": "Regional statistical yearbooks (2025)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)",
+   "title_en": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "House Price Index (3rd Quarter 2026)",
+   "title_en": "House Price Index (3rd Quarter 2026)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Quarterly National Sector Accounts (3rd Quarter 2026)",
+   "title_en": "Quarterly National Sector Accounts (3rd Quarter 2026)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Índice de Preços da Habitação (3.º Trimestre de 2026)",
+   "title_en": "Índice de Preços da Habitação (3.º Trimestre de 2026)"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:30",
+   "source": "Banco de Portugal",
+   "title_pt": "Dívida das administrações públicas | detalhes adicionais - mensal",
+   "title_en": "General government debt | additional details - monthly"
   }
  ],
  "errors": []

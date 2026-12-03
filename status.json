@@ -786,9 +786,9 @@
   "state": "ok"
  },
  "power_price": {
-  "changed_at": "2026-12-01T16:10:41Z",
-  "last_period": "2026-12-02",
-  "due": "2026-12-10",
+  "changed_at": "2026-12-03T02:37:26Z",
+  "last_period": "2026-12-03",
+  "due": "2026-12-11",
   "state": "ok"
  },
  "ppi_domestic": {
@@ -826,9 +826,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-02T01:48:34Z",
-  "last_period": "2026-12-01",
-  "due": "2026-12-10",
+  "changed_at": "2026-12-03T02:38:37Z",
+  "last_period": "2026-12-02",
+  "due": "2026-12-11",
   "state": "ok"
  },
  "pt10y": {

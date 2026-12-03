@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-12-03T00:21:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EUA elogiam primeiros 100 dias de \"guerra económica\" ao Irão",
+   "url": "https://observador.pt/2026/12/03/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-ao-irao/"
+  },
+  {
+   "date": "2026-12-03T00:12:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O IVA 0% e o futuro de Portugal",
+   "url": "https://observador.pt/opiniao/o-iva-0-e-o-futuro-de-portugal/"
+  },
+  {
+   "date": "2026-12-03T00:07:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Oligarquia em formação e o fim da Democracia",
+   "url": "https://observador.pt/opiniao/oligarquia-em-formacao-e-o-fim-da-democracia/"
+  },
+  {
+   "date": "2026-12-03T00:06:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Por que falham os megaprojetos de Construção?",
+   "url": "https://observador.pt/opiniao/por-que-falham-os-megaprojetos-de-construcao/"
+  },
+  {
+   "date": "2026-12-03T00:01:47Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Barómetro CIP/ISEG prevê aceleração do crescimento em cadeia no final do ano",
+   "url": "https://eco.sapo.pt/2026/12/03/barometro-cip-iseg-preve-aceleracao-do-crescimento-em-cadeia-no-final-do-ano/"
+  },
+  {
+   "date": "2026-12-03T00:01:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gigante europeia dos semicondutores compra portuguesa PICadvanced com 70 trabalhadores",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/gigante-europeia-dos-semicondutores-compra-portuguesa-picadvanced-com-70-trabalhadores"
+  },
+  {
+   "date": "2026-12-02T23:47:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estudo propõe fundo climático com dotação anual garantida para o norte",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-fundo-climatico-com-dotacao-anual-garantida-para-o-norte"
+  },
+  {
+   "date": "2026-12-02T23:45:37Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Costa condena onda de ataques russos à Ucrânia e garante apoio inabalável a Kiev",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/costa-condena-onda-de-ataques-russos-a-ucrania-e-garante-apoio-inabalavel-a-kiev"
+  },
+  {
+   "date": "2026-12-02T23:29:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EUA fazem balanço positivo dos primeiros 100 dias da \"guerra económica\" contra o Irão",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-contra-o-irao"
+  },
+  {
    "date": "2026-12-02T23:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -17,20 +89,12 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/huang-aparece-em-evento-da-nvidia-entre-dois-depoimentos-no-congresso"
   },
   {
-   "date": "2026-12-02T22:02:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-02T22:14:27Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "O tempo nunca volta para trás, Tony",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/carlos-albuquerque/detalhe/o-tempo-nunca-volta-para-tras-tony"
-  },
-  {
-   "date": "2026-12-02T21:55:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quase metade da população rural da UE vive em casas com pelo menos dois carros",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/quase-metade-da-populacao-rural-da-ue-vive-em-casas-com-pelo-menos-dois-carros"
+   "title": "22h. PR só vai tomar decisão quando OE chegar a Belém",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1909/"
   },
   {
    "date": "2026-12-02T21:36:57Z",
@@ -39,30 +103,6 @@
    "lang": "pt",
    "title": "Porque demoram tanto os maiores projetos de casas em Lisboa",
    "url": "https://observador.pt/especiais/o-vale-escuro-a-antiga-pedreira-a-fabrica-fechada-e-o-bairro-ao-pe-dos-avioes-porque-demoram-tanto-os-maiores-projetos-de-casas-em-lisboa/"
-  },
-  {
-   "date": "2026-12-02T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolsas e casinos",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/bolsas-e-casinos"
-  },
-  {
-   "date": "2026-12-02T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão",
-   "url": "https://www.jornaldenegocios.pt/o-poder-de-fazer-acontecer/entrevistas/detalhe/os-estados-unidos-ja-nao-tem-as-cartas-na-mao"
-  },
-  {
-   "date": "2026-12-02T20:54:16Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresas podem recorrer ao Fundo de Compensação do Trabalho",
-   "url": "https://observador.pt/2026/12/02/empresas-podem-recorrer-ao-fundo-de-compensacao-do-trabalho-ate-setembro-de-2027-diz-governo/"
   },
   {
    "date": "2026-12-02T20:33:55Z",
@@ -89,22 +129,6 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/metade-reformados-afectados-corte-pensoes-ja-devolveu-dinheiro-cga-2197033"
   },
   {
-   "date": "2026-12-02T19:10:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pensões: Chega ignorou as contas, diz especialista",
-   "url": "https://observador.pt/2026/12/02/baixar-idade-da-reforma-signfica-reduzir-valor-das-pensoes-ou-aumentar-impostos-diz-jorge-bravo/"
-  },
-  {
-   "date": "2026-12-02T19:08:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IVA zero cada vez mais perto de morrer na praia",
-   "url": "https://observador.pt/2026/12/02/psd-trava-iniciativas-do-chega-e-ps-sobre-iva-zero-e-medida-esta-cada-vez-mais-perto-de-morrer-na-praia/"
-  },
-  {
    "date": "2026-12-02T18:59:12Z",
    "source": "Público",
    "kind": "press",
@@ -113,28 +137,12 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/motoristas-uber-ja-podem-gravar-viagens-tvde-2197003"
   },
   {
-   "date": "2026-12-02T18:38:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Que partidos eram os alvos do Presidente da República?",
-   "url": "https://observador.pt/programas/explicador/que-partidos-eram-os-alvos-do-presidente-da-republica/"
-  },
-  {
    "date": "2026-12-02T18:20:27Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Empresas podem resgatar verbas do Fundo de Compensação do Trabalho até Setembro de 2027",
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021"
-  },
-  {
-   "date": "2026-12-02T18:17:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "18h. Reforma. Min. Trabalho rejeita proposta do Chega",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2203/"
   },
   {
    "date": "2026-12-02T17:50:44Z",
@@ -183,14 +191,6 @@
    "lang": "pt",
    "title": "Dívida pública cai 700 milhões de euros em outubro",
    "url": "https://eco.sapo.pt/2026/12/02/divida-publica-cai-700-milhoes-de-euros-em-outubro/"
-  },
-  {
-   "date": "2026-12-02T11:12:45Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desemprego sobe em Portugal, mas mantém-se abaixo da média da UE",
-   "url": "https://eco.sapo.pt/2026/12/02/desemprego-sobe-em-portugal-mas-mantem-se-abaixo-da-media-da-ue/"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -341,24 +341,24 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produto Interno Bruto em volume cresceu 2,4% em termos homólogos e 0,3% em cadeia",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770364786&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
