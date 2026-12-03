@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "date": "2026-12-03T07:23:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Guterres: \"Tudo o que fiz de certo ou errado na ONU aprendi no meu país\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/antonio-guterres-tudo-o-que-fiz-de-certo-ou-errado-na-onu-aprendi-no-meu-pais"
+  },
+  {
+   "date": "2026-12-03T07:19:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento debate recusa de Montenegro em adotar IVA Zero e aumento de pensões",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-e-aumento-de-pensoes"
+  },
+  {
+   "date": "2026-12-03T07:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ISEG e CIP não preveem surpresa no PIB e admitem início duro de 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/iseg-e-cip-nao-preveem-surpresa-no-pib-e-admitem-inicio-duro-de-2027"
+  },
+  {
+   "date": "2026-12-03T06:59:50Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bairrada cresce 15% nas vendas de vinho e enoturismo vale 28 milhões de euros",
+   "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
+  },
+  {
+   "date": "2026-12-03T06:58:48Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 3 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/03/o-dia-em-direto-nos-mercados-e-na-economia-3-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-03T06:58:03Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estável, mas a desacelerar. Está mesmo tudo a correr bem no mercado de trabalho?",
+   "url": "https://eco.sapo.pt/2026/12/03/estavel-mas-a-desacelerar-esta-mesmo-tudo-a-correr-bem-no-mercado-de-trabalho/"
+  },
+  {
+   "date": "2026-12-03T06:57:18Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Clã com património e CEO externo na gestão. Há sangue novo nas empresas familiares?",
+   "url": "https://eco.sapo.pt/especiais/cla-com-patrimonio-e-ceo-externo-na-gestao-ha-sangue-novo-nas-empresas-familiares/"
+  },
+  {
+   "date": "2026-12-03T06:45:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Huang no Senado e 4 outras coisas que precisa de saber para começar o dia",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/huang-no-senado-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
+  },
+  {
+   "date": "2026-12-03T06:38:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banco de Portugal atrasa-se na compensação aos credores do BES e não dá novo prazo",
+   "url": "https://www.publico.pt/2026/12/03/economia/noticia/banco-portugal-atrasase-compensacao-credores-bes-nao-novo-prazo-2196958"
+  },
+  {
+   "date": "2026-12-03T06:14:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "6h. AR debate hoje recusa do PM face às medidas da oposição",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2571/"
+  },
+  {
+   "date": "2026-12-03T06:00:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Derrapagem da despesa líquida e alerta de Bruxelas",
+   "url": "https://eco.sapo.pt/especiais/derrapagem-da-despesa-liquida-e-alerta-de-bruxelas/"
+  },
+  {
+   "date": "2026-12-03T06:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Financiamento do FdR em 2027 garantido apesar do chumbo do Constitucional",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/financiamento-do-fdr-em-2027-garantido-apesar-do-chumbo-do-constitucional"
+  },
+  {
    "date": "2026-12-03T00:21:03Z",
    "source": "Observador",
    "kind": "press",
@@ -49,62 +145,6 @@
    "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/gigante-europeia-dos-semicondutores-compra-portuguesa-picadvanced-com-70-trabalhadores"
   },
   {
-   "date": "2026-12-02T23:47:14Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estudo propõe fundo climático com dotação anual garantida para o norte",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-fundo-climatico-com-dotacao-anual-garantida-para-o-norte"
-  },
-  {
-   "date": "2026-12-02T23:45:37Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Costa condena onda de ataques russos à Ucrânia e garante apoio inabalável a Kiev",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/costa-condena-onda-de-ataques-russos-a-ucrania-e-garante-apoio-inabalavel-a-kiev"
-  },
-  {
-   "date": "2026-12-02T23:29:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EUA fazem balanço positivo dos primeiros 100 dias da \"guerra económica\" contra o Irão",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-contra-o-irao"
-  },
-  {
-   "date": "2026-12-02T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Na esquina do mundo",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/na-esquina-do-mundo"
-  },
-  {
-   "date": "2026-12-02T22:31:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Huang aparece em evento da Nvidia entre dois depoimentos no Congresso",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/huang-aparece-em-evento-da-nvidia-entre-dois-depoimentos-no-congresso"
-  },
-  {
-   "date": "2026-12-02T22:14:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "22h. PR só vai tomar decisão quando OE chegar a Belém",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1909/"
-  },
-  {
-   "date": "2026-12-02T21:36:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Porque demoram tanto os maiores projetos de casas em Lisboa",
-   "url": "https://observador.pt/especiais/o-vale-escuro-a-antiga-pedreira-a-fabrica-fechada-e-o-bairro-ao-pe-dos-avioes-porque-demoram-tanto-os-maiores-projetos-de-casas-em-lisboa/"
-  },
-  {
    "date": "2026-12-02T20:33:55Z",
    "source": "Público",
    "kind": "press",
@@ -145,52 +185,12 @@
    "url": "https://www.publico.pt/2026/12/02/economia/noticia/empresas-podem-resgatar-verbas-fundo-compensacao-trabalho-ate-setembro-2027-2197021"
   },
   {
-   "date": "2026-12-02T17:50:44Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Porto à frente de Oeiras no ranking da competitividade municipal. Lisboa continua a liderar",
-   "url": "https://eco.sapo.pt/2026/12/02/porto-frente-oeiras-no-ranking-da-competitividade-municipal-lisboa-continua-a-liderar/"
-  },
-  {
-   "date": "2026-12-02T16:52:59Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo dá mais nove meses para empresas resgatarem verbas do Fundo de Compensação do Trabalho",
-   "url": "https://eco.sapo.pt/2026/12/02/governo-da-mais-nove-meses-para-empresas-resgatarem-verbas-do-fundo-de-compensacao-do-trabalho/"
-  },
-  {
    "date": "2026-12-02T13:17:18Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Novos contratos de empréstimos à habitação recuam 1,8% em outubro e prestação média mensal atinge um novo máximo histórico",
    "url": "https://expresso.pt/economia/2026-12-02-novos-contratos-de-emprestimos-a-habitacao-recuam-18-em-outubro-e-prestacao-media-mensal-atinge-um-novo-maximo-historico-460fb0a9"
-  },
-  {
-   "date": "2026-12-02T12:32:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vendas do retalho alimentar dispararam 15,7% em 2025. Marca própria vale 45% do total",
-   "url": "https://eco.sapo.pt/2026/12/02/vendas-do-retalho-alimentar-dispararam-157-em-2025-marca-propria-vale-45-do-total/"
-  },
-  {
-   "date": "2026-12-02T12:11:49Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Produção industrial recua pelo sexto mês consecutivo em outubro",
-   "url": "https://eco.sapo.pt/2026/12/02/producao-industrial-recua-pelo-sexto-mes-consecutivo-em-outubro/"
-  },
-  {
-   "date": "2026-12-02T11:30:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dívida pública cai 700 milhões de euros em outubro",
-   "url": "https://eco.sapo.pt/2026/12/02/divida-publica-cai-700-milhoes-de-euros-em-outubro/"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -221,8 +221,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
+   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -237,8 +237,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
+   "title": "INE launches podcast to give a voice to official statistics",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -321,14 +321,6 @@
    "url": "https://www.publico.pt/2026/12/02/publico-brasil/noticia/duas-margens-empresario-portugues-leva-tempero-luso-florianopolis-2196900"
   },
   {
-   "date": "2026-12-02T07:35:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Há 2,7 milhões de habitações em Portugal sem seguro para riscos climáticos",
-   "url": "https://www.publico.pt/2026/12/02/economia/noticia/ha-27-milhoes-habitacoes-portugal-seguro-riscos-climaticos-2196612"
-  },
-  {
    "date": "2026-12-01T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -373,16 +365,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
+   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
+   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-11-30T10:55:00Z",
