@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-03T13:08:14Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE. Costa apresenta na próxima semana proposta de orçamento",
+   "url": "https://observador.pt/2026/12/03/costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-uniao-europeia-ate-2034/"
+  },
+  {
+   "date": "2026-12-03T13:08:09Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Com mira nos caças, Suécia reforça que empresas suecas geraram 4,6 mil mihões de euros para a economia portuguesa",
+   "url": "https://eco.sapo.pt/2026/12/03/com-mira-nos-cacas-suecia-reforca-que-empresas-suecas-geraram-46-mil-mihoes-de-euros-para-a-economia-portuguesa/"
+  },
+  {
+   "date": "2026-12-03T13:05:33Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Data centers podem contribuir com 5,7 mil milhões para a economia nacional e criar 13 mil empregos até 2032",
+   "url": "https://eco.sapo.pt/2026/12/03/data-centers-podem-contribuir-com-57-mil-milhoes-para-a-economia-nacional-e-criar-13-mil-empregos-ate-2032/"
+  },
+  {
+   "date": "2026-12-03T12:56:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BNP Paribas corta \"target\" da Jerónimo Martins. Passa a recomendar \"vender\" os títulos da cotada",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/bnp-paribas-corta-target-da-jeronimo-martins-passa-a-recomendar-vender-os-titulos-da-cotada"
+  },
+  {
+   "date": "2026-12-03T12:49:23Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço das casas ficou 60% mais caro desde 2021. Setúbal lidera com subida de 78%",
+   "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
+  },
+  {
+   "date": "2026-12-03T12:44:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicato dos guardas prisionais acusa Igreja de hipocrisia",
+   "url": "https://observador.pt/2026/12/03/sindicato-dos-guardas-prisionais-acusa-igreja-de-hipocrisia-por-pedir-que-greve-nao-seja-dupla-sentenca-para-presos/"
+  },
+  {
+   "date": "2026-12-03T12:44:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cabaz alimentar desce 2,56 euros mas cabaz de Natal aumenta",
+   "url": "https://observador.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
+  },
+  {
+   "date": "2026-12-03T12:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cristina Romariz: IA? \"Código do Trabalho está pensado num modelo muito fabril\"",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/cristina-romariz-ia-codigo-do-trabalho-esta-pensado-num-modelo-muito-fabril"
+  },
+  {
    "date": "2026-12-03T12:24:22Z",
    "source": "Observador",
    "kind": "press",
@@ -97,52 +161,12 @@
    "url": "https://eco.sapo.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
   },
   {
-   "date": "2026-12-03T10:55:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Formação online: dar o próximo passo na carreira",
-   "url": "https://observador.pt/especiais/formacao-online-dar-o-proximo-passo-na-carreira/"
-  },
-  {
    "date": "2026-12-03T10:53:23Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "Patroa têxtil anuncia insolvência por SMS à noite e envia 43 trabalhadores para férias",
    "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/patroa-textil-anuncia-insolvencia-por-sms-a-noite-e-envia-43-trabalhadores-para-ferias"
-  },
-  {
-   "date": "2026-12-03T10:44:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bitcoin tomba 10% com alertas de segurança sobre a IA. Bolsas europeias negoceiam em alta",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-com-nova-sessao-forte-impulsionada-pela-ia-sk-hynix-sobe-mais-de-3"
-  },
-  {
-   "date": "2026-12-03T10:39:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Painéis solares em casa: um guia simples para poupar",
-   "url": "https://observador.pt/especiais/paineis-solares-em-casa-um-guia-simples-para-poupar/"
-  },
-  {
-   "date": "2026-12-03T10:38:22Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mineira chinesa anuncia projeto de 760 milhões para explorar ouro em Moçambique",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/africa/detalhe/mineira-chinesa-anuncia-projeto-de-760-milhoes-para-explorar-ouro-em-mocambique"
-  },
-  {
-   "date": "2026-12-03T10:34:38Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que vai fazer Seguro com o OE? \"Decisão será política\"",
-   "url": "https://observador.pt/programas/explicador/o-que-vai-fazer-seguro-com-o-oe-decisao-sera-politica/"
   },
   {
    "date": "2026-12-03T10:00:00Z",
@@ -169,36 +193,12 @@
    "url": "https://eco.sapo.pt/2026/12/03/o-dia-em-direto-nos-mercados-e-na-economia-3-de-dezembro-3/"
   },
   {
-   "date": "2026-12-03T06:58:03Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estável, mas a desacelerar. Está mesmo tudo a correr bem no mercado de trabalho?",
-   "url": "https://eco.sapo.pt/2026/12/03/estavel-mas-a-desacelerar-esta-mesmo-tudo-a-correr-bem-no-mercado-de-trabalho/"
-  },
-  {
-   "date": "2026-12-03T06:57:18Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Clã com património e CEO externo na gestão. Há sangue novo nas empresas familiares?",
-   "url": "https://eco.sapo.pt/especiais/cla-com-patrimonio-e-ceo-externo-na-gestao-ha-sangue-novo-nas-empresas-familiares/"
-  },
-  {
    "date": "2026-12-03T06:38:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Banco de Portugal atrasa-se na compensação aos credores do BES e não dá novo prazo",
    "url": "https://www.publico.pt/2026/12/03/economia/noticia/banco-portugal-atrasase-compensacao-credores-bes-nao-novo-prazo-2196958"
-  },
-  {
-   "date": "2026-12-03T06:00:06Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Derrapagem da despesa líquida e alerta de Bruxelas",
-   "url": "https://eco.sapo.pt/especiais/derrapagem-da-despesa-liquida-e-alerta-de-bruxelas/"
   },
   {
    "date": "2026-12-02T20:33:55Z",
@@ -253,14 +253,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Produção Industrial diminuiu 2,9%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
   },
@@ -271,6 +263,14 @@
    "lang": "pt",
    "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "INE lança podcast para dar voz às estatísticas oficiais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-02T11:00:00Z",
@@ -381,16 +381,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
