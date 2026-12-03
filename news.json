@@ -1,28 +1,132 @@
 {
  "items": [
   {
-   "date": "2026-12-03T07:23:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-03T11:14:09Z",
+   "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "António Guterres: \"Tudo o que fiz de certo ou errado na ONU aprendi no meu país\"",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/antonio-guterres-tudo-o-que-fiz-de-certo-ou-errado-na-onu-aprendi-no-meu-pais"
+   "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+   "url": "https://expresso.pt/economia/2026-12-03-garantia-publica-aos-jovens-sera-renovada-por-mais-um-ano-anuncia-o-secretario-de-estado-do-tesouro-e-das-financas-d2f7ac97"
   },
   {
-   "date": "2026-12-03T07:19:31Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Parlamento debate recusa de Montenegro em adotar IVA Zero e aumento de pensões",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-e-aumento-de-pensoes"
+   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-03T07:00:00Z",
+   "date": "2026-12-03T10:56:37Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cabaz alimentar desce na semana mas cabaz de Natal atinge preço recorde",
+   "url": "https://eco.sapo.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
+  },
+  {
+   "date": "2026-12-03T10:55:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Formação online: dar o próximo passo na carreira",
+   "url": "https://observador.pt/especiais/formacao-online-dar-o-proximo-passo-na-carreira/"
+  },
+  {
+   "date": "2026-12-03T10:53:23Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "ISEG e CIP não preveem surpresa no PIB e admitem início duro de 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/iseg-e-cip-nao-preveem-surpresa-no-pib-e-admitem-inicio-duro-de-2027"
+   "title": "Patroa têxtil anuncia insolvência por SMS à noite e envia 43 trabalhadores para férias",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/patroa-textil-anuncia-insolvencia-por-sms-a-noite-e-envia-43-trabalhadores-para-ferias"
+  },
+  {
+   "date": "2026-12-03T10:44:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bitcoin tomba 10% com alertas de segurança sobre a IA. Bolsas europeias negoceiam em alta",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-com-nova-sessao-forte-impulsionada-pela-ia-sk-hynix-sobe-mais-de-3"
+  },
+  {
+   "date": "2026-12-03T10:39:50Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Painéis solares em casa: um guia simples para poupar",
+   "url": "https://observador.pt/especiais/paineis-solares-em-casa-um-guia-simples-para-poupar/"
+  },
+  {
+   "date": "2026-12-03T10:38:22Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mineira chinesa anuncia projeto de 760 milhões para explorar ouro em Moçambique",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/africa/detalhe/mineira-chinesa-anuncia-projeto-de-760-milhoes-para-explorar-ouro-em-mocambique"
+  },
+  {
+   "date": "2026-12-03T10:34:51Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Irão reclama ataque contra petroleiro no estreito de Ormuz",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-reclama-ataque-contra-petroleiro-no-estreito-de-ormuz"
+  },
+  {
+   "date": "2026-12-03T10:34:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O que vai fazer Seguro com o OE? \"Decisão será política\"",
+   "url": "https://observador.pt/programas/explicador/o-que-vai-fazer-seguro-com-o-oe-decisao-sera-politica/"
+  },
+  {
+   "date": "2026-12-03T10:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Habitação\" é palavra do ano em votação promovida por Porto Editora",
+   "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/habitacao-e-palavra-do-ano"
+  },
+  {
+   "date": "2026-12-03T10:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresa de Braga junta-se a gigante global para acelerar representação digital de ações",
+   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/empresa-de-braga-junta-se-a-gigante-global-para-acelerar-representacao-digital-de-acoes"
+  },
+  {
+   "date": "2026-12-03T10:16:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Saraiva: \"Na lei laboral todos estiveram mal\"",
+   "url": "https://observador.pt/programas/comissao-de-inquerito/antonio-saraiva-na-lei-laboral-todos-estiveram-mal/"
+  },
+  {
+   "date": "2026-12-03T10:14:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10h. Duodécimos. António Nogueira Leite desdramatiza cenário",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2544/"
+  },
+  {
+   "date": "2026-12-03T10:10:34Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economia deve crescer em cadeia com PRR e devolução do IRS",
+   "url": "https://observador.pt/2026/12/03/economia-deve-crescer-em-cadeia-com-prr-devolucao-do-irs-e-suplemento-das-pensoes/"
+  },
+  {
+   "date": "2026-12-03T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
+   "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
   },
   {
    "date": "2026-12-03T06:59:50Z",
@@ -57,14 +161,6 @@
    "url": "https://eco.sapo.pt/especiais/cla-com-patrimonio-e-ceo-externo-na-gestao-ha-sangue-novo-nas-empresas-familiares/"
   },
   {
-   "date": "2026-12-03T06:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Huang no Senado e 4 outras coisas que precisa de saber para começar o dia",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/huang-no-senado-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
-  },
-  {
    "date": "2026-12-03T06:38:00Z",
    "source": "Público",
    "kind": "press",
@@ -73,76 +169,12 @@
    "url": "https://www.publico.pt/2026/12/03/economia/noticia/banco-portugal-atrasase-compensacao-credores-bes-nao-novo-prazo-2196958"
   },
   {
-   "date": "2026-12-03T06:14:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "6h. AR debate hoje recusa do PM face às medidas da oposição",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2571/"
-  },
-  {
    "date": "2026-12-03T06:00:06Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Derrapagem da despesa líquida e alerta de Bruxelas",
    "url": "https://eco.sapo.pt/especiais/derrapagem-da-despesa-liquida-e-alerta-de-bruxelas/"
-  },
-  {
-   "date": "2026-12-03T06:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Financiamento do FdR em 2027 garantido apesar do chumbo do Constitucional",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/financiamento-do-fdr-em-2027-garantido-apesar-do-chumbo-do-constitucional"
-  },
-  {
-   "date": "2026-12-03T00:21:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EUA elogiam primeiros 100 dias de \"guerra económica\" ao Irão",
-   "url": "https://observador.pt/2026/12/03/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-ao-irao/"
-  },
-  {
-   "date": "2026-12-03T00:12:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O IVA 0% e o futuro de Portugal",
-   "url": "https://observador.pt/opiniao/o-iva-0-e-o-futuro-de-portugal/"
-  },
-  {
-   "date": "2026-12-03T00:07:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Oligarquia em formação e o fim da Democracia",
-   "url": "https://observador.pt/opiniao/oligarquia-em-formacao-e-o-fim-da-democracia/"
-  },
-  {
-   "date": "2026-12-03T00:06:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Por que falham os megaprojetos de Construção?",
-   "url": "https://observador.pt/opiniao/por-que-falham-os-megaprojetos-de-construcao/"
-  },
-  {
-   "date": "2026-12-03T00:01:47Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Barómetro CIP/ISEG prevê aceleração do crescimento em cadeia no final do ano",
-   "url": "https://eco.sapo.pt/2026/12/03/barometro-cip-iseg-preve-aceleracao-do-crescimento-em-cadeia-no-final-do-ano/"
-  },
-  {
-   "date": "2026-12-03T00:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gigante europeia dos semicondutores compra portuguesa PICadvanced com 70 trabalhadores",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/gigante-europeia-dos-semicondutores-compra-portuguesa-picadvanced-com-70-trabalhadores"
   },
   {
    "date": "2026-12-02T20:33:55Z",
@@ -197,14 +229,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Produção Industrial diminuiu 2,9%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
   },
@@ -213,32 +237,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
+   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
    "title": "INE lança podcast para dar voz às estatísticas oficiais",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -345,38 +353,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas registaram o maior crescimento desde julho de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296130&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "GDP in volume grew by 2.4% year-on-year and 0.3% quarter-on-quarter",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770402614&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -431,15 +407,14 @@
    "lang": "en",
    "title": "Industrial production up by 0.2% in the euro area and by 0.5% in the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap"
-  },
-  {
-   "date": "2026-11-13T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Euro area international trade in goods deficit €10.3 bn",
-   "url": "https://ec.europa.eu/eurostat/product?code=6-13112026-bp"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }

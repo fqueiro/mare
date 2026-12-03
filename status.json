@@ -3,25 +3,21 @@
   "changed_at": "2026-11-30T12:35:03Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "appraisal": {
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "bankruptcies": {
   "changed_at": "2026-11-30T00:07:12Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "bev_share": {
   "changed_at": "2026-12-02T22:08:59Z",
@@ -34,7 +30,7 @@
   "last_period": "2026-09",
   "due": "2027-01-04",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "births_12m": {
@@ -50,27 +46,21 @@
   "state": "ok"
  },
  "bond10y_m": {
-  "changed_at": "2026-11-28T23:21:41Z",
+  "changed_at": "2026-12-03T11:13:10Z",
   "last_period": "2026-10",
   "due": "2026-12-20",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "business_investment": {
   "changed_at": "2026-11-29T16:39:16Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "ca_balance_q": {
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "ca_gdp": {
   "changed_at": "2026-12-02T21:09:08Z",
@@ -94,12 +84,10 @@
   "state": "ok"
  },
  "cohesion_paid": {
-  "changed_at": "2026-12-02T07:16:40Z",
+  "changed_at": "2026-12-03T11:13:44Z",
   "last_period": "2026",
   "due": "2028-01-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -127,9 +115,7 @@
   "changed_at": "2026-11-30T08:51:13Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "consumer_conf": {
   "last_period": "2026-11",
@@ -146,90 +132,84 @@
   "changed_at": "2026-11-30T19:39:44Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "corruption_inquiries": {
   "changed_at": "2026-11-30T19:39:45Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "corruption_widespread": {
   "changed_at": "2026-11-30T19:39:43Z",
   "last_period": "2026",
   "due": "2027-08-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "corruption_witnessed": {
   "changed_at": "2026-11-30T19:39:45Z",
   "last_period": "2026",
   "due": "2027-08-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "courts_admin": {
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2024",
   "due": "2027-07-14",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "courts_civil": {
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2024",
   "due": "2027-07-14",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "cpi": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:52Z"
  },
  "cpi_core": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:52Z"
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:59Z"
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:59Z"
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:59Z"
  },
  "crimes_registered": {
   "changed_at": "2026-11-30T11:49:59Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "de10y": {
   "changed_at": "2026-12-02T12:15:51Z",
   "last_period": "2026-12-02",
   "due": "2026-12-11",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "dei": {
   "last_period": "2026-11-19",
@@ -240,9 +220,7 @@
   "changed_at": "2026-11-29T19:03:54Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "diesel": {
   "changed_at": "2026-12-02T16:52:20Z",
@@ -260,100 +238,82 @@
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:33Z"
  },
  "ecb_dfr": {
   "changed_at": "2026-12-02T20:37:42Z",
   "last_period": "2026-12-01",
   "due": "2026-12-12",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_low_2534": {
   "changed_at": "2026-11-29T19:03:38Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_low_3544": {
   "changed_at": "2026-11-29T19:03:39Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_low_4554": {
   "changed_at": "2026-11-29T19:03:39Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_low_5564": {
   "changed_at": "2026-11-29T19:03:40Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_tert_2534": {
   "changed_at": "2026-11-29T19:03:36Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_tert_3544": {
   "changed_at": "2026-11-29T19:03:37Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_tert_4554": {
   "changed_at": "2026-11-29T19:03:37Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "edu_tert_5564": {
   "changed_at": "2026-11-29T19:03:38Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "elec_consumption": {
   "changed_at": "2026-12-03T07:21:02Z",
@@ -371,47 +331,39 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "emigration_all": {
   "changed_at": "2026-11-29T19:39:14Z",
   "last_period": "2024",
   "due": "2027-02-24",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "emigration_graduates": {
   "changed_at": "2026-11-29T19:39:16Z",
   "last_period": "2024",
   "due": "2027-02-24",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "employers_55": {
   "changed_at": "2026-11-29T16:39:21Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "employers_tertiary": {
   "changed_at": "2026-11-29T16:39:20Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "employment": {
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:32Z"
  },
  "employment_expectations": {
   "changed_at": "2026-11-30T00:09:24Z",
@@ -422,77 +374,63 @@
  "euribor_12m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "euribor_3m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "euribor_6m": {
   "last_period": "2026-10",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "exports_gdp": {
   "changed_at": "2026-11-29T16:39:28Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "fertility": {
   "changed_at": "2026-11-30T00:15:47Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "firm_loan_rate": {
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.EE.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
   "since": "2026-12-03T07:25:59Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
   "last_period": "2024",
   "due": "2027-10-12",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "foreign_born_share": {
   "changed_at": "2026-11-29T19:03:56Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "foreign_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gas_industry": {
   "changed_at": "2026-12-02T09:25:33Z",
   "last_period": "2026-12-01",
   "due": "2026-12-10",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 500 from https://servicebus.ren.pt/datahubapi/gas/GasConsumptionSupplyDaily?culture=pt-PT&date=2026-12-02",
+  "since": "2026-12-03T11:12:40Z"
  },
  "gdp_growth": {
   "changed_at": "2026-12-02T07:05:54Z",
@@ -510,41 +448,31 @@
   "changed_at": "2026-12-02T21:07:05Z",
   "last_period": "2026-Q3",
   "due": "2027-04-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gdp_pps": {
   "changed_at": "2026-11-29T13:29:27Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gdp_pps_demo": {
   "changed_at": "2026-11-29T16:39:14Z",
   "last_period": "2024",
   "due": "2027-08-23",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gdp_pps_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gdp_pps_na": {
   "changed_at": "2026-11-29T17:01:48Z",
   "last_period": "2024",
   "due": "2027-08-23",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gdp_qoq": {
   "changed_at": "2026-11-30T14:31:02Z",
@@ -561,76 +489,60 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "error",
-  "message": "RuntimeError: HTTP 502 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT",
-  "since": "2026-12-03T07:06:30Z"
+  "state": "ok"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "gg_budget_balance": {
-  "changed_at": "2026-11-30T14:46:51Z",
-  "last_period": "2026-09",
-  "due": "2026-12-11",
+  "changed_at": "2026-12-03T11:18:31Z",
+  "last_period": "2026-10",
+  "due": "2027-01-10",
   "state": "ok"
  },
  "gg_budget_ytd": {
-  "changed_at": "2026-11-30T14:44:25Z",
-  "last_period": "2026-09",
-  "due": "2026-12-11",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "changed_at": "2026-12-03T11:13:37Z",
+  "last_period": "2026-10",
+  "due": "2027-01-10",
+  "state": "ok"
  },
  "gg_debt_gdp": {
   "changed_at": "2026-12-02T12:16:06Z",
   "last_period": "2026-Q3",
   "due": "2027-02-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gini": {
   "changed_at": "2026-11-29T16:39:29Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "goods_exports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "goods_imports": {
   "last_period": "2026-09",
   "due": "2026-12-18",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gov_balance": {
   "changed_at": "2026-11-28T23:21:50Z",
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "gov_debt": {
   "changed_at": "2026-11-28T23:21:52Z",
   "last_period": "2026-Q2",
   "due": "2027-01-29",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "hicp": {
   "changed_at": "2026-12-01T10:10:05Z",
@@ -642,33 +554,25 @@
   "changed_at": "2026-11-30T11:50:01Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "hours_wa": {
   "changed_at": "2026-11-29T16:39:12Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "house_prices": {
   "changed_at": "2026-11-28T23:21:33Z",
   "last_period": "2026-Q2",
   "due": "2027-01-08",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "household_debt": {
   "changed_at": "2026-11-30T12:34:08Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "household_power_price": {
   "changed_at": "2026-11-30T12:46:20Z",
@@ -680,37 +584,33 @@
   "changed_at": "2026-11-30T00:15:06Z",
   "last_period": "2026-Q2",
   "due": "2027-01-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "housing_overburden": {
   "changed_at": "2026-11-30T00:14:53Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014767&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "hpi_vs_earnings": {
@@ -723,9 +623,7 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "investment_rate": {
   "changed_at": "2026-12-02T07:05:53Z",
@@ -743,15 +641,15 @@
   "changed_at": "2026-12-02T11:19:12Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-03T11:09:10Z"
  },
  "labour_share": {
   "changed_at": "2026-12-02T07:19:32Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "labour_slack": {
   "changed_at": "2026-11-30T12:33:42Z",
@@ -763,55 +661,41 @@
   "changed_at": "2026-11-30T00:14:53Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "life_expectancy": {
   "changed_at": "2026-11-30T12:35:57Z",
   "last_period": "2024",
   "due": "2027-06-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "loans_households": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "loans_nfc": {
   "last_period": "2026-10",
   "due": "2027-01-02",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "low_education": {
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "manuf_250": {
   "changed_at": "2026-11-29T19:03:47Z",
   "last_period": "2024",
   "due": "2027-10-12",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "median_income": {
   "changed_at": "2026-11-29T16:39:28Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "min_wage_median": {
   "last_period": "2026",
@@ -828,152 +712,114 @@
   "changed_at": "2026-12-02T12:15:46Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "mortgage_rate": {
   "changed_at": "2026-12-02T12:52:54Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "mother_age_first": {
   "changed_at": "2026-11-30T12:35:59Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "native_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "neet": {
   "changed_at": "2026-11-30T12:34:52Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "niip_gdp": {
   "changed_at": "2026-12-02T21:35:26Z",
   "last_period": "2026-Q3",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "no_family_doctor": {
   "changed_at": "2026-12-02T11:27:56Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "no_family_doctor_n": {
   "changed_at": "2026-12-02T11:27:56Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "npl_ratio": {
   "last_period": "2026-Q2",
   "due": "2027-01-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "old_age_dependency": {
   "changed_at": "2026-11-29T16:39:27Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "oop_health": {
   "changed_at": "2026-11-30T12:34:26Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "patents": {
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2025",
   "due": "2027-03-31",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pending_cases": {
   "changed_at": "2026-11-30T11:49:58Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pisa_math": {
   "changed_at": "2026-11-29T19:03:43Z",
   "last_period": "2025",
   "due": "2031-02-08",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pop_gap": {
   "changed_at": "2026-11-29T16:39:15Z",
   "last_period": "2024",
   "due": "2027-08-23",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pop_growth": {
   "changed_at": "2026-11-30T12:35:55Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pop_migration": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pop_natural": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "poverty_rate": {
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "power_price": {
   "changed_at": "2026-12-03T02:37:26Z",
@@ -984,76 +830,64 @@
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:59Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:59Z"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "productivity_hour": {
   "changed_at": "2026-12-02T07:16:58Z",
   "last_period": "2025",
   "due": "2027-07-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "productivity_yoy": {
   "changed_at": "2026-12-02T07:17:10Z",
   "last_period": "2026-Q3",
   "due": "2027-04-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "profit_share": {
   "changed_at": "2026-11-30T13:31:37Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "psi_daily": {
   "changed_at": "2026-12-03T02:38:37Z",
   "last_period": "2026-12-02",
   "due": "2026-12-11",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "pt10y": {
   "changed_at": "2026-12-01T00:12:25Z",
   "last_period": "2026-11-27",
   "due": "2026-12-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "public_investment": {
   "changed_at": "2026-11-30T00:15:21Z",
   "last_period": "2025",
   "due": "2027-05-10",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "rd_gdp": {
   "changed_at": "2026-11-30T00:15:35Z",
   "last_period": "2025",
   "due": "2027-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "real_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -1065,9 +899,7 @@
   "changed_at": "2026-11-30T12:34:44Z",
   "last_period": "2026-Q2",
   "due": "2027-02-17",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "registered_unemployment": {
   "changed_at": "2026-12-02T20:24:47Z",
@@ -1079,45 +911,39 @@
   "changed_at": "2026-11-30T00:07:13Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
   "since": "2026-12-03T07:25:59Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
+  "since": "2026-12-03T11:11:17Z"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "s80s20": {
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "savings_certificates": {
   "changed_at": "2026-11-30T00:15:06Z",
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "short_term_rentals": {
   "changed_at": "2026-12-02T12:15:48Z",
@@ -1129,17 +955,13 @@
   "changed_at": "2026-11-30T12:34:25Z",
   "last_period": "2026-08",
   "due": "2027-01-08",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "sns_doctors": {
   "changed_at": "2026-11-30T12:34:25Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "spread10y": {
   "changed_at": "2026-12-01T00:15:58Z",
@@ -1163,63 +985,51 @@
   "changed_at": "2026-11-30T08:51:13Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "surgery_on_time": {
   "changed_at": "2026-11-30T08:51:12Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "tax_burden": {
   "changed_at": "2026-11-30T00:15:21Z",
   "last_period": "2025",
   "due": "2027-11-16",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "tax_crimes": {
   "changed_at": "2026-11-30T19:39:43Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "teachers_50": {
   "changed_at": "2026-11-30T12:34:53Z",
   "last_period": "2024",
   "due": "2027-09-12",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "tertiary_adults": {
   "changed_at": "2026-11-29T17:48:59Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "tertiary_young": {
   "changed_at": "2026-11-29T16:39:17Z",
   "last_period": "2025",
   "due": "2027-05-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "tourism_nonres": {
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:20Z"
  },
  "tourism_nonres_share": {
   "changed_at": "2026-11-30T14:31:02Z",
@@ -1231,13 +1041,17 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:20Z"
  },
  "unemployment": {
   "changed_at": "2026-11-30T11:44:06Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:29Z"
  },
  "unemployment_eu": {
   "changed_at": "2026-12-02T11:23:21Z",
@@ -1249,15 +1063,15 @@
   "changed_at": "2026-11-30T11:44:07Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out)",
+  "since": "2026-12-03T11:11:32Z"
  },
  "unmet_medical": {
   "changed_at": "2026-11-30T12:34:26Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "vacancy_rate": {
   "changed_at": "2026-11-28T23:21:10Z",
@@ -1269,40 +1083,30 @@
   "changed_at": "2026-11-30T19:39:42Z",
   "last_period": "2024",
   "due": "2027-02-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "vc_gdp": {
   "changed_at": "2026-11-29T19:03:48Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "wa_share": {
   "changed_at": "2026-11-29T16:39:13Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "wealth_top10": {
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",
   "last_period": "2025",
   "due": "2027-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-03T07:25:59Z"
+  "state": "ok"
  }
 }
