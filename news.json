@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-03T13:32:37Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas acompanha de \"muito perto\" situação da Nvidia",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/bruxelas-acompanha-de-muito-perto-situacao-da-nvidia"
+  },
+  {
+   "date": "2026-12-03T13:19:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dono da Livraria Lello vai pagar salário mínimo espanhol: “Código postal não devia servir para justificar salários mais baixos”",
+   "url": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/dono-da-livraria-lello-vai-pagar-salario-minimo-espanhol-codigo-postal-nao-devia-servir-para-justificar-salarios-mais-baixos"
+  },
+  {
+   "date": "2026-12-03T13:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Teremos sempre a Constituição!",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/teremos-sempre-a-constituicao"
+  },
+  {
+   "date": "2026-12-03T13:09:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Proliferação da IA na música? \"Não sabemos consumir as coisas até onde elas nos fazem bem\"",
+   "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/incursao-da-ia-na-musica-nao-sabemos-consumir-as-coisas-ate-onde-elas-nos-fazem-bem"
+  },
+  {
    "date": "2026-12-03T13:08:14Z",
    "source": "Observador",
    "kind": "press",
@@ -81,14 +113,6 @@
    "url": "https://observador.pt/programas/contra-corrente/warren-buffet-foi-o-melhor-do-capitalismo-debate/"
   },
   {
-   "date": "2026-12-03T12:17:16Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rússia deixa aviso à Polónia por abate de drones na Ucrânia",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-deixa-aviso-a-polonia-por-abate-de-drones-na-ucrania"
-  },
-  {
    "date": "2026-12-03T12:09:15Z",
    "source": "Expresso",
    "kind": "press",
@@ -113,22 +137,6 @@
    "url": "https://www.publico.pt/2026/12/03/economia/noticia/preco-petroleo-recua-negoceia-fasquia-94-dolares-2197066"
   },
   {
-   "date": "2026-12-03T11:32:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Anne Applebaum: “A melhor oportunidade para desenvolver sociedades prósperas está na Europa”",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/anne-applebaum-a-melhor-oportunidade-para-desenvolver-sociedades-prosperas-esta-na-europa"
-  },
-  {
-   "date": "2026-12-03T11:25:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Beirute com nova noite de confrontos entre apoiantes do Hezbollah e forças de segurança",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/beirute-com-nova-noite-de-confrontos-entre-apoiantes-do-hezbollah-e-forcas-de-seguranca"
-  },
-  {
    "date": "2026-12-03T11:14:09Z",
    "source": "Expresso",
    "kind": "press",
@@ -137,36 +145,12 @@
    "url": "https://expresso.pt/economia/2026-12-03-garantia-publica-aos-jovens-sera-renovada-por-mais-um-ano-anuncia-o-secretario-de-estado-do-tesouro-e-das-financas-d2f7ac97"
   },
   {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-03T10:56:37Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Cabaz alimentar desce na semana mas cabaz de Natal atinge preço recorde",
    "url": "https://eco.sapo.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
-  },
-  {
-   "date": "2026-12-03T10:53:23Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Patroa têxtil anuncia insolvência por SMS à noite e envia 43 trabalhadores para férias",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/patroa-textil-anuncia-insolvencia-por-sms-a-noite-e-envia-43-trabalhadores-para-ferias"
   },
   {
    "date": "2026-12-03T10:00:00Z",
@@ -249,54 +233,6 @@
    "url": "https://expresso.pt/economia/2026-12-02-novos-contratos-de-emprestimos-a-habitacao-recuam-18-em-outubro-e-prestacao-media-mensal-atinge-um-novo-maximo-historico-460fb0a9"
   },
   {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção Industrial diminuiu 2,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-02T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -377,38 +313,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -465,5 +369,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
+  }
+ ]
 }
