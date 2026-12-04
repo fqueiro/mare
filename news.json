@@ -1,6 +1,134 @@
 {
  "items": [
   {
+   "date": "2026-12-04T22:03:51Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro anuncia Presidência Aberta dedicada à criação de riqueza no próximo ano",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-anuncia-presidencia-aberta-dedicada-a-criacao-de-riqueza-no-proximo-ano"
+  },
+  {
+   "date": "2026-12-04T22:01:20Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro anuncia Presidência Aberta dedicada à criação de riqueza no próximo ano",
+   "url": "https://eco.sapo.pt/2026/12/04/seguro-anuncia-presidencia-aberta-dedicada-a-criacao-de-riqueza-no-proximo-ano/"
+  },
+  {
+   "date": "2026-12-04T21:21:25Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Receios com a IA atiram Wall Street para o vermelho. Bitcoin cai para menos de 50 mil dólares",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/receios-com-a-ia-atiram-wall-street-para-o-vermelho-bitcoin-cai-para-menos-de-50-mil-dolares"
+  },
+  {
+   "date": "2026-12-04T20:46:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governantes impedidos de comprar ações e obrigados a registo de escusa por conflito de interesse",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governantes-impedidos-de-comprar-acoes-e-obrigados-a-registo-de-escusa-por-conflito-de-interesse"
+  },
+  {
+   "date": "2026-12-04T20:32:53Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Christine Lagarde escolhida para presidir ao Fórum Económico Mundial",
+   "url": "https://www.publico.pt/2026/12/04/economia/noticia/christine-lagarde-escolhida-presidir-forum-economico-mundial-2197311"
+  },
+  {
+   "date": "2026-12-04T20:24:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Desconto do ISP sobe 0,4 cêntimos no gasóleo e 0,7 na gasolina",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/desconto-do-isp-sobe-0-4-centimos-no-gasoleo-e-0-7-na-gasolina"
+  },
+  {
+   "date": "2026-12-04T20:19:28Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O que se diz sobre reuniões com Seguro é “apenas e só especulação”, garante Montenegro",
+   "url": "https://eco.sapo.pt/2026/12/04/o-que-se-diz-sobre-reunioes-com-seguro-e-apenas-e-so-especulacao-garante-montenegro/"
+  },
+  {
+   "date": "2026-12-04T20:11:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Onde é a noite? Nos quiosques de Lisboa",
+   "url": "https://observador.pt/especiais/10-mil-imperiais-happy-hour-ao-ar-livre-e-luzes-de-discoteca-como-a-noite-nos-quiosques-conquistou-os-jovens/"
+  },
+  {
+   "date": "2026-12-04T20:07:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "20h. PR e PM recusam comentar teor das reuniões",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2102/"
+  },
+  {
+   "date": "2026-12-04T20:04:03Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço do jet fuel expõe fragilidades de empresas de aviação",
+   "url": "https://www.publico.pt/2026/12/04/economia/noticia/preco-jet-fuel-expoe-fragilidades-empresas-aviacao-2197268"
+  },
+  {
+   "date": "2026-12-04T19:51:43Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Christine Lagarde escolhida para presidente do Fórum Económico Mundial",
+   "url": "https://expresso.pt/economia/2026-12-04-christine-lagarde-escolhida-para-presidente-do-forum-economico-mundial-70297148"
+  },
+  {
+   "date": "2026-12-04T19:50:25Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento proíbe membros do Governo de comprar ações e obriga a declarar ‘alvo’ dos investimentos",
+   "url": "https://eco.sapo.pt/2026/12/04/parlamento-proibe-membros-do-governo-de-comprar-acoes-e-obriga-a-declarar-alvo-dos-investimentos/"
+  },
+  {
+   "date": "2026-12-04T19:49:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ERSE quer cortar 105 milhões nas redes de gás e acabar com incentivos à conversão",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/erse-quer-cortar-105-milhoes-nas-redes-de-gas-e-acabar-com-incentivos-a-conversao"
+  },
+  {
+   "date": "2026-12-04T19:25:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bancos portugueses crescem acima da média europeia",
+   "url": "https://observador.pt/2026/12/04/bancos-portugueses-entre-os-que-crescem-mais-rapidamente-na-europa/"
+  },
+  {
+   "date": "2026-12-04T19:12:23Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Câmara de Lisboa discute quarteirão da Portugália com residência de estudantes em vez de hotel",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/camara-de-lisboa-discute-quarteirao-da-portugalia-com-residencia-de-estudantes-em-vez-de-hotel"
+  },
+  {
+   "date": "2026-12-04T19:09:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fiscalização do Orçamento evita um curto-circuito no país?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/fiscalizacao-do-orcamento-evita-um-curto-circuito-no-pais/"
+  },
+  {
    "date": "2026-12-04T19:02:57Z",
    "source": "Observador",
    "kind": "press",
@@ -17,52 +145,12 @@
    "url": "https://observador.pt/2026/12/04/lula-acusa-ue-de-protecionismo-injustificavel-contra-produtos-do-mercosul/"
   },
   {
-   "date": "2026-12-04T18:51:21Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Português Carlos Jardim assume presidência da Bosch em Portugal e Espanha",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugues-carlos-jardim-assume-presidencia-da-bosch-em-portugal-e-espanha"
-  },
-  {
-   "date": "2026-12-04T18:45:27Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bancos portugueses entre os que crescem mais rapidamente na Europa, diz JPMorgan",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bancos-portugueses-entre-os-que-crescem-mais-rapidamente-na-europa-diz-jpmorgan"
-  },
-  {
-   "date": "2026-12-04T18:30:29Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/paises-europeus-estarao-a-usar-roman-abramovich-para-entrar-em-contacto-com-putin"
-  },
-  {
    "date": "2026-12-04T18:27:50Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Oportunidade sem informação adequada não garante futuro do negócio, diz Raquel Cruz",
    "url": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/oportunidade-informacao-adequada-nao-garante-futuro-negocio-raquel-cruz-2197290"
-  },
-  {
-   "date": "2026-12-04T18:22:27Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fórum Económico Mundial elege por unanimidade Lagarde como presidente",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/forum-economico-mundial-elege-por-unanimidade-lagarde-como-presidente"
-  },
-  {
-   "date": "2026-12-04T18:14:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "18h. IL admite questionar ministro sobre comboio de Seguro",
-   "url": "https://observador.pt/programas/noticiario/noticias-das-18h-4/"
   },
   {
    "date": "2026-12-04T18:09:50Z",
@@ -73,52 +161,12 @@
    "url": "https://eco.sapo.pt/2026/12/04/oficial-lagarde-vai-assumir-lideranca-do-forum-economico-mundial-apos-sair-do-bce/"
   },
   {
-   "date": "2026-12-04T18:04:12Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro esperava fazer viagem de comboio normal no Alentejo e voltará sem avisar",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/seguro-esperava-fazer-viagem-de-comboio-normal-no-alentejo-e-voltara-sem-avisar"
-  },
-  {
-   "date": "2026-12-04T18:00:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fenprof quer ser ouvida sobre novo modelo de gestão escolar",
-   "url": "https://observador.pt/2026/12/04/fenprof-quer-ser-ouvida-sobre-novo-modelo-de-gestao-escolar/"
-  },
-  {
    "date": "2026-12-04T17:59:56Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "OCDE prevê saldo nulo em Portugal este ano e em 2027",
    "url": "https://www.publico.pt/2026/12/04/economia/noticia/ocde-preve-saldo-nulo-portugal-ano-2027-2197283"
-  },
-  {
-   "date": "2026-12-04T17:55:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UTAO avalia impacto das 370 alterações ao OE2027",
-   "url": "https://observador.pt/2026/12/04/utao-vai-avaliar-370-propostas-de-alteracao-ao-oe2027-e-preve-relatorio-final-concluido-em-junho-de-2027/"
-  },
-  {
-   "date": "2026-12-04T17:55:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Stoxx 600 interrompe seis sessões de ganhos e FTSE 100 atinge novo recorde",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/mare-vermelha-varre-pracas-asiaticas-contas-da-openai-fazem-cair-samsung-sk-hynix-e-softbank"
-  },
-  {
-   "date": "2026-12-04T17:24:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Reforma da saúde vai ser apresentada dia 17 de dezembro",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2353/"
   },
   {
    "date": "2026-12-04T17:00:50Z",
@@ -145,52 +193,12 @@
    "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/"
   },
   {
-   "date": "2026-12-04T16:20:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Parlamento aprova novas regras para abuso de mercado e conflitos de interesse",
-   "url": "https://eco.sapo.pt/2026/12/04/parlamento-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesse/"
-  },
-  {
-   "date": "2026-12-04T15:37:37Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar",
-   "url": "https://eco.sapo.pt/2026/12/04/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar/"
-  },
-  {
    "date": "2026-12-04T15:33:10Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Wall Street continua a tremer com IA e perda de postos de trabalho nos EUA não ajuda",
    "url": "https://www.publico.pt/2026/12/04/economia/noticia/wall-street-continua-tremer-ia-perda-postos-trabalho-eua-nao-ajuda-2197242"
-  },
-  {
-   "date": "2026-12-04T13:40:32Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fesap quer acelerador de carreiras, STE conforma-se e Frente Comum promete contestação",
-   "url": "https://www.publico.pt/2026/12/04/economia/noticia/ste-conformase-proposta-governo-frente-comum-promete-contestacao-2197231"
-  },
-  {
-   "date": "2026-12-04T13:25:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OCDE prevê queda da poupança das famílias portuguesas até 2028",
-   "url": "https://eco.sapo.pt/2026/12/04/ocde-preve-queda-da-poupanca-das-familias-portuguesas-ate-2028/"
-  },
-  {
-   "date": "2026-12-04T13:03:56Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tribunais dão razão a donos de casas vazias em disputas com AT por agravamento de IMI",
-   "url": "https://www.publico.pt/2026/12/04/economia/noticia/tribunais-dao-razao-donos-casas-vazias-disputas-at-agravamento-imi-2197230"
   },
   {
    "date": "2026-12-04T11:00:00Z",
@@ -237,16 +245,8 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Philippe Tibi defende que França não vai à falência: \"Não somos a Grécia\"",
-   "url": "https://expresso.pt/economia/2026-12-03-philippe-tibi-defende-que-franca-nao-vai-a-falencia-nao-somos-a-grecia-c40fadbb"
-  },
-  {
-   "date": "2026-12-03T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tesla agita mercado dos camiões elétricos",
-   "url": "https://expresso.pt/economia/2026-12-03-tesla-agita-mercado-dos-camioes-eletricos-88dc50b1"
+   "title": "Pensões sobem 3,4% para a maioria",
+   "url": "https://expresso.pt/economia/2026-12-03-pensoes-sobem-34-para-a-maioria-6ab1b51e"
   },
   {
    "date": "2026-12-03T16:00:00Z",
