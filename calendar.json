@@ -102,6 +102,6 @@
   }
  ],
  "errors": [
-  "INE: HTTPError: HTTP Error 500: Internal Server Error"
+  "INE: URLError: <urlopen error timed out>"
  ]
 }
