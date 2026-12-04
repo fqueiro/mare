@@ -241,22 +241,6 @@
    "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
   },
   {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-03T10:56:37Z",
    "source": "ECO",
    "kind": "press",
@@ -279,54 +263,6 @@
    "lang": "pt",
    "title": "Bairrada cresce 15% nas vendas de vinho e enoturismo vale 28 milhões de euros",
    "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção Industrial diminuiu 2,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -409,38 +345,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569810&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -481,5 +385,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-16112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }
