@@ -1,52 +1,172 @@
 {
  "items": [
   {
-   "date": "2026-12-04T15:05:12Z",
+   "date": "2026-12-04T19:02:57Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Conselho geral da RTP pede à ERC parecer sobre touradas",
-   "url": "https://observador.pt/2026/12/04/conselho-geral-da-rtp-pede-a-erc-para-se-pronunciar-sobre-touradas-na-rtp-em-2027/"
+   "title": "Lagarde escolhida como presidente do Fórum Económico Mundial",
+   "url": "https://observador.pt/2026/12/04/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
   },
   {
-   "date": "2026-12-04T14:45:17Z",
+   "date": "2026-12-04T19:01:10Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Moçambique tributa streaming, redes sociais e criptomoedas",
-   "url": "https://observador.pt/2026/12/04/streaming-redes-sociais-ou-criptomoedas-passam-a-pagar-imposto-em-mocambique/"
+   "title": "Mercosul: Lula acusa UE de protecionismo injustificável",
+   "url": "https://observador.pt/2026/12/04/lula-acusa-ue-de-protecionismo-injustificavel-contra-produtos-do-mercosul/"
   },
   {
-   "date": "2026-12-04T14:42:01Z",
-   "source": "Observador",
+   "date": "2026-12-04T18:51:21Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Ventura questiona apoio de Seguro às rejeições de Montenegro",
-   "url": "https://observador.pt/2026/12/04/oe2027-ventura-desafia-seguro-a-esclarecer-se-deu-respaldo-a-pm-para-nao-cumprir-a-lei/"
+   "title": "Português Carlos Jardim assume presidência da Bosch em Portugal e Espanha",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugues-carlos-jardim-assume-presidencia-da-bosch-em-portugal-e-espanha"
   },
   {
-   "date": "2026-12-04T14:35:02Z",
-   "source": "Observador",
+   "date": "2026-12-04T18:45:27Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Empresas Cotadas. Menos de 20% dos executivos são mulheres",
-   "url": "https://observador.pt/2026/12/04/mulheres-ocupam-menos-de-20-dos-cargos-executivos-nas-empresas-cotadas/"
+   "title": "Bancos portugueses entre os que crescem mais rapidamente na Europa, diz JPMorgan",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bancos-portugueses-entre-os-que-crescem-mais-rapidamente-na-europa-diz-jpmorgan"
   },
   {
-   "date": "2026-12-04T14:33:34Z",
-   "source": "Observador",
+   "date": "2026-12-04T18:30:29Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Bloco acusa Montenegro de ser \"Robin dos Bosques às avessas\"",
-   "url": "https://observador.pt/2026/12/04/oe2027-pureza-acusa-montenegro-de-ser-o-robin-dos-bosques-as-avessas/"
+   "title": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/paises-europeus-estarao-a-usar-roman-abramovich-para-entrar-em-contacto-com-putin"
   },
   {
-   "date": "2026-12-04T14:18:29Z",
+   "date": "2026-12-04T18:27:50Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Oportunidade sem informação adequada não garante futuro do negócio, diz Raquel Cruz",
+   "url": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/oportunidade-informacao-adequada-nao-garante-futuro-negocio-raquel-cruz-2197290"
+  },
+  {
+   "date": "2026-12-04T18:22:27Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fórum Económico Mundial elege por unanimidade Lagarde como presidente",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/forum-economico-mundial-elege-por-unanimidade-lagarde-como-presidente"
+  },
+  {
+   "date": "2026-12-04T18:14:05Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Huang teve acesso a segredos nucleares dos Estados Unidos",
-   "url": "https://observador.pt/2026/12/04/huang-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-estados-unidos/"
+   "title": "18h. IL admite questionar ministro sobre comboio de Seguro",
+   "url": "https://observador.pt/programas/noticiario/noticias-das-18h-4/"
+  },
+  {
+   "date": "2026-12-04T18:09:50Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Oficial. Lagarde vai assumir liderança do Fórum Económico Mundial após sair do BCE",
+   "url": "https://eco.sapo.pt/2026/12/04/oficial-lagarde-vai-assumir-lideranca-do-forum-economico-mundial-apos-sair-do-bce/"
+  },
+  {
+   "date": "2026-12-04T18:04:12Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro esperava fazer viagem de comboio normal no Alentejo e voltará sem avisar",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/seguro-esperava-fazer-viagem-de-comboio-normal-no-alentejo-e-voltara-sem-avisar"
+  },
+  {
+   "date": "2026-12-04T18:00:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fenprof quer ser ouvida sobre novo modelo de gestão escolar",
+   "url": "https://observador.pt/2026/12/04/fenprof-quer-ser-ouvida-sobre-novo-modelo-de-gestao-escolar/"
+  },
+  {
+   "date": "2026-12-04T17:59:56Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OCDE prevê saldo nulo em Portugal este ano e em 2027",
+   "url": "https://www.publico.pt/2026/12/04/economia/noticia/ocde-preve-saldo-nulo-portugal-ano-2027-2197283"
+  },
+  {
+   "date": "2026-12-04T17:55:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UTAO avalia impacto das 370 alterações ao OE2027",
+   "url": "https://observador.pt/2026/12/04/utao-vai-avaliar-370-propostas-de-alteracao-ao-oe2027-e-preve-relatorio-final-concluido-em-junho-de-2027/"
+  },
+  {
+   "date": "2026-12-04T17:55:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Stoxx 600 interrompe seis sessões de ganhos e FTSE 100 atinge novo recorde",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/mare-vermelha-varre-pracas-asiaticas-contas-da-openai-fazem-cair-samsung-sk-hynix-e-softbank"
+  },
+  {
+   "date": "2026-12-04T17:24:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Reforma da saúde vai ser apresentada dia 17 de dezembro",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2353/"
+  },
+  {
+   "date": "2026-12-04T17:00:50Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Com acordo Mercosul-UE, exportações do Brasil crescem mais para Europa que para China",
+   "url": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/acordo-mercosulue-exportacoes-brasil-crescem-europa-china-2197262"
+  },
+  {
+   "date": "2026-12-04T16:45:21Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal entre os quatro países da OCDE que mais apostam em centros de dados",
+   "url": "https://eco.sapo.pt/2026/12/04/portugal-entre-os-quatro-paises-da-ocde-que-mais-apostam-em-centros-de-dados/"
+  },
+  {
+   "date": "2026-12-04T16:33:14Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OE2027. UTAO prevê só ter em junho avaliação de impacto de todas as alterações",
+   "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/"
+  },
+  {
+   "date": "2026-12-04T16:20:51Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento aprova novas regras para abuso de mercado e conflitos de interesse",
+   "url": "https://eco.sapo.pt/2026/12/04/parlamento-aprova-novas-regras-do-governo-para-abuso-de-mercado-e-conflitos-de-interesse/"
+  },
+  {
+   "date": "2026-12-04T15:37:37Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aguiar-Branco rejeita admissão dos projetos do Chega e BE sobre IVA zero no cabaz alimentar",
+   "url": "https://eco.sapo.pt/2026/12/04/aguiar-branco-rejeita-admissao-dos-projetos-do-chega-e-be-sobre-iva-zero-no-cabaz-alimentar/"
+  },
+  {
+   "date": "2026-12-04T15:33:10Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street continua a tremer com IA e perda de postos de trabalho nos EUA não ajuda",
+   "url": "https://www.publico.pt/2026/12/04/economia/noticia/wall-street-continua-tremer-ia-perda-postos-trabalho-eua-nao-ajuda-2197242"
   },
   {
    "date": "2026-12-04T13:40:32Z",
@@ -73,28 +193,20 @@
    "url": "https://www.publico.pt/2026/12/04/economia/noticia/tribunais-dao-razao-donos-casas-vazias-disputas-at-agravamento-imi-2197230"
   },
   {
-   "date": "2026-12-04T10:46:25Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-04T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "OCDE revê em alta crescimento da economia portuguesa para 2,3% em 2026 e 1,8% em 2027",
-   "url": "https://eco.sapo.pt/2026/12/04/ocde-reve-em-alta-crescimento-da-economia-portuguesa-para-23-em-2026-e-18-em-2027/"
+   "title": "Museus com 18,0 milhões de visitantes, dos quais 8,3 milhões visitantes estrangeiros",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296786&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-04T10:34:07Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Beira Atlântico. Proprietários de terrenos têm até 18 de janeiro para confirmar limites dos prédios no BUPi",
-   "url": "https://eco.sapo.pt/2026/12/04/beira-atlantico-proprietarios-de-terrenos-tem-ate-18-de-janeiro-para-confirmar-limites-dos-predios-no-bupi/"
-  },
-  {
-   "date": "2026-12-04T10:25:40Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fundador da Zara já ultrapassou dono da Louis Vuitton e é o empresário mais rico da Europa",
-   "url": "https://eco.sapo.pt/2026/12/04/fundador-da-zara-ja-ultrapassou-dono-da-louis-vuitton-e-e-o-empresario-mais-rico-da-europa/"
+   "date": "2026-12-04T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "18 million visitors in museums, of which 8.3 million foreign visitors",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956855&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-04T10:00:00Z",
@@ -111,38 +223,6 @@
    "lang": "pt",
    "title": "Sem fundos do PRR, política orçamental portuguesa passa a travar a economia, alerta OCDE",
    "url": "https://expresso.pt/economia/2026-12-04-sem-fundos-do-prr-politica-orcamental-portuguesa-passa-a-travar-a-economia-alerta-ocde-0f4ab16d"
-  },
-  {
-   "date": "2026-12-04T07:07:26Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 4 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/04/o-dia-em-direto-nos-mercados-e-na-economia-4-de-dezembro-4/"
-  },
-  {
-   "date": "2026-12-04T07:05:09Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“Falta de mão de obra está a comprometer a capacidade das empresas de prosperarem”",
-   "url": "https://eco.sapo.pt/entrevista/falta-de-mao-de-obra-esta-a-comprometer-a-capacidade-das-empresas-de-prosperarem/"
-  },
-  {
-   "date": "2026-12-04T06:28:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCP aceita Estado como accionista, mas recusa ter políticos na administração",
-   "url": "https://www.publico.pt/2026/12/04/economia/noticia/bcp-aceita-estado-accionista-recusa-politicos-administracao-2197153"
-  },
-  {
-   "date": "2026-12-04T05:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bacalhau a preço de luxo. Como vão as famílias pagar este Natal?",
-   "url": "https://www.publico.pt/2026/12/04/economia/podcast/bacalhau-preco-luxo-vao-familias-pagar-natal-2197159"
   },
   {
    "date": "2026-12-03T22:57:00Z",
@@ -169,38 +249,6 @@
    "url": "https://expresso.pt/economia/2026-12-03-tesla-agita-mercado-dos-camioes-eletricos-88dc50b1"
   },
   {
-   "date": "2026-12-03T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pensões sobem 3,4% para a maioria",
-   "url": "https://expresso.pt/economia/2026-12-03-pensoes-sobem-34-para-a-maioria-6ab1b51e"
-  },
-  {
-   "date": "2026-12-03T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Uma montra para o mercado de trabalho",
-   "url": "https://expresso.pt/economia/2026-12-03-uma-montra-para-o-mercado-de-trabalho-c73fb93d"
-  },
-  {
-   "date": "2026-12-03T21:00:13Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Centros de dados em Portugal podem aumentar 26 vezes a sua capacidade até 2032",
-   "url": "https://www.publico.pt/2026/12/03/azul/noticia/centros-dados-portugal-podem-aumentar-26-vezes-capacidade-ate-2032-2197163"
-  },
-  {
-   "date": "2026-12-03T19:31:11Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CGD e Caixabank querem crescer no crédito ao consumo e concorrem à compra da Cetelem",
-   "url": "https://www.publico.pt/2026/12/03/economia/noticia/cgd-caixabank-querem-crescer-credito-consumo-concorrem-compra-cetelem-2197164"
-  },
-  {
    "date": "2026-12-03T16:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -217,12 +265,76 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção Industrial diminuiu 2,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "INE lança podcast para dar voz às estatísticas oficiais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Index change rate was -2.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "INE launches podcast to give a voice to official statistics",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -305,6 +417,22 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-11-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -337,24 +465,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-18112026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
