@@ -1,44 +1,148 @@
 {
  "items": [
   {
+   "date": "2026-12-04T00:13:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vivemos mais anos. Falta decidir como os vamos pagar",
+   "url": "https://observador.pt/opiniao/vivemos-mais-anos-falta-decidir-como-os-vamos-pagar/"
+  },
+  {
+   "date": "2026-12-04T00:03:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "As Lágrimas de Almada",
+   "url": "https://observador.pt/opiniao/as-lagrimas-de-almada/"
+  },
+  {
+   "date": "2026-12-04T00:02:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gestavia/Aviapartner e AXS concorrem pela SATA Handling",
+   "url": "https://observador.pt/2026/12/04/gestavia-aviapartner-e-grupo-axs-entre-os-concorrentes-a-venda-da-sata-handling/"
+  },
+  {
+   "date": "2026-12-04T00:01:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vera Pinto Pereira entra em abril na comissão executiva da Brisa",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/vera-pinto-pereira-entra-em-abril-na-comissao-executiva-da-brisa"
+  },
+  {
+   "date": "2026-12-03T23:51:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eisenkot e parceiros prontos para formar governo em Israel \"o mais brevemente possível\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eisenkot-e-parceiros-prontos-para-formar-governo-em-israel-o-mais-brevemente-possivel"
+  },
+  {
+   "date": "2026-12-03T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Regresso das SCUT tira 287 milhões à receita de portagens prevista pela IP até setembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/regresso-das-scut-tira-287-milhoes-a-receita-de-portagens-prevista-pela-ip-ate-setembro"
+  },
+  {
+   "date": "2026-12-03T23:26:15Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Projetos de lei da oposição relacionados com jogos online viabilizados pelo PSD",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd"
+  },
+  {
+   "date": "2026-12-03T23:13:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Duas apreensões num dia na praia da Polvoeira",
+   "url": "https://observador.pt/2026/12/03/policia-maritima-faz-duas-apreensoes-numa-tarde-na-praia-da-polvoeira-lancha-rapida-e-embarcacao-com-350-litros-de-combustivel/"
+  },
+  {
+   "date": "2026-12-03T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Desafios hoje, objetivos amanhã",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/desafios-hoje-objetivos-amanha"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD usa simulador para apoiar os seus quadros no exterior",
+   "url": "https://expresso.pt/economia/2026-12-03-cgd-usa-simulador-para-apoiar-os-seus-quadros-no-exterior-04887e59"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pensões sobem 3,4% para a maioria",
+   "url": "https://expresso.pt/economia/2026-12-03-pensoes-sobem-34-para-a-maioria-6ab1b51e"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tesla agita mercado dos camiões",
+   "url": "https://expresso.pt/economia/2026-12-03-tesla-agita-mercado-dos-camioes-88dc50b1"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Philippe Tibi defende que França não vai à falência: \"Não somos a Grécia\"",
+   "url": "https://expresso.pt/economia/2026-12-03-philippe-tibi-defende-que-franca-nao-vai-a-falencia-nao-somos-a-grecia-c40fadbb"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Uma montra para o mercado de trabalho",
+   "url": "https://expresso.pt/economia/2026-12-03-uma-montra-para-o-mercado-de-trabalho-c73fb93d"
+  },
+  {
+   "date": "2026-12-03T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rede para carregar veículos pesados segue em marcha lenta",
+   "url": "https://expresso.pt/economia/2026-12-03-rede-para-carregar-veiculos-pesados-segue-em-marcha-lenta-5c69c94c"
+  },
+  {
+   "date": "2026-12-03T22:26:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cinco perguntas e respostas sobre a centralização dos direitos de TV: valores, críticas do Benfica e como é lá fora",
+   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/cinco-perguntas-e-respostas-sobre-a-centralizacao-dos-direitos-de-tv-valores-criticas-do-benfica-e-como-e-la-fora"
+  },
+  {
+   "date": "2026-12-03T22:16:08Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "22h. INEM. Ex-presidente admite \"dia negro\" do Instituto",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1910/"
+  },
+  {
    "date": "2026-12-03T22:02:42Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Ex-presidente do INEM admite que greve foi um \"dia negro\"",
    "url": "https://observador.pt/2026/12/03/ex-presidente-do-inem-admite-que-greve-culminou-num-dia-negro-da-historia-do-instituto/"
-  },
-  {
-   "date": "2026-12-03T21:40:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gestavia/Aviapartner e grupo AXS entre os concorrentes à venda da SATA Handling",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/gestavia-aviapartner-e-grupo-axs-entre-os-concorrentes-a-venda-da-sata-handling"
-  },
-  {
-   "date": "2026-12-03T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O imobiliário e o impacto na economia",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-imobiliario-e-o-impacto-na-economia"
-  },
-  {
-   "date": "2026-12-03T21:16:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "21h. PS disponível para substituir IVA zero por outra medida",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1835/"
-  },
-  {
-   "date": "2026-12-03T21:14:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Riscos de cibersegurança e IA deixam Wall Street sem rumo. Nvidia perde menos de 1%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/alertas-sobre-ciberseguranca-e-ia-deixam-wall-street-sem-rumo-nvidia-perde-menos-de-1"
   },
   {
    "date": "2026-12-03T21:00:13Z",
@@ -49,76 +153,12 @@
    "url": "https://www.publico.pt/2026/12/03/azul/noticia/centros-dados-portugal-podem-aumentar-26-vezes-capacidade-ate-2032-2197163"
   },
   {
-   "date": "2026-12-03T20:50:21Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lucros da Vista Alegre aumentam 39,1% para 3,4 milhões até setembro",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/lucros-da-vista-alegre-aumentam-39-1-para-3-4-milhoes-ate-setembro"
-  },
-  {
-   "date": "2026-12-03T20:50:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O erro de Carneiro no OE",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/armando-esteves-pereira/detalhe/o-erro-de-carneiro-no-oe"
-  },
-  {
-   "date": "2026-12-03T20:40:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Senadores confrontam Huang com ligações à China. “Totalmente inaceitável”",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/senadores-confrontam-huang-com-ligacoes-a-china-totalmente-inaceitavel"
-  },
-  {
-   "date": "2026-12-03T20:21:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministro acusa PS e Chega de bloquearem governação",
-   "url": "https://observador.pt/2026/12/03/leitao-amaro-acusa-ps-e-chega-de-se-casarem-no-oe2027-para-criar-defice-e-aumentar-impostos-sobre-habitacao/"
-  },
-  {
    "date": "2026-12-03T19:31:11Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "CGD e Caixabank querem crescer no crédito ao consumo e concorrem à compra da Cetelem",
    "url": "https://www.publico.pt/2026/12/03/economia/noticia/cgd-caixabank-querem-crescer-credito-consumo-concorrem-compra-cetelem-2197164"
-  },
-  {
-   "date": "2026-12-03T19:29:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo diz estar \"em plena sintonia\" com Seguro",
-   "url": "https://observador.pt/2026/12/03/oe2027-governo-em-plena-sintonia-com-seguro-sobre-importancia-da-aprovacao-e-entrada-em-vigor/"
-  },
-  {
-   "date": "2026-12-03T19:16:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "19h. TdC. PR espera que nova lei combata burocracia",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2238/"
-  },
-  {
-   "date": "2026-12-03T19:12:17Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Miguel Maya afasta interferência do Estado na gestão do BCP mas não enjeita entrada no capital: \"não sou eu que escolho os acionistas\"",
-   "url": "https://expresso.pt/economia/2026-12-03-miguel-maya-afasta-interferencia-do-estado-na-gestao-do-bcp-mas-nao-enjeita-entrada-no-capital-nao-sou-eu-que-escolho-os-acionistas-35404f32"
-  },
-  {
-   "date": "2026-12-03T19:06:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo autoriza promoção de 1.451 polícias da PSP",
-   "url": "https://observador.pt/2026/12/03/governo-autoriza-promocao-de-1-451-policias-da-psp-maioria-sao-agentes-mas-ha-tambem-oficiais-e-chefes/"
   },
   {
    "date": "2026-12-03T16:35:34Z",
@@ -135,14 +175,6 @@
    "lang": "pt",
    "title": "Excesso de calor em 2026 pode custar 112 mil milhões à economia da União Europeia",
    "url": "https://www.publico.pt/2026/12/03/azul/noticia/verao-quente-custar-112-mil-milhoes-economia-uniao-europeia-2197024"
-  },
-  {
-   "date": "2026-12-03T16:12:28Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Número de multimilionários é o maior de sempre e as suas fortunas cresceram 25% num ano",
-   "url": "https://expresso.pt/economia/2026-12-03-numero-de-multimilionarios-e-o-maior-de-sempre-e-as-suas-fortunas-cresceram-25-num-ano-dd8e463f"
   },
   {
    "date": "2026-12-03T16:08:40Z",
@@ -177,14 +209,6 @@
    "url": "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
   },
   {
-   "date": "2026-12-03T14:23:22Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banca aposta na IA, reforça defesas contra ciberataques e alerta para falta de planeamento na habitação",
-   "url": "https://expresso.pt/economia/2026-12-03-banca-aposta-na-ia-reforca-defesas-contra-ciberataques-e-alerta-para-falta-de-planeamento-na-habitacao-7ede2454"
-  },
-  {
    "date": "2026-12-03T13:58:54Z",
    "source": "Público",
    "kind": "press",
@@ -215,22 +239,6 @@
    "lang": "pt",
    "title": "Preço das casas ficou 60% mais caro desde 2021. Setúbal lidera com subida de 78%",
    "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
-  },
-  {
-   "date": "2026-12-03T12:09:15Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ceia de Natal mais cara: subida do preço do bacalhau agrava custo do cabaz",
-   "url": "https://expresso.pt/economia/2026-12-03-ceia-de-natal-mais-cara-subida-do-preco-do-bacalhau-agrava-custo-do-cabaz-553f383b"
-  },
-  {
-   "date": "2026-12-03T11:14:09Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
-   "url": "https://expresso.pt/economia/2026-12-03-garantia-publica-aos-jovens-sera-renovada-por-mais-um-ano-anuncia-o-secretario-de-estado-do-tesouro-e-das-financas-d2f7ac97"
   },
   {
    "date": "2026-12-03T11:00:00Z",
@@ -271,14 +279,6 @@
    "lang": "pt",
    "title": "Bairrada cresce 15% nas vendas de vinho e enoturismo vale 28 milhões de euros",
    "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
-  },
-  {
-   "date": "2026-12-02T20:24:58Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carros elétricos ganham terreno, Tesla consolida liderança e mercado em geral cresce 8,7% em novembro",
-   "url": "https://expresso.pt/economia/2026-12-02-carros-eletricos-ganham-terreno-tesla-consolida-lideranca-e-mercado-em-geral-cresce-87-em-novembro-afd30596"
   },
   {
    "date": "2026-12-02T11:00:00Z",

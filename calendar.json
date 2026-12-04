@@ -1,21 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "source": "Eurostat",
-   "title_pt": "Industrial producer prices, domestic market (October 2026)",
-   "title_en": "Industrial producer prices, domestic market (October 2026)",
-   "lang_missing": "pt"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Execução orçamental - mensal",
-   "title_en": "Budget outturn - monthly"
-  },
-  {
    "date": "2026-12-04",
    "time": null,
    "source": "INE",

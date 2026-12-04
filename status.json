@@ -351,9 +351,9 @@
   "state": "ok"
  },
  "euribor_12m": {
+  "changed_at": "2026-12-03T22:12:23Z",
   "last_period": "2026-11",
   "due": "2027-01-10",
-  "changed_at": "2026-12-03T22:12:23Z",
   "state": "ok"
  },
  "euribor_3m": {
@@ -363,9 +363,9 @@
   "state": "ok"
  },
  "euribor_6m": {
+  "changed_at": "2026-12-03T22:12:24Z",
   "last_period": "2026-11",
   "due": "2027-01-10",
-  "changed_at": "2026-12-03T22:12:24Z",
   "state": "ok"
  },
  "exports_gdp": {
@@ -842,9 +842,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-03T02:38:37Z",
-  "last_period": "2026-12-02",
-  "due": "2026-12-11",
+  "changed_at": "2026-12-04T02:11:27Z",
+  "last_period": "2026-12-03",
+  "due": "2026-12-12",
   "state": "ok"
  },
  "pt10y": {
