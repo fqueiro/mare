@@ -1,6 +1,110 @@
 {
  "items": [
   {
+   "date": "2026-12-04T09:05:33Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consumo de cerveja na UE cai mais de 3% em 2025. Indústria vale 76 mil milhões",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/consumo-de-cerveja-na-ue-cai-mais-de-3-em-2025-industria-vale-76-mil-milhoes"
+  },
+  {
+   "date": "2026-12-04T09:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Urgente\" e \"na hora\". Cresce a procura por crédito pessoal imediato",
+   "url": "https://www.jornaldenegocios.pt/mercados/credito/detalhe/urgente-e-na-hora-cresce-a-procura-por-credito-pessoal-imediato"
+  },
+  {
+   "date": "2026-12-04T08:56:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Petróleo cai para os 91 dólares com excedente à vista. Contas da OpenAI fazem mossa na Samsung e Softbank",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/mare-vermelha-varre-pracas-asiaticas-contas-da-openai-fazem-cair-samsung-sk-hynix-e-softbank"
+  },
+  {
+   "date": "2026-12-04T08:54:39Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Nvidia teve autorização para aceder a segredos nucleares dos EUA",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-eua"
+  },
+  {
+   "date": "2026-12-04T08:51:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PSP realiza operação na rua Cor-de-Rosa em Lisboa. Vários seguranças detidos por agressões",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/psp-realiza-operacao-na-rua-cor-de-rosa-em-lisboa-varios-segurancas-detidos-por-agressoes"
+  },
+  {
+   "date": "2026-12-04T08:34:05Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Livre apresenta queixa por André Ventura ser \"levado ao colo\" pelas televisões",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/livre-apresenta-queixa-por-andre-ventura-ser-levado-ao-colo-pelas-televisoes"
+  },
+  {
+   "date": "2026-12-04T08:04:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo e sindicatos em reunião para negociação suplementar",
+   "url": "https://observador.pt/2026/12/04/governo-e-sindicatos-da-funcao-publica-reunem-se-esta-sexta-feira-para-negociacao-suplementar/"
+  },
+  {
+   "date": "2026-12-04T07:29:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "7h. IVA zero? PS disponível para aprovar outras medidas",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2583/"
+  },
+  {
+   "date": "2026-12-04T07:07:26Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 4 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/04/o-dia-em-direto-nos-mercados-e-na-economia-4-de-dezembro-4/"
+  },
+  {
+   "date": "2026-12-04T07:05:09Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Falta de mão de obra está a comprometer a capacidade das empresas de prosperarem”",
+   "url": "https://eco.sapo.pt/entrevista/falta-de-mao-de-obra-esta-a-comprometer-a-capacidade-das-empresas-de-prosperarem/"
+  },
+  {
+   "date": "2026-12-04T06:28:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCP aceita Estado como accionista, mas recusa ter políticos na administração",
+   "url": "https://www.publico.pt/2026/12/04/economia/noticia/bcp-aceita-estado-accionista-recusa-politicos-administracao-2197153"
+  },
+  {
+   "date": "2026-12-04T05:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bacalhau a preço de luxo. Como vão as famílias pagar este Natal?",
+   "url": "https://www.publico.pt/2026/12/04/economia/podcast/bacalhau-preco-luxo-vao-familias-pagar-natal-2197159"
+  },
+  {
+   "date": "2026-12-04T05:04:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "As nossas mensagens e contas bancárias estão em risco?",
+   "url": "https://observador.pt/programas/a-hist-ria-do-dia/as-nossas-mensagens-e-contas-bancarias-estao-em-risco/"
+  },
+  {
    "date": "2026-12-04T00:13:18Z",
    "source": "Observador",
    "kind": "press",
@@ -25,54 +129,6 @@
    "url": "https://observador.pt/2026/12/04/gestavia-aviapartner-e-grupo-axs-entre-os-concorrentes-a-venda-da-sata-handling/"
   },
   {
-   "date": "2026-12-04T00:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vera Pinto Pereira entra em abril na comissão executiva da Brisa",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/vera-pinto-pereira-entra-em-abril-na-comissao-executiva-da-brisa"
-  },
-  {
-   "date": "2026-12-03T23:51:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Eisenkot e parceiros prontos para formar governo em Israel \"o mais brevemente possível\"",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eisenkot-e-parceiros-prontos-para-formar-governo-em-israel-o-mais-brevemente-possivel"
-  },
-  {
-   "date": "2026-12-03T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Regresso das SCUT tira 287 milhões à receita de portagens prevista pela IP até setembro",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/regresso-das-scut-tira-287-milhoes-a-receita-de-portagens-prevista-pela-ip-ate-setembro"
-  },
-  {
-   "date": "2026-12-03T23:26:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Projetos de lei da oposição relacionados com jogos online viabilizados pelo PSD",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/projetos-de-lei-da-oposicao-relacionados-com-jogos-online-viabilizados-pelo-psd"
-  },
-  {
-   "date": "2026-12-03T23:13:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Duas apreensões num dia na praia da Polvoeira",
-   "url": "https://observador.pt/2026/12/03/policia-maritima-faz-duas-apreensoes-numa-tarde-na-praia-da-polvoeira-lancha-rapida-e-embarcacao-com-350-litros-de-combustivel/"
-  },
-  {
-   "date": "2026-12-03T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desafios hoje, objetivos amanhã",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/desafios-hoje-objetivos-amanha"
-  },
-  {
    "date": "2026-12-03T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -93,16 +149,16 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Tesla agita mercado dos camiões",
-   "url": "https://expresso.pt/economia/2026-12-03-tesla-agita-mercado-dos-camioes-88dc50b1"
+   "title": "Philippe Tibi defende que França não vai à falência: \"Não somos a Grécia\"",
+   "url": "https://expresso.pt/economia/2026-12-03-philippe-tibi-defende-que-franca-nao-vai-a-falencia-nao-somos-a-grecia-c40fadbb"
   },
   {
    "date": "2026-12-03T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Philippe Tibi defende que França não vai à falência: \"Não somos a Grécia\"",
-   "url": "https://expresso.pt/economia/2026-12-03-philippe-tibi-defende-que-franca-nao-vai-a-falencia-nao-somos-a-grecia-c40fadbb"
+   "title": "Tesla agita mercado dos camiões elétricos",
+   "url": "https://expresso.pt/economia/2026-12-03-tesla-agita-mercado-dos-camioes-eletricos-88dc50b1"
   },
   {
    "date": "2026-12-03T22:57:00Z",
@@ -119,30 +175,6 @@
    "lang": "pt",
    "title": "Rede para carregar veículos pesados segue em marcha lenta",
    "url": "https://expresso.pt/economia/2026-12-03-rede-para-carregar-veiculos-pesados-segue-em-marcha-lenta-5c69c94c"
-  },
-  {
-   "date": "2026-12-03T22:26:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cinco perguntas e respostas sobre a centralização dos direitos de TV: valores, críticas do Benfica e como é lá fora",
-   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/cinco-perguntas-e-respostas-sobre-a-centralizacao-dos-direitos-de-tv-valores-criticas-do-benfica-e-como-e-la-fora"
-  },
-  {
-   "date": "2026-12-03T22:16:08Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "22h. INEM. Ex-presidente admite \"dia negro\" do Instituto",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1910/"
-  },
-  {
-   "date": "2026-12-03T22:02:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ex-presidente do INEM admite que greve foi um \"dia negro\"",
-   "url": "https://observador.pt/2026/12/03/ex-presidente-do-inem-admite-que-greve-culminou-num-dia-negro-da-historia-do-instituto/"
   },
   {
    "date": "2026-12-03T21:00:13Z",
@@ -177,14 +209,6 @@
    "url": "https://www.publico.pt/2026/12/03/azul/noticia/verao-quente-custar-112-mil-milhoes-economia-uniao-europeia-2197024"
   },
   {
-   "date": "2026-12-03T16:08:40Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EDP fica de fora de leilão de baterias que permitirá ao Brasil “estocar vento”",
-   "url": "https://www.publico.pt/2026/12/03/publico-brasil/noticia/edp-fica-leilao-baterias-permitira-brasil-estocar-vento-2197113"
-  },
-  {
    "date": "2026-12-03T16:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -207,14 +231,6 @@
    "lang": "pt",
    "title": "Governo fala em “trapalhada incompetente contra Constituição”. Medidas “saem da função parlamentar”",
    "url": "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
-  },
-  {
-   "date": "2026-12-03T13:58:54Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Garantia para jovens continua em 2027 e Caixa já sinalizou que precisa de mais verbas",
-   "url": "https://www.publico.pt/2026/12/03/economia/noticia/garantia-jovens-continua-2027-caixa-ja-sinalizou-precisa-verbas-2197084"
   },
   {
    "date": "2026-12-03T13:08:09Z",
@@ -241,28 +257,12 @@
    "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
   },
   {
-   "date": "2026-12-03T10:56:37Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cabaz alimentar desce na semana mas cabaz de Natal atinge preço recorde",
-   "url": "https://eco.sapo.pt/2026/12/03/cabaz-alimentar-desce-256-euros-numa-semana-mas-cabaz-de-natal-atinge-preco-recorde/"
-  },
-  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
-  },
-  {
-   "date": "2026-12-03T06:59:50Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bairrada cresce 15% nas vendas de vinho e enoturismo vale 28 milhões de euros",
-   "url": "https://eco.sapo.pt/2026/12/03/bairrada-cresce-15-nas-vendas-de-vinho-e-enoturismo-vale-28-milhoes-de-euros/"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -390,13 +390,13 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
   }
  ]
 }
