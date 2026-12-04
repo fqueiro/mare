@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T12:06:06+00:00",
+ "lead": {
+  "pt": {
+   "head": "Governo recusa IVA zero e Parlamento debate normas do Orçamento",
+   "dek": "Montenegro trata como recomendações o IVA zero num cabaz alimentar e o aumento permanente das pensões aprovados no OE2027. O Presidente promete uma solução se não houver entendimento."
+  },
+  "en": {
+   "head": "Government rejects zero VAT as Parliament debates budget rules",
+   "dek": "Montenegro treats the zero VAT on a food basket and the permanent pension rise approved in the 2027 budget as recommendations. The President promises a solution if no agreement is reached."
+  },
+  "series": [
+   "cpi"
+  ]
+ },
+ "topics": [
+  {
+   "id": "oe2027-iva-zero",
+   "title": {
+    "pt": "Parlamento debate recusa do Governo em aplicar normas do OE2027",
+    "en": "Parliament debates the Government's refusal to apply 2027 budget rules"
+   },
+   "body": {
+    "pt": "O Parlamento debateu na quinta-feira, a pedido do Chega, a recusa do Governo em aplicar duas normas do Orçamento do Estado para 2027 propostas pelo PS: um IVA zero temporário num cabaz de bens alimentares essenciais e a conversão de um eventual suplemento às pensões num aumento permanente. O primeiro-ministro, Luís Montenegro, trata-as como recomendações e diz que vai rever as normas aprovadas pela oposição. O Presidente da República, António José Seguro, avisou que encontrará uma solução se Governo e Parlamento não se entenderem.\n\nA inflação medida pelo IPC foi de 3,8% em Outubro. O PS diz estar disponível para aprovar outras medidas do Governo contra o custo de vida. A promulgação do Orçamento depende agora do Presidente.",
+    "en": "On Thursday, at Chega's request, Parliament debated the Government's refusal to apply two rules of the 2027 State Budget proposed by the PS: a temporary zero VAT rate on a basket of essential foods, and turning any one-off pension bonus into a permanent increase. The Prime Minister, Luís Montenegro, treats them as recommendations and says he will review the rules passed by the opposition. The President, António José Seguro, warned that he will find a solution if the Government and Parliament cannot agree.\n\nConsumer price inflation was 3.8% in October. The PS says it is ready to approve other Government measures against the cost of living. Enacting the budget now rests with the President."
+   },
+   "series": [
+    "cpi"
+   ],
+   "sources": [
+    {
+     "publisher": "Diário de Notícias",
+     "title": "Parlamento debate recusa de Montenegro em adotar IVA Zero no cabaz alimentar e aumento de pensões",
+     "url": "https://www.dn.pt/pol%C3%ADtica/parlamento-debate-recusa-de-montenegro-em-adotar-iva-zero-no-cabaz-alimentar-e-aumento-de-penses"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Parlamento debate recusa do Governo em aplicar medidas aprovadas no OE2027",
+     "url": "https://eco.sapo.pt/2026/12/03/parlamento-debate-recusa-do-governo-em-aplicar-medidas-aprovadas-no-oe2027-siga-aqui/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "As notícias das 7h",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2583/"
+    }
+   ]
+  },
+  {
+   "id": "pensoes-2027",
+   "title": {
+    "pt": "Maioria das pensões deverá subir 3,4% em 2027",
+    "en": "Most pensions set to rise 3.4% in 2027"
+   },
+   "body": {
+    "pt": "Segundo cálculos do Observador com base em dados do INE, as pensões até dois IAS (indexante dos apoios sociais) deverão subir 3,4% em Janeiro, as pensões entre dois e seis IAS 2,89% e as acima de seis IAS 2,64%. O Governo contava com 3,3% para a maioria. A fórmula combina a inflação sem habitação com o crescimento do PIB nos últimos dois anos, até ao terceiro trimestre.\n\nO PIB cresceu 2,4% em termos homólogos no terceiro trimestre e o IPC subiu 3,8% em Outubro. Os valores são estimativas: dependem da inflação de Novembro, que o INE confirma em Dezembro, e da portaria que o Governo publica depois.",
+    "en": "According to Observador's calculations from INE data, pensions up to two IAS (the social support index) should rise 3.4% in January, those between two and six IAS 2.89% and those above six IAS 2.64%. The Government had expected 3.3% for most pensions. The formula combines inflation excluding housing with GDP growth over the last two years, up to the third quarter.\n\nGDP grew 2.4% on a year earlier in the third quarter and the CPI rose 3.8% in October. The figures are estimates: they depend on November inflation, which INE confirms in December, and on the ordinance the Government publishes afterwards."
+   },
+   "series": [
+    "cpi",
+    "gdp_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Maioria das pensões vai aumentar 3,4% em 2027",
+     "url": "https://observador.pt/2026/11/30/maioria-das-pensoes-vai-aumentar-34-em-2027/"
+    }
+   ]
+  },
+  {
+   "id": "pib-3t-procura-interna",
+   "title": {
+    "pt": "PIB do terceiro trimestre revisto em alta, procura interna abranda",
+    "en": "Third-quarter GDP revised up as domestic demand slows"
+   },
+   "body": {
+    "pt": "O INE reviu em alta o crescimento do PIB no terceiro trimestre para 0,3% em cadeia, contra 0,2% na estimativa rápida. Em termos homólogos, a economia cresceu 2,4%, depois de 2,6% no segundo trimestre. Segundo o INE, o contributo da procura interna desceu de 4,1 p.p. para 2,8 p.p.: o consumo privado abrandou de 3,9% para 2,6% e o investimento de 6,4% para 3,9%.\n\nNa quinta-feira, o Banco de Portugal publicou o PIB do trimestre na óptica da despesa. O seu indicador coincidente do consumo privado desceu para 2,4% em Outubro. O Eurostat publica as contas do trimestre para a área do euro a 7 de Dezembro.",
+    "en": "INE revised third-quarter GDP growth up to 0.3% on the previous quarter, from 0.2% in the flash estimate. On a year earlier, the economy grew 2.4%, after 2.6% in the second quarter. According to INE, the contribution of domestic demand fell from 4.1 pp to 2.8 pp: private consumption slowed from 3.9% to 2.6% and investment from 6.4% to 3.9%.\n\nOn Thursday, Banco de Portugal published the quarter's GDP on the expenditure approach. Its coincident indicator of private consumption fell to 2.4% in October. Eurostat publishes the quarter's euro area accounts on 7 December."
+   },
+   "series": [
+    "gdp_qoq",
+    "gdp_yoy",
+    "coinc_consumption"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "INE revê em alta crescimento da economia no terceiro trimestre",
+     "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Consumo e exportações abrandam economia no terceiro trimestre",
+     "url": "https://eco.sapo.pt/2026/12/02/consumo-e-exportacoes-abrandam-economia-no-terceiro-trimestre/"
+    },
+    {
+     "publisher": "Banco de Portugal",
+     "title": "Consulte o PIB na ótica da despesa para o terceiro trimestre de 2026",
+     "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
+    }
+   ]
+  },
+  {
+   "id": "retalho-outubro",
+   "title": {
+    "pt": "Vendas a retalho recuperam em Outubro",
+    "en": "Retail sales recover in October"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, que publicou hoje os dados de Outubro, o volume do comércio a retalho em Portugal subiu 2,3% face a Setembro, depois de dois meses de queda, acima dos 0,4% da área do euro. Face a Outubro de 2025, a subida foi de 2,0%.\n\nNo índice do INE acompanhado pelo painel, as vendas a retalho subiram 2,1% em termos homólogos. O indicador coincidente do consumo privado do Banco de Portugal ficou em 2,4% no mesmo mês. Os dados de Novembro e Dezembro mostrarão o efeito da época de Natal.",
+    "en": "According to Eurostat, which published the October data today, the volume of retail trade in Portugal rose 2.3% on September, after two months of decline, above the euro area's 0.4%. On October 2025, the rise was 2.0%.\n\nIn the INE index tracked by the dashboard, retail sales rose 2.1% on a year earlier. Banco de Portugal's coincident indicator of private consumption stood at 2.4% in the same month. The November and December data will show the effect of the Christmas season."
+   },
+   "series": [
+    "retail",
+    "coinc_consumption"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Retail trade volume, October 2026",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
+    }
+   ]
+  },
+  {
+   "id": "funcao-publica-salarios",
+   "title": {
+    "pt": "Função pública em negociação suplementar sobre salários de 2027",
+    "en": "Public-sector unions in supplementary talks on 2027 pay"
+   },
+   "body": {
+    "pt": "O Governo reúne-se hoje com a Frente Sindical liderada pelo STE, a Frente Comum e a Fesap, numa negociação suplementar pedida pelos sindicatos. O acordo plurianual para 2026 a 2029 prevê um aumento salarial de 2,30% em 2027. Segundo o Observador, o Governo propõe subir 5% as ajudas de custo e de transporte e diz manter-se fiel ao acordo. Os sindicatos invocam a subida da inflação: a Fesap pede uma actualização mínima de 6,5% e a Frente Comum pelo menos 15%.\n\nA inflação do IPC foi de 3,8% em Outubro. As administrações públicas contavam 775,4 mil postos de trabalho em Setembro.",
+    "en": "The Government meets today with the STE-led Frente Sindical, Frente Comum and Fesap, in supplementary talks requested by the unions. The multi-year agreement for 2026 to 2029 provides for a 2.30% pay rise in 2027. According to Observador, the Government proposes raising travel and transport allowances by 5% and says it stands by the agreement. The unions point to rising inflation: Fesap seeks a minimum rise of 6.5% and Frente Comum at least 15%.\n\nConsumer price inflation was 3.8% in October. General government accounted for 775.4 thousand jobs in September."
+   },
+   "series": [
+    "cpi",
+    "gg_jobs"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Governo e sindicatos da função pública reúnem-se esta sexta-feira para negociação suplementar",
+     "url": "https://observador.pt/2026/12/04/governo-e-sindicatos-da-funcao-publica-reunem-se-esta-sexta-feira-para-negociacao-suplementar/"
+    }
+   ]
+  }
+ ]
+}
