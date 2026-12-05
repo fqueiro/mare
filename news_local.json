@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-04T12:03:36+00:00",
+ "checked_at": "2026-12-05T12:04:15+00:00",
  "items": [
+  {
+   "date": "2026-12-04T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal e Banco Nacional de Angola realizaram reunião de alto nível para reforçar cooperação",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-banco-nacional-de-angola-realizaram-reuniao-de-alto-nivel-para"
+  },
   {
    "date": "2026-11-30T12:00:00Z",
    "source": "Banco de Portugal",
