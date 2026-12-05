@@ -116,9 +116,7 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-05T12:25:04Z"
+  "state": "ok"
  },
  "core_hicp": {
   "changed_at": "2026-12-01T10:10:08Z",
@@ -804,9 +802,9 @@
   "state": "ok"
  },
  "power_price": {
-  "changed_at": "2026-12-04T14:59:02Z",
-  "last_period": "2026-12-05",
-  "due": "2026-12-13",
+  "changed_at": "2026-12-05T16:10:35Z",
+  "last_period": "2026-12-06",
+  "due": "2026-12-14",
   "state": "ok"
  },
  "ppi_domestic": {
