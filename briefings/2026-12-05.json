@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T12:06:35+00:00",
+ "lead": {
+  "pt": {
+   "head": "OCDE melhora previsão de crescimento e antecipa contas equilibradas",
+   "dek": "A organização prevê uma política orçamental contraccionista em 2027, com o fim de apoios e dos fundos europeus de recuperação. O PIB cresceu 2,4% no terceiro trimestre."
+  },
+  "en": {
+   "head": "OECD raises Portugal's growth forecast and sees a balanced budget",
+   "dek": "It expects fiscal policy to turn contractionary in 2027 as support measures end and recovery funds decline. GDP grew 2.4% on a year earlier in the third quarter."
+  },
+  "series": [
+   "gdp_growth",
+   "gg_balance"
+  ]
+ },
+ "topics": [
+  {
+   "id": "ocde-previsoes",
+   "title": {
+    "pt": "OCDE revê em alta o crescimento de 2026 e prevê saldo nulo",
+    "en": "OECD raises its 2026 growth forecast and sees a balanced budget"
+   },
+   "body": {
+    "pt": "A Organização para a Cooperação e Desenvolvimento Económico (OCDE) reviu em alta a previsão de crescimento de Portugal para 2,3% em 2026, contra 1,8% em Junho, segundo as projecções divulgadas na sexta-feira e citadas pelo Público. Para 2027 prevê 1,8%, abaixo dos 2,1% do Governo. Espera um saldo orçamental nulo em 2026 e 2027 e uma política orçamental contraccionista em 2027, com o fim dos apoios à energia e aos fenómenos climáticos extremos e a redução dos fundos do Plano de Recuperação e Resiliência (PRR). A inflação deverá ficar em 3,2% este ano e 2,6% no próximo.\n\nNo painel, o PIB cresceu 2,4% em termos homólogos no terceiro trimestre e o saldo dos últimos quatro trimestres está em 0,5% do PIB. O Eurostat publica os agregados do terceiro trimestre na segunda-feira.",
+    "en": "The Organisation for Economic Co-operation and Development (OECD) raised its growth forecast for Portugal to 2.3% in 2026, from 1.8% in June, according to projections released on Friday and reported by Público. For 2027 it expects 1.8%, below the Government's 2.1%. It sees a balanced budget in 2026 and 2027 and a contractionary fiscal policy in 2027, as energy and extreme-weather support ends and funds from the Recovery and Resilience Plan decline. Inflation is expected at 3.2% this year and 2.6% next.\n\nOn the dashboard, GDP grew 2.4% on a year earlier in the third quarter, and the budget balance over the last four quarters stands at 0.5% of GDP. Eurostat publishes third-quarter aggregates on Monday."
+   },
+   "series": [
+    "gdp_growth",
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "OCDE prevê saldo nulo em Portugal este ano e em 2027",
+     "url": "https://www.publico.pt/2026/12/04/economia/noticia/ocde-preve-saldo-nulo-portugal-ano-2027-2197283"
+    }
+   ]
+  },
+  {
+   "id": "centros-de-dados-investimento",
+   "title": {
+    "pt": "OCDE destaca os planos de centros de dados em Portugal",
+    "en": "OECD singles out Portugal's data-centre plans"
+   },
+   "body": {
+    "pt": "Portugal está entre os quatro países da Organização para a Cooperação e Desenvolvimento Económico (OCDE) com maiores planos de investimento em centros de dados face à dimensão da economia, a par da Finlândia, da Islândia e da Noruega, segundo o Economic Outlook citado pelo ECO. A OCDE espera que o investimento em Portugal cresça 5,7% este ano e abrande para 1,6% em 2027, com o fim do PRR. Mais de metade dos projectos planeados ainda está em fase de anúncio ou planeamento. O Banco de Portugal estima que o investimento no centro de dados de Sines seja quase todo importado.\n\nNo painel, o investimento cresceu 4,5% em termos homólogos no terceiro trimestre, depois de 7% no segundo, e a taxa de investimento ficou em 21,9% do PIB.",
+    "en": "Portugal is among the four countries of the Organisation for Economic Co-operation and Development (OECD) with the largest data-centre investment plans relative to the size of their economies, alongside Finland, Iceland and Norway, according to the Economic Outlook as reported by ECO. The OECD expects investment in Portugal to grow 5.7% this year and slow to 1.6% in 2027 as the recovery plan ends. More than half of planned projects are still at the announcement or planning stage. Banco de Portugal estimates that the investment in the Sines data centre is almost entirely imported.\n\nOn the dashboard, investment grew 4.5% on a year earlier in the third quarter, after 7% in the second, and the investment rate stood at 21.9% of GDP."
+   },
+   "series": [
+    "investment_yoy",
+    "investment_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Portugal entre os quatro países da OCDE que mais apostam em centros de dados",
+     "url": "https://eco.sapo.pt/2026/12/04/portugal-entre-os-quatro-paises-da-ocde-que-mais-apostam-em-centros-de-dados/"
+    }
+   ]
+  },
+  {
+   "id": "oe2027-presidente-utao",
+   "title": {
+    "pt": "Orçamento para 2027 aguarda o Presidente; UTAO só avalia alterações em Junho",
+    "en": "2027 budget awaits the President; UTAO to assess amendments by June"
+   },
+   "body": {
+    "pt": "O Orçamento do Estado para 2027, aprovado pelo Parlamento, aguarda envio para Belém. O Presidente da República, António José Seguro, disse na sexta-feira que decidirá quando receber o decreto e que a apreciação dependerá do conteúdo. A Unidade Técnica de Apoio Orçamental (UTAO) do Parlamento identificou 370 propostas de alteração a avaliar e prevê entregar o relatório final sobre o seu impacto a 2 de Junho de 2027, segundo o ECO. O Governo estima, após as alterações, um défice de 0,2% do PIB no próximo ano.\n\nNo painel, as contas públicas na óptica de caixa registavam um excedente acumulado de 4401 milhões de euros até Outubro.",
+    "en": "The 2027 State Budget, approved by Parliament, is waiting to be sent to the President. President António José Seguro said on Friday that he will decide once he receives the decree and that his assessment will depend on its content. Parliament's Budget Technical Support Unit (UTAO) has identified 370 amendment proposals to assess and expects to deliver its final report on their impact on 2 June 2027, according to ECO. After the amendments, the Government expects a deficit of 0.2% of GDP next year.\n\nOn the dashboard, the cash-basis public accounts showed a cumulative surplus of €4401 million to October."
+   },
+   "series": [
+    "gg_budget_ytd"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Seguro aguarda envio do OE pelo Parlamento para \"tomar uma decisão\"",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-aguarda-envio-do-oe-pelo-parlamento-para-tomar-uma-decisao"
+    },
+    {
+     "publisher": "ECO",
+     "title": "OE2027. UTAO prevê só ter em junho avaliação de impacto de todas as alterações",
+     "url": "https://eco.sapo.pt/2026/12/04/oe2027-utao-preve-so-ter-em-junho-avaliacao-de-impacto-de-todas-as-propostas-de-alteracao/"
+    }
+   ]
+  },
+  {
+   "id": "desconto-isp",
+   "title": {
+    "pt": "Desconto no ISP sobe na próxima semana",
+    "en": "Fuel-tax discount rises next week"
+   },
+   "body": {
+    "pt": "O Governo aumentou o desconto no imposto sobre os produtos petrolíferos (ISP) em 0,4 cêntimos por litro no gasóleo e 0,7 na gasolina a partir da próxima semana, segundo o Jornal de Negócios. O desconto compensa a receita adicional de IVA causada pela subida dos preços e é revisto às sextas-feiras, comparando os preços com os da semana de 2 a 6 de Março. A ministra do Ambiente e Energia, Maria da Graça Carvalho, alertou que alterações aprovadas no Orçamento para 2027 podem obrigar a aprovação parlamentar, tornando o processo mais lento.\n\nNo painel, o gasóleo custava 1,986 euros por litro a 30 de Novembro, contra 2,04 uma semana antes.",
+    "en": "The Government has raised the discount on the tax on petroleum products (ISP) by 0.4 cents a litre for diesel and 0.7 for petrol from next week, according to Jornal de Negócios. The discount offsets the extra VAT revenue caused by higher prices and is reviewed on Fridays, comparing prices with those of the week of 2 to 6 March. The Minister for the Environment and Energy, Maria da Graça Carvalho, warned that amendments approved in the 2027 budget may require parliamentary approval, making the process slower.\n\nOn the dashboard, diesel cost €1.986 a litre on 30 November, against €2.04 a week earlier."
+   },
+   "series": [
+    "diesel"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Desconto do ISP sobe 0,4 cêntimos no gasóleo e 0,7 na gasolina",
+     "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/desconto-do-isp-sobe-0-4-centimos-no-gasoleo-e-0-7-na-gasolina"
+    }
+   ]
+  }
+ ]
+}
