@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-05T06:58:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo avalia imóveis ferroviários inactivos para novas utilizações e habitação",
+   "url": "https://www.publico.pt/2026/12/05/economia/noticia/governo-avalia-imoveis-ferroviarios-inactivos-novas-utilizacoes-habitacao-2195266"
+  },
+  {
    "date": "2026-12-05T06:08:00Z",
    "source": "Público",
    "kind": "press",
@@ -135,14 +143,6 @@
    "lang": "pt",
    "title": "OCDE prevê saldo nulo em Portugal este ano e em 2027",
    "url": "https://www.publico.pt/2026/12/04/economia/noticia/ocde-preve-saldo-nulo-portugal-ano-2027-2197283"
-  },
-  {
-   "date": "2026-12-04T17:00:50Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Com acordo Mercosul-UE, exportações do Brasil crescem mais para Europa que para China",
-   "url": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/acordo-mercosulue-exportacoes-brasil-crescem-europa-china-2197262"
   },
   {
    "date": "2026-12-04T16:45:21Z",
@@ -373,8 +373,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
