@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-06T00:01:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A Armadilha da IA",
+   "url": "https://observador.pt/opiniao/a-armadilha-da-ia/"
+  },
+  {
    "date": "2026-12-05T21:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -57,14 +65,6 @@
    "url": "https://observador.pt/especiais/donos-de-predio-ocupado-por-movimento-okupar-abril-ja-apresentaram-queixa-a-psp/"
   },
   {
-   "date": "2026-12-05T14:50:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Breve história do patrimonialismo, dos caciques a Trump",
-   "url": "https://observador.pt/especiais/quando-o-poder-politico-e-o-dinheiro-dormem-na-mesma-cama-breve-historia-do-patrimonialismo-dos-primeiros-caciques-a-donald-trump/"
-  },
-  {
    "date": "2026-12-05T13:53:59Z",
    "source": "Público",
    "kind": "press",
@@ -79,14 +79,6 @@
    "lang": "pt",
    "title": "“Presidente da Argentina é desequilibrado e faz palhaçada”, diz embaixador brasileiro",
    "url": "https://www.publico.pt/2026/12/05/publico-brasil/noticia/presidente-argentina-desequilibrado-faz-palhacada-embaixador-brasileiro-2197343"
-  },
-  {
-   "date": "2026-12-05T12:03:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Comer só bens locais levaria a colapso alimentar de muitos",
-   "url": "https://observador.pt/especiais/ben-chu-comer-apenas-produtos-locais-significaria-um-colapso-no-consumo-alimentar-de-uma-grande-proporcao-de-pessoas/"
   },
   {
    "date": "2026-12-05T11:41:37Z",
