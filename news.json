@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-06T12:18:20Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PS acusa Governo PSD de viver \"noutro mundo\" e pede medidas para rendimentos mais baixos",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ps-acusa-governo-psd-de-viver-noutro-mundo-e-pede-medidas-para-rendimentos-mais-baixos"
+  },
+  {
+   "date": "2026-12-06T12:13:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo \"disponível para ideias de contingência\", mas \"sem ser o Montijo\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/governo-disponivel-para-ideias-de-contingencia-mas-sem-ser-o-montijo"
+  },
+  {
    "date": "2026-12-06T11:12:37Z",
    "source": "Expresso",
    "kind": "press",
@@ -73,36 +89,12 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2490/"
   },
   {
-   "date": "2026-12-06T00:01:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A Armadilha da IA",
-   "url": "https://observador.pt/opiniao/a-armadilha-da-ia/"
-  },
-  {
    "date": "2026-12-05T21:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "\"Portugal pode ter uma posição de charneira\" nos centros de dados",
    "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/promo-cc-21h-portugal-pode-ter-uma-posicao-de-charneira-nos-centros-de-dados"
-  },
-  {
-   "date": "2026-12-05T20:31:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Microcubo de antigo engenheiro da Bosch emprega 40 pessoas com imaginação musical",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/microcubo-de-antigo-engenheiro-da-bosch-emprega-40-pessoas-com-imaginacao-musical"
-  },
-  {
-   "date": "2026-12-05T19:54:01Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Esperamos que a nova Estratégia do Turismo ataque algumas dores\", pede Rita Marques",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/esperamos-que-a-nova-estrategia-do-turismo-ataque-algumas-dores-pede-rita-marques"
   },
   {
    "date": "2026-12-05T13:53:59Z",
@@ -185,22 +177,6 @@
    "url": "https://eco.sapo.pt/2026/12/04/portugal-entre-os-quatro-paises-da-ocde-que-mais-apostam-em-centros-de-dados/"
   },
   {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Museus com 18,0 milhões de visitantes, dos quais 8,3 milhões visitantes estrangeiros",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296786&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "18 million visitors in museums, of which 8.3 million foreign visitors",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956855&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-04T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -225,76 +201,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção Industrial diminuiu 2,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -377,22 +289,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -425,5 +321,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-18112026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
+  }
+ ]
 }

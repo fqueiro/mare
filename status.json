@@ -10,7 +10,7 @@
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "bankruptcies": {
@@ -30,7 +30,7 @@
   "last_period": "2026-09",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:15:36Z"
  },
  "births_12m": {
@@ -81,7 +81,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
+  "since": "2026-12-06T12:22:00Z"
  },
  "cohesion_paid": {
   "changed_at": "2026-12-04T09:13:53Z",
@@ -121,7 +123,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:10:53Z"
  },
  "core_hicp": {
@@ -170,35 +172,35 @@
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:12Z"
  },
  "cpi_core": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:12Z"
  },
  "cpi_energy": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:13Z"
  },
  "cpi_food_unprocessed": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:13Z"
  },
  "cpi_services": {
   "last_period": "2026-10",
   "due": "2026-12-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:13Z"
  },
  "crimes_registered": {
@@ -232,23 +234,23 @@
   "state": "ok"
  },
  "direct_awards": {
-  "changed_at": "2026-11-30T09:42:32Z",
-  "last_period": "2026-10",
-  "due": "2026-12-15",
+  "changed_at": "2026-12-06T12:22:38Z",
+  "last_period": "2026-11",
+  "due": "2027-01-15",
   "state": "ok"
  },
  "dwelling_permits": {
   "last_period": "2026-09",
   "due": "2027-02-16",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "early_leavers": {
@@ -261,7 +263,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:09Z"
  },
  "ecb_dfr": {
@@ -365,7 +367,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:08Z"
  },
  "employment_expectations": {
@@ -408,7 +410,9 @@
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.U2.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
+  "since": "2026-12-06T12:25:20Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
@@ -444,7 +448,9 @@
   "changed_at": "2026-11-30T14:07:16Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
+  "since": "2026-12-06T12:21:54Z"
  },
  "gdp_nominal_q": {
   "changed_at": "2026-12-02T21:07:05Z",
@@ -491,13 +497,15 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
+  "since": "2026-12-06T12:19:48Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:13:13Z"
  },
  "gg_budget_balance": {
@@ -529,7 +537,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:13:18Z"
  },
  "gini": {
@@ -612,21 +620,21 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:44Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "hpi_vs_earnings": {
@@ -658,7 +666,7 @@
   "last_period": "2026-10",
   "due": "2027-01-09",
   "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:04Z"
  },
  "labour_share": {
@@ -847,14 +855,14 @@
   "last_period": "2026-10",
   "due": "2026-12-25",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:13Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:13Z"
  },
  "productivity_ea": {
@@ -933,14 +941,14 @@
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:45Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:04Z"
  },
  "road_deaths": {
@@ -962,9 +970,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-05T12:17:17Z",
-  "last_period": "2026-12-05",
-  "due": "2026-12-13",
+  "changed_at": "2026-12-06T12:22:15Z",
+  "last_period": "2026-12-06",
+  "due": "2026-12-14",
   "state": "ok"
  },
  "sns_arrears": {
@@ -1044,7 +1052,7 @@
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:07Z"
  },
  "tourism_nonres_share": {
@@ -1058,7 +1066,7 @@
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:07Z"
  },
  "unemployment": {
@@ -1066,7 +1074,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:07Z"
  },
  "unemployment_eu": {
@@ -1080,7 +1088,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011889&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>)",
   "since": "2026-12-06T12:12:08Z"
  },
  "unmet_medical": {
