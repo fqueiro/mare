@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-06T06:58:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "João Faria: “A ambição sem contrapesos é uma escola de crime”",
+   "url": "https://www.publico.pt/2026/12/06/economia/entrevista/joao-faria-ambicao-contrapesos-escola-crime-2192040"
+  },
+  {
+   "date": "2026-12-06T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Crise da habitação: que respostas estão a ser dadas noutros países europeus?",
+   "url": "https://www.publico.pt/2026/12/06/economia/noticia/respostas-deram-paises-crise-habitacao-efeitos-2197296"
+  },
+  {
    "date": "2026-12-06T00:16:04Z",
    "source": "Observador",
    "kind": "press",
@@ -103,22 +119,6 @@
    "lang": "pt",
    "title": "Reservas de fim de ano no Algarve ainda não dispararam. Região prevê ocupação de 75%",
    "url": "https://eco.sapo.pt/2026/12/05/reservas-de-fim-de-ano-no-algarve-ainda-nao-dispararam-regiao-preve-ocupacao-de-75/"
-  },
-  {
-   "date": "2026-12-05T08:01:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dupla gaúcha aposta em receita de hambúrguer feito na lenha no Lumiar",
-   "url": "https://www.publico.pt/2026/12/05/publico-brasil/noticia/dupla-gaucha-aposta-receita-hamburguer-lenha-lumiar-2197251"
-  },
-  {
-   "date": "2026-12-05T06:58:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo avalia imóveis ferroviários inactivos para novas utilizações e habitação",
-   "url": "https://www.publico.pt/2026/12/05/economia/noticia/governo-avalia-imoveis-ferroviarios-inactivos-novas-utilizacoes-habitacao-2195266"
   },
   {
    "date": "2026-12-04T22:01:20Z",
@@ -373,8 +373,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-11-30T11:00:00Z",
