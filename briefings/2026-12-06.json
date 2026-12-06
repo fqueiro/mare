@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T12:09:31+00:00",
+ "lead": {
+  "pt": {
+   "head": "Taxa reduzida de IRS sobre rendas moderadas fica envolta em dúvida",
+   "dek": "Contabilistas e juristas lêem no Orçamento para 2027 o fim da taxa que o Governo diz manter. Pedem à Autoridade Tributária que esclareça. As rendas sobem 9,4% num ano."
+  },
+  "en": {
+   "head": "Doubt over the reduced income-tax rate on moderate rents",
+   "dek": "Accountants and lawyers read the 2027 budget as ending a rate the Government says it will keep, and ask the tax authority to clarify. Rents are up 9.4% on a year earlier."
+  },
+  "series": [
+   "rent"
+  ]
+ },
+ "topics": [
+  {
+   "id": "irs-rendas-moderadas",
+   "title": {
+    "pt": "Fim da taxa de IRS de 10% sobre rendas moderadas em dúvida",
+    "en": "Doubt over the end of the 10% income-tax rate on moderate rents"
+   },
+   "body": {
+    "pt": "O Orçamento do Estado para 2027, tal como aprovado na especialidade, revoga a taxa de IRS de 10% sobre rendas moderadas, face à taxa geral de 25%. O primeiro-ministro, Luís Montenegro, disse a 25 de Novembro que a taxa se mantém, porque o Governo não aplicará o IVA zero a que a revogação foi associada. Segundo o Público, contabilistas e juristas entendem que a revogação produz efeitos de forma autónoma. A bastonária da Ordem dos Contabilistas Certificados, Paula Franco, pede à Autoridade Tributária uma orientação pública.\n\nNo painel, a renda mediana dos novos contratos era de 9,76 euros por metro quadrado no segundo trimestre, mais 9,4% do que um ano antes. A posição da Autoridade Tributária é o que falta conhecer.",
+    "en": "The 2027 State Budget, as approved in committee, repeals the 10% income-tax rate on moderate rents, against a standard rate of 25%. The Prime Minister, Luís Montenegro, said on 25 November that the rate stays, because the Government will not apply the zero VAT rate to which the repeal was tied. According to Público, accountants and lawyers argue the repeal takes effect on its own. Paula Franco, head of the Ordem dos Contabilistas Certificados, the chartered accountants' body, asks the tax authority for public guidance.\n\nOn the dashboard, the median rent on new leases was 9.76 euros per square metre in the second quarter, up 9.4% on a year earlier. The tax authority's position is still awaited."
+   },
+   "series": [
+    "rent"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento à AT",
+     "url": "https://www.publico.pt/2026/12/05/economia/noticia/contabilistas-entendem-irs-10-rendas-acaba-pedem-esclarecimento-at-2197340"
+    }
+   ]
+  },
+  {
+   "id": "turismo-estrategia-2035",
+   "title": {
+    "pt": "Estratégia do Turismo 2035 aprovada; Algarve espera fim de ano estável",
+    "en": "Tourism Strategy 2035 approved; the Algarve expects a steady year-end"
+   },
+   "body": {
+    "pt": "O Conselho de Ministros aprovou a 3 de Dezembro a Estratégia do Turismo 2035, que sucede à de 2027. Segundo o DN, o ministro da Economia, Castro Almeida, deverá apresentá-la nos próximos dias. No congresso da APAVT, a antiga secretária de Estado do Turismo Rita Marques disse que o sector está num planalto e que a produtividade real caiu 6,1%. No Algarve, a associação hoteleira AHETA prevê uma ocupação de até 75% na passagem de ano, com reservas ao nível de 2025, segundo o ECO.\n\nNo painel, as dormidas de Outubro subiram 3,3% face a um ano antes, e as de não residentes 1,3%.",
+    "en": "The Council of Ministers approved the Tourism Strategy 2035, successor to the 2027 strategy, on 3 December. According to DN, the Economy Minister, Castro Almeida, is due to present it in the coming days. At the APAVT travel agents' congress, former tourism secretary of state Rita Marques said the sector is on a plateau and that real productivity fell 6.1%. In the Algarve, the hotel association AHETA expects year-end occupancy of up to 75%, with bookings at 2025 levels, according to ECO.\n\nOn the dashboard, overnight stays in October were up 3.3% on a year earlier, and those by non-residents 1.3%."
+   },
+   "series": [
+    "tourism_stays",
+    "tourism_nonres"
+   ],
+   "sources": [
+    {
+     "publisher": "Diário de Notícias",
+     "title": "Conselho de Ministros: Governo assegura financiamento do PT 2030 para projetos que saíram do PRR",
+     "url": "https://www.dn.pt/política/conselho-de-ministros-governo-assegura-financiamento-do-pt-2030-para-projetos-que-saram-do-prr"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "\"Esperamos que a nova Estratégia do Turismo ataque algumas dores\", pede Rita Marques",
+     "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/esperamos-que-a-nova-estrategia-do-turismo-ataque-algumas-dores-pede-rita-marques"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Reservas de fim de ano no Algarve ainda não dispararam. Região prevê ocupação de 75%",
+     "url": "https://eco.sapo.pt/2026/12/05/reservas-de-fim-de-ano-no-algarve-ainda-nao-dispararam-regiao-preve-ocupacao-de-75/"
+    }
+   ]
+  },
+  {
+   "id": "inflacao-novembro",
+   "title": {
+    "pt": "Inflação abranda em Novembro; dados definitivos a 14 de Dezembro",
+    "en": "Inflation eases in November; final figures on 14 December"
+   },
+   "body": {
+    "pt": "Segundo a estimativa rápida do INE, a inflação homóloga medida pelo IPC terá descido para 3,4% em Novembro, com a energia a abrandar para 14,3%. A inflação subjacente terá sido de 2,4%. No painel, o índice harmonizado desceu de 3,9% em Outubro para 3,4%, e a sua componente subjacente de 3,1% para 2,5%. Segundo o Eurostat, a inflação na área do euro terá sido de 3,7%, abaixo dos 4,0% de Outubro.\n\nO INE publica os dados definitivos a 14 de Dezembro e o Eurostat o índice harmonizado final a 17 de Dezembro.",
+    "en": "According to INE's flash estimate, consumer price inflation eased to 3.4% in November, with energy slowing to 14.3%. Core inflation is put at 2.4%. On the dashboard, harmonised inflation fell from 3.9% in October to 3.4%, and its core measure from 3.1% to 2.5%. According to Eurostat, euro-area inflation was 3.7%, down from 4.0% in October.\n\nINE publishes the final figures on 14 December, and Eurostat the final harmonised index on 17 December."
+   },
+   "series": [
+    "hicp",
+    "core_hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Taxa de variação homóloga do IPC terá diminuído para 3,4%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770569309&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "Eurostat",
+     "title": "Euro area annual inflation down to 3.7%",
+     "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
+    }
+   ]
+  }
+ ]
+}
