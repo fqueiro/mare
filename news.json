@@ -325,14 +325,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
    "title": "INE launches podcast to give a voice to official statistics",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
   },
@@ -343,6 +335,14 @@
    "lang": "en",
    "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Index change rate was -2.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
