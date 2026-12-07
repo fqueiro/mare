@@ -192,9 +192,9 @@
   "state": "ok"
  },
  "de10y": {
-  "changed_at": "2026-12-04T12:16:48Z",
-  "last_period": "2026-12-04",
-  "due": "2026-12-13",
+  "changed_at": "2026-12-07T12:17:20Z",
+  "last_period": "2026-12-07",
+  "due": "2026-12-16",
   "state": "ok"
  },
  "dei": {
@@ -384,7 +384,9 @@
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.ES.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
+  "since": "2026-12-07T12:20:23Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
@@ -405,13 +407,13 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-12-06T12:12:42Z",
-  "last_period": "2026-12-05",
-  "due": "2026-12-14",
+  "changed_at": "2026-12-07T12:16:23Z",
+  "last_period": "2026-12-06",
+  "due": "2026-12-15",
   "state": "ok"
  },
  "gdp_growth": {
-  "changed_at": "2026-12-03T22:05:48Z",
+  "changed_at": "2026-12-07T12:09:02Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -435,7 +437,7 @@
   "state": "ok"
  },
  "gdp_pps_demo": {
-  "changed_at": "2026-11-29T16:39:14Z",
+  "changed_at": "2026-12-07T12:18:46Z",
   "last_period": "2024",
   "due": "2027-08-23",
   "state": "ok"
@@ -447,7 +449,7 @@
   "state": "ok"
  },
  "gdp_pps_na": {
-  "changed_at": "2026-11-29T17:01:48Z",
+  "changed_at": "2026-12-07T12:18:48Z",
   "last_period": "2024",
   "due": "2027-08-23",
   "state": "ok"
@@ -459,7 +461,7 @@
   "state": "ok"
  },
  "gdp_qoq_eu": {
-  "changed_at": "2026-12-03T22:05:40Z",
+  "changed_at": "2026-12-07T12:08:54Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -545,7 +547,7 @@
   "state": "ok"
  },
  "hours_wa": {
-  "changed_at": "2026-11-29T16:39:12Z",
+  "changed_at": "2026-12-07T12:18:43Z",
   "last_period": "2025",
   "due": "2027-07-19",
   "state": "ok"
@@ -608,13 +610,13 @@
   "state": "ok"
  },
  "investment_rate": {
-  "changed_at": "2026-12-04T12:06:48Z",
+  "changed_at": "2026-12-07T12:09:00Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
   "state": "ok"
  },
  "investment_yoy": {
-  "changed_at": "2026-12-04T12:06:42Z",
+  "changed_at": "2026-12-07T12:08:55Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
   "state": "ok"
@@ -626,7 +628,7 @@
   "state": "ok"
  },
  "labour_share": {
-  "changed_at": "2026-12-02T07:19:32Z",
+  "changed_at": "2026-12-07T12:22:46Z",
   "last_period": "2025",
   "due": "2027-04-30",
   "state": "ok"
@@ -824,13 +826,13 @@
   "state": "ok"
  },
  "productivity_hour": {
-  "changed_at": "2026-12-02T07:16:58Z",
+  "changed_at": "2026-12-07T12:18:37Z",
   "last_period": "2025",
   "due": "2027-07-19",
   "state": "ok"
  },
  "productivity_yoy": {
-  "changed_at": "2026-12-04T12:17:49Z",
+  "changed_at": "2026-12-07T12:18:50Z",
   "last_period": "2026-Q3",
   "due": "2027-04-10",
   "state": "ok"

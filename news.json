@@ -1,36 +1,180 @@
 {
  "items": [
   {
+   "date": "2026-12-07T12:13:01Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo aperta metas de renováveis nos combustíveis e na indústria",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/governo-aperta-metas-de-renovaveis-nos-combustiveis-e-na-industria"
+  },
+  {
+   "date": "2026-12-07T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Entrevista na íntegra a Luís Pedro Duarte, Presidente da Portugal DC",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/entrevista-na-integra-a-luis-pedro-duarte-presidente-da-portugal-dc"
+  },
+  {
+   "date": "2026-12-07T11:57:33Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metros e barcos da região de Lisboa perderam passageiros nos meses do verão",
+   "url": "https://eco.sapo.pt/2026/12/07/metros-e-barcos-da-regiao-de-lisboa-perderam-passageiros-nos-meses-do-verao/"
+  },
+  {
+   "date": "2026-12-07T11:45:47Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Passageiros aumentam nos comboios e aeroportos, mas no metropolitano já caem há um ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/passageiros-aumentam-nos-comboios-e-aeroportos-mas-no-metropolitano-ja-caem-ha-um-ano"
+  },
+  {
+   "date": "2026-12-07T11:39:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "REN vai testar algoritmo para reduzir custos de gestão da rede elétrica",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/ren-vai-testar-algoritmo-para-reduzir-custos-de-gestao-da-rede-eletrica"
+  },
+  {
+   "date": "2026-12-07T11:05:50Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metsola candidata-se a terceiro mandato na presidência do Parlamento Europeu",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/metsola-candidata-se-a-terceiro-mandato-na-presidencia-do-parlamento-europeu"
+  },
+  {
+   "date": "2026-12-07T11:02:46Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Já fecharam este ano quase 12 mil empresas em Portugal",
+   "url": "https://eco.sapo.pt/2026/12/07/ja-fecharam-este-ano-quase-12-mil-empresas-em-portugal/"
+  },
+  {
+   "date": "2026-12-07T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Transporte de passageiros aumentou por comboio e por via aérea e diminuiu por metropolitano e por via fluvial",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770293262&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-07T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Passenger transport increased by heavy rail and air and decreased by metro and inland waterways",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770627780&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-07T10:56:34Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Morreu Filipe Pinhal, que viu uma “teia urdida” em 2007 para tentar conquistar o BCP",
+   "url": "https://www.publico.pt/2026/12/07/economia/noticia/morreu-filipe-pinhal-viu-teia-urdida-2007-tentar-conquistar-bcp-2197450"
+  },
+  {
+   "date": "2026-12-07T10:54:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "TAP. Nogueira Leite: \"O Governo tem de dar mais explicações\"",
+   "url": "https://observador.pt/programas/resposta-pronta/tap-nogueira-leite-o-governo-tem-de-dar-mais-explicacoes/"
+  },
+  {
+   "date": "2026-12-07T10:52:25Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas muda regras das fusões a partir de 2027 para facilitar crescimento das empresas",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bruxelas-muda-regras-das-fusoes-a-partir-de-2027-para-facilitar-crescimento-das-empresas"
+  },
+  {
+   "date": "2026-12-07T10:45:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venda TAP. PCP: \"O Governo há muito que quer vender 100%\"",
+   "url": "https://observador.pt/programas/resposta-pronta/venda-tap-pcp-o-governo-ha-muito-que-quer-vender-100/"
+  },
+  {
+   "date": "2026-12-07T10:40:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venda 100% TAP. Livre \"Tudo isto tem de ser esclarecido\"",
+   "url": "https://observador.pt/programas/resposta-pronta/venda-100-tap-livre-tudo-isto-tem-de-ser-esclarecido/"
+  },
+  {
+   "date": "2026-12-07T10:34:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eurostat confirma crescimento de 0,4% no PIB da Zona Euro no terceiro trimestre",
+   "url": "https://eco.sapo.pt/2026/12/07/eurostat-confirma-crescimento-de-04-no-pib-da-zona-euro-no-terceiro-trimestre/"
+  },
+  {
+   "date": "2026-12-07T10:16:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10h. Venda TAP. Livre ameaça chamar Pinto Luz ao Parlamento",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2548/"
+  },
+  {
+   "date": "2026-12-07T10:09:05Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pilotos da Portugália defendem privatização total da TAP",
+   "url": "https://observador.pt/2026/12/07/tap-pilotos-da-portugalia-airlines-dizem-que-privatizacao-total-ja-e-opcao-acertada/"
+  },
+  {
+   "date": "2026-12-07T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Services production up by 0.2% in both the euro area and the EU",
+   "url": "https://ec.europa.eu/eurostat/product?code=4-07122026-bp"
+  },
+  {
+   "date": "2026-12-07T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "GDP up by 0.4% and employment stable in the euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+  },
+  {
+   "date": "2026-12-07T09:49:05Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "LG suspende produção mundial após ciberataque",
+   "url": "https://observador.pt/2026/12/07/lg-energy-solution-suspende-producao-a-escala-global-apos-detetar-ciberataque/"
+  },
+  {
+   "date": "2026-12-07T09:26:12Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Encomendas à indústria alemã contrariam expectativas e recuam em outubro",
+   "url": "https://eco.sapo.pt/2026/12/07/encomendas-a-industria-alema-contrariam-expectativas-e-recuam-em-outubro/"
+  },
+  {
    "date": "2026-12-07T08:09:05Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Mais de 17 mil estrangeiros deixam de descontar para a Segurança Social num só mês",
    "url": "https://eco.sapo.pt/2026/12/07/mais-de-17-mil-estrangeiros-deixam-de-descontar-para-a-seguranca-social-num-so-mes/"
-  },
-  {
-   "date": "2026-12-07T08:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Crise à vista? Navios de transporte de combustíveis estão a preferir petróleo",
-   "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/aida-crise-a-vista-navios-de-transporte-de-combustiveis-estao-a-preferir-petroleo"
-  },
-  {
-   "date": "2026-12-07T07:55:34Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Venda da TAP já não tem opositores?",
-   "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/venda-da-tap-ja-nao-tem-opositores/"
-  },
-  {
-   "date": "2026-12-07T07:50:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ásia fecha em queda com crise na Nvidia a alimentar dúvidas sobre a IA",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-queda-com-crise-na-nvidia-a-alimentar-duvidas-sobre-a-ia"
   },
   {
    "date": "2026-12-07T07:48:26Z",
@@ -41,100 +185,12 @@
    "url": "https://eco.sapo.pt/2026/12/07/doacoes-de-casas-a-filhos-ficam-isentas-de-imposto-a-partir-dos-60-anos/"
   },
   {
-   "date": "2026-12-07T07:44:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street inicia negociações noturnas",
-   "url": "https://observador.pt/2026/12/07/wall-street-inicia-negociacoes-noturnas-com-ligeiras-variacoes-entre-tecnologicas/"
-  },
-  {
-   "date": "2026-12-07T07:40:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China tem mais de metade da capacidade eólica marítima",
-   "url": "https://observador.pt/2026/12/07/china-concentra-mais-de-metade-da-capacidade-eolica-maritima-mundial/"
-  },
-  {
-   "date": "2026-12-07T07:16:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "7h. Venda da TAP a 100%. Oposição exige esclarecimentos",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2586/"
-  },
-  {
-   "date": "2026-12-07T07:16:16Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vendas de microcarros crescem 47% em cinco anos e cartas duplicam",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/vendas-de-microcarros-crescem-47-em-cinco-anos-e-cartas-duplicam"
-  },
-  {
-   "date": "2026-12-07T07:14:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 7 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/07/o-dia-em-direto-nos-mercados-e-na-economia-7-de-dezembro-2/"
-  },
-  {
-   "date": "2026-12-07T07:08:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS considera \"incompreensíveis\" declarações sobre a TAP",
-   "url": "https://observador.pt/liveblogs/ps-considera-incompreensiveis-as-declaracoes-sobre-o-avanco-ja-da-privatizacao-de-totalidade-da-tap/"
-  },
-  {
-   "date": "2026-12-07T07:03:07Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Moçambique colocou mais 56 milhões de euros em troca de Obrigações do Tesouro",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/mocambique-colocou-mais-56-milhoes-de-euros-em-troca-de-obrigacoes-do-tesouro"
-  },
-  {
-   "date": "2026-12-07T07:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Stadler quer adiar entrega à CP dos novos comboios para o verão",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/stadler-quer-adiar-entrega-a-cp-dos-novos-comboios-para-o-verao"
-  },
-  {
-   "date": "2026-12-07T06:58:58Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hernández de Cos ouvido hoje pelos eurodeputados na 'corrida' à presidência do BCE",
-   "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/hernandez-de-cos-ouvido-hoje-pelos-eurodeputados-na-corrida-a-presidencia-do-bce"
-  },
-  {
-   "date": "2026-12-07T06:42:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Contas do Governo na TAP precisam de uma Lufthansa a voar em bolsa",
-   "url": "https://eco.sapo.pt/especiais/contas-do-governo-na-tap-precisam-de-uma-lufthansa-a-voar-em-bolsa/"
-  },
-  {
    "date": "2026-12-07T06:06:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Seis escolas portuguesas no top 100 das melhores escolas de Gestão da Europa",
    "url": "https://www.publico.pt/2026/12/07/sociedade/noticia/seis-escolas-portuguesas-top-100-melhores-escolas-gestao-europa-2197400"
-  },
-  {
-   "date": "2026-12-07T06:03:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sobre ouvir demasiados podcasts e o preço do café",
-   "url": "https://observador.pt/programas/terapia-de-casal/sobre-ouvir-demasiados-podcasts-e-o-preco-do-cafe/"
   },
   {
    "date": "2026-12-07T06:00:00Z",
@@ -153,14 +209,6 @@
    "url": "https://www.publico.pt/2026/12/07/economia/noticia/20-empresas-querem-trabalhadores-despedidos-ecco-2197394"
   },
   {
-   "date": "2026-12-06T19:28:01Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ECO da Semana: Fed, inflação nos EUA e Hernández de Cos ouvido em Bruxelas",
-   "url": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
-  },
-  {
    "date": "2026-12-06T16:20:00Z",
    "source": "Público",
    "kind": "press",
@@ -177,28 +225,12 @@
    "url": "https://www.publico.pt/2026/12/06/economia/noticia/tap-governo-contexto-mudou-privatizar-ja-100-companhia-2197406"
   },
   {
-   "date": "2026-12-06T12:54:37Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo aposta no aeroporto de Alcochete em 2035",
-   "url": "https://eco.sapo.pt/2026/12/06/governo-aposta-no-aeroporto-de-alcochete-em-2035/"
-  },
-  {
    "date": "2026-12-06T11:12:37Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Dois gigantes, a OpenAI e a Anthropic, antecipam novas reformas para reforçar segurança até junho de 2027",
    "url": "https://expresso.pt/economia/2026-12-06-dois-gigantes-a-openai-e-a-anthropic-antecipam-novas-reformas-para-reforcar-seguranca-ate-junho-de-2027-b77ad214"
-  },
-  {
-   "date": "2026-12-06T08:08:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Combustíveis rodoviários vão ter de ser 28% renováveis em 2030",
-   "url": "https://www.publico.pt/2026/12/06/azul/noticia/combustiveis-rodoviarios-vao-28-renovaveis-2030-2197208"
   },
   {
    "date": "2026-12-04T11:00:00Z",
@@ -393,22 +425,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "A taxa de desemprego situou-se em 5,7% e a taxa de subutilização do trabalho em 9,7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The unemployment rate stood at 5.7% and the labour underutilisation rate at 9.7%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771725311&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-11-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -423,22 +439,6 @@
    "lang": "en",
    "title": "Direct investment: statistical press release – September 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-19T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Production in construction up by 0.1% in the euro area and down by 0.5% in the EU",
-   "url": "https://ec.europa.eu/eurostat/product?code=4-19112026-ap"
-  },
-  {
-   "date": "2026-11-18T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Annual inflation up to 4.0% in the euro area",
-   "url": "https://ec.europa.eu/eurostat/product?code=2-18112026-ap"
   }
  ],
  "errors": []

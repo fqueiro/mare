@@ -2,22 +2,6 @@
  "items": [
   {
    "date": "2026-12-07",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Atividade dos Transportes (3.º Trimestre de 2026)",
-   "title_en": "Atividade dos Transportes (3.º Trimestre de 2026)"
-  },
-  {
-   "date": "2026-12-07",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Transport activities (3rd Quarter 2026)",
-   "title_en": "Transport activities (3rd Quarter 2026)"
-  },
-  {
-   "date": "2026-12-07",
    "time": "10:00",
    "source": "Eurostat",
    "title_pt": "GDP main aggregates and employment (Q3/2026)",
