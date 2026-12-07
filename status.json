@@ -384,7 +384,9 @@
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.IT.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
+  "since": "2026-12-07T00:29:27Z"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
@@ -1065,7 +1067,9 @@
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/DWA/Q.IT.S14._Z._Z.NWA.T10.PT.S.N?format=jsondata&startPeriod=2000-Q1",
+  "since": "2026-12-07T00:30:48Z"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",
