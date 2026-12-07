@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T12:14:48+00:00",
+ "lead": {
+  "pt": {
+   "head": "Mais de 17 mil estrangeiros deixam de descontar num só mês",
+   "dek": "Os contribuintes estrangeiros na Segurança Social caíram de Agosto para Setembro. Os especialistas apontam a nova lei de imigração e os atrasos nas autorizações de residência."
+  },
+  "en": {
+   "head": "Foreign contributors to Social Security fall in a single month",
+   "dek": "Foreign contributors to Social Security fell between August and September. Experts point to new immigration rules and delays in renewing residence permits."
+  },
+  "series": [
+   "employment",
+   "work_permits"
+  ]
+ },
+ "topics": [
+  {
+   "id": "foreign-contributors",
+   "title": {
+    "pt": "Mais de 17 mil estrangeiros deixam de descontar num só mês",
+    "en": "Foreign contributors to Social Security fall in a single month"
+   },
+   "body": {
+    "pt": "Em Setembro havia mais de 17 mil contribuintes estrangeiros a menos na Segurança Social do que em Agosto, uma quebra de 1,8%, segundo dados divulgados pelo Público. As contribuições recuaram 13,4 milhões de euros num mês, mas ficaram 37 milhões de euros acima de Setembro de 2025. Os especialistas ouvidos pelo jornal apontam a nova legislação de imigração e os atrasos na renovação de autorizações de residência.\n\nOs números do painel dão contexto. As autorizações de residência para trabalho chegaram a 21,1 por mil habitantes em 2025, e o emprego desceu para 5321,2 mil pessoas em Outubro. O Eurostat estimou hoje que o emprego em Portugal variou −0,2% em cadeia no terceiro trimestre.",
+    "en": "Social Security counted fewer foreign contributors in September than in August, a fall of 1.8%, according to figures published by Público. Contributions dropped by €13.4 million in the month but were €37 million above September 2025. Experts quoted by the paper point to new immigration rules and delays in renewing residence permits.\n\nThe dashboard's figures give context. Residence permits for work reached 21.1 per thousand residents in 2025, and employment eased to 5321.2 thousand in October. Eurostat estimated today that employment in Portugal changed by −0.2% on the quarter in the third quarter."
+   },
+   "series": [
+    "employment",
+    "work_permits"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Mais de 17 mil estrangeiros deixam de descontar para a Segurança Social num só mês",
+     "url": "https://eco.sapo.pt/2026/12/07/mais-de-17-mil-estrangeiros-deixam-de-descontar-para-a-seguranca-social-num-so-mes/"
+    },
+    {
+     "publisher": "CNN Portugal",
+     "title": "Contribuições de estrangeiros para a Segurança Social caem em mais de 13 milhões de euros num só mês",
+     "url": "https://cnnportugal.iol.pt/contribuicoes-seguranca-social/cidadaos-estrangeiros/contribuicoes-de-estrangeiros-para-a-seguranca-social-caem-em-mais-de-13-milhoes-de-euros-num-so-mes/20261207/6b165ec60cf294b9345ed05f"
+    },
+    {
+     "publisher": "Eurostat",
+     "title": "GDP up by 0.4% and employment stable in the euro area",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
+    }
+   ]
+  },
+  {
+   "id": "ecb-succession",
+   "title": {
+    "pt": "Hernández de Cos ouvido no Parlamento Europeu para presidir ao BCE",
+    "en": "Hernández de Cos questioned by MEPs on the ECB presidency"
+   },
+   "body": {
+    "pt": "O antigo governador do Banco de Espanha Pablo Hernández de Cos é ouvido esta tarde pela comissão de Assuntos Económicos e Monetários do Parlamento Europeu, depois de os líderes da zona euro o terem escolhido para suceder a Christine Lagarde. O parecer dos eurodeputados não é vinculativo e a decisão final cabe ao Conselho Europeu. Segundo o Jornal de Negócios, Lagarde deverá sair a 7 de Fevereiro de 2027. São também ouvidos Laurence Boone e Markus Brunnermeier, propostos para a Comissão Executiva.\n\nA taxa da facilidade de depósito do BCE está em 2,5%, e a Euribor a 12 meses teve uma média de 3,31% em Novembro, acima de Outubro. A inflação harmonizada da zona euro de Novembro sai a 17 de Dezembro.",
+    "en": "Pablo Hernández de Cos, a former governor of the Banco de España, appears this afternoon before the European Parliament's Economic and Monetary Affairs Committee, after euro-area leaders chose him to succeed Christine Lagarde. The MEPs' opinion is not binding and the European Council takes the final decision. According to Jornal de Negócios, Lagarde is expected to leave on 7 February 2027. Laurence Boone and Markus Brunnermeier, nominated to the Executive Board, are also being heard.\n\nThe ECB deposit facility rate stands at 2.5%, and 12-month Euribor averaged 3.31% in November, up on October. Euro-area harmonised inflation for November is due on 17 December."
+   },
+   "series": [
+    "ecb_dfr",
+    "euribor_12m"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Hernández de Cos ouvido hoje pelos eurodeputados na corrida à presidência do BCE",
+     "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/hernandez-de-cos-ouvido-hoje-pelos-eurodeputados-na-corrida-a-presidencia-do-bce"
+    },
+    {
+     "publisher": "Parlamento Europeu",
+     "title": "ECON Committee: highlights",
+     "url": "https://www.europarl.europa.eu/committees/en/econ/home/highlights"
+    }
+   ]
+  },
+  {
+   "id": "tap-full-sale",
+   "title": {
+    "pt": "Governo quer vender já a totalidade da TAP",
+    "en": "Government wants to sell all of TAP now"
+   },
+   "body": {
+    "pt": "O secretário de Estado das Infra-estruturas e Habitação, Hugo Espírito Santo, defendeu no fim-de-semana que a privatização da totalidade da TAP avance já. Segundo o Público, que cita a Lusa, a Lufthansa apresentou uma proposta firme de 2552 milhões de euros por toda a companhia, depois da venda de 44,9%, que o governante disse ter corrido bem. PS, Livre e PCP pediram esclarecimentos.\n\nSegundo o ECO, o Governo apresentou em Outubro contas em que os contribuintes recuperariam os 3,2 mil milhões de euros injectados na empresa, mas parte desse valor depende de acções da Lufthansa e dos seus dividendos. Não há ainda um calendário formal para a decisão.",
+    "en": "Hugo Espírito Santo, Secretary of State for Infrastructure and Housing, argued over the weekend that the sale of all of TAP should go ahead now. According to Público, citing Lusa, Lufthansa has made a firm offer of 2552 million euros for the whole airline, after the sale of 44.9%, which he said had gone well. PS, Livre and PCP have asked for clarification.\n\nAccording to ECO, the Government presented accounts in October under which taxpayers would recover the 3.2 billion euros injected into the company, but part of that sum depends on Lufthansa shares and their dividends. There is no formal timetable yet for a decision."
+   },
+   "series": [
+    "gg_debt_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "TAP: Governo diz que contexto mudou e que se deve privatizar já 100% da companhia",
+     "url": "https://www.publico.pt/2026/12/06/economia/noticia/tap-governo-contexto-mudou-privatizar-ja-100-companhia-2197406"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Contas do Governo na TAP precisam de uma Lufthansa a voar em bolsa",
+     "url": "https://eco.sapo.pt/especiais/contas-do-governo-na-tap-precisam-de-uma-lufthansa-a-voar-em-bolsa/"
+    }
+   ]
+  },
+  {
+   "id": "gift-stamp-duty",
+   "title": {
+    "pt": "Doações a partir dos 60 anos ficam isentas de imposto do selo",
+    "en": "Gifts by people aged 60 or over to be exempt from stamp duty"
+   },
+   "body": {
+    "pt": "O Parlamento aprovou uma proposta de alteração da Iniciativa Liberal ao Orçamento do Estado para 2027 que isenta de imposto do selo as doações feitas por pessoas com 60 ou mais anos, segundo o ECO. A proposta passou com os votos do PSD e do CDS. Isenta também as transmissões entre herdeiros na partilha, se ocorrerem nos três anos seguintes à herança.\n\nSegundo um fiscalista citado pela imprensa, a doação de casas entre pais e filhos paga hoje 0,8% de imposto do selo e a partilha 10,8%. A medida chega a um mercado em que, segundo os números do painel, os preços da habitação subiram 16,5% no segundo trimestre face a um ano antes.",
+    "en": "Parliament has approved an Iniciativa Liberal amendment to the 2027 State Budget that exempts from stamp duty gifts made by people aged 60 or over, according to ECO. It passed with the votes of PSD and CDS. It also exempts transfers between heirs when an estate is divided, if they take place within three years of the inheritance.\n\nAccording to a tax adviser quoted in the press, gifts of homes between parents and children now pay 0.8% stamp duty and estate divisions 10.8%. The measure reaches a market where, on the dashboard's figures, house prices rose 16.5% on a year earlier in the second quarter."
+   },
+   "series": [
+    "house_prices"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Doações de casas a filhos ficam isentas de imposto a partir dos 60 anos",
+     "url": "https://eco.sapo.pt/2026/12/07/doacoes-de-casas-a-filhos-ficam-isentas-de-imposto-a-partir-dos-60-anos/"
+    }
+   ]
+  }
+ ]
+}
