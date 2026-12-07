@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-06T12:07:37+00:00",
+ "checked_at": "2026-12-07T12:10:59+00:00",
  "items": [
+  {
+   "date": "2026-12-07T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Moeda de coleção “Portugal. 40 Anos União Europeia” entra em circulação em 15 de dezembro",
+   "url": "https://www.bportugal.pt/comunicado/moeda-de-colecao-portugal-40-anos-uniao-europeia-entra-em-circulacao-em-15-de-dezembro"
+  },
   {
    "date": "2026-12-04T12:00:00Z",
    "source": "Banco de Portugal",
@@ -24,14 +32,6 @@
    "lang": "pt",
    "title": "Comunicado do Banco de Portugal sobre a aplicação de uma reserva de fundos próprios às instituições identificadas como “outras instituições de importância sistémica”",
    "url": "https://www.bportugal.pt/comunicado/comunicado-do-banco-de-portugal-sobre-aplicacao-de-uma-reserva-de-fundos-proprios-2"
-  },
-  {
-   "date": "2026-11-20T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal altera Instruções n.º 3/2015 e n.º 7/2012, relativas à implementação da política monetária e a medidas adicionais temporárias",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-altera-instrucoes-no-32015-e-no-72012-relativas-implementacao-da"
   },
   {
    "date": "2026-11-11T12:00:00Z",
