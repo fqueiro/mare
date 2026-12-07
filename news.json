@@ -1,36 +1,124 @@
 {
  "items": [
   {
-   "date": "2026-12-07T18:12:00Z",
+   "date": "2026-12-07T22:14:38Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Bolsas europeias em terreno negativo. Vestas cai quase 19%",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-queda-com-crise-na-nvidia-a-alimentar-duvidas-sobre-a-ia"
+   "title": "Teerão reporta quatro petroleiros em chamas após atingirem minas em Ormuz",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/teerao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas-em-ormuz"
   },
   {
-   "date": "2026-12-07T18:09:05Z",
+   "date": "2026-12-07T22:02:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump ameaça retirar tropas da Europa e suspender ajuda à Ucrânia se Governo dos EUA paralisar",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-a-ucrania-se-governo-dos-eua-paralisar"
+  },
+  {
+   "date": "2026-12-07T22:00:30Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo atira venda de 100% da TAP para acordo com oposição",
-   "url": "https://observador.pt/2026/12/07/privatizacao-da-tap-governo-quis-atirar-a-bola-para-oposicao-mas-acabou-a-defesa-e-a-negar-aceleracao-de-venda-a-100/"
+   "title": "Seguro afasta-se de pedido fiscalização preventiva do OE",
+   "url": "https://observador.pt/especiais/seguro-afasta-se-de-pedido-fiscalizacao-preventiva-do-oe-mas-mantem-em-aberto-recurso-ao-tc/"
   },
   {
-   "date": "2026-12-07T17:56:27Z",
+   "date": "2026-12-07T21:43:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quatro petroleiros atingidos por minas no estreito de Ormuz",
+   "url": "https://observador.pt/2026/12/07/irao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas/"
+  },
+  {
+   "date": "2026-12-07T21:21:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "TAP? “Não sei se a janela de oportunidade não se fecha”, alerta sindicato dos pilotos",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/tap-nao-sei-se-a-janela-de-oportunidade-nao-se-fecha-alerta-sindicato-dos-pilotos"
+   "title": "Wall Street volta a ceder ao peso das tecnológicas. Nvidia desce quase 6%, Tesla afunda 10%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-volta-a-ceder-ao-peso-das-tecnologicas-nvidia-desce-quase-6-tesla-afunda-10"
   },
   {
-   "date": "2026-12-07T17:33:00Z",
+   "date": "2026-12-07T20:51:19Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rede Boali, que tem o ex-jogador Deco como sócio, investe € 3 milhões para crescer",
+   "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/rede-boali-exjogador-deco-socio-investe-3-milhoes-crescer-2197554"
+  },
+  {
+   "date": "2026-12-07T20:32:33Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Flexdeal chega a acordo para compra de 12% do Banco Carregosa",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/flexdeal-chega-a-acordo-para-compra-de-12-do-banco-carregosa"
+   "title": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e \"big tech\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-tech"
+  },
+  {
+   "date": "2026-12-07T20:12:42Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas abre concursos de 5,2 mil milhões para tecnologias limpas",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/bruxelas-abre-concursos-de-5-2-mil-milhoes-para-tecnologias-limpas"
+  },
+  {
+   "date": "2026-12-07T20:12:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "20h. Açores. Famílias vão ter acesso a 5 mil euros",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2104/"
+  },
+  {
+   "date": "2026-12-07T20:02:12Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IMT Jovem: isenção sobrevive à mudança para mais de 100 km",
+   "url": "https://observador.pt/2026/12/07/mudar-de-emprego-para-longe-de-casa-nao-faz-perder-isencao-de-imt-jovem-clarifica-o-governo/"
+  },
+  {
+   "date": "2026-12-07T19:58:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estrasburgo aprova Hernández de Cos para liderar o BCE",
+   "url": "https://observador.pt/2026/12/07/parlamento-europeu-da-luz-verde-a-hernandez-de-cos-para-presidir-ao-bce-e-a-dois-novos-membros-da-comissao-executiva/"
+  },
+  {
+   "date": "2026-12-07T19:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "DayOne investe 5 mil milhões em centro de dados no Pego, onde já há outros dois projetos",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/dayone-investe-5-mil-milhoes-em-centro-de-dados-no-pego-onde-ja-ha-outros-dois-projetos"
+  },
+  {
+   "date": "2026-12-07T19:20:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "19h. TAP. Governo não tem planos para alterar o decreto-lei",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2242/"
+  },
+  {
+   "date": "2026-12-07T18:57:28Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
+   "url": "https://www.publico.pt/2026/12/07/economia/noticia/grupo-amorim-sai-banco-carregosa-deixa-flexdeal-segunda-maior-accionista-2197533"
+  },
+  {
+   "date": "2026-12-07T18:20:01Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OCDE alerta que concentração e restrições de minerais críticos fragilizam abastecimento",
+   "url": "https://eco.sapo.pt/2026/12/07/ocde-alerta-que-concentracao-e-restricoes-de-minerais-criticos-fragilizam-abastecimento/"
   },
   {
    "date": "2026-12-07T17:27:44Z",
@@ -41,14 +129,6 @@
    "url": "https://www.publico.pt/2026/12/07/economia/noticia/futuro-lider-bce-promete-controlar-inflacao-ve-riscos-duas-direccoes-2197522"
   },
   {
-   "date": "2026-12-07T17:15:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Açores. Chega quer ouvir presidente do Governo Regional",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2355/"
-  },
-  {
    "date": "2026-12-07T17:12:06Z",
    "source": "Público",
    "kind": "press",
@@ -57,68 +137,12 @@
    "url": "https://www.publico.pt/2026/12/07/economia/noticia/wall-street-comecou-abrir-23-horas-nvidia-estreouse-nova-descida-2197511"
   },
   {
-   "date": "2026-12-07T17:10:57Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lufthansa vê “oportunidades adicionais” para a TAP se comprar 100%",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/lufthansa-ve-oportunidades-adicionais-para-a-tap-se-comprar-100"
-  },
-  {
-   "date": "2026-12-07T16:59:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa inicia semana em alta com construtoras a liderar",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-inicia-semana-em-alta-com-construtoras-a-liderar"
-  },
-  {
-   "date": "2026-12-07T16:47:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "TAP. “Sec. Estado não disse o que fazer, fez uma pergunta”",
-   "url": "https://observador.pt/programas/resposta-pronta/tap-sec-estado-nao-diz-o-que-fazer-faz-uma-pergunta/"
-  },
-  {
-   "date": "2026-12-07T16:41:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mina do Barroso bate recorde em consulta pública",
-   "url": "https://observador.pt/2026/12/07/consulta-publica-do-recape-da-mina-do-barroso-fecha-com-recorde-de-21-491-participacoes-e-oposicao-em-peso/"
-  },
-  {
    "date": "2026-12-07T16:34:37Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Venda de 44,9% da TAP chega a Bruxelas em 2027, garante a Lufthansa",
    "url": "https://www.publico.pt/2026/12/07/economia/noticia/venda-449-tap-chega-bruxelas-2027-garante-lufthansa-2197504"
-  },
-  {
-   "date": "2026-12-07T16:32:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "FMI conclui programa na Guiné-Bissau com elogios",
-   "url": "https://observador.pt/2026/12/07/fmi-conclui-programa-de-financiamento-a-guine-bissau-com-nota-positiva-e-desembolsa-mais-16-milhoes-de-dolares/"
-  },
-  {
-   "date": "2026-12-07T16:23:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "New York Times compra plataforma de cinema Letterboxd por 305 milhões de euros",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/new-york-times-compra-plataforma-de-cinema-letterboxd-por-305-milhoes-de-euros"
-  },
-  {
-   "date": "2026-12-07T16:16:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carros eléctricos reforçam peso no mercado",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/carros-electricos-reforcam-peso-no-mercado/"
   },
   {
    "date": "2026-12-07T14:33:40Z",
@@ -135,14 +159,6 @@
    "lang": "pt",
    "title": "Quase 5 em cada 10 imigrantes que deixaram de pagar Segurança Social são brasileiros",
    "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/quase-5-10-imigrantes-deixaram-pagar-seguranca-social-sao-brasileiros-2197483"
-  },
-  {
-   "date": "2026-12-07T12:48:32Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tribunal anula avaliação fiscal da barragem de Miranda do Douro",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/tribunal-anula-avaliacao-fiscal-barragem-miranda-douro-2197478"
   },
   {
    "date": "2026-12-07T12:37:31Z",
@@ -185,14 +201,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770627780&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-07T10:56:34Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Morreu Filipe Pinhal, que viu uma “teia urdida” em 2007 para tentar conquistar o BCP",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/morreu-filipe-pinhal-viu-teia-urdida-2007-tentar-conquistar-bcp-2197450"
-  },
-  {
    "date": "2026-12-07T10:34:08Z",
    "source": "ECO",
    "kind": "press",
@@ -215,14 +223,6 @@
    "lang": "en",
    "title": "GDP up by 0.4% and employment stable in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
-  },
-  {
-   "date": "2026-12-07T09:26:12Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Encomendas à indústria alemã contrariam expectativas e recuam em outubro",
-   "url": "https://eco.sapo.pt/2026/12/07/encomendas-a-industria-alema-contrariam-expectativas-e-recuam-em-outubro/"
   },
   {
    "date": "2026-12-06T11:12:37Z",
