@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-07T12:10:59+00:00",
+ "checked_at": "2026-12-08T12:04:30+00:00",
  "items": [
+  {
+   "date": "2026-12-07T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Entidade não habilitada a conceder crédito e a desenvolver as atividades de intermediação de crédito e de prestação de serviços de consultoria relativamente a contratos de crédito: “Crédito Leal”",
+   "url": "https://www.bportugal.pt/comunicado/entidade-nao-habilitada-conceder-credito-e-desenvolver-atividades-de-intermediacao-de-9"
+  },
   {
    "date": "2026-12-07T12:00:00Z",
    "source": "Banco de Portugal",
