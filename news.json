@@ -1,20 +1,84 @@
 {
  "items": [
   {
-   "date": "2026-12-08T12:29:38Z",
+   "date": "2026-12-08T15:57:10Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Extrema-direita consegue formar governo no estado alemão da Saxónia-Anhalt",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/extrema-direita-consegue-formar-governo-no-estado-alemao-da-saxonia-anhalt"
+   "title": "Presidente da Microsoft defende proibição do desenvolvimento de IA sem supervisão humana",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/presidente-da-microsoft-defende-proibicao-do-desenvolvimento-de-ia-sem-supervisao-humana"
   },
   {
-   "date": "2026-12-08T12:00:00Z",
+   "date": "2026-12-08T15:46:57Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "IATA prevê mais 2,2% de passageiros e viagens aéreas 4,6% mais caras em 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/iata-preve-mais-2-2-de-passageiros-e-viagens-aereas-4-6-mais-caras-em-2027"
+   "title": "DBRS alerta para risco de novas insolvências de companhias aéreas europeias em 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/dbrs-alerta-para-risco-de-novas-insolvencias-de-companhias-aereas-europeias-em-2027"
+  },
+  {
+   "date": "2026-12-08T15:33:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"A Ucrânia é a vítima e a Rússia é o agressor\". Zelensky responde a ameaça de Trump",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/a-ucrania-e-a-vitima-e-a-russia-e-o-agressor-zelensky-responde-a-ameaca-de-trump"
+  },
+  {
+   "date": "2026-12-08T15:21:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo diz que ciberataque não afetou Citius nem portal dos registos",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-diz-que-ciberataque-nao-afetou-citius-nem-portal-dos-registos"
+  },
+  {
+   "date": "2026-12-08T15:09:09Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas aprova alargamento de apoios às empresas portuguesas pelos custos do carbono",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bruxelas-aprova-alargamento-de-apoios-as-empresas-portuguesas-pelos-custos-do-carbono"
+  },
+  {
+   "date": "2026-12-08T15:05:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "DayOne anuncia centro de dados de 5 mil milhões em Abrantes",
+   "url": "https://observador.pt/2026/12/08/empresa-de-singapura-dayone-assina-acordo-com-abrantes-para-investir-5-mil-milhoes-em-centro-de-dados/"
+  },
+  {
+   "date": "2026-12-08T14:44:56Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em alta com Nvidia a recuperar de quatro dias de quedas. Microsoft sobe mais de 2%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-em-alta-com-nvidia-a-recuperar-de-quatro-dias-de-quedas-microsoft-sobe-mais-de-2"
+  },
+  {
+   "date": "2026-12-08T14:10:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Redação final do OE2027 concluída esta quarta-feira",
+   "url": "https://observador.pt/2026/12/08/redacao-final-do-orcamento-para-2027-e-fixada-4-a-feira-mas-ainda-e-incerta-data-de-saida-para-belem/"
+  },
+  {
+   "date": "2026-12-08T14:03:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "DBRS alerta para risco de falências na aviação europeia",
+   "url": "https://observador.pt/2026/12/08/agencia-de-rating-dbrs-alerta-para-risco-de-insolvencias-de-companhias-aereas-europeias/"
+  },
+  {
+   "date": "2026-12-08T13:24:58Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Produtividade do trabalho da UE cresce no trimestre. Portugal entre menores subidas",
+   "url": "https://eco.sapo.pt/2026/12/08/produtividade-do-trabalho-da-ue-cresce-no-trimestre-portugal-entre-menores-subidas/"
   },
   {
    "date": "2026-12-08T11:55:08Z",
@@ -41,44 +105,12 @@
    "url": "https://eco.sapo.pt/2026/12/08/iata-preve-mais-22-de-passageiros-e-viagens-aereas-46-mais-caras-em-2027/"
   },
   {
-   "date": "2026-12-08T11:36:44Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"O maior património é a comunidade\". Bairro em São Paulo reinventa-se com EDP na iluminação, obras e educação",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/o-maior-patrimonio-e-a-comunidade-bairro-em-sao-paulo-reinventa-se-com-edp-na-iluminacao-obras-e-educacao"
-  },
-  {
-   "date": "2026-12-08T11:35:18Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Redes chinesas de contrabando desviam chips avançados através da Europa",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/redes-chinesas-de-contrabando-desviam-chips-avancados-atraves-da-europa"
-  },
-  {
-   "date": "2026-12-08T11:22:46Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China defende regras globais para manter IA \"sob controlo\" após desafio de CEO da Anthropic",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/china-defende-regras-globais-para-manter-ia-sob-controlo-apos-desafio-de-ceo-da-anthropic"
-  },
-  {
    "date": "2026-12-08T11:21:22Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Bruxelas cada vez mais socialista: sem ricos não há prosperidade",
    "url": "https://eco.sapo.pt/opiniao/bruxelas-cada-vez-mais-socialista-sem-ricos-nao-ha-prosperidade/"
-  },
-  {
-   "date": "2026-12-08T11:19:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Economia do Japão contrai mais do que o previsto no terceiro trimestre",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/economia-do-japao-contrai-mais-do-que-o-previsto-no-terceiro-trimestre"
   },
   {
    "date": "2026-12-08T11:15:34Z",
@@ -97,12 +129,12 @@
    "url": "https://eco.sapo.pt/opiniao/acorda-de-economia-com-custo-de-oportunidade/"
   },
   {
-   "date": "2026-12-08T10:39:27Z",
-   "source": "ECO",
+   "date": "2026-12-08T11:12:25Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "O dia em direto nos mercados e economia – 8 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/08/o-dia-em-direto-nos-mercados-e-economia-8-de-dezembro/"
+   "title": "Avenida do Brasil: “aportuguesar” o churrasco quase custou o negócio do Grupo Braza",
+   "url": "https://www.publico.pt/2026/12/08/publico-brasil/podcast/avenida-brasil-aportuguesar-churrasco-quase-custou-negocio-grupo-braza-2197457"
   },
   {
    "date": "2026-12-08T10:01:11Z",
@@ -145,38 +177,6 @@
    "url": "https://www.publico.pt/2026/12/08/economia/noticia/executivo-quer-vender-100-tap-nao-incluiu-medida-programa-governo-2197532"
   },
   {
-   "date": "2026-12-08T01:15:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
-  },
-  {
-   "date": "2026-12-08T00:29:02Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Municípios com novas taxas verdes e sobre cruzeiros",
-   "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
-  },
-  {
-   "date": "2026-12-08T00:15:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A insanidade do aumento da idade da reforma",
-   "url": "https://observador.pt/opiniao/a-insanidade-do-aumento-da-idade-da-reforma/"
-  },
-  {
-   "date": "2026-12-08T00:05:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quanto custa começar uma vida?",
-   "url": "https://observador.pt/opiniao/quanto-custa-comecar-uma-vida/"
-  },
-  {
    "date": "2026-12-07T20:51:19Z",
    "source": "Público",
    "kind": "press",
@@ -185,12 +185,20 @@
    "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/rede-boali-exjogador-deco-socio-investe-3-milhoes-crescer-2197554"
   },
   {
-   "date": "2026-12-07T18:57:28Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-07T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/grupo-amorim-sai-banco-carregosa-deixa-flexdeal-segunda-maior-accionista-2197533"
+   "title": "Transporte de passageiros aumentou por comboio e por via aérea e diminuiu por metropolitano e por via fluvial",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770293262&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-07T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Passenger transport increased by heavy rail and air and decreased by metro and inland waterways",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770627780&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -207,6 +215,22 @@
    "lang": "en",
    "title": "GDP up by 0.4% and employment stable in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+  },
+  {
+   "date": "2026-12-04T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Museus com 18,0 milhões de visitantes, dos quais 8,3 milhões visitantes estrangeiros",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296786&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-04T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "18 million visitors in museums, of which 8.3 million foreign visitors",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956855&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-04T10:00:00Z",
@@ -233,12 +257,76 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-03T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção Industrial diminuiu 2,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "INE lança podcast para dar voz às estatísticas oficiais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Index change rate was -2.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "INE launches podcast to give a voice to official statistics",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-02T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -337,18 +425,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
