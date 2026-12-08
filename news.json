@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-08T01:15:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
+  },
+  {
+   "date": "2026-12-08T00:29:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Municípios com novas taxas verdes e sobre cruzeiros",
+   "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
+  },
+  {
+   "date": "2026-12-08T00:15:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A insanidade do aumento da idade da reforma",
+   "url": "https://observador.pt/opiniao/a-insanidade-do-aumento-da-idade-da-reforma/"
+  },
+  {
+   "date": "2026-12-08T00:05:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quanto custa começar uma vida?",
+   "url": "https://observador.pt/opiniao/quanto-custa-comecar-uma-vida/"
+  },
+  {
+   "date": "2026-12-08T00:02:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A Nova Revolução Americana",
+   "url": "https://observador.pt/opiniao/a-nova-revolucao-americana/"
+  },
+  {
+   "date": "2026-12-07T23:21:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brasil anuncia novo pacote com cortes na despesa e impostos",
+   "url": "https://observador.pt/2026/12/07/brasil-anuncia-segundo-pacote-de-austeridade-com-cortes-na-despesa-e-impostos-sobre-banca-e-tecnologicas/"
+  },
+  {
+   "date": "2026-12-07T22:48:37Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mau tempo: Presidente do Governo dos Açores escreve a Bruxelas, Montenegro promete apoio",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/mau-tempo-presidente-do-governo-dos-acores-escreve-a-bruxelas-montenegro-promete-apoio"
+  },
+  {
+   "date": "2026-12-07T22:40:11Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venezuela discute com Reino Unido reservas de ouro congeladas em Londres",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/venezuela-discute-com-reino-unido-reservas-de-ouro-congeladas-em-londres"
+  },
+  {
    "date": "2026-12-07T22:14:38Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -15,22 +79,6 @@
    "lang": "pt",
    "title": "Trump ameaça retirar tropas da Europa e suspender ajuda à Ucrânia se Governo dos EUA paralisar",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-a-ucrania-se-governo-dos-eua-paralisar"
-  },
-  {
-   "date": "2026-12-07T22:00:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro afasta-se de pedido fiscalização preventiva do OE",
-   "url": "https://observador.pt/especiais/seguro-afasta-se-de-pedido-fiscalizacao-preventiva-do-oe-mas-mantem-em-aberto-recurso-ao-tc/"
-  },
-  {
-   "date": "2026-12-07T21:43:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quatro petroleiros atingidos por minas no estreito de Ormuz",
-   "url": "https://observador.pt/2026/12/07/irao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas/"
   },
   {
    "date": "2026-12-07T21:21:00Z",
@@ -55,54 +103,6 @@
    "lang": "pt",
    "title": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e \"big tech\"",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-tech"
-  },
-  {
-   "date": "2026-12-07T20:12:42Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas abre concursos de 5,2 mil milhões para tecnologias limpas",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/bruxelas-abre-concursos-de-5-2-mil-milhoes-para-tecnologias-limpas"
-  },
-  {
-   "date": "2026-12-07T20:12:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "20h. Açores. Famílias vão ter acesso a 5 mil euros",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2104/"
-  },
-  {
-   "date": "2026-12-07T20:02:12Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IMT Jovem: isenção sobrevive à mudança para mais de 100 km",
-   "url": "https://observador.pt/2026/12/07/mudar-de-emprego-para-longe-de-casa-nao-faz-perder-isencao-de-imt-jovem-clarifica-o-governo/"
-  },
-  {
-   "date": "2026-12-07T19:58:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estrasburgo aprova Hernández de Cos para liderar o BCE",
-   "url": "https://observador.pt/2026/12/07/parlamento-europeu-da-luz-verde-a-hernandez-de-cos-para-presidir-ao-bce-e-a-dois-novos-membros-da-comissao-executiva/"
-  },
-  {
-   "date": "2026-12-07T19:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "DayOne investe 5 mil milhões em centro de dados no Pego, onde já há outros dois projetos",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/dayone-investe-5-mil-milhoes-em-centro-de-dados-no-pego-onde-ja-ha-outros-dois-projetos"
-  },
-  {
-   "date": "2026-12-07T19:20:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "19h. TAP. Governo não tem planos para alterar o decreto-lei",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2242/"
   },
   {
    "date": "2026-12-07T18:57:28Z",
@@ -185,22 +185,6 @@
    "url": "https://eco.sapo.pt/2026/12/07/ja-fecharam-este-ano-quase-12-mil-empresas-em-portugal/"
   },
   {
-   "date": "2026-12-07T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Transporte de passageiros aumentou por comboio e por via aérea e diminuiu por metropolitano e por via fluvial",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770293262&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-07T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Passenger transport increased by heavy rail and air and decreased by metro and inland waterways",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770627780&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-07T10:34:08Z",
    "source": "ECO",
    "kind": "press",
@@ -233,22 +217,6 @@
    "url": "https://expresso.pt/economia/2026-12-06-dois-gigantes-a-openai-e-a-anthropic-antecipam-novas-reformas-para-reforcar-seguranca-ate-junho-de-2027-b77ad214"
   },
   {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Museus com 18,0 milhões de visitantes, dos quais 8,3 milhões visitantes estrangeiros",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296786&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "18 million visitors in museums, of which 8.3 million foreign visitors",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956855&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-04T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -273,76 +241,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção Industrial diminuiu 2,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -441,5 +345,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
+  }
+ ]
 }
