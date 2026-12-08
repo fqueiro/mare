@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T12:06:29+00:00",
+ "lead": {
+  "pt": {
+   "head": "Euribor a seis meses no valor mais alto desde 2024 antes do BCE",
+   "dek": "A Euribor a seis meses teve uma média de 3,03% em Novembro e o juro dos novos créditos à habitação chegou a 3,14% em Outubro. O BCE decide os juros a 17 de Dezembro."
+  },
+  "en": {
+   "head": "Six-month Euribor at its highest since 2024 ahead of the ECB",
+   "dek": "Six-month Euribor averaged 3.03% in November, and the rate on new mortgages reached 3.14% in October. The ECB decides on rates on 17 December."
+  },
+  "series": [
+   "euribor_6m",
+   "mortgage_rate"
+  ]
+ },
+ "topics": [
+  {
+   "id": "euribor-ecb",
+   "title": {
+    "pt": "Euribor a seis meses no valor mais alto desde Setembro de 2024",
+    "en": "Six-month Euribor at its highest since September 2024"
+   },
+   "body": {
+    "pt": "A Euribor a seis meses subiu para 3,136% na segunda-feira. Segundo a ECO, que cita dados reunidos pela Lusa, é o valor mais alto desde Setembro de 2024. Os dados do painel mostram que, em Novembro, a taxa teve uma média de 3,03% e a de três meses ficou em 2,79%. A ECO associa a subida à expectativa do mercado de que o BCE suba os juros na última reunião do ano. A taxa da facilidade de depósito está em 2,5%.\n\nSegundo o Banco de Portugal, o juro médio dos novos créditos à habitação chegou a 3,14% em Outubro. O Conselho do BCE reúne-se a 16 e 17 de Dezembro em Frankfurt.",
+    "en": "Six-month Euribor rose to 3.136% on Monday. ECO, citing data compiled by Lusa, reports that this is its highest level since September 2024. The dashboard's figures show that the rate averaged 3.03% in November, while three-month Euribor averaged 2.79%. ECO links the rise to market expectations that the ECB will raise rates at its last meeting of the year. The deposit facility rate stands at 2.5%.\n\nAccording to Banco de Portugal, the average rate on new mortgages reached 3.14% in October. The ECB Governing Council meets in Frankfurt on 16 and 17 December."
+   },
+   "series": [
+    "euribor_6m",
+    "euribor_3m",
+    "ecb_dfr",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Euribor a seis meses atinge máximo de mais de dois anos",
+     "url": "https://eco.sapo.pt/2026/12/07/euribor-a-seis-meses-atinge-maximo-de-mais-de-dois-anos/"
+    },
+    {
+     "publisher": "Banco Central Europeu",
+     "title": "Meeting calendars for the Governing Council",
+     "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+     "publisher": "Banco de Portugal",
+     "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de Outubro de 2026",
+     "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
+    }
+   ]
+  },
+  {
+   "id": "gdp-q3-eurostat",
+   "title": {
+    "pt": "Eurostat: PIB português cresce menos do que a zona euro em cadeia, mais em termos homólogos",
+    "en": "Eurostat: Portugal's GDP grows less than the euro area on the quarter but more on the year"
+   },
+   "body": {
+    "pt": "Segundo a estimativa publicada pelo Eurostat a 7 de Dezembro, o PIB português cresceu 0,3% no terceiro trimestre face ao segundo, abaixo dos 0,4% da zona euro. Face ao mesmo trimestre de 2025, a economia cresceu 2,4%, contra 1,3% na zona euro. Segundo o mesmo comunicado, o emprego em Portugal recuou 0,2% em cadeia, mas cresceu 1,2% em termos homólogos.\n\nNos dados do painel, o investimento subiu 4,5% em termos homólogos, depois de 7% no segundo trimestre. O próximo indicador é o dos indicadores coincidentes do Banco de Portugal, a 17 de Dezembro.",
+    "en": "According to Eurostat's estimate of 7 December, Portugal's GDP grew by 0.3% in the third quarter on the second, below the euro area's 0.4%. On the same quarter of 2025, the economy grew by 2.4%, against 1.3% in the euro area. The same release shows employment in Portugal falling by 0.2% on the quarter but rising by 1.2% on the year.\n\nThe dashboard's figures show investment up 4.5% on a year earlier, after 7% in the second quarter. The next reading comes from Banco de Portugal's coincident indicators on 17 December."
+   },
+   "series": [
+    "gdp_qoq_eu",
+    "gdp_growth",
+    "investment_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "GDP up by 0.4% and employment stable in the euro area",
+     "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+    }
+   ]
+  },
+  {
+   "id": "fiscal-rules-safeguard",
+   "title": {
+    "pt": "Com a despesa acima do limite, a margem do défice sustenta o cumprimento das regras",
+    "en": "With spending above the limit, the deficit safeguard keeps Portugal within the rules"
+   },
+   "body": {
+    "pt": "Segundo o Público, com a despesa líquida a ultrapassar o recomendado, a regra que garante o cumprimento português é a salvaguarda que protege de sanções os países com défice abaixo de 0,5% do PIB. No parecer sobre o Orçamento para 2027, a Comissão Europeia concluiu que o projecto cumpre o Pacto de Estabilidade, com as contas perto do equilíbrio. Alertou, porém, para o risco de a despesa líquida crescer bem acima do máximo recomendado. Segundo o Jornal de Negócios, o desvio acumulado deverá chegar a 2% do PIB em 2027.\n\nNos dados do painel, o saldo dos últimos quatro trimestres era um excedente de 0,5% do PIB no segundo trimestre. A Comissão volta a avaliar as contas na Primavera.",
+    "en": "According to Público, with net expenditure above the recommended path, the rule keeping Portugal compliant is the safeguard that shields countries with a deficit below 0.5% of GDP from penalties. In its opinion on the 2027 draft budget, the European Commission found that the plan complies with the Stability and Growth Pact, with public finances close to balance. It warned, however, that net expenditure risks growing well above the recommended maximum. Jornal de Negócios reports that the cumulative deviation is expected to reach 2% of GDP in 2027.\n\nThe dashboard's figures show a surplus of 0.5% of GDP over the four quarters to the second quarter. The Commission will reassess the public finances in the spring."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
+     "url": "https://www.publico.pt/2026/12/08/economia/noticia/despesa-risco-regra-orcamental-resta-defice-abaixo-05-2197391"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Bruxelas dá luz verde ao Orçamento do Estado para 2027 mas alerta para aumento da despesa acima do recomendado",
+     "url": "https://observador.pt/2026/11/24/bruxelas-da-luz-verde-ao-orcamento-do-estado-para-2027-mas-alerta-para-aumento-da-despesa-acima-do-recomendado/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Apesar de desvio de 2% do PIB, Bruxelas vê Portugal a cumprir regras em 2027",
+     "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/apesar-de-desvio-de-2-do-pib-bruxelas-ve-portugal-a-cumprir-regras-em-2027"
+    }
+   ]
+  },
+  {
+   "id": "firm-closures",
+   "title": {
+    "pt": "Menos empresas fecham, mas também nascem menos",
+    "en": "Fewer firms close, but fewer are created"
+   },
+   "body": {
+    "pt": "Segundo a Informa D&B, uma consultora de informação empresarial citada pela ECO, fecharam 11.899 empresas em Portugal entre Janeiro e o fim de Novembro. Nos últimos 12 meses fecharam 13.225, menos 9,4% do que nos 12 meses anteriores. A criação de empresas caiu 2,3% desde Janeiro, para 49.451. Só cresceu na construção, nas tecnologias de informação e comunicação e nos serviços às empresas.\n\nNos dados do painel, o índice de insolvências de empresas desceu para 90,6 no terceiro trimestre e o índice de registo de novas empresas subiu para 110,6.",
+    "en": "According to Informa D&B, a business information firm cited by ECO, 11,899 firms closed in Portugal between January and the end of November. Over the last 12 months, 13,225 closed, 9.4% fewer than in the previous 12 months. Business creation fell by 2.3% from January, to 49,451 new firms. Only construction, information and communication technology, and business services saw growth.\n\nThe dashboard's figures show the business bankruptcy index falling to 90.6 in the third quarter, while the index of new business registrations rose to 110.6."
+   },
+   "series": [
+    "bankruptcies",
+    "registrations"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Já fecharam este ano quase 12 mil empresas em Portugal",
+     "url": "https://eco.sapo.pt/2026/12/07/ja-fecharam-este-ano-quase-12-mil-empresas-em-portugal/"
+    }
+   ]
+  }
+ ]
+}
