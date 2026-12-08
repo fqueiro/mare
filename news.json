@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "date": "2026-12-08T08:15:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OCDE. Setores estratégicos geram cinco vezes menos empregos diretos e alguns investimentos não saem do papel",
+   "url": "https://eco.sapo.pt/2026/12/08/ocde-setores-estrategicos-geram-cinco-vezes-menos-empregos-diretos-e-alguns-investimentos-nao-saem-do-papel/"
+  },
+  {
+   "date": "2026-12-08T08:01:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Com Deusa Picante, chef capixaba “esquenta” a Europa",
+   "url": "https://www.publico.pt/2026/12/08/publico-brasil/noticia/deusa-picante-chef-capixaba-esquenta-europa-2197538"
+  },
+  {
+   "date": "2026-12-08T06:53:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
+   "url": "https://www.publico.pt/2026/12/08/economia/noticia/despesa-risco-regra-orcamental-resta-defice-abaixo-05-2197391"
+  },
+  {
+   "date": "2026-12-08T06:38:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bancos desfazem-se de hotéis e campos de golfe em negócio de centenas de milhões",
+   "url": "https://www.publico.pt/2026/12/08/economia/noticia/bancos-desfazemse-hoteis-campos-golfe-negocio-centenas-milhoes-2197479"
+  },
+  {
+   "date": "2026-12-08T06:07:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Executivo quer vender 100% da TAP mas não incluiu medida no Programa do Governo",
+   "url": "https://www.publico.pt/2026/12/08/economia/noticia/executivo-quer-vender-100-tap-nao-incluiu-medida-programa-governo-2197532"
+  },
+  {
    "date": "2026-12-08T01:15:31Z",
    "source": "Observador",
    "kind": "press",
@@ -121,44 +161,12 @@
    "url": "https://eco.sapo.pt/2026/12/07/ocde-alerta-que-concentracao-e-restricoes-de-minerais-criticos-fragilizam-abastecimento/"
   },
   {
-   "date": "2026-12-07T17:27:44Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Futuro líder do BCE promete controlar inflação, mas vê riscos nas duas direcções",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/futuro-lider-bce-promete-controlar-inflacao-ve-riscos-duas-direccoes-2197522"
-  },
-  {
-   "date": "2026-12-07T17:12:06Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street começou a abrir por 23 horas e a Nvidia estreou-se com nova descida",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/wall-street-comecou-abrir-23-horas-nvidia-estreouse-nova-descida-2197511"
-  },
-  {
-   "date": "2026-12-07T16:34:37Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Venda de 44,9% da TAP chega a Bruxelas em 2027, garante a Lufthansa",
-   "url": "https://www.publico.pt/2026/12/07/economia/noticia/venda-449-tap-chega-bruxelas-2027-garante-lufthansa-2197504"
-  },
-  {
    "date": "2026-12-07T14:33:40Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Portugal é o segundo país europeu em que as famílias mais gastam com comida",
    "url": "https://eco.sapo.pt/2026/12/07/portugal-e-o-segundo-pais-europeu-em-que-as-familias-mais-gastam-com-comida/"
-  },
-  {
-   "date": "2026-12-07T14:06:27Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quase 5 em cada 10 imigrantes que deixaram de pagar Segurança Social são brasileiros",
-   "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/quase-5-10-imigrantes-deixaram-pagar-seguranca-social-sao-brasileiros-2197483"
   },
   {
    "date": "2026-12-07T12:37:31Z",
@@ -185,30 +193,6 @@
    "url": "https://eco.sapo.pt/2026/12/07/ja-fecharam-este-ano-quase-12-mil-empresas-em-portugal/"
   },
   {
-   "date": "2026-12-07T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Transporte de passageiros aumentou por comboio e por via aérea e diminuiu por metropolitano e por via fluvial",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770293262&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-07T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Passenger transport increased by heavy rail and air and decreased by metro and inland waterways",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770627780&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-07T10:34:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Eurostat confirma crescimento de 0,4% no PIB da Zona Euro no terceiro trimestre",
-   "url": "https://eco.sapo.pt/2026/12/07/eurostat-confirma-crescimento-de-04-no-pib-da-zona-euro-no-terceiro-trimestre/"
-  },
-  {
    "date": "2026-12-07T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -223,30 +207,6 @@
    "lang": "en",
    "title": "GDP up by 0.4% and employment stable in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
-  },
-  {
-   "date": "2026-12-06T11:12:37Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dois gigantes, a OpenAI e a Anthropic, antecipam novas reformas para reforçar segurança até junho de 2027",
-   "url": "https://expresso.pt/economia/2026-12-06-dois-gigantes-a-openai-e-a-anthropic-antecipam-novas-reformas-para-reforcar-seguranca-ate-junho-de-2027-b77ad214"
-  },
-  {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Museus com 18,0 milhões de visitantes, dos quais 8,3 milhões visitantes estrangeiros",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296786&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-04T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "18 million visitors in museums, of which 8.3 million foreign visitors",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956855&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-04T10:00:00Z",
@@ -273,76 +233,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   },
   {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação cresceram 60% entre 2021 e 2025 e acentuaram-se as diferenças entre territórios urbanos e pouco povoados",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832387483&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-03T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices rose 60% between 2021 and 2025, widening the gap between urban and sparsely populated areas",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832388263&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-03T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção Industrial diminuiu 2,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283408&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas das Unidades Comerciais de Dimensão Relevante aumentaram 10,7% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069198&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "INE lança podcast para dar voz às estatísticas oficiais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832311581&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Index change rate was -2.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611452&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "INE launches podcast to give a voice to official statistics",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=832320371&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-02T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Large Commercial Units increased by 10.7% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069775&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -441,5 +337,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
+  }
+ ]
 }
