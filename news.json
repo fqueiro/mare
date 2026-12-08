@@ -1,12 +1,116 @@
 {
  "items": [
   {
-   "date": "2026-12-08T08:15:40Z",
+   "date": "2026-12-08T12:29:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Extrema-direita consegue formar governo no estado alemão da Saxónia-Anhalt",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/extrema-direita-consegue-formar-governo-no-estado-alemao-da-saxonia-anhalt"
+  },
+  {
+   "date": "2026-12-08T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IATA prevê mais 2,2% de passageiros e viagens aéreas 4,6% mais caras em 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/iata-preve-mais-2-2-de-passageiros-e-viagens-aereas-4-6-mais-caras-em-2027"
+  },
+  {
+   "date": "2026-12-08T11:55:08Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "OCDE. Setores estratégicos geram cinco vezes menos empregos diretos e alguns investimentos não saem do papel",
-   "url": "https://eco.sapo.pt/2026/12/08/ocde-setores-estrategicos-geram-cinco-vezes-menos-empregos-diretos-e-alguns-investimentos-nao-saem-do-papel/"
+   "title": "Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027",
+   "url": "https://eco.sapo.pt/2026/12/08/incerteza-na-habitacao-paira-sobre-senhorios-inquilinos-e-proprietarios-em-2027/"
+  },
+  {
+   "date": "2026-12-08T11:46:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE impõe regras a serviços em nuvem da Amazon e Microsoft",
+   "url": "https://observador.pt/2026/12/08/comissao-europeia-impoe-legislacao-a-servicos-em-nuvem-da-amazon-e-microsoft/"
+  },
+  {
+   "date": "2026-12-08T11:45:15Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IATA prevê mais 2,2% de passageiros e viagens aéreas 4,6% mais caras em 2027",
+   "url": "https://eco.sapo.pt/2026/12/08/iata-preve-mais-22-de-passageiros-e-viagens-aereas-46-mais-caras-em-2027/"
+  },
+  {
+   "date": "2026-12-08T11:36:44Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"O maior património é a comunidade\". Bairro em São Paulo reinventa-se com EDP na iluminação, obras e educação",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/o-maior-patrimonio-e-a-comunidade-bairro-em-sao-paulo-reinventa-se-com-edp-na-iluminacao-obras-e-educacao"
+  },
+  {
+   "date": "2026-12-08T11:35:18Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Redes chinesas de contrabando desviam chips avançados através da Europa",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/redes-chinesas-de-contrabando-desviam-chips-avancados-atraves-da-europa"
+  },
+  {
+   "date": "2026-12-08T11:22:46Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China defende regras globais para manter IA \"sob controlo\" após desafio de CEO da Anthropic",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/china-defende-regras-globais-para-manter-ia-sob-controlo-apos-desafio-de-ceo-da-anthropic"
+  },
+  {
+   "date": "2026-12-08T11:21:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas cada vez mais socialista: sem ricos não há prosperidade",
+   "url": "https://eco.sapo.pt/opiniao/bruxelas-cada-vez-mais-socialista-sem-ricos-nao-ha-prosperidade/"
+  },
+  {
+   "date": "2026-12-08T11:19:43Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economia do Japão contrai mais do que o previsto no terceiro trimestre",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/economia-do-japao-contrai-mais-do-que-o-previsto-no-terceiro-trimestre"
+  },
+  {
+   "date": "2026-12-08T11:15:34Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Redes chinesas de contrabando desviam chips avançados através da Europa",
+   "url": "https://eco.sapo.pt/2026/12/08/redes-chinesas-de-contrabando-desviam-chips-avancados-atraves-da-europa/"
+  },
+  {
+   "date": "2026-12-08T11:14:03Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Açorda de economia com custo de oportunidade",
+   "url": "https://eco.sapo.pt/opiniao/acorda-de-economia-com-custo-de-oportunidade/"
+  },
+  {
+   "date": "2026-12-08T10:39:27Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e economia – 8 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/08/o-dia-em-direto-nos-mercados-e-economia-8-de-dezembro/"
+  },
+  {
+   "date": "2026-12-08T10:01:11Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Qatar acusa o Irão de ter atingido um dos seus navios de gás",
+   "url": "https://observador.pt/2026/12/08/qatar-acusa-o-irao-de-ter-atingido-um-dos-seus-navios-de-gas-natural/"
   },
   {
    "date": "2026-12-08T08:01:00Z",
@@ -73,62 +177,6 @@
    "url": "https://observador.pt/opiniao/quanto-custa-comecar-uma-vida/"
   },
   {
-   "date": "2026-12-08T00:02:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A Nova Revolução Americana",
-   "url": "https://observador.pt/opiniao/a-nova-revolucao-americana/"
-  },
-  {
-   "date": "2026-12-07T23:21:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasil anuncia novo pacote com cortes na despesa e impostos",
-   "url": "https://observador.pt/2026/12/07/brasil-anuncia-segundo-pacote-de-austeridade-com-cortes-na-despesa-e-impostos-sobre-banca-e-tecnologicas/"
-  },
-  {
-   "date": "2026-12-07T22:48:37Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mau tempo: Presidente do Governo dos Açores escreve a Bruxelas, Montenegro promete apoio",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/mau-tempo-presidente-do-governo-dos-acores-escreve-a-bruxelas-montenegro-promete-apoio"
-  },
-  {
-   "date": "2026-12-07T22:40:11Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Venezuela discute com Reino Unido reservas de ouro congeladas em Londres",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/venezuela-discute-com-reino-unido-reservas-de-ouro-congeladas-em-londres"
-  },
-  {
-   "date": "2026-12-07T22:14:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Teerão reporta quatro petroleiros em chamas após atingirem minas em Ormuz",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/teerao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas-em-ormuz"
-  },
-  {
-   "date": "2026-12-07T22:02:10Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump ameaça retirar tropas da Europa e suspender ajuda à Ucrânia se Governo dos EUA paralisar",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-a-ucrania-se-governo-dos-eua-paralisar"
-  },
-  {
-   "date": "2026-12-07T21:21:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street volta a ceder ao peso das tecnológicas. Nvidia desce quase 6%, Tesla afunda 10%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-volta-a-ceder-ao-peso-das-tecnologicas-nvidia-desce-quase-6-tesla-afunda-10"
-  },
-  {
    "date": "2026-12-07T20:51:19Z",
    "source": "Público",
    "kind": "press",
@@ -137,60 +185,12 @@
    "url": "https://www.publico.pt/2026/12/07/publico-brasil/noticia/rede-boali-exjogador-deco-socio-investe-3-milhoes-crescer-2197554"
   },
   {
-   "date": "2026-12-07T20:32:33Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e \"big tech\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-tech"
-  },
-  {
    "date": "2026-12-07T18:57:28Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Grupo Amorim sai do Banco Carregosa e deixa Flexdeal como segunda maior accionista",
    "url": "https://www.publico.pt/2026/12/07/economia/noticia/grupo-amorim-sai-banco-carregosa-deixa-flexdeal-segunda-maior-accionista-2197533"
-  },
-  {
-   "date": "2026-12-07T18:20:01Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OCDE alerta que concentração e restrições de minerais críticos fragilizam abastecimento",
-   "url": "https://eco.sapo.pt/2026/12/07/ocde-alerta-que-concentracao-e-restricoes-de-minerais-criticos-fragilizam-abastecimento/"
-  },
-  {
-   "date": "2026-12-07T14:33:40Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal é o segundo país europeu em que as famílias mais gastam com comida",
-   "url": "https://eco.sapo.pt/2026/12/07/portugal-e-o-segundo-pais-europeu-em-que-as-familias-mais-gastam-com-comida/"
-  },
-  {
-   "date": "2026-12-07T12:37:31Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor a seis meses atinge máximo de mais de dois anos",
-   "url": "https://eco.sapo.pt/2026/12/07/euribor-a-seis-meses-atinge-maximo-de-mais-de-dois-anos/"
-  },
-  {
-   "date": "2026-12-07T11:57:33Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Metros e barcos da região de Lisboa perderam passageiros nos meses do verão",
-   "url": "https://eco.sapo.pt/2026/12/07/metros-e-barcos-da-regiao-de-lisboa-perderam-passageiros-nos-meses-do-verao/"
-  },
-  {
-   "date": "2026-12-07T11:02:46Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Já fecharam este ano quase 12 mil empresas em Portugal",
-   "url": "https://eco.sapo.pt/2026/12/07/ja-fecharam-este-ano-quase-12-mil-empresas-em-portugal/"
   },
   {
    "date": "2026-12-07T10:00:00Z",
