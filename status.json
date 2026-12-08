@@ -85,9 +85,7 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014334&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-08T09:10:09Z"
+  "state": "ok"
  },
  "cohesion_paid": {
   "changed_at": "2026-12-08T09:15:04Z",
@@ -208,7 +206,7 @@
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais: <urlopen error timed out>",
   "since": "2026-12-08T12:26:06Z"
  },
  "de10y": {
@@ -264,9 +262,7 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011130&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-08T09:10:17Z"
+  "state": "ok"
  },
  "ecb_dfr": {
   "changed_at": "2026-12-03T22:12:27Z",
@@ -572,9 +568,7 @@
   "changed_at": "2026-12-03T13:17:01Z",
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011127&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-08T09:14:40Z"
+  "state": "ok"
  },
  "gini": {
   "changed_at": "2026-11-29T16:39:29Z",
@@ -616,9 +610,7 @@
   "changed_at": "2026-11-30T11:50:01Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-08T16:27:10Z"
+  "state": "ok"
  },
  "hours_wa": {
   "changed_at": "2026-12-07T12:18:43Z",
@@ -1031,9 +1023,7 @@
   "changed_at": "2026-11-30T12:34:32Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-08T16:27:10Z"
+  "state": "ok"
  },
  "s80s20": {
   "changed_at": "2026-11-29T19:03:53Z",
@@ -1108,7 +1098,7 @@
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais: <urlopen error timed out>",
   "since": "2026-12-08T12:31:14Z"
  },
  "teachers_50": {
@@ -1157,9 +1147,7 @@
   "changed_at": "2026-11-30T11:44:06Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-08T09:10:15Z"
+  "state": "ok"
  },
  "unemployment_eu": {
   "changed_at": "2026-12-02T11:23:21Z",
@@ -1171,9 +1159,7 @@
   "changed_at": "2026-11-30T11:44:07Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "error",
-  "message": "RuntimeError: indicator 0007984 failed earlier in this run: RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0007984&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-08T09:10:16Z"
+  "state": "ok"
  },
  "unmet_medical": {
   "changed_at": "2026-11-30T12:34:26Z",
@@ -1191,9 +1177,7 @@
   "changed_at": "2026-11-30T19:39:42Z",
   "last_period": "2024",
   "due": "2027-02-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-08T16:27:10Z"
+  "state": "ok"
  },
  "vc_gdp": {
   "changed_at": "2026-11-29T19:03:48Z",
