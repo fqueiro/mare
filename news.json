@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-09T21:13:42Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em terreno misto após Fed subir taxas de juro pela segunda vez este ano",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-em-terreno-misto-apos-fed-subir-taxas-de-juro-pela-segunda-vez-este-ano"
+  },
+  {
+   "date": "2026-12-09T21:00:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Os dez mandamentos de Thomas Piketty para a Justiça Mundial no século XXI",
+   "url": "https://expresso.pt/economia/2026-12-09-os-dez-mandamentos-de-thomas-piketty-para-a-justica-mundial-no-seculo-xxi-435462b7"
+  },
+  {
+   "date": "2026-12-09T20:54:04Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aguiar-Branco confiante em solução \"rápida\" para bloqueio do Chega à redação final do OE",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/aguiar-branco-confiante-em-solucao-rapida-para-bloqueio-do-chega-a-redacao-final-do-oe"
+  },
+  {
+   "date": "2026-12-09T20:51:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ilhas. Ministro \"incomodado\" com atraso no reembolso de voos",
+   "url": "https://observador.pt/2026/12/09/ministro-das-infraestruturas-incomodado-com-atrasos-do-mecanismo-de-continuidade-territorial/"
+  },
+  {
+   "date": "2026-12-09T20:28:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Presidente evita falar sobre o OE e não reponde sobre TAP",
+   "url": "https://observador.pt/2026/12/09/presidente-evita-falar-sobre-orcamento-do-estado-e-nao-responde-sobre-tap/"
+  },
+  {
+   "date": "2026-12-09T20:25:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Web Summit triplica lucros para 11 milhões de euros num só ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/web-summit/detalhe/web-summit-triplica-lucros-para-11-milhoes-de-euros-num-so-ano"
+  },
+  {
+   "date": "2026-12-09T20:17:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Warsh não recebeu e-mail, mas diz-se imperturbável com pressão de Trump",
+   "url": "https://eco.sapo.pt/2026/12/09/warsh-nao-recebeu-e-mail-mas-diz-se-imperturbavel-com-pressao-de-trump/"
+  },
+  {
+   "date": "2026-12-09T20:14:05Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ações da Stellantis caem para mínimos históricos desde a fundação do grupo por Carlos Tavares",
+   "url": "https://expresso.pt/economia/2026-12-09-valor-das-acoes-do-grupo-stellantis-cai-para-minimos-historicos-desde-a-sua-fundacao-em-2021-pelo-gestor-portugues-carlos-tavares-42169e59"
+  },
+  {
    "date": "2026-12-09T19:53:45Z",
    "source": "Público",
    "kind": "press",
@@ -61,7 +125,7 @@
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Fed ‘responde’ a e-mails de Trump com subida das taxas de juro",
+   "title": "Fed sobe juros pela segunda vez e sinaliza mais aumentos em 2027",
    "url": "https://eco.sapo.pt/2026/12/09/fed-responde-a-e-mails-de-trump-com-subida-das-taxas-de-juro/"
   },
   {
@@ -77,24 +141,8 @@
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Fed sobe juros em 25 pontos-base. É o segundo aumento deste ano e em 2027 há mais",
+   "title": "Fed sobe juros em 25 pontos. É o segundo aumento deste ano e em 2027 há mais",
    "url": "https://www.jornaldenegocios.pt/mercados/detalhe/fed-sobe-juros-em-25-pontos-base-e-o-segundo-aumento-deste-ano-e-em-2027-ha-mais"
-  },
-  {
-   "date": "2026-12-09T18:51:23Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PSD rejeita qualquer pressão no jogo online e acusa PS e Chega de ignorância e má-fé",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe"
-  },
-  {
-   "date": "2026-12-09T18:46:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxas máximas do crédito pessoal descem no primeiro trimestre para saúde e educação",
-   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/taxas-maximas-do-credito-pessoal-descem-no-primeiro-trimestre-para-saude-e-educacao"
   },
   {
    "date": "2026-12-09T18:34:22Z",
@@ -111,14 +159,6 @@
    "lang": "pt",
    "title": "Governo e parceiros sociais prolongam prazo do FCT",
    "url": "https://observador.pt/2026/12/09/empresas-vao-ter-mais-tempo-e-mais-fundamentos-para-resgatar-os-400-milhoes-que-ainda-estao-no-fct-parceiros-sociais-assinaram-acordo/"
-  },
-  {
-   "date": "2026-12-09T18:30:13Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euronext mantém composição do PSI na revisão trimestral do índice",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/euronext-mantem-composicao-do-psi-na-revisao-trimestral-do-indice"
   },
   {
    "date": "2026-12-09T18:24:49Z",
@@ -159,30 +199,6 @@
    "lang": "pt",
    "title": "Governo propõe contribuição extra sobre Galp, mas diz não saber quanto vai encaixar",
    "url": "https://www.publico.pt/2026/12/09/economia/noticia/governo-propoe-contribuicao-extra-galp-nao-saber-vai-encaixar-2197736"
-  },
-  {
-   "date": "2026-12-09T18:13:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vender 100% da TAP é uma oportunidade ou decisão abrupta?",
-   "url": "https://observador.pt/programas/explicador/vender-100-da-tap-e-uma-oportunidade-ou-decisao-abrupta/"
-  },
-  {
-   "date": "2026-12-09T18:09:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Casas em Lisboa e o baralhar e voltar a dar na TAP",
-   "url": "https://observador.pt/newsletters/economia/economia-casas-em-lisboa-entre-projetos-a-passo-de-caracol-e-uma-empresa-publica-liquidada-baralhar-e-voltar-a-dar-a-venda-da-tap/"
-  },
-  {
-   "date": "2026-12-09T18:07:46Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxas máximas do crédito pessoal descem no primeiro trimestre para saúde e educação",
-   "url": "https://eco.sapo.pt/2026/12/09/taxas-maximas-do-credito-pessoal-descem-no-primeiro-trimestre-para-saude-e-educacao/"
   },
   {
    "date": "2026-12-09T17:15:28Z",
