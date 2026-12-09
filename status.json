@@ -240,9 +240,7 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "RuntimeError: INE answered 0011130 with an empty page (its API is down)",
-  "since": "2026-12-09T06:04:54Z"
+  "state": "ok"
  },
  "ecb_dfr": {
   "changed_at": "2026-12-03T22:12:27Z",
@@ -804,9 +802,9 @@
   "state": "ok"
  },
  "power_price": {
-  "changed_at": "2026-12-08T16:17:55Z",
-  "last_period": "2026-12-09",
-  "due": "2026-12-17",
+  "changed_at": "2026-12-09T16:09:59Z",
+  "last_period": "2026-12-10",
+  "due": "2026-12-18",
   "state": "ok"
  },
  "ppi_domestic": {
@@ -1001,9 +999,7 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "error",
-  "message": "RuntimeError: indicator 0010415 failed earlier in this run: RuntimeError: INE answered 0010415 with an empty page (its API is down)",
-  "since": "2026-12-09T10:05:48Z"
+  "state": "ok"
  },
  "tourism_nonres_share": {
   "changed_at": "2026-11-30T14:31:02Z",
@@ -1015,9 +1011,7 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "error",
-  "message": "RuntimeError: INE answered 0010415 with an empty page (its API is down)",
-  "since": "2026-12-09T10:05:48Z"
+  "state": "ok"
  },
  "unemployment": {
   "changed_at": "2026-11-30T11:44:06Z",
