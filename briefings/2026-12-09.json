@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T12:09:42+00:00",
+ "lead": {
+  "pt": {
+   "head": "Rendas podem subir 2,56% em 2027 e a oferta para arrendar cresce",
+   "dek": "Segundo o Público, a actualização vale 42 euros na renda média em Lisboa e 32 euros em Faro. Os anúncios de casas para arrendar sobem a dois dígitos na maioria das capitais de distrito."
+  },
+  "en": {
+   "head": "Rents may rise 2.56% in 2027 as rental listings grow",
+   "dek": "Público puts the update at 42 euros on the average rent in Lisbon and 32 euros in Faro. Listings of homes to let are up by double digits in most district capitals."
+  },
+  "series": [
+   "rent"
+  ]
+ },
+ "topics": [
+  {
+   "id": "rendas-2027",
+   "title": {
+    "pt": "Rendas podem subir 2,56% em 2027; anúncios de arrendamento aumentam",
+    "en": "Rents may rise 2.56% in 2027; rental listings increase"
+   },
+   "body": {
+    "pt": "Os senhorios podem actualizar as rendas em vigor em 2,56% no próximo ano, escreve o Público. Segundo o jornal, isso corresponde a uma subida da renda média de 42 euros em Lisboa e de 32 euros em Faro.\n\nO Público noticia também que, segundo os dados dos maiores portais imobiliários, o número de anúncios activos de casas para arrendar sobe a dois dígitos face ao ano anterior na maioria das capitais de distrito. Os proprietários tinham defendido que as alterações recentes à lei do arrendamento reduziriam a oferta. No painel, a renda mediana era de 9,76 €/m² no segundo trimestre de 2026, mais 9,4% do que um ano antes.",
+    "en": "Landlords may raise rents on existing contracts by 2.56% next year, Público reports. According to the newspaper, that means an increase in the average rent of 42 euros in Lisbon and 32 euros in Faro.\n\nPúblico also reports that, on data from the largest property portals, the number of active listings of homes to let is up by double digits on a year earlier in most district capitals. Landlords had argued that recent changes to rental law would reduce supply. On the dashboard, the median rent stood at 9.76 €/m² in the second quarter of 2026, up 9.4% on a year earlier."
+   },
+   "series": [
+    "rent"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Renda média pode ser actualizada em 42 euros em Lisboa ou 32 euros em Faro",
+     "url": "https://www.publico.pt/2026/12/09/economia/noticia/renda-media-actualizada-42-euros-lisboa-32-euros-faro-2197534"
+    },
+    {
+     "publisher": "Público",
+     "title": "Oferta de arrendamento aumenta a dois dígitos em quase todo o país",
+     "url": "https://www.publico.pt/2026/12/09/economia/noticia/oferta-arrendamento-aumenta-dois-digitos-quase-pais-2197551"
+    }
+   ]
+  },
+  {
+   "id": "produtividade-t3",
+   "title": {
+    "pt": "Produtividade por hora quase parada no terceiro trimestre",
+    "en": "Productivity per hour almost flat in the third quarter"
+   },
+   "body": {
+    "pt": "A produtividade por hora trabalhada em Portugal cresceu 0,1% no terceiro trimestre face a um ano antes, segundo o Eurostat, depois de −0,9% no segundo trimestre. Foi a menor subida entre os países com crescimento, escreve o ECO, citando a Lusa. Na área do euro, o painel regista 0,9%; na União Europeia, a subida foi de 1,1%. Por pessoa empregada, a produtividade portuguesa aumentou 1,3%.\n\nNo mesmo trimestre, o PIB cresceu 2,4% em termos homólogos e o emprego 1,2%, segundo o Eurostat. A 17 de Dezembro, o Eurostat publica o índice de custos do trabalho do terceiro trimestre.",
+    "en": "Labour productivity per hour worked in Portugal grew 0.1% in the third quarter on a year earlier, according to Eurostat, after −0.9% in the second quarter. It was the smallest rise among the countries that recorded growth, ECO reports, citing Lusa. For the euro area the dashboard shows 0.9%; in the European Union the rise was 1.1%. Per person employed, Portuguese productivity increased 1.3%.\n\nIn the same quarter GDP grew 2.4% year on year and employment 1.2%, according to Eurostat. On 17 December Eurostat publishes the labour cost index for the third quarter."
+   },
+   "series": [
+    "productivity_yoy",
+    "gdp_growth"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Produtividade do trabalho da UE cresce no trimestre. Portugal entre menores subidas",
+     "url": "https://eco.sapo.pt/2026/12/08/produtividade-do-trabalho-da-ue-cresce-no-trimestre-portugal-entre-menores-subidas/"
+    },
+    {
+     "publisher": "Eurostat",
+     "title": "GDP up by 0.4% and employment stable in the euro area",
+     "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+    }
+   ]
+  },
+  {
+   "id": "custo-de-vida-eurobarometro",
+   "title": {
+    "pt": "Eurobarómetro: portugueses são quem mais pede resposta ao custo de vida",
+    "en": "Eurobarometer: the Portuguese ask most for action on the cost of living"
+   },
+   "body": {
+    "pt": "Num Eurobarómetro divulgado pelo Parlamento Europeu, 69% dos portugueses dizem que a prioridade dos eurodeputados deve ser a inflação, a subida dos preços e o custo de vida. É a taxa mais alta da União Europeia, onde a média é de 51%, segundo a Lusa, citada pelo Observador. Sobre o nível de vida nos próximos cinco anos, 33% esperam uma descida e 16% uma subida.\n\nNo painel, a inflação harmonizada desceu para 3,4% em Novembro, de 3,9% em Outubro, abaixo dos 3,7% da área do euro. O saldo das expectativas de preços dos consumidores recuou para 37,2. O Eurostat publica os valores finais de Novembro a 17 de Dezembro.",
+    "en": "In a Eurobarometer released by the European Parliament, 69% of Portuguese respondents say MEPs' priority should be inflation, rising prices and the cost of living. It is the highest rate in the European Union, where the average is 51%, according to Lusa, as reported by Observador. Asked about their standard of living over the next five years, 33% expect it to fall and 16% to rise.\n\nOn the dashboard, harmonised inflation fell to 3.4% in November from 3.9% in October, below the euro area's 3.7%. The balance of consumers' price expectations eased to 37.2. Eurostat publishes final November figures on 17 December."
+   },
+   "series": [
+    "hicp",
+    "price_expectations"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Portugueses são os que mais pedem respostas na UE",
+     "url": "https://observador.pt/2026/12/09/portugueses-sao-os-que-mais-pedem-respostas-na-ue-face-ao-aumento-do-custo-de-vida/"
+    }
+   ]
+  },
+  {
+   "id": "fed-decisao-juros",
+   "title": {
+    "pt": "Fed decide hoje, com os analistas à espera de nova subida dos juros",
+    "en": "Fed decides today, with analysts expecting another rate rise"
+   },
+   "body": {
+    "pt": "A Reserva Federal dos Estados Unidos anuncia hoje a decisão sobre as taxas de juro, no fim de uma reunião de dois dias. Os analistas citados pela Lusa esperam uma subida, e a Allianz Global Investors prevê 25 pontos base. Seria a segunda desde Setembro, com a inflação norte-americana próxima dos 4%, escreve o Observador. O Jornal de Negócios nota que o Presidente Donald Trump exige uma descida.\n\nNa área do euro, a taxa de depósito do BCE está em 2,5%. No painel, a Euribor a 12 meses situou-se em 3,31% em Novembro e a de seis meses em 3,03%, ambas acima de Outubro.",
+    "en": "The US Federal Reserve announces its interest-rate decision today, at the end of a two-day meeting. Analysts quoted by Lusa expect a rise, and Allianz Global Investors forecasts 25 basis points. It would be the second since September, with US inflation close to 4%, Observador reports. Jornal de Negócios notes that President Donald Trump is demanding a cut.\n\nIn the euro area, the ECB's deposit rate stands at 2.5%. On the dashboard, the 12-month Euribor stood at 3.31% in November and the six-month rate at 3.03%, both above October."
+   },
+   "series": [
+    "ecb_dfr",
+    "euribor_12m",
+    "euribor_6m"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Fed anuncia decisão sobre taxas de juros",
+     "url": "https://observador.pt/2026/12/09/fed-anuncia-esta-segunda-feira-decisao-sobre-taxas-de-juro/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Trump exige corte de juros, mas Fed prepara nova subida",
+     "url": "https://www.jornaldenegocios.pt/mercados/detalhe/trump-exige-corte-de-juros-mas-fed-prepara-nova-subida"
+    }
+   ]
+  }
+ ]
+}
