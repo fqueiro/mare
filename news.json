@@ -1,20 +1,140 @@
 {
  "items": [
   {
+   "date": "2026-12-10T16:03:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carneiro desafia Montenegro a fazer no Governo o que \"exigia na oposição\" para o IVA",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe-2027-e-venda-da-tap-devem-marcar-debate-quinzenal"
+  },
+  {
+   "date": "2026-12-10T15:29:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Norte-americana Lenore volta à carga e quer a posição do \"Rei dos Frangos\" no Benfica",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/norte-americana-lenore-volta-a-carga-e-quer-a-posicao-do-rei-dos-frangos-no-benfica"
+  },
+  {
+   "date": "2026-12-10T15:24:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A aliança entre gerações está a mudar o mundo do trabalho",
+   "url": "https://observador.pt/especiais/a-alianca-entre-geracoes-esta-a-mudar-o-mundo-do-trabalho/"
+  },
+  {
+   "date": "2026-12-10T15:09:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE. Costa adia debate sobre orçamento, a pedido de Sánchez",
+   "url": "https://observador.pt/2026/12/10/costa-adia-para-janeiro-debate-sobre-proximo-orcamento-da-uniao-europeia-apos-pedido-de-sanchez/"
+  },
+  {
+   "date": "2026-12-10T15:02:05Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Getty Images perde recurso contra empresa que usou imagens suas para treinar sistema de IA",
+   "url": "https://www.publico.pt/2026/12/10/economia/noticia/getty-images-perde-recurso-empresa-usou-imagens-treinar-sistema-ia-2197823"
+  },
+  {
+   "date": "2026-12-10T15:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gasóleo desce na próxima semana",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/gasoleo-desce-na-proxima-semana"
+  },
+  {
+   "date": "2026-12-10T14:55:47Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Montenegro acusa Parlamento de violar separação de poderes",
+   "url": "https://eco.sapo.pt/2026/12/10/montenegro-enfrenta-o-parlamento-depois-de-ter-recusado-o-iva-zero-no-cabaz-alimentar-siga-aqui/"
+  },
+  {
+   "date": "2026-12-10T14:52:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OE2027: Sarmento acusa Chega de \"total impreparação e total descoordenação\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-sarmento-acusa-chega-de-total-impreparacao-e-total-descoordenacao"
+  },
+  {
+   "date": "2026-12-10T14:36:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street no vermelho com inflação a reforçar apostas em subidas de juros da Fed em janeiro",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
+  },
+  {
+   "date": "2026-12-10T14:31:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Merz lamenta adiamento de debate sobre orçamento comunitário",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/merz-lamenta-adiamento-de-debate-sobre-orcamento-comunitario"
+  },
+  {
+   "date": "2026-12-10T14:21:18Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Miranda Sarmento alega que estimativa de 200 milhões para IVA zero “até é conservadora”",
+   "url": "https://eco.sapo.pt/2026/12/10/miranda-sarmento-alega-que-estimativa-de-200-milhoes-para-iva-zero-ate-e-conservadora/"
+  },
+  {
+   "date": "2026-12-10T13:43:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quantos portugueses vão usar IA para a lista de presentes?",
+   "url": "https://observador.pt/programas/mundo-ia/quantos-portugueses-vao-usar-ia-para-a-lista-de-presentes/"
+  },
+  {
+   "date": "2026-12-10T13:15:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. Risco de pobreza em Portugal agrava-se",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2530/"
+  },
+  {
+   "date": "2026-12-10T12:36:59Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo “pronto” para mudar aliança europeia de startups e evitar perder sede em Lisboa",
+   "url": "https://eco.sapo.pt/2026/12/10/governo-pronto-para-mudar-alianca-europeia-de-startups-e-evitar-perder-sede-em-lisboa/"
+  },
+  {
+   "date": "2026-12-10T12:29:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal depende mais do IVA do que a maioria dos países da OCDE",
+   "url": "https://eco.sapo.pt/2026/12/10/portugal-depende-mais-do-iva-do-que-a-maioria-dos-paises-da-ocde/"
+  },
+  {
+   "date": "2026-12-10T12:15:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "12h. Chega admite passo atrás no voto à redação final do OE",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2522/"
+  },
+  {
    "date": "2026-12-10T12:13:22Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Bruxelas quer reduzir em 40% produtos não conformes na UE",
    "url": "https://observador.pt/2026/12/10/bruxelas-quer-reduzir-em-40-produtos-nao-conformes-na-ue-e-criar-taxa-de-fiscalizacao/"
-  },
-  {
-   "date": "2026-12-10T12:08:37Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Baixo custo para enfrentar volatilidade das bolsas aguça apetite por ETF em Portugal",
-   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/baixo-custo-para-enfrentar-volatilidade-das-bolsas-aguca-apetite-por-etf-em-portugal"
   },
   {
    "date": "2026-12-10T12:05:03Z",
@@ -25,36 +145,12 @@
    "url": "https://eco.sapo.pt/2026/12/10/desemprego-sobe-em-portugal-e-mantem-se-acima-da-media-da-ocde/"
   },
   {
-   "date": "2026-12-10T12:00:33Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-10T12:04:13Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Terminais rodoviários com novas regras no arranque de 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/terminais-rodoviarios-com-novas-regras-no-arranque-de-2027"
-  },
-  {
-   "date": "2026-12-10T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Europa converge com os EUA nas insolvências, mas falhar continua a ser estigma",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/europa-converge-com-os-eua-nas-insolvencias-mas-falhar-continua-a-ser-estigma"
-  },
-  {
-   "date": "2026-12-10T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Menos diretivas e mais regulamentos podem reduzir fragmentação na UE",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/menos-diretivas-e-mais-regulamentos-podem-reduzir-fragmentacao-na-ue"
-  },
-  {
-   "date": "2026-12-10T11:59:57Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euro digital: “É importante que não seja obrigatório ter uma conta bancária”, diz diretor da Deco",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/euro-digital-e-importante-que-nao-seja-obrigatorio-ter-uma-conta-bancaria-diz-diretor-da-deco"
+   "title": "Comissão Europeia quer travar despedimentos por IA sem envolvimento humano",
+   "url": "https://www.publico.pt/2026/12/10/economia/noticia/comissao-europeia-quer-travar-despedimentos-ia-envolvimento-humano-2197815"
   },
   {
    "date": "2026-12-10T11:57:36Z",
@@ -63,54 +159,6 @@
    "lang": "pt",
    "title": "Bruxelas lança pacote de medidas para combater dependência da China",
    "url": "https://eco.sapo.pt/2026/12/10/bruxelas-lanca-pacote-de-medidas-para-combater-dependencia-da-china/"
-  },
-  {
-   "date": "2026-12-10T11:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O ‘earn-out’ e a gestão que não foi negociada",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-earn-out-e-a-gestao-que-nao-foi-negociada"
-  },
-  {
-   "date": "2026-12-10T11:36:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Construir casa nova ficou 7,5% mais caro. Subida do preço dos materiais já supera mão-de-obra",
-   "url": "https://eco.sapo.pt/2026/12/10/construir-casa-nova-ficou-75-mais-caro-subida-do-preco-dos-materiais-ja-supera-mao-de-obra/"
-  },
-  {
-   "date": "2026-12-10T11:36:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Atropelamento ferroviário na Moita causou duas mortes",
-   "url": "https://observador.pt/2026/12/10/atropelamento-ferroviario-na-moita-causou-duas-vitimas-mortais/"
-  },
-  {
-   "date": "2026-12-10T11:23:10Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Exportações aceleram após três meses a abrandar, mas défice comercial agrava-se",
-   "url": "https://eco.sapo.pt/2026/12/10/exportacoes-aceleram-apos-tres-meses-a-abrandar-mas-defice-comercial-agrava-se/"
-  },
-  {
-   "date": "2026-12-10T11:12:02Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "11h. OE. Seguro só toma decisão depois de documento chegar",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1354/"
-  },
-  {
-   "date": "2026-12-10T11:03:26Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal acompanha recorde da carga fiscal na OCDE. Impostos pesam 35,4% do PIB em Portugal",
-   "url": "https://eco.sapo.pt/2026/12/10/portugal-acompanha-recorde-da-carga-fiscal-na-ocde-impostos-pesam-354-do-pib-em-portugal/"
   },
   {
    "date": "2026-12-10T11:00:00Z",
@@ -177,30 +225,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-10T10:54:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Parece que o primeiro-ministro negocia pela Lufthansa\"",
-   "url": "https://observador.pt/programas/comissao-de-inquerito/parece-que-o-senhor-primeiro-ministro-negocia-pela-lufthansa/"
-  },
-  {
-   "date": "2026-12-10T10:22:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "União Europeia lança euro digital em 2029",
-   "url": "https://observador.pt/2026/12/10/uniao-europeia-chega-a-acordo-para-lancar-euro-digital-em-2029/"
-  },
-  {
-   "date": "2026-12-10T10:11:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Panorama da imigração em Portugal está estabilizado\"",
-   "url": "https://observador.pt/programas/explicador/panorama-da-imigracao-em-portugal-esta-estabilizado/"
-  },
-  {
    "date": "2026-12-10T10:05:24Z",
    "source": "Público",
    "kind": "press",
@@ -223,14 +247,6 @@
    "lang": "pt",
    "title": "União Europeia chega a acordo para o lançamento do euro digital em 2029",
    "url": "https://expresso.pt/economia/2026-12-10-uniao-europeia-chega-a-acordo-para-o-lancamento-do-euro-digital-em-2029-66f255d8"
-  },
-  {
-   "date": "2026-12-10T07:29:28Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump acusa Fed de querer “matar” a economia por ter subido juros",
-   "url": "https://eco.sapo.pt/2026/12/10/trump-acusa-fed-de-fazer-tudo-ao-seu-alcance-para-matar-a-economia-por-ter-subido-os-juros/"
   },
   {
    "date": "2026-12-09T22:14:46Z",
@@ -279,22 +295,6 @@
    "lang": "pt",
    "title": "Bruxelas quer incentivar empresas a procurar fornecedores alternativos de produtos estratégicos",
    "url": "https://www.publico.pt/2026/12/09/economia/noticia/bruxelas-quer-incentivar-empresas-procurar-fornecedores-alternativos-produtos-estrategicos-2197739"
-  },
-  {
-   "date": "2026-12-09T18:15:36Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Via Verde vai aumentar preços em 2027",
-   "url": "https://www.publico.pt/2026/12/09/economia/noticia/via-verde-vai-aumentar-precos-2027-2197710"
-  },
-  {
-   "date": "2026-12-09T18:14:16Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo propõe contribuição extra sobre Galp, mas diz não saber quanto vai encaixar",
-   "url": "https://www.publico.pt/2026/12/09/economia/noticia/governo-propoe-contribuicao-extra-galp-nao-saber-vai-encaixar-2197736"
   },
   {
    "date": "2026-12-07T11:00:00Z",
