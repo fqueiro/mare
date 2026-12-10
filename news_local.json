@@ -1,6 +1,38 @@
 {
- "checked_at": "2026-12-09T12:07:48+00:00",
+ "checked_at": "2026-12-10T12:05:05+00:00",
  "items": [
+  {
+   "date": "2026-12-10T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Crédito à habitação: quem reagiu à subida de juros?",
+   "url": "https://www.bportugal.pt/comunicado/credito-habitacao-quem-reagiu-subida-de-juros"
+  },
+  {
+   "date": "2026-12-10T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mercado da habitação em Portugal: explore os dados na nova página do BPstat",
+   "url": "https://www.bportugal.pt/comunicado/mercado-da-habitacao-em-portugal-explore-os-dados-na-nova-pagina-do-bpstat"
+  },
+  {
+   "date": "2026-12-09T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxas máximas aplicáveis aos contratos de crédito aos consumidores no 1º trimestre de 2027",
+   "url": "https://www.bportugal.pt/comunicado/taxas-maximas-aplicaveis-aos-contratos-de-credito-aos-consumidores-no-1o-trimestre-de-9"
+  },
+  {
+   "date": "2026-12-09T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Entidade não habilitada a prestar serviços de criptoativos: “EiCrypto”, que atua através do sítio na Internet eicrypto.com",
+   "url": "https://www.bportugal.pt/comunicado/entidade-nao-habilitada-prestar-servicos-de-criptoativos-eicrypto-que-atua-atraves-do"
+  },
   {
    "date": "2026-12-07T12:00:00Z",
    "source": "Banco de Portugal",
@@ -34,12 +66,12 @@
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-realizou-11o-forum-para-supervisao-comportamental-bancaria"
   },
   {
-   "date": "2026-11-30T12:00:00Z",
+   "date": "2026-12-10T12:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "pt",
-   "title": "Comunicado do Banco de Portugal sobre a aplicação de uma reserva de fundos próprios às instituições identificadas como “outras instituições de importância sistémica”",
-   "url": "https://www.bportugal.pt/comunicado/comunicado-do-banco-de-portugal-sobre-aplicacao-de-uma-reserva-de-fundos-proprios-2"
+   "lang": "en",
+   "title": "Loans for house purchase: who reacted to rising interest rates?",
+   "url": "https://www.bportugal.pt/en/comunicado/loans-house-purchase-who-reacted-rising-interest-rates"
   },
   {
    "date": "2026-11-11T12:00:00Z",
