@@ -297,15 +297,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-09T06:05:16Z",
-  "last_period": "2026-12-08",
-  "due": "2026-12-17",
+  "changed_at": "2026-12-10T05:10:19Z",
+  "last_period": "2026-12-09",
+  "due": "2026-12-18",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-09T06:08:24Z",
-  "last_period": "2026-12-08",
-  "due": "2026-12-17",
+  "changed_at": "2026-12-10T05:14:08Z",
+  "last_period": "2026-12-09",
+  "due": "2026-12-18",
   "state": "ok"
  },
  "emigration": {
@@ -467,9 +467,7 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-10T01:07:34Z"
+  "state": "ok"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
