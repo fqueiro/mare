@@ -1,100 +1,132 @@
 {
  "items": [
   {
-   "date": "2026-12-10T00:29:37Z",
+   "date": "2026-12-10T09:07:38Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Plenário contraria Aguiar-Branco e discute IVA zero",
-   "url": "https://observador.pt/2026/12/10/plenario-contraria-despacho-de-aguiar-branco-e-obriga-discussao-do-iva-zero-do-be-mas-so-em-janeiro/"
+   "title": "Macau e Hong Kong voltam a subir juros em três meses",
+   "url": "https://observador.pt/2026/12/10/taxas-de-juro-em-macau-e-hong-kong-sobem-pela-segunda-vez-em-tres-meses/"
   },
   {
-   "date": "2026-12-10T00:20:46Z",
+   "date": "2026-12-10T09:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Filipe de Botton: “Sem abrir capital, não íamos crescer nem nos afirmaríamos lá fora”",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/filipe-de-botton-sem-abrir-capital-nao-iamos-crescer-nem-nos-afirmariamos-la-fora"
+  },
+  {
+   "date": "2026-12-10T09:00:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Thomas Piketty: “É fundamental que os países ricos levem a sério a aspiração do Sul à prosperidade”",
+   "url": "https://expresso.pt/economia/2026-12-10-thomas-piketty-e-fundamental-que-os-paises-ricos-levem-a-serio-a-aspiracao-do-sul-a-prosperidade-f4e004e8"
+  },
+  {
+   "date": "2026-12-10T08:37:57Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "A TAP no dia da marmota",
-   "url": "https://observador.pt/opiniao/a-tap-no-dia-da-marmota/"
+   "title": "Ventura fala e até ouço o barulho dos votos a desaparecerem",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/ventura-fala-e-ate-ouco-o-barulho-dos-votos-a-desaparecerem/"
   },
   {
-   "date": "2026-12-10T00:16:40Z",
+   "date": "2026-12-10T08:36:36Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "00h. Sistema informático do CODU do INEM \"em baixo\"",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2493/"
+   "title": "Faro. GNR apreende 2,5 toneladas de haxixe e combustível",
+   "url": "https://observador.pt/2026/12/10/gnr-apreende-25-toneladas-haxixe-e-jerricas-com-combustivel-em-faro-em-dois-dias/"
   },
   {
-   "date": "2026-12-10T00:08:47Z",
+   "date": "2026-12-10T08:27:09Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "União Europeia chega a acordo para o lançamento do euro digital em 2029",
+   "url": "https://expresso.pt/economia/2026-12-10-uniao-europeia-chega-a-acordo-para-o-lancamento-do-euro-digital-em-2029-66f255d8"
+  },
+  {
+   "date": "2026-12-10T08:27:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo dá tolerância de ponto a 24 e 31 de dezembro",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-da-tolerancia-de-ponto-a-24-e-31-de-dezembro"
+  },
+  {
+   "date": "2026-12-10T08:23:13Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa arranca dia no verde. Apenas Galp, BCP e Jerónimo Martins perdem",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-arranca-dia-no-verde-apenas-galp-bcp-e-jeronimo-martins-perdem"
+  },
+  {
+   "date": "2026-12-10T08:21:28Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Morra a derrama, morra! Pim!",
-   "url": "https://observador.pt/opiniao/morra-a-derrama-morra-pim/"
+   "title": "CEO da Nvidia reduz o seu salário para 1 dólar por ano",
+   "url": "https://observador.pt/2026/12/10/jensen-huang-aceitou-reduzir-o-seu-salario-na-nvidia-para-1-dolar-por-ano/"
   },
   {
-   "date": "2026-12-10T00:04:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump acusa Fed de querer \"matar\" a economia por ter subido os juros",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-acusa-fed-de-querer-matar-a-economia-por-ter-subido-os-juros"
-  },
-  {
-   "date": "2026-12-10T00:02:18Z",
+   "date": "2026-12-10T08:10:46Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "O Natal não se mede em sacos de compras",
-   "url": "https://observador.pt/opiniao/o-natal-nao-se-mede-em-sacos-de-compras/"
+   "title": "8h. Primeiro-ministro abre último debate quinzenal do ano",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2603/"
   },
   {
-   "date": "2026-12-09T23:56:33Z",
+   "date": "2026-12-10T08:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Congressistas dos EUA aprovam texto que afasta risco de paralisação do governo",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/congressistas-dos-eua-aprovam-texto-que-afasta-risco-de-paralisacao-do-governo"
+   "title": "Bastonário dos Notários: “Continuamos a ter conservatórias que têm mais de um ano de atraso, o que é inaceitável”",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/bastonario-dos-notarios-continuamos-a-ter-conservatorias-que-tem-mais-de-um-ano-de-atraso-o-que-e-inaceitavel"
   },
   {
-   "date": "2026-12-09T23:55:38Z",
+   "date": "2026-12-10T08:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cartoon SA 10-12-2026",
+   "url": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-10-12-2026"
+  },
+  {
+   "date": "2026-12-10T07:57:39Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Brasil acusa União Europeia de protecionismo económico",
-   "url": "https://observador.pt/2026/12/09/brasil-acusa-uniao-europeia-de-protecionismo-apos-novo-adiamento-de-votacao-sobre-exportacoes-de-aves-e-mel/"
+   "title": "TAP nas mãos de Bruxelas: o tempo está mesmo a esgotar-se?",
+   "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/tap-nas-maos-de-bruxelas-o-tempo-esta-mesmo-a-esgotar-se/"
   },
   {
-   "date": "2026-12-09T23:54:00Z",
+   "date": "2026-12-10T07:41:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "CODU do INEM sem sistema informático. Triagem está a ser feita em papel",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/codu-do-inem-sem-sistema-informatico-e-triagem-esta-a-ser-feita-em-papel"
+   "title": "Petróleo estabiliza com perspetivas de excedente e os ataques no Médio Oriente",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
   },
   {
-   "date": "2026-12-09T23:30:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-10T07:29:28Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Logoplaste mira “grandes aquisições” com apoio da KKR",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/logoplaste-mira-grandes-aquisicoes-com-apoio-da-kkr"
+   "title": "Trump acusa Fed de querer “matar” a economia por ter subido juros",
+   "url": "https://eco.sapo.pt/2026/12/10/trump-acusa-fed-de-fazer-tudo-ao-seu-alcance-para-matar-a-economia-por-ter-subido-os-juros/"
   },
   {
-   "date": "2026-12-09T23:06:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-10T07:27:52Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Nvidia reconhece várias investigações, admite pagar multas e corta salário de Huang para 1 dólar",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/nvidia-reconhece-varias-investigacoes-admite-pagar-multas-e-corta-salario-de-huang-para-1-dolar"
-  },
-  {
-   "date": "2026-12-09T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "É para vender, já",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/e-para-vender-ja"
+   "title": "O dia em direto nos mercados e na economia – 10 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/10/o-dia-em-direto-nos-mercados-e-na-economia-10-de-dezembro-3/"
   },
   {
    "date": "2026-12-09T22:14:46Z",
@@ -175,22 +207,6 @@
    "lang": "pt",
    "title": "Economista Ricardo Reis alerta que dívida pública pode pressionar bancos centrais por novas vias",
    "url": "https://eco.sapo.pt/2026/12/09/economista-ricardo-reis-alerta-que-divida-publica-pode-pressionar-bancos-centrais-por-novas-vias/"
-  },
-  {
-   "date": "2026-12-09T18:19:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fórum Póvoa de Varzim abre em 2027 e vai criar 700 empregos",
-   "url": "https://eco.sapo.pt/2026/12/09/forum-povoa-de-varzim-abre-em-2027-e-vai-criar-700-empregos/"
-  },
-  {
-   "date": "2026-12-09T18:18:57Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE alerta que empresas ultrapassadas pela IA são novo risco para os bancos",
-   "url": "https://eco.sapo.pt/2026/12/09/bce-alerta-que-empresas-ultrapassadas-pela-ia-sao-novo-risco-para-os-bancos/"
   },
   {
    "date": "2026-12-09T18:15:36Z",
