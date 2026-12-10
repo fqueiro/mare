@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T12:07:54+00:00",
+ "lead": {
+  "pt": {
+   "head": "Risco de pobreza sobe para 16,6% em 2025, segundo o INE",
+   "dek": "A taxa aumentou 1,2 p.p. face a 2024. Subiu sobretudo entre a população empregada e as famílias com crianças, e desceu entre os idosos. A desigualdade também aumentou."
+  },
+  "en": {
+   "head": "Poverty risk rises to 16.6% in 2025, INE reports",
+   "dek": "The rate rose 1.2 pp on 2024. It increased most for people in work and households with children, and fell for the elderly. Income inequality also widened."
+  },
+  "series": [
+   "poverty_rate",
+   "gini",
+   "s80s20"
+  ]
+ },
+ "topics": [
+  {
+   "id": "risco-pobreza-2025",
+   "title": {
+    "pt": "Risco de pobreza sobe para 16,6%, com mais trabalhadores e crianças afectados",
+    "en": "Poverty risk rises to 16.6%, with more workers and children affected"
+   },
+   "body": {
+    "pt": "O INE publicou hoje o inquérito às condições de vida de 2026, sobre rendimentos de 2025. A taxa de risco de pobreza foi de 16,6%, mais 1,2 p.p. do que os 15,4% de 2024 que o painel regista. Entre a população empregada subiu de 8,6% para 11,0%. Nas famílias com crianças dependentes passou de 16,6% para 18,7%. Entre os reformados desceu de 16,4% para 15,7%.\n\nO coeficiente de Gini subiu de 30,9% para 31,7% e o rácio S80/S20 de 4,9 para 5,2. Segundo o Jornal de Negócios, os resultados incorporam as novas estimativas da população e não são directamente comparáveis com os publicados há um ano.",
+    "en": "INE today published the 2026 survey on living conditions, covering 2025 incomes. The at-risk-of-poverty rate was 16.6%, 1.2 pp above the 15.4% for 2024 shown on the dashboard. Among people in work it rose from 8.6% to 11.0%. For households with dependent children it went from 16.6% to 18.7%. Among retirees it fell from 16.4% to 15.7%.\n\nThe Gini coefficient rose from 30.9% to 31.7% and the S80/S20 ratio from 4.9 to 5.2. According to Jornal de Negócios, the results incorporate the new population estimates and are not directly comparable with those published a year ago."
+   },
+   "series": [
+    "poverty_rate",
+    "gini",
+    "s80s20"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças - 2026",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Taxa de pobreza subiu para 16,6%, e agravou-se sobretudo entre as crianças",
+     "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/taxa-de-pobreza-subiu-para-16-6-e-agravou-se-sobretudo-entre-as-criancas"
+    }
+   ]
+  },
+  {
+   "id": "comercio-internacional-outubro",
+   "title": {
+    "pt": "Exportações e importações de bens aceleram em Outubro, com preços em alta",
+    "en": "Goods exports and imports accelerate in October as prices rise"
+   },
+   "body": {
+    "pt": "Segundo o INE, as exportações de bens cresceram 17,2% em Outubro face ao mesmo mês de 2025 e as importações 19,3%, em termos nominais. Em Setembro, os aumentos tinham sido de 5,5% e 7,8%. O défice da balança comercial de bens fixou-se em 3 697 milhões de euros, mais 722 milhões de euros do que um ano antes.\n\nParte da subida reflecte preços: o índice de valor unitário aumentou 8,5% nas exportações e 10,6% nas importações. O painel ainda mostra os valores de Setembro e será actualizado com esta divulgação. O Eurostat publica o comércio internacional de bens de Outubro a 16 de Dezembro.",
+    "en": "According to INE, goods exports grew 17.2% in October on the same month of 2025 and imports 19.3%, in nominal terms. In September the increases had been 5.5% and 7.8%. The goods trade deficit stood at EUR 3,697 million, EUR 722 million more than a year earlier.\n\nPart of the rise reflects prices: the unit value index increased 8.5% for exports and 10.6% for imports. The dashboard still shows September's values and will be updated with this release. Eurostat publishes October's international trade in goods on 16 December."
+   },
+   "series": [
+    "goods_exports",
+    "goods_imports"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Crescimento das exportações e das importações acelerou - Outubro de 2026",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "INE",
+     "title": "International trade statistics - October 2026 (English version)",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=en"
+    }
+   ]
+  },
+  {
+   "id": "fed-sobe-juros-bce",
+   "title": {
+    "pt": "Fed sobe juros por unanimidade; BCE reúne-se a 17 de Dezembro",
+    "en": "Fed raises rates unanimously; ECB meets on 17 December"
+   },
+   "body": {
+    "pt": "A Reserva Federal dos Estados Unidos subiu ontem a taxa de referência em 0,25 pontos percentuais, para o intervalo entre 4% e 4,25%. A decisão foi unânime. Segundo o Público, os responsáveis da Fed admitem duas ou três subidas adicionais em 2027.\n\nNa área do euro, o Banco Central Europeu reúne-se a 17 de Dezembro. O Público refere que as expectativas de uma subida cresceram, com a inflação persistente, sobretudo na energia. No painel, a taxa de depósito do BCE está em 2,5% e a Euribor a 12 meses teve uma média de 3,31% em Novembro, acima dos 3,24% de Outubro. A inflação harmonizada em Portugal foi de 3,4% em Novembro.",
+    "en": "The US Federal Reserve yesterday raised its benchmark rate by 0.25 percentage points, to a range of 4% to 4.25%. The decision was unanimous. According to Público, Fed officials see two or three further increases in 2027.\n\nIn the euro area, the European Central Bank meets on 17 December. Público reports that expectations of a rise have grown, with inflation persistent, above all in energy. On the dashboard, the ECB deposit rate stands at 2.5% and the 12-month Euribor averaged 3.31% in November, up from 3.24% in October. Harmonised inflation in Portugal was 3.4% in November."
+   },
+   "series": [
+    "ecb_dfr",
+    "euribor_12m",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Indiferente à pressão de Trump, a Fed de Kevin Warsh subiu outra vez os juros",
+     "url": "https://www.publico.pt/2026/12/09/economia/noticia/indiferente-pressao-trump-fed-kevin-warsh-subiu-juros-2197760"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Fed sobe juros pela segunda vez e sinaliza mais aumentos em 2027",
+     "url": "https://eco.sapo.pt/2026/12/09/fed-responde-a-e-mails-de-trump-com-subida-das-taxas-de-juro/"
+    }
+   ]
+  },
+  {
+   "id": "contribuicao-sector-petrolifero",
+   "title": {
+    "pt": "Contribuição sobre petrolíferas no Parlamento sem estimativa de receita",
+    "en": "Oil sector levy reaches Parliament without a revenue estimate"
+   },
+   "body": {
+    "pt": "O secretário de Estado do Tesouro e Finanças, João Silva Lopes, disse ontem no Parlamento que o Governo não consegue estimar a receita da Contribuição de Solidariedade Temporária sobre o Sector Petrolífero, noticia o Público. A proposta prevê uma taxa de 33% sobre os lucros de 2026 da extracção e refinação que excedam em mais de 20% a média de 2024 e 2025.\n\nSegundo o Governo, a receita financia apoios a famílias e empresas afectadas pelos preços dos combustíveis. O governante afirmou que a contribuição não tem influência directa nesses preços. No painel, o gasóleo custava 1,98 euros por litro a 7 de Dezembro e os preços da energia subiam 17,38% em Outubro face a um ano antes.",
+    "en": "The Secretary of State for Treasury and Finance, João Silva Lopes, told Parliament yesterday that the Government cannot estimate the revenue from the Temporary Solidarity Contribution on the Oil Sector, Público reports. The proposal sets a 33% rate on 2026 profits from extraction and refining that exceed the 2024 and 2025 average by more than 20%.\n\nAccording to the Government, the revenue funds support for families and firms hit by fuel prices. The official said the levy has no direct influence on those prices. On the dashboard, diesel cost 1.98 euros per litre on 7 December and energy prices were up 17.38% in October on a year earlier."
+   },
+   "series": [
+    "diesel",
+    "cpi_energy"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Governo propõe contribuição extra sobre Galp, mas diz não saber quanto vai encaixar",
+     "url": "https://www.publico.pt/2026/12/09/economia/noticia/governo-propoe-contribuicao-extra-galp-nao-saber-vai-encaixar-2197736"
+    },
+    {
+     "publisher": "Governo de Portugal",
+     "title": "Governo cria Contribuição de Solidariedade Temporária sobre o Setor Petrolífero",
+     "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/governo-cria-contribuicao-de-solidariedade-temporaria-sobre-o-setor-petrolifero"
+    }
+   ]
+  }
+ ]
+}
