@@ -1,36 +1,172 @@
 {
  "items": [
   {
-   "date": "2026-12-10T16:03:00Z",
+   "date": "2026-12-10T20:00:56Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Jogo online gerou receitas de 652 milhões a 17 empresas no semestre",
+   "url": "https://www.publico.pt/2026/12/10/economia/noticia/jogo-online-gerou-652-milhoes-euros-17-empresas-semestre-2197851"
+  },
+  {
+   "date": "2026-12-10T20:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Carneiro desafia Montenegro a fazer no Governo o que \"exigia na oposição\" para o IVA",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe-2027-e-venda-da-tap-devem-marcar-debate-quinzenal"
+   "title": "Carneiro ainda é o favorito para primeiro-ministro, mas desce após braço de ferro do OE",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/carneiro-ainda-e-o-favorito-para-primeiro-ministro-mas-desce-apos-braco-de-ferro-do-oe"
   },
   {
-   "date": "2026-12-10T15:29:21Z",
+   "date": "2026-12-10T19:56:05Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Norte-americana Lenore volta à carga e quer a posição do \"Rei dos Frangos\" no Benfica",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/norte-americana-lenore-volta-a-carga-e-quer-a-posicao-do-rei-dos-frangos-no-benfica"
+   "title": "Redação final do OE2027 aprovada após Chega juntar declaração sobre IVA zero",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/redacao-final-do-oe2027-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero"
   },
   {
-   "date": "2026-12-10T15:24:37Z",
+   "date": "2026-12-10T19:47:44Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "A aliança entre gerações está a mudar o mundo do trabalho",
-   "url": "https://observador.pt/especiais/a-alianca-entre-geracoes-esta-a-mudar-o-mundo-do-trabalho/"
+   "title": "PPR: escolha bem, o benefício fiscal não é tudo",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/ppr-escolha-bem-o-beneficio-fiscal-nao-e-tudo/"
   },
   {
-   "date": "2026-12-10T15:09:04Z",
+   "date": "2026-12-10T19:47:41Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "UE. Costa adia debate sobre orçamento, a pedido de Sánchez",
-   "url": "https://observador.pt/2026/12/10/costa-adia-para-janeiro-debate-sobre-proximo-orcamento-da-uniao-europeia-apos-pedido-de-sanchez/"
+   "title": "Circulação retomada entre a Trindade e João de Deus",
+   "url": "https://observador.pt/2026/12/10/circulacao-do-metro-do-porto-suspensa-entre-as-estacoes-da-trindade-e-joao-de-deus/"
+  },
+  {
+   "date": "2026-12-10T19:46:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "AR aprova contribuição extraordinária sobre lucro da Galp",
+   "url": "https://observador.pt/2026/12/10/parlamento-aprova-contribuicao-extraordinaria-sobre-o-lucro-da-galp-em-portugal/"
+  },
+  {
+   "date": "2026-12-10T19:46:03Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Impasse desbloqueado. Parlamento aprova redação final do OE2027",
+   "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027/"
+  },
+  {
+   "date": "2026-12-10T19:28:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Orçamento de Lisboa chumbado pela oposição. \"Terão que viver com as consequências\", diz Moedas",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/assembleia-municipal-de-lisboa-chumba-orcamento-terao-que-viver-com-as-consequencias-diz-moedas"
+  },
+  {
+   "date": "2026-12-10T19:22:56Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Haverá taxa nova sobre lucros da Galp, mas Parlamento recusou torná-la permanente",
+   "url": "https://www.publico.pt/2026/12/10/economia/noticia/havera-taxa-nova-lucros-galp-parlamento-recusou-tornala-permanente-2197858"
+  },
+  {
+   "date": "2026-12-10T19:22:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CTT reforçam programa de recompra de ações para 50 milhões de euros",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ctt-reforcam-programa-de-recompra-de-acoes-para-50-milhoes-de-euros"
+  },
+  {
+   "date": "2026-12-10T19:10:01Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Enviar um Orçamento com erros é o novo normal?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/enviar-um-orcamento-com-erros-e-o-novo-normal/"
+  },
+  {
+   "date": "2026-12-10T19:09:42Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Tekever sobe ao patamar dos multimilionários da defesa",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-tekever-sobe-ao-patamar-dos-multimilionarios-da-defesa"
+  },
+  {
+   "date": "2026-12-10T19:03:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
+   "url": "https://observador.pt/programas/explicador/impasse-do-iva-zero-o-conflito-entre-parlamento-e-governo/"
+  },
+  {
+   "date": "2026-12-10T19:03:01Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Reunião da Ecco com trabalhadores termina sem acordo sobre valor da indemnização",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/reuniao-da-ecco-com-trabalhadores-termina-sem-acordo-sobre-valor-da-indemnizacao"
+  },
+  {
+   "date": "2026-12-10T18:47:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vault: quem é a empresa privada no centro do plano de Trump para os minerais críticos?",
+   "url": "https://eco.sapo.pt/2026/12/10/vault-quem-e-a-empresa-privada-no-centro-do-plano-de-trump-para-os-minerais-criticos/"
+  },
+  {
+   "date": "2026-12-10T18:17:14Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "18h. Montenegro disponibiliza-se para governar em duodécimos",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2208/"
+  },
+  {
+   "date": "2026-12-10T17:57:13Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Margens comerciais do gás natural aumentam em 2025 e superam níveis de 2021",
+   "url": "https://eco.sapo.pt/2026/12/10/margens-comerciais-do-gas-natural-aumentam-em-2025-e-superam-niveis-de-2021/"
+  },
+  {
+   "date": "2026-12-10T17:20:37Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eurogrupo assinala que proposta orçamental de Portugal está em linha com orientações europeias",
+   "url": "https://eco.sapo.pt/2026/12/10/eurogrupo-assinala-que-proposta-orcamental-de-portugal-esta-em-linha-com-orientacoes-europeias/"
+  },
+  {
+   "date": "2026-12-10T17:12:32Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ativo do dia. Dólar aproxima-se de máximos de 21 meses com juros e inflação em alta",
+   "url": "https://eco.sapo.pt/2026/12/10/ativo-do-dia-dolar-aproxima-se-de-maximos-de-21-meses-com-juros-e-inflacao-em-alta/"
+  },
+  {
+   "date": "2026-12-10T16:59:30Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Do clássico ao salgado, panetone artesanal de brasileiros conquista Portugal",
+   "url": "https://www.publico.pt/2026/12/10/publico-brasil/noticia/classico-salgado-panetone-artesanal-brasileiros-conquista-portugal-2197800"
+  },
+  {
+   "date": "2026-12-10T16:40:51Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lara Merling: “Um investimento privado mágico” não vai resolver a falta de água",
+   "url": "https://www.publico.pt/2026/12/10/azul/noticia/lara-merling-investimento-privado-magico-nao-vai-resolver-falta-agua-2197846"
   },
   {
    "date": "2026-12-10T15:02:05Z",
@@ -41,108 +177,12 @@
    "url": "https://www.publico.pt/2026/12/10/economia/noticia/getty-images-perde-recurso-empresa-usou-imagens-treinar-sistema-ia-2197823"
   },
   {
-   "date": "2026-12-10T15:02:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gasóleo desce na próxima semana",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/gasoleo-desce-na-proxima-semana"
-  },
-  {
    "date": "2026-12-10T14:55:47Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Montenegro acusa Parlamento de violar separação de poderes",
+   "title": "Vender 100% da TAP “não é bom, é muito bom” negócio, diz Montenegro",
    "url": "https://eco.sapo.pt/2026/12/10/montenegro-enfrenta-o-parlamento-depois-de-ter-recusado-o-iva-zero-no-cabaz-alimentar-siga-aqui/"
-  },
-  {
-   "date": "2026-12-10T14:52:45Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE2027: Sarmento acusa Chega de \"total impreparação e total descoordenação\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-sarmento-acusa-chega-de-total-impreparacao-e-total-descoordenacao"
-  },
-  {
-   "date": "2026-12-10T14:36:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street no vermelho com inflação a reforçar apostas em subidas de juros da Fed em janeiro",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
-  },
-  {
-   "date": "2026-12-10T14:31:21Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Merz lamenta adiamento de debate sobre orçamento comunitário",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/merz-lamenta-adiamento-de-debate-sobre-orcamento-comunitario"
-  },
-  {
-   "date": "2026-12-10T14:21:18Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Miranda Sarmento alega que estimativa de 200 milhões para IVA zero “até é conservadora”",
-   "url": "https://eco.sapo.pt/2026/12/10/miranda-sarmento-alega-que-estimativa-de-200-milhoes-para-iva-zero-ate-e-conservadora/"
-  },
-  {
-   "date": "2026-12-10T13:43:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quantos portugueses vão usar IA para a lista de presentes?",
-   "url": "https://observador.pt/programas/mundo-ia/quantos-portugueses-vao-usar-ia-para-a-lista-de-presentes/"
-  },
-  {
-   "date": "2026-12-10T13:15:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. Risco de pobreza em Portugal agrava-se",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2530/"
-  },
-  {
-   "date": "2026-12-10T12:36:59Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo “pronto” para mudar aliança europeia de startups e evitar perder sede em Lisboa",
-   "url": "https://eco.sapo.pt/2026/12/10/governo-pronto-para-mudar-alianca-europeia-de-startups-e-evitar-perder-sede-em-lisboa/"
-  },
-  {
-   "date": "2026-12-10T12:29:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal depende mais do IVA do que a maioria dos países da OCDE",
-   "url": "https://eco.sapo.pt/2026/12/10/portugal-depende-mais-do-iva-do-que-a-maioria-dos-paises-da-ocde/"
-  },
-  {
-   "date": "2026-12-10T12:15:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "12h. Chega admite passo atrás no voto à redação final do OE",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2522/"
-  },
-  {
-   "date": "2026-12-10T12:13:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas quer reduzir em 40% produtos não conformes na UE",
-   "url": "https://observador.pt/2026/12/10/bruxelas-quer-reduzir-em-40-produtos-nao-conformes-na-ue-e-criar-taxa-de-fiscalizacao/"
-  },
-  {
-   "date": "2026-12-10T12:05:03Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desemprego sobe em Portugal e mantém-se acima da média da OCDE",
-   "url": "https://eco.sapo.pt/2026/12/10/desemprego-sobe-em-portugal-e-mantem-se-acima-da-media-da-ocde/"
   },
   {
    "date": "2026-12-10T12:04:13Z",
@@ -151,14 +191,6 @@
    "lang": "pt",
    "title": "Comissão Europeia quer travar despedimentos por IA sem envolvimento humano",
    "url": "https://www.publico.pt/2026/12/10/economia/noticia/comissao-europeia-quer-travar-despedimentos-ia-envolvimento-humano-2197815"
-  },
-  {
-   "date": "2026-12-10T11:57:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas lança pacote de medidas para combater dependência da China",
-   "url": "https://eco.sapo.pt/2026/12/10/bruxelas-lanca-pacote-de-medidas-para-combater-dependencia-da-china/"
   },
   {
    "date": "2026-12-10T11:00:00Z",
@@ -225,14 +257,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-10T10:05:24Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nvidia corta prémio a Huang e enfrenta avalanche de processos judiciais",
-   "url": "https://www.publico.pt/2026/12/10/economia/noticia/nvidia-corta-premio-huang-enfrenta-avalanche-processos-judiciais-2197792"
-  },
-  {
    "date": "2026-12-10T09:00:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -247,54 +271,6 @@
    "lang": "pt",
    "title": "União Europeia chega a acordo para o lançamento do euro digital em 2029",
    "url": "https://expresso.pt/economia/2026-12-10-uniao-europeia-chega-a-acordo-para-o-lancamento-do-euro-digital-em-2029-66f255d8"
-  },
-  {
-   "date": "2026-12-09T22:14:46Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump sofre nova derrota política: Fed sobe juros por unanimidade",
-   "url": "https://expresso.pt/economia/2026-12-09-trump-sofre-nova-derrota-politica-fed-sobe-juros-por-unanimidade-21e456ef"
-  },
-  {
-   "date": "2026-12-09T21:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Os dez mandamentos de Thomas Piketty para a Justiça Mundial no século XXI",
-   "url": "https://expresso.pt/economia/2026-12-09-os-dez-mandamentos-de-thomas-piketty-para-a-justica-mundial-no-seculo-xxi-435462b7"
-  },
-  {
-   "date": "2026-12-09T20:14:05Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ações da Stellantis caem para mínimos históricos desde a fundação do grupo por Carlos Tavares",
-   "url": "https://expresso.pt/economia/2026-12-09-valor-das-acoes-do-grupo-stellantis-cai-para-minimos-historicos-desde-a-sua-fundacao-em-2021-pelo-gestor-portugues-carlos-tavares-42169e59"
-  },
-  {
-   "date": "2026-12-09T19:53:45Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Indiferente à pressão de Trump, a Fed de Kevin Warsh subiu outra vez os juros",
-   "url": "https://www.publico.pt/2026/12/09/economia/noticia/indiferente-pressao-trump-fed-kevin-warsh-subiu-juros-2197760"
-  },
-  {
-   "date": "2026-12-09T19:30:14Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresas podem recorrer ao FCT para pagar despesas com creches e pré-escolar",
-   "url": "https://www.publico.pt/2026/12/09/economia/noticia/empresas-podem-recorrer-fct-pagar-despesas-creches-preescolar-2197751"
-  },
-  {
-   "date": "2026-12-09T18:34:22Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas quer incentivar empresas a procurar fornecedores alternativos de produtos estratégicos",
-   "url": "https://www.publico.pt/2026/12/09/economia/noticia/bruxelas-quer-incentivar-empresas-procurar-fornecedores-alternativos-produtos-estrategicos-2197739"
   },
   {
    "date": "2026-12-07T11:00:00Z",
