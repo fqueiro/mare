@@ -1,12 +1,108 @@
 {
  "items": [
   {
-   "date": "2026-12-09T21:13:42Z",
+   "date": "2026-12-10T00:29:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Plenário contraria Aguiar-Branco e discute IVA zero",
+   "url": "https://observador.pt/2026/12/10/plenario-contraria-despacho-de-aguiar-branco-e-obriga-discussao-do-iva-zero-do-be-mas-so-em-janeiro/"
+  },
+  {
+   "date": "2026-12-10T00:20:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A TAP no dia da marmota",
+   "url": "https://observador.pt/opiniao/a-tap-no-dia-da-marmota/"
+  },
+  {
+   "date": "2026-12-10T00:16:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "00h. Sistema informático do CODU do INEM \"em baixo\"",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2493/"
+  },
+  {
+   "date": "2026-12-10T00:08:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Morra a derrama, morra! Pim!",
+   "url": "https://observador.pt/opiniao/morra-a-derrama-morra-pim/"
+  },
+  {
+   "date": "2026-12-10T00:04:05Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Wall Street em terreno misto após Fed subir taxas de juro pela segunda vez este ano",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-em-terreno-misto-apos-fed-subir-taxas-de-juro-pela-segunda-vez-este-ano"
+   "title": "Trump acusa Fed de querer \"matar\" a economia por ter subido os juros",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-acusa-fed-de-querer-matar-a-economia-por-ter-subido-os-juros"
+  },
+  {
+   "date": "2026-12-10T00:02:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Natal não se mede em sacos de compras",
+   "url": "https://observador.pt/opiniao/o-natal-nao-se-mede-em-sacos-de-compras/"
+  },
+  {
+   "date": "2026-12-09T23:56:33Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Congressistas dos EUA aprovam texto que afasta risco de paralisação do governo",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/congressistas-dos-eua-aprovam-texto-que-afasta-risco-de-paralisacao-do-governo"
+  },
+  {
+   "date": "2026-12-09T23:55:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brasil acusa União Europeia de protecionismo económico",
+   "url": "https://observador.pt/2026/12/09/brasil-acusa-uniao-europeia-de-protecionismo-apos-novo-adiamento-de-votacao-sobre-exportacoes-de-aves-e-mel/"
+  },
+  {
+   "date": "2026-12-09T23:54:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CODU do INEM sem sistema informático. Triagem está a ser feita em papel",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/codu-do-inem-sem-sistema-informatico-e-triagem-esta-a-ser-feita-em-papel"
+  },
+  {
+   "date": "2026-12-09T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Logoplaste mira “grandes aquisições” com apoio da KKR",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/logoplaste-mira-grandes-aquisicoes-com-apoio-da-kkr"
+  },
+  {
+   "date": "2026-12-09T23:06:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nvidia reconhece várias investigações, admite pagar multas e corta salário de Huang para 1 dólar",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/nvidia-reconhece-varias-investigacoes-admite-pagar-multas-e-corta-salario-de-huang-para-1-dolar"
+  },
+  {
+   "date": "2026-12-09T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "É para vender, já",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/e-para-vender-ja"
+  },
+  {
+   "date": "2026-12-09T22:14:46Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump sofre nova derrota política: Fed sobe juros por unanimidade",
+   "url": "https://expresso.pt/economia/2026-12-09-trump-sofre-nova-derrota-politica-fed-sobe-juros-por-unanimidade-21e456ef"
   },
   {
    "date": "2026-12-09T21:00:00Z",
@@ -15,38 +111,6 @@
    "lang": "pt",
    "title": "Os dez mandamentos de Thomas Piketty para a Justiça Mundial no século XXI",
    "url": "https://expresso.pt/economia/2026-12-09-os-dez-mandamentos-de-thomas-piketty-para-a-justica-mundial-no-seculo-xxi-435462b7"
-  },
-  {
-   "date": "2026-12-09T20:54:04Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aguiar-Branco confiante em solução \"rápida\" para bloqueio do Chega à redação final do OE",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/aguiar-branco-confiante-em-solucao-rapida-para-bloqueio-do-chega-a-redacao-final-do-oe"
-  },
-  {
-   "date": "2026-12-09T20:51:45Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ilhas. Ministro \"incomodado\" com atraso no reembolso de voos",
-   "url": "https://observador.pt/2026/12/09/ministro-das-infraestruturas-incomodado-com-atrasos-do-mecanismo-de-continuidade-territorial/"
-  },
-  {
-   "date": "2026-12-09T20:28:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Presidente evita falar sobre o OE e não reponde sobre TAP",
-   "url": "https://observador.pt/2026/12/09/presidente-evita-falar-sobre-orcamento-do-estado-e-nao-responde-sobre-tap/"
-  },
-  {
-   "date": "2026-12-09T20:25:24Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Web Summit triplica lucros para 11 milhões de euros num só ano",
-   "url": "https://www.jornaldenegocios.pt/empresas/web-summit/detalhe/web-summit-triplica-lucros-para-11-milhoes-de-euros-num-so-ano"
   },
   {
    "date": "2026-12-09T20:17:40Z",
@@ -73,44 +137,12 @@
    "url": "https://www.publico.pt/2026/12/09/economia/noticia/indiferente-pressao-trump-fed-kevin-warsh-subiu-juros-2197760"
   },
   {
-   "date": "2026-12-09T19:47:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PCP acusa PSD de estar ao serviço de \"grandes interesses\"",
-   "url": "https://observador.pt/2026/12/09/pcp-acusa-governo-de-estar-capturado-por-setores-que-jogam-com-vida-dos-portugueses/"
-  },
-  {
-   "date": "2026-12-09T19:41:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "19h. Orçamento do Estado já não segue hoje para Belém",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2244/"
-  },
-  {
    "date": "2026-12-09T19:38:22Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Ordem dos Advogados não exige inscrição a agentes de patentes",
    "url": "https://eco.sapo.pt/2026/12/09/ordem-dos-advogados-nao-exige-inscricao-a-agentes-de-patentes/"
-  },
-  {
-   "date": "2026-12-09T19:36:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fed revê em forte alta previsão de crescimento do PIB para 2026",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/fed-reve-em-forte-alta-previsao-crescimento-do-pib-em-2026"
-  },
-  {
-   "date": "2026-12-09T19:31:35Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Serviços do Parlamento também levantam dúvidas sobre revogação do IRS reduzido para rendas moderadas",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/servicos-do-parlamento-tambem-levantam-duvidas-sobre-revogacao-do-irs-reduzido-para-rendas-moderadas"
   },
   {
    "date": "2026-12-09T19:30:14Z",
@@ -129,36 +161,12 @@
    "url": "https://eco.sapo.pt/2026/12/09/fed-responde-a-e-mails-de-trump-com-subida-das-taxas-de-juro/"
   },
   {
-   "date": "2026-12-09T19:00:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EUA. Líder da Fed diz que pressão de Trump não o \"apoquenta\"",
-   "url": "https://observador.pt/2026/12/09/eua-reserva-federal-desafia-trump-e-sobe-taxas-de-juro-para-combater-inflacao-elevada/"
-  },
-  {
-   "date": "2026-12-09T19:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fed sobe juros em 25 pontos. É o segundo aumento deste ano e em 2027 há mais",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/fed-sobe-juros-em-25-pontos-base-e-o-segundo-aumento-deste-ano-e-em-2027-ha-mais"
-  },
-  {
    "date": "2026-12-09T18:34:22Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Bruxelas quer incentivar empresas a procurar fornecedores alternativos de produtos estratégicos",
    "url": "https://www.publico.pt/2026/12/09/economia/noticia/bruxelas-quer-incentivar-empresas-procurar-fornecedores-alternativos-produtos-estrategicos-2197739"
-  },
-  {
-   "date": "2026-12-09T18:33:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo e parceiros sociais prolongam prazo do FCT",
-   "url": "https://observador.pt/2026/12/09/empresas-vao-ter-mais-tempo-e-mais-fundamentos-para-resgatar-os-400-milhoes-que-ainda-estao-no-fct-parceiros-sociais-assinaram-acordo/"
   },
   {
    "date": "2026-12-09T18:24:49Z",

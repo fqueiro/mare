@@ -563,6 +563,29 @@
    "lang": "en",
    "title_pt": "Survey on bank evaluation on housing (November 2026)",
    "title_en": "Survey on bank evaluation on housing (November 2026)"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Atividade Turística - Estimativa Rápida (Novembro de 2026)",
+   "title_en": "Atividade Turística - Estimativa Rápida (Novembro de 2026)"
+  },
+  {
+   "date": "2026-12-30",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Tourism activity - Flash Estimate (November 2026)",
+   "title_en": "Tourism activity - Flash Estimate (November 2026)"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "15:00",
+   "source": "Banco de Portugal",
+   "title_pt": "Indicadores de estabilidade financeira - Trimestral",
+   "title_en": "Financial stability indicators - Quartely"
   }
  ],
  "errors": []
