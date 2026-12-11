@@ -522,6 +522,45 @@
    "source": "Banco de Portugal",
    "title_pt": "Indicadores de estabilidade financeira - Trimestral",
    "title_en": "Financial stability indicators - Quartely"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Consumer price index - Flash Estimate (December 2026)",
+   "title_en": "Consumer price index - Flash Estimate (December 2026)"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Contas dos Ecossistemas (2024)",
+   "title_en": "Contas dos Ecossistemas (2024)"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Ecosystem Accounts (2024)",
+   "title_en": "Ecosystem Accounts (2024)"
+  },
+  {
+   "date": "2026-12-31",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Índice de Preços no Consumidor - Estimativa Rápida (Dezembro de 2026)",
+   "title_en": "Índice de Preços no Consumidor - Estimativa Rápida (Dezembro de 2026)"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "10:30",
+   "source": "Banco de Portugal",
+   "title_pt": "Indicador preliminar das viagens e turismo da balança de pagamentos - mensal",
+   "title_en": "Preliminary indicator for the travel item of balance of payments - monthly"
   }
  ],
  "errors": []

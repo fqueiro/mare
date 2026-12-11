@@ -244,9 +244,9 @@
   "state": "ok"
  },
  "ecb_dfr": {
-  "changed_at": "2026-12-03T22:12:27Z",
-  "last_period": "2026-12-03",
-  "due": "2026-12-14",
+  "changed_at": "2026-12-11T00:10:54Z",
+  "last_period": "2026-12-10",
+  "due": "2026-12-21",
   "state": "ok"
  },
  "edu_low_2534": {
@@ -268,13 +268,13 @@
   "state": "ok"
  },
  "edu_low_5564": {
-  "changed_at": "2026-11-29T19:03:40Z",
+  "changed_at": "2026-12-11T00:11:56Z",
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "ok"
  },
  "edu_tert_2534": {
-  "changed_at": "2026-11-29T19:03:36Z",
+  "changed_at": "2026-12-11T00:11:52Z",
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "ok"
@@ -316,25 +316,25 @@
   "state": "ok"
  },
  "emigration_all": {
-  "changed_at": "2026-11-29T19:39:14Z",
-  "last_period": "2024",
-  "due": "2027-02-24",
+  "changed_at": "2026-12-11T00:13:14Z",
+  "last_period": "2025",
+  "due": "2028-02-24",
   "state": "ok"
  },
  "emigration_graduates": {
-  "changed_at": "2026-11-29T19:39:16Z",
-  "last_period": "2024",
-  "due": "2027-02-24",
+  "changed_at": "2026-12-11T00:13:16Z",
+  "last_period": "2025",
+  "due": "2028-02-24",
   "state": "ok"
  },
  "employers_55": {
-  "changed_at": "2026-11-29T16:39:21Z",
+  "changed_at": "2026-12-11T00:12:06Z",
   "last_period": "2025",
   "due": "2027-10-27",
   "state": "ok"
  },
  "employers_tertiary": {
-  "changed_at": "2026-11-29T16:39:20Z",
+  "changed_at": "2026-12-11T00:12:02Z",
   "last_period": "2025",
   "due": "2027-10-27",
   "state": "ok"
@@ -633,9 +633,9 @@
   "state": "ok"
  },
  "labour_slack": {
-  "changed_at": "2026-11-30T12:33:42Z",
-  "last_period": "2026-Q2",
-  "due": "2027-02-27",
+  "changed_at": "2026-12-11T00:08:13Z",
+  "last_period": "2026-Q3",
+  "due": "2027-05-30",
   "state": "ok"
  },
  "leaving_home": {
@@ -708,15 +708,15 @@
   "state": "ok"
  },
  "native_born_tertiary": {
-  "changed_at": "2026-11-29T16:39:31Z",
+  "changed_at": "2026-12-11T00:13:11Z",
   "last_period": "2025",
   "due": "2027-10-27",
   "state": "ok"
  },
  "neet": {
-  "changed_at": "2026-11-30T12:34:52Z",
-  "last_period": "2026-Q2",
-  "due": "2027-02-27",
+  "changed_at": "2026-12-11T00:12:00Z",
+  "last_period": "2026-Q3",
+  "due": "2027-05-30",
   "state": "ok"
  },
  "niip_gdp": {
@@ -843,9 +843,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-10T01:13:41Z",
-  "last_period": "2026-12-09",
-  "due": "2026-12-18",
+  "changed_at": "2026-12-11T00:10:55Z",
+  "last_period": "2026-12-10",
+  "due": "2026-12-19",
   "state": "ok"
  },
  "pt10y": {
@@ -991,7 +991,7 @@
   "state": "ok"
  },
  "tertiary_young": {
-  "changed_at": "2026-11-29T16:39:17Z",
+  "changed_at": "2026-12-11T00:11:58Z",
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "ok"

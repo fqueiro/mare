@@ -1,6 +1,150 @@
 {
  "items": [
   {
+   "date": "2026-12-10T23:58:32Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eisenkot e Trump discutiram \"fortalecimento\" das relações bilaterais",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eisenkot-e-trump-discutiram-fortalecimento-das-relacoes-bilaterais"
+  },
+  {
+   "date": "2026-12-10T23:47:28Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento Europeu vai continuar a trabalhar em acordo sobre próximo orçamento da UE",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/parlamento-europeu-vai-continuar-a-trabalhar-em-acordo-sobre-proximo-orcamento-da-ue"
+  },
+  {
+   "date": "2026-12-10T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banca poupa milhões à espera do “imposto Sarmento”",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banca-poupa-milhoes-a-espera-do-imposto-sarmento"
+  },
+  {
+   "date": "2026-12-10T23:07:39Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministra da Saúde rejeita demitir-se na comissão de inquérito sobre INEM: \"Não vai acontecer\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ministra-da-saude-rejeita-demitir-se-na-comissao-de-inquerito-sobre-inem-nao-vai-acontecer"
+  },
+  {
+   "date": "2026-12-10T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "1,9 milhões de pobres",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/1-9-milhoes-de-pobres"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mundo enfrenta quadro geopolítico mais complexo",
+   "url": "https://expresso.pt/economia/2026-12-10-mundo-enfrenta-quadro-geopolitico-mais-complexo-c67bf46c"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Piketty propõe uma revolução económica: será exequível?",
+   "url": "https://expresso.pt/economia/2026-12-10-piketty-propoe-uma-revolucao-economica-sera-exequivel--2a9da57c"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A polémica venda de 100% da TAP para “avançar já” com proposta firme da Lufthansa",
+   "url": "https://expresso.pt/economia/2026-12-10-a-polemica-venda-de-100-da-tap-para-avancar-ja-com-proposta-firme-da-lufthansa-0b50c563"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wine Collection desafia a crise no Douro: conheça a empresa portuguesa que fez um vinho para os Iron Maiden",
+   "url": "https://expresso.pt/economia/2026-12-10-wine-collection-desafia-a-crise-no-douro-conheca-a-empresa-portuguesa-que-fez-um-vinho-para-os-iron-maiden-759c1840"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Objetivo? Ser a melhor equipa na área da gestão",
+   "url": "https://expresso.pt/economia/2026-12-10-objetivo--ser-a-melhor-equipa-na-area-da-gestao-4d7b5025"
+  },
+  {
+   "date": "2026-12-10T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Comunidades de energia disparam em Portugal",
+   "url": "https://expresso.pt/economia/2026-12-10-comunidades-de-energia-disparam-em-portugal-b2e98bf9"
+  },
+  {
+   "date": "2026-12-10T22:37:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aguiar-Branco: Acordo sobre OE2027 não é vitória de ninguém e poupou país a dificuldades",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/aguiar-branco-acordo-sobre-oe2027-nao-e-vitoria-de-ninguem-e-poupou-pais-a-dificuldades"
+  },
+  {
+   "date": "2026-12-10T21:15:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo autoriza segunda fase do curso de chefes da guarda",
+   "url": "https://observador.pt/2026/12/10/sindicato-diz-que-governo-autorizou-segunda-fase-do-curso-de-chefes-da-guarda-prisional/"
+  },
+  {
+   "date": "2026-12-10T21:14:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "RSI cobre só 20% dos portugueses em pobreza extrema",
+   "url": "https://observador.pt/2026/12/10/beneficiarios-do-rsi-cairam-60-em-15-anos-e-cobrem-so-20-dos-portugueses-em-risco-de-pobreza-extrema/"
+  },
+  {
+   "date": "2026-12-10T21:06:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vaz Tomé garante que não soube do pré-aviso de greve",
+   "url": "https://observador.pt/2026/12/10/inem-antiga-secretaria-de-estado-reafirma-que-nao-soube-do-pre-aviso-de-greve-e-que-nao-tinha-a-responsabilidade-de-ver-noticias/"
+  },
+  {
+   "date": "2026-12-10T21:04:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vigilantes açorianos nos aeródromos sem salários de novembro",
+   "url": "https://observador.pt/2026/12/10/vigilantes-dos-aerodromos-dos-acores-com-atrasos-no-pagamento-dos-salarios/"
+  },
+  {
+   "date": "2026-12-10T21:02:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "21h. Chega deixa OE seguir com correções para Belém",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1841/"
+  },
+  {
+   "date": "2026-12-10T20:15:11Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGTP desvaloriza duodécimos e critica OE2027",
+   "url": "https://observador.pt/2026/12/10/oe2027-cgtp-desvaloriza-cenario-de-execucao-em-duodecimos/"
+  },
+  {
    "date": "2026-12-10T20:00:56Z",
    "source": "Público",
    "kind": "press",
@@ -9,60 +153,12 @@
    "url": "https://www.publico.pt/2026/12/10/economia/noticia/jogo-online-gerou-652-milhoes-euros-17-empresas-semestre-2197851"
   },
   {
-   "date": "2026-12-10T20:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carneiro ainda é o favorito para primeiro-ministro, mas desce após braço de ferro do OE",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/carneiro-ainda-e-o-favorito-para-primeiro-ministro-mas-desce-apos-braco-de-ferro-do-oe"
-  },
-  {
-   "date": "2026-12-10T19:56:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Redação final do OE2027 aprovada após Chega juntar declaração sobre IVA zero",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/redacao-final-do-oe2027-aprovada-apos-chega-juntar-declaracao-sobre-iva-zero"
-  },
-  {
-   "date": "2026-12-10T19:47:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PPR: escolha bem, o benefício fiscal não é tudo",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/ppr-escolha-bem-o-beneficio-fiscal-nao-e-tudo/"
-  },
-  {
-   "date": "2026-12-10T19:47:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Circulação retomada entre a Trindade e João de Deus",
-   "url": "https://observador.pt/2026/12/10/circulacao-do-metro-do-porto-suspensa-entre-as-estacoes-da-trindade-e-joao-de-deus/"
-  },
-  {
-   "date": "2026-12-10T19:46:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "AR aprova contribuição extraordinária sobre lucro da Galp",
-   "url": "https://observador.pt/2026/12/10/parlamento-aprova-contribuicao-extraordinaria-sobre-o-lucro-da-galp-em-portugal/"
-  },
-  {
    "date": "2026-12-10T19:46:03Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Impasse desbloqueado. Parlamento aprova redação final do OE2027",
+   "title": "Impasse desbloqueado. Chega recua e aprova redação final do OE2027",
    "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027/"
-  },
-  {
-   "date": "2026-12-10T19:28:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Orçamento de Lisboa chumbado pela oposição. \"Terão que viver com as consequências\", diz Moedas",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/assembleia-municipal-de-lisboa-chumba-orcamento-terao-que-viver-com-as-consequencias-diz-moedas"
   },
   {
    "date": "2026-12-10T19:22:56Z",
@@ -73,60 +169,12 @@
    "url": "https://www.publico.pt/2026/12/10/economia/noticia/havera-taxa-nova-lucros-galp-parlamento-recusou-tornala-permanente-2197858"
   },
   {
-   "date": "2026-12-10T19:22:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CTT reforçam programa de recompra de ações para 50 milhões de euros",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ctt-reforcam-programa-de-recompra-de-acoes-para-50-milhoes-de-euros"
-  },
-  {
-   "date": "2026-12-10T19:10:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Enviar um Orçamento com erros é o novo normal?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/enviar-um-orcamento-com-erros-e-o-novo-normal/"
-  },
-  {
-   "date": "2026-12-10T19:09:42Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CEO da Tekever sobe ao patamar dos multimilionários da defesa",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-tekever-sobe-ao-patamar-dos-multimilionarios-da-defesa"
-  },
-  {
-   "date": "2026-12-10T19:03:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Impasse do IVA Zero: O Conflito Entre Parlamento e Governo",
-   "url": "https://observador.pt/programas/explicador/impasse-do-iva-zero-o-conflito-entre-parlamento-e-governo/"
-  },
-  {
-   "date": "2026-12-10T19:03:01Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Reunião da Ecco com trabalhadores termina sem acordo sobre valor da indemnização",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/reuniao-da-ecco-com-trabalhadores-termina-sem-acordo-sobre-valor-da-indemnizacao"
-  },
-  {
    "date": "2026-12-10T18:47:43Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Vault: quem é a empresa privada no centro do plano de Trump para os minerais críticos?",
    "url": "https://eco.sapo.pt/2026/12/10/vault-quem-e-a-empresa-privada-no-centro-do-plano-de-trump-para-os-minerais-criticos/"
-  },
-  {
-   "date": "2026-12-10T18:17:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "18h. Montenegro disponibiliza-se para governar em duodécimos",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2208/"
   },
   {
    "date": "2026-12-10T17:57:13Z",
@@ -197,16 +245,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
+   "title": "Crescimento das exportações e das importações acelerou",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Crescimento das exportações e das importações acelerou",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
+   "title": "Volume de Negócios na Indústria aumentou 10,8%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770284428&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
@@ -221,8 +269,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de Negócios na Indústria aumentou 10,8%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770284428&DESTAQUESmodo=2&xlang=pt"
+   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
@@ -255,22 +303,6 @@
    "lang": "en",
    "title": "Industry Turnover increased by 10.8%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T09:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Thomas Piketty: “É fundamental que os países ricos levem a sério a aspiração do Sul à prosperidade”",
-   "url": "https://expresso.pt/economia/2026-12-10-thomas-piketty-e-fundamental-que-os-paises-ricos-levem-a-serio-a-aspiracao-do-sul-a-prosperidade-f4e004e8"
-  },
-  {
-   "date": "2026-12-10T08:27:09Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "União Europeia chega a acordo para o lançamento do euro digital em 2029",
-   "url": "https://expresso.pt/economia/2026-12-10-uniao-europeia-chega-a-acordo-para-o-lancamento-do-euro-digital-em-2029-66f255d8"
   },
   {
    "date": "2026-12-07T11:00:00Z",
