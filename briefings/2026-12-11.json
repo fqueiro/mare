@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T12:06:09+00:00",
+ "lead": {
+  "pt": {
+   "head": "Mais fogos licenciados, menos edifícios no terceiro trimestre",
+   "dek": "O INE conta mais fogos novos licenciados e concluídos, mas menos edifícios licenciados. Os preços da habitação subiam 16,5% no segundo trimestre."
+  },
+  "en": {
+   "head": "More homes licensed, fewer buildings, in the third quarter",
+   "dek": "INE counts more new dwellings licensed and completed, but fewer buildings licensed. House prices were up 16.5% in the second quarter."
+  },
+  "series": [
+   "house_prices"
+  ]
+ },
+ "topics": [
+  {
+   "id": "licensing-q3",
+   "title": {
+    "pt": "Menos edifícios licenciados, mas mais fogos novos no terceiro trimestre",
+    "en": "Fewer buildings licensed, but more new dwellings, in the third quarter"
+   },
+   "body": {
+    "pt": "Segundo o INE, foram licenciados 5,8 mil edifícios no terceiro trimestre, menos 10,3% do que um ano antes. O ECO nota que é o quinto trimestre seguido de descida. Já os fogos licenciados em construção nova para habitação familiar subiram 5,6%, para 10,3 mil, e os concluídos 14,1%, para 7,4 mil.\n\nConstruir está mais caro: o INE estima que os custos de construção de habitação nova subiram 7,5% em Outubro. No painel, os preços da habitação subiam 16,5% no segundo trimestre. O INE publica o índice de preços da habitação do terceiro trimestre a 23 de Dezembro.",
+    "en": "According to INE, 5.8 thousand buildings were licensed in the third quarter, 10.3% fewer than a year earlier. ECO notes it is the fifth quarter of decline in a row. Dwellings licensed in new construction for family housing, however, rose 5.6% to 10.3 thousand, and completions rose 14.1% to 7.4 thousand.\n\nBuilding is dearer: INE estimates that new housing construction costs rose 7.5% in October. On the dashboard, house prices were up 16.5% in the second quarter. INE publishes the third-quarter house price index on 23 December."
+   },
+   "series": [
+    "house_prices",
+    "dwelling_permits"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "INE",
+     "title": "Custos de construção de habitação nova aumentaram 7,5%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285144&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Obras licenciadas descem pelo quinto trimestre consecutivo",
+     "url": "https://eco.sapo.pt/2026/12/11/obras-licenciadas-descem-pelo-quinto-trimestre-consecutivo/"
+    }
+   ]
+  },
+  {
+   "id": "turnover-prices",
+   "title": {
+    "pt": "Facturação da indústria sobe 10,8%, puxada pelos preços da energia",
+    "en": "Industrial turnover up 10.8%, driven by energy prices"
+   },
+   "body": {
+    "pt": "O volume de negócios na indústria subiu 10,8% em Outubro, face a 7,8% em Setembro. O INE atribui a subida a elevados efeitos preço, sobretudo na energia. Sem energia, cresceu 5,0%, e o emprego no sector caiu 1,4%. Nos serviços, a facturação nominal subiu 6,5%, mas só 1,2% em termos deflacionados.\n\nOs dados do painel apontam no mesmo sentido: em Outubro, os preços na produção industrial subiam 10,5% e os preços da energia no consumidor 17,4%. O INE publica o índice de preços no consumidor de Novembro na segunda-feira, 14 de Dezembro, e os preços na produção industrial a 16 de Dezembro.",
+    "en": "Industrial turnover rose 10.8% in October, up from 7.8% in September. INE attributes the rise to large price effects, especially in energy. Excluding energy, it grew 5.0%, and employment in industry fell 1.4%. In services, nominal turnover rose 6.5%, but only 1.2% in deflated terms.\n\nThe dashboard's figures point the same way: in October, producer prices were up 10.5% and consumer energy prices 17.4%. INE publishes the November consumer price index on Monday 14 December, and producer prices on 16 December."
+   },
+   "series": [
+    "ppi_domestic",
+    "cpi_energy"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Volume de Negócios na Indústria aumentou 10,8%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770284428&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "INE",
+     "title": "Volume de Negócios nos Serviços cresceu 6,5%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2"
+    }
+   ]
+  },
+  {
+   "id": "oe2027-belem",
+   "title": {
+    "pt": "Orçamento para 2027 segue para Belém depois de fixada a redacção final",
+    "en": "2027 budget heads to the President after its final text is agreed"
+   },
+   "body": {
+    "pt": "O Parlamento fixou na quinta-feira a redacção final do Orçamento do Estado para 2027, depois de o Chega levantar o bloqueio em troca de uma declaração sobre o IVA zero no cabaz alimentar. Segundo o ECO, a declaração não vincula o Governo. O prazo de reclamações foi encurtado de três dias para um.\n\nSegundo o Jornal Económico, o Presidente da República, António José Seguro, poderá receber o decreto no início da próxima semana e pode promulgá-lo, vetá-lo ou enviá-lo ao Tribunal Constitucional. O primeiro-ministro admitiu governar em duodécimos se o orçamento não vigorar a 1 de Janeiro. Em contabilidade pública, as contas públicas somavam um excedente de 4401 milhões de euros até Outubro.",
+    "en": "On Thursday Parliament fixed the final text of the 2027 State Budget, after Chega lifted its blockade in exchange for a declaration on zero VAT for the food basket. According to ECO, the declaration does not bind the Government. The period for complaints was cut from three days to one.\n\nAccording to Jornal Económico, President António José Seguro may receive the decree early next week. He can sign it, veto it or send it to the Constitutional Court. The Prime Minister said the Government could run on monthly twelfths of the previous budget if it does not take effect on 1 January. On a cash basis, the public accounts showed a surplus of 4401 million euros up to October."
+   },
+   "series": [
+    "gg_budget_ytd"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Impasse desbloqueado. Chega recua e aprova redação final do OE2027",
+     "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "OE segue para Belém sem erros e contradições",
+     "url": "https://jornaleconomico.sapo.pt/noticias/oe-segue-para-belem-sem-erros-e-contradicoes/"
+    }
+   ]
+  }
+ ]
+}
