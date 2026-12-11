@@ -298,15 +298,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-10T05:10:19Z",
-  "last_period": "2026-12-09",
-  "due": "2026-12-18",
+  "changed_at": "2026-12-11T06:01:05Z",
+  "last_period": "2026-12-10",
+  "due": "2026-12-19",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-10T05:14:08Z",
-  "last_period": "2026-12-09",
-  "due": "2026-12-18",
+  "changed_at": "2026-12-11T06:04:54Z",
+  "last_period": "2026-12-10",
+  "due": "2026-12-19",
   "state": "ok"
  },
  "emigration": {
