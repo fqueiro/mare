@@ -1,52 +1,156 @@
 {
  "items": [
   {
-   "date": "2026-12-11T16:00:00Z",
+   "date": "2026-12-11T20:03:05Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Afonso nomeado para presidente do Conselho das Finanças Públicas",
+   "url": "https://expresso.pt/economia/2026-12-11-antonio-afonso-nomeado-para-presidente-do-conselho-das-financas-publicas-f541a9a3"
+  },
+  {
+   "date": "2026-12-11T19:48:51Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Petróleo afunda com fuga ao risco e potencial excesso de oferta",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/petroleo-cai-com-aversao-ao-risco-e-perspetiva-de-excedente"
+   "title": "Chega expulsa Bruno Nunes e impede-o de voltar à militância durante sete anos",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/chega-expulsa-bruno-nunes-e-impede-o-de-voltar-a-militancia-durante-sete-anos"
   },
   {
-   "date": "2026-12-11T15:47:51Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "AIE: Procura mundial de petróleo cai em 2026 e oferta recua devido às guerras",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/aie-procura-mundial-de-petroleo-cai-em-2026-e-oferta-recua-devido-as-guerras"
-  },
-  {
-   "date": "2026-12-11T15:47:16Z",
+   "date": "2026-12-11T19:44:13Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos enfermeiros. Sindicato estima 60% a 70% de adesão",
-   "url": "https://observador.pt/2026/12/11/sindicato-estima-60-a-70-de-adesao-na-greve-nacional-de-enfermeiros/"
+   "title": "Galp ataca taxa \"feita à medida\" sobre refinaria de Sines",
+   "url": "https://observador.pt/2026/12/11/nao-podemos-dizer-que-ativos-sao-estrategicos-e-criar-instabilidade-galp-ataca-taxa-feita-a-medida-sobre-refinaria-de-sines/"
   },
   {
-   "date": "2026-12-11T15:44:34Z",
+   "date": "2026-12-11T19:41:05Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo aprova normas técnicas para construção e engenharia",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-normas-tecnicas-para-construcao-e-engenharia"
+   "title": "Netflix paga mais de 3 mil milhões de euros para garantir transmissão dos próximos dois Mundiais nos EUA",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/netflix-paga-mais-de-3-mil-milhoes-de-euros-para-garantir-transmissao-dos-proximos-dois-mundiais-nos-eua"
   },
   {
-   "date": "2026-12-11T15:11:52Z",
+   "date": "2026-12-11T19:36:48Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Ministro da Defesa remete para autoridades suspeitas de fraude com fundos europeus",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ministro-da-defesa-remete-para-autoridades-suspeitas-de-fraude-com-fundos-europeus"
+   "title": "Inglês desde o 1.º ano, Matemática obrigatória no secundário e fim dos cursos científico-humanísticos: a reforma do Governo no ensino",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ingles-desde-o-1-ano-matematica-obrigatoria-no-secundario-e-fim-dos-cursos-cientifico-humanisticos-a-reforma-do-governo-no-ensino"
   },
   {
-   "date": "2026-12-11T15:06:43Z",
+   "date": "2026-12-11T19:30:41Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "AAC Têxteis distinguida após investimento de seis milhões numa fábrica de luxo",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/aac-texteis-distinguida-apos-investimento-de-seis-milhoes-numa-fabrica-de-luxo"
+  },
+  {
+   "date": "2026-12-11T19:29:03Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Segurança Social de Leiria reabre segunda-feira",
-   "url": "https://observador.pt/2026/12/11/edificio-da-seguranca-social-de-leiria-reabre-na-segunda-feira-estava-encerrado-desde-janeiro-por-causa-da-tempestade-kristin/"
+   "title": "António Afonso vai liderar Conselho das Finanças Públicas",
+   "url": "https://observador.pt/2026/12/11/antonio-afonso-vai-suceder-a-nazare-da-costa-cabral-a-frente-do-conselho-das-financas-publicas/"
+  },
+  {
+   "date": "2026-12-11T19:08:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economista António Afonso nomeado para liderar Conselho das Finanças Públicas",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/economista-antonio-afonso-nomeado-para-liderar-conselho-das-financas-publicas"
+  },
+  {
+   "date": "2026-12-11T18:54:55Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
+   "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
+  },
+  {
+   "date": "2026-12-11T18:29:54Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Decreto do OE2027 publicado no Diário da AR. Deve chegar a Belém na terça-feira",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/decreto-do-oe2027-publicado-no-diario-da-ar-deve-chegar-a-belem-na-terca-feira"
+  },
+  {
+   "date": "2026-12-11T18:01:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo vê resposta \"muito construtiva\" à venda total da TAP",
+   "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/"
+  },
+  {
+   "date": "2026-12-11T18:01:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve na Ryanair marcada para 27 e 28 de dezembro",
+   "url": "https://observador.pt/2026/12/11/trabalhadores-do-handling-da-ryanair-em-greve-nos-dias-27-e-28-de-dezembro/"
+  },
+  {
+   "date": "2026-12-11T17:54:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "OE27. Decreto publicado no Diário da Assembleia da República",
+   "url": "https://observador.pt/2026/12/11/oe2027-decreto-publicado-no-diario-da-assembleia-da-republica/"
+  },
+  {
+   "date": "2026-12-11T17:25:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministra admite limites na negociação com enfermeiros",
+   "url": "https://observador.pt/2026/12/11/governo-nao-consegue-corresponder-a-todas-as-reivindicacoes-dos-profissionais-diz-ministra-da-saude/"
+  },
+  {
+   "date": "2026-12-11T16:44:44Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Easyjet com greve marcada entre 30 de Dezembro e 3 de Janeiro em Portugal",
+   "url": "https://www.publico.pt/2026/12/11/economia/noticia/easyjet-greve-marcada-30-dezembro-3-janeiro-portugal-2198026"
+  },
+  {
+   "date": "2026-12-11T16:05:23Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Indústrias do vidro e cerâmica isentas na reforma do comércio de emissões da UE",
+   "url": "https://www.publico.pt/2026/12/11/azul/noticia/industrias-vidro-ceramica-isentas-reforma-comercio-emissoes-ue-2197992"
+  },
+  {
+   "date": "2026-12-11T15:36:35Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Confederação da Agricultura do Brasil vê riscos de Justiça vetar acordo Mercosul-UE",
+   "url": "https://www.publico.pt/2026/12/11/publico-brasil/noticia/confederacao-agricultura-brasil-ve-riscos-justica-vetar-acordo-mercosulue-2197985"
+  },
+  {
+   "date": "2026-12-11T15:26:43Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Afonso escolhido para novo presidente do Conselho das Finanças Públicas",
+   "url": "https://www.publico.pt/2026/12/11/economia/noticia/antonio-afonso-escolhido-novo-presidente-conselho-financas-publicas-2197990"
+  },
+  {
+   "date": "2026-12-11T14:54:11Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Garantia pública para jovens: já só restam 6,5 milhões para distribuir pelos bancos",
+   "url": "https://www.publico.pt/2026/12/11/economia/noticia/garantia-publica-jovens-ja-so-restam-65-milhoes-distribuir-bancos-2197991"
   },
   {
    "date": "2026-12-11T14:34:20Z",
@@ -57,52 +161,12 @@
    "url": "https://eco.sapo.pt/2026/12/11/da-gestao-do-sns-por-concurso-aos-premios-as-dez-principais-propostas-do-pacto-para-a-saude/"
   },
   {
-   "date": "2026-12-11T14:28:37Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruno Nunes pede para sair da bancada do Chega e passar a deputado não inscrito",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/bruno-nunes-pede-para-sair-da-bancada-do-chega-e-passar-a-deputado-nao-inscrito"
-  },
-  {
    "date": "2026-12-11T14:22:51Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Portal e aplicação dos Jogos Santa Casa está indisponível",
    "url": "https://expresso.pt/economia/2026-12-11-portal-e-aplicacao-dos-jogos-santa-casa-esta-indisponivel-eed17bf3"
-  },
-  {
-   "date": "2026-12-11T14:13:42Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxa sobre lucros das petrolíferas e o \"imposto Sarmento\". Veja o programa Negócios no canal NOW",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/taxa-sobre-lucros-das-petroliferas-e-o-imposto-sarmento-veja-o-programa-negocios-no-canal-now"
-  },
-  {
-   "date": "2026-12-11T14:12:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como transformar ciência em inovação dentro das empresas",
-   "url": "https://observador.pt/programas/aliados-do-futuro/como-transformar-ciencia-em-inovacao-dentro-das-empresas/"
-  },
-  {
-   "date": "2026-12-11T14:09:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos enfermeiros com 70% de adesão no Grande Porto",
-   "url": "https://observador.pt/2026/12/11/sindicato-dos-enfermeiros-estima-adesao-a-greve-de-cerca-de-70-no-grande-porto/"
-  },
-  {
-   "date": "2026-12-11T14:00:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE adota leis para evitar falta de medicamentos críticos",
-   "url": "https://observador.pt/2026/12/11/ue-adota-legislacao-para-evitar-falta-de-medicamentos-criticos/"
   },
   {
    "date": "2026-12-11T13:51:34Z",
@@ -113,36 +177,12 @@
    "url": "https://www.publico.pt/2026/12/11/economia/noticia/estado-sai-capital-ctt-grupo-espanhol-torna-maior-accionista-2197962"
   },
   {
-   "date": "2026-12-11T13:21:22Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gasóleo deve descer oito cêntimos por litro, gasolina baixa um cêntimo",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/gasoleo-descer-oito-centimos-litro-gasolina-baixa-centimo-2197968"
-  },
-  {
    "date": "2026-12-11T13:07:25Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Portugal produz mais vinho e azeite, menos cereais e batata. Subsídios agrícolas sobem 10%",
    "url": "https://eco.sapo.pt/2026/12/11/portugal-produz-mais-vinho-e-azeite-menos-cereais-e-batata-subsidios-agricolas-sobem-10/"
-  },
-  {
-   "date": "2026-12-11T12:24:16Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Já conhece a nova profissão: forward-deployed engineers?",
-   "url": "https://observador.pt/programas/mundo-ia/ja-conhece-a-nova-profissao-forward-deployed-engineers/"
-  },
-  {
-   "date": "2026-12-11T12:00:44Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quem renegoceia mais o crédito à habitação? Os mais jovens e com mais formação",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/renegoceia-credito-habitacao-jovens-formacao-2197947"
   },
   {
    "date": "2026-12-11T11:41:23Z",
@@ -153,12 +193,52 @@
    "url": "https://eco.sapo.pt/2026/12/11/obras-licenciadas-descem-pelo-quinto-trimestre-consecutivo/"
   },
   {
-   "date": "2026-12-11T11:19:35Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Preços do petróleo caem quase 5% com expectativas de mais oferta",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/precos-petroleo-caem-quase-5-expectativas-oferta-2197951"
+   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Services Turnover Index increased by 6.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593525&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Agricultural income is expected to increase by 0.8% in 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-11T10:56:05Z",
@@ -185,30 +265,6 @@
    "url": "https://expresso.pt/economia/2026-12-11-preco-do-azeite-nao-deve-subir-em-2027-b9850669"
   },
   {
-   "date": "2026-12-11T07:58:26Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vinho do Alentejo vira caso de Justiça no Brasil e leva à condenação de 116 mil euros",
-   "url": "https://www.publico.pt/2026/12/11/publico-brasil/noticia/vinho-alentejo-vira-caso-justica-brasil-leva-condenacao-116-mil-euros-2197887"
-  },
-  {
-   "date": "2026-12-11T07:47:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 11 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/11/o-dia-em-direto-nos-mercados-e-na-economia-11-de-dezembro-4/"
-  },
-  {
-   "date": "2026-12-11T06:08:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Despesa do PRR que veio para ficar pode chegar aos 2,3% do PIB",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/despesa-prr-veio-ficar-chegar-23-pib-2197728"
-  },
-  {
    "date": "2026-12-10T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -233,12 +289,52 @@
    "url": "https://expresso.pt/economia/2026-12-10-a-polemica-venda-de-100-da-tap-para-avancar-ja-com-proposta-firme-da-lufthansa-0b50c563"
   },
   {
-   "date": "2026-12-10T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Wine Collection desafia a crise no Douro: conheça a empresa portuguesa que fez um vinho para os Iron Maiden",
-   "url": "https://expresso.pt/economia/2026-12-10-wine-collection-desafia-a-crise-no-douro-conheca-a-empresa-portuguesa-que-fez-um-vinho-para-os-iron-maiden-759c1840"
+   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Custos de construção de habitação nova aumentaram 7,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285144&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Crescimento das exportações e das importações acelerou",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industry Turnover increased by 10.8%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "New housing construction costs rose by 7.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770407944&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The risk of poverty has increased mainly for the employed population and households with children",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -385,18 +481,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }
