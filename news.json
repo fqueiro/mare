@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-11T02:14:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2h. Carneiro diz que governação em duodécimos favorece PM",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2494/"
+  },
+  {
+   "date": "2026-12-11T00:18:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "00h.Objetos em desintegração no céu serão de foguetão chinês",
+   "url": "https://observador.pt/programas/noticiario/00h-objetos-em-desintegracao-no-ceu-serao-de-foguetao-chines/"
+  },
+  {
+   "date": "2026-12-11T00:12:06Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ursula von der Leyen não vai candidatar-se a terceiro mandato na Comissão Europeia",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/ursula-von-der-leyen-nao-vai-candidatar-se-a-terceiro-mandato-na-comissao-europeia"
+  },
+  {
+   "date": "2026-12-11T00:07:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Força Aérea: Reentrada na atmosfera de parte de foguetão causou fenómeno luminoso em Portugal continental",
+   "url": "https://www.jornaldenegocios.pt/economia/defesa/detalhe/forca-aerea-reentrada-na-atmosfera-de-parte-de-foguetao-causou-fenomeno-luminoso-em-portugal-continental"
+  },
+  {
    "date": "2026-12-10T23:58:32Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -31,14 +63,6 @@
    "lang": "pt",
    "title": "Ministra da Saúde rejeita demitir-se na comissão de inquérito sobre INEM: \"Não vai acontecer\"",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/ministra-da-saude-rejeita-demitir-se-na-comissao-de-inquerito-sobre-inem-nao-vai-acontecer"
-  },
-  {
-   "date": "2026-12-10T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "1,9 milhões de pobres",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/1-9-milhoes-de-pobres"
   },
   {
    "date": "2026-12-10T22:57:00Z",
@@ -87,62 +111,6 @@
    "lang": "pt",
    "title": "Comunidades de energia disparam em Portugal",
    "url": "https://expresso.pt/economia/2026-12-10-comunidades-de-energia-disparam-em-portugal-b2e98bf9"
-  },
-  {
-   "date": "2026-12-10T22:37:24Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aguiar-Branco: Acordo sobre OE2027 não é vitória de ninguém e poupou país a dificuldades",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/aguiar-branco-acordo-sobre-oe2027-nao-e-vitoria-de-ninguem-e-poupou-pais-a-dificuldades"
-  },
-  {
-   "date": "2026-12-10T21:15:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo autoriza segunda fase do curso de chefes da guarda",
-   "url": "https://observador.pt/2026/12/10/sindicato-diz-que-governo-autorizou-segunda-fase-do-curso-de-chefes-da-guarda-prisional/"
-  },
-  {
-   "date": "2026-12-10T21:14:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "RSI cobre só 20% dos portugueses em pobreza extrema",
-   "url": "https://observador.pt/2026/12/10/beneficiarios-do-rsi-cairam-60-em-15-anos-e-cobrem-so-20-dos-portugueses-em-risco-de-pobreza-extrema/"
-  },
-  {
-   "date": "2026-12-10T21:06:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vaz Tomé garante que não soube do pré-aviso de greve",
-   "url": "https://observador.pt/2026/12/10/inem-antiga-secretaria-de-estado-reafirma-que-nao-soube-do-pre-aviso-de-greve-e-que-nao-tinha-a-responsabilidade-de-ver-noticias/"
-  },
-  {
-   "date": "2026-12-10T21:04:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vigilantes açorianos nos aeródromos sem salários de novembro",
-   "url": "https://observador.pt/2026/12/10/vigilantes-dos-aerodromos-dos-acores-com-atrasos-no-pagamento-dos-salarios/"
-  },
-  {
-   "date": "2026-12-10T21:02:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "21h. Chega deixa OE seguir com correções para Belém",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1841/"
-  },
-  {
-   "date": "2026-12-10T20:15:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CGTP desvaloriza duodécimos e critica OE2027",
-   "url": "https://observador.pt/2026/12/10/oe2027-cgtp-desvaloriza-cenario-de-execucao-em-duodecimos/"
   },
   {
    "date": "2026-12-10T20:00:56Z",
@@ -245,16 +213,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Crescimento das exportações e das importações acelerou",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
+   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de Negócios na Indústria aumentou 10,8%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770284428&DESTAQUESmodo=2&xlang=pt"
+   "title": "Crescimento das exportações e das importações acelerou",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
@@ -269,8 +237,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
+   "title": "Volume de Negócios na Indústria aumentou 10,8%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770284428&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-10T11:00:00Z",
