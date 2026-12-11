@@ -116,7 +116,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0001173&Dim1=T&Dim2=PT&lang=PT",
+  "since": "2026-12-11T23:43:23Z"
  },
  "core_hicp": {
   "changed_at": "2026-12-01T10:10:08Z",
@@ -512,13 +514,15 @@
   "state": "ok"
  },
  "goods_exports": {
-  "last_period": "2026-09",
-  "due": "2026-12-18",
+  "last_period": "2026-10",
+  "due": "2027-01-17",
+  "changed_at": "2026-12-11T23:49:15Z",
   "state": "ok"
  },
  "goods_imports": {
-  "last_period": "2026-09",
-  "due": "2026-12-18",
+  "last_period": "2026-10",
+  "due": "2027-01-17",
+  "changed_at": "2026-12-11T23:49:16Z",
   "state": "ok"
  },
  "gov_balance": {

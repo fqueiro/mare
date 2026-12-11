@@ -1,20 +1,100 @@
 {
  "items": [
   {
+   "date": "2026-12-11T23:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo aprova medidas para proteger terrenos para construção da alta velocidade",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-medidas-para-proteger-terrenos-para-construcao-da-alta-velocidade"
+  },
+  {
+   "date": "2026-12-11T22:57:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BdP alerta: fraude digital não tem \"solução única\"",
+   "url": "https://observador.pt/2026/12/11/governador-do-banco-de-portugal-diz-que-fraude-digital-constitui-desafio-complexo-e-exige-combate-coordenado/"
+  },
+  {
+   "date": "2026-12-11T22:24:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CML trava Acampada e Polícia Municipal monta barreiras",
+   "url": "https://observador.pt/2026/12/11/camara-de-lisboa-mantem-posicao-e-recusa-acampada-na-praca-do-municipio-policia-municipal-instala-barreiras/"
+  },
+  {
+   "date": "2026-12-11T22:23:05Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Santos Pereira diz que fraude digital constitui desafio complexo e exige combate coordenado",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/santos-pereira-diz-que-fraude-digital-constitui-desafio-complexo-e-exige-combate-coordenado"
+  },
+  {
+   "date": "2026-12-11T22:02:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Os três caminhos do Orçamento que só chega a Belém na terça",
+   "url": "https://observador.pt/especiais/os-tres-possiveis-desfechos-do-orcamento-que-so-chega-a-belem-na-terca-feira/"
+  },
+  {
+   "date": "2026-12-11T21:51:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estudo da Nova SBE propõe rever incentivos à compra de elétricos",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-rever-incentivos-a-compra-de-eletricos"
+  },
+  {
+   "date": "2026-12-11T21:44:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PRR desembolsou mais 72 milhões de euros na última semana",
+   "url": "https://observador.pt/2026/12/11/prr-plano-desembolsou-mais-72-milhoes-de-euros-aos-beneficiarios-na-ultima-semana/"
+  },
+  {
+   "date": "2026-12-11T21:39:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Falha de segurança expõe dados pessoais de 500.000 passageiros da Ryanair",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/falha-de-seguranca-expoe-dados-pessoais-de-500-000-passageiros-da-ryanair"
+  },
+  {
+   "date": "2026-12-11T21:19:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street fecha em terreno misto mas com recuperação das tecnológicas",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-fecha-em-terreno-misto-mas-com-recuperacao-das-tecnologicas"
+  },
+  {
+   "date": "2026-12-11T21:16:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EDP avisa que é \"urgente\" investir em geração, incluindo gás",
+   "url": "https://observador.pt/2026/12/11/sistema-eletrico-vai-entrar-em-stress-devido-a-procura-ceo-da-edp-avisa-que-e-urgente-investir-em-geracao-incluindo-a-gas-natural/"
+  },
+  {
+   "date": "2026-12-11T20:16:20Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
+  },
+  {
    "date": "2026-12-11T20:03:05Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "António Afonso nomeado para presidente do Conselho das Finanças Públicas",
    "url": "https://expresso.pt/economia/2026-12-11-antonio-afonso-nomeado-para-presidente-do-conselho-das-financas-publicas-f541a9a3"
-  },
-  {
-   "date": "2026-12-11T19:48:51Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chega expulsa Bruno Nunes e impede-o de voltar à militância durante sete anos",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/chega-expulsa-bruno-nunes-e-impede-o-de-voltar-a-militancia-durante-sete-anos"
   },
   {
    "date": "2026-12-11T19:44:13Z",
@@ -25,92 +105,12 @@
    "url": "https://observador.pt/2026/12/11/nao-podemos-dizer-que-ativos-sao-estrategicos-e-criar-instabilidade-galp-ataca-taxa-feita-a-medida-sobre-refinaria-de-sines/"
   },
   {
-   "date": "2026-12-11T19:41:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Netflix paga mais de 3 mil milhões de euros para garantir transmissão dos próximos dois Mundiais nos EUA",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/netflix-paga-mais-de-3-mil-milhoes-de-euros-para-garantir-transmissao-dos-proximos-dois-mundiais-nos-eua"
-  },
-  {
-   "date": "2026-12-11T19:36:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inglês desde o 1.º ano, Matemática obrigatória no secundário e fim dos cursos científico-humanísticos: a reforma do Governo no ensino",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ingles-desde-o-1-ano-matematica-obrigatoria-no-secundario-e-fim-dos-cursos-cientifico-humanisticos-a-reforma-do-governo-no-ensino"
-  },
-  {
-   "date": "2026-12-11T19:30:41Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "AAC Têxteis distinguida após investimento de seis milhões numa fábrica de luxo",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/aac-texteis-distinguida-apos-investimento-de-seis-milhoes-numa-fabrica-de-luxo"
-  },
-  {
-   "date": "2026-12-11T19:29:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António Afonso vai liderar Conselho das Finanças Públicas",
-   "url": "https://observador.pt/2026/12/11/antonio-afonso-vai-suceder-a-nazare-da-costa-cabral-a-frente-do-conselho-das-financas-publicas/"
-  },
-  {
-   "date": "2026-12-11T19:08:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Economista António Afonso nomeado para liderar Conselho das Finanças Públicas",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/economista-antonio-afonso-nomeado-para-liderar-conselho-das-financas-publicas"
-  },
-  {
    "date": "2026-12-11T18:54:55Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
    "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
-  },
-  {
-   "date": "2026-12-11T18:29:54Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Decreto do OE2027 publicado no Diário da AR. Deve chegar a Belém na terça-feira",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/decreto-do-oe2027-publicado-no-diario-da-ar-deve-chegar-a-belem-na-terca-feira"
-  },
-  {
-   "date": "2026-12-11T18:01:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo vê resposta \"muito construtiva\" à venda total da TAP",
-   "url": "https://observador.pt/2026/12/11/governo-ve-resposta-muito-construtiva-a-venda-total-da-tap-e-promete-dialogar-com-partidos-nos-proximos-meses/"
-  },
-  {
-   "date": "2026-12-11T18:01:35Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve na Ryanair marcada para 27 e 28 de dezembro",
-   "url": "https://observador.pt/2026/12/11/trabalhadores-do-handling-da-ryanair-em-greve-nos-dias-27-e-28-de-dezembro/"
-  },
-  {
-   "date": "2026-12-11T17:54:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE27. Decreto publicado no Diário da Assembleia da República",
-   "url": "https://observador.pt/2026/12/11/oe2027-decreto-publicado-no-diario-da-assembleia-da-republica/"
-  },
-  {
-   "date": "2026-12-11T17:25:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministra admite limites na negociação com enfermeiros",
-   "url": "https://observador.pt/2026/12/11/governo-nao-consegue-corresponder-a-todas-as-reivindicacoes-dos-profissionais-diz-ministra-da-saude/"
   },
   {
    "date": "2026-12-11T16:44:44Z",
