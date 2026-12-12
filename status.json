@@ -805,9 +805,9 @@
   "state": "ok"
  },
  "power_price": {
-  "changed_at": "2026-12-11T16:05:53Z",
-  "last_period": "2026-12-12",
-  "due": "2026-12-20",
+  "changed_at": "2026-12-12T14:58:03Z",
+  "last_period": "2026-12-13",
+  "due": "2026-12-21",
   "state": "ok"
  },
  "ppi_domestic": {

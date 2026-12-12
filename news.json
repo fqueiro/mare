@@ -1,11 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-12-12T14:10:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Montenegro destaca poder local como \"grande conquista\" da democracia",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/montenegro-destaca-poder-local-como-grande-conquista-da-democracia"
+  },
+  {
+   "date": "2026-12-12T13:44:47Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Redução do desconto pelo Governo faz combustíveis descerem menos na próxima semana",
+   "url": "https://www.publico.pt/2026/12/12/economia/noticia/reducao-desconto-governo-faz-combustiveis-descerem-menos-proxima-semana-2198110"
+  },
+  {
    "date": "2026-12-12T12:05:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Explosão em fábrica de armamento na Sérvia faz mil feridos. Cidade inteira foi evacuada",
+   "title": "Novo balanço. Explosão em fábrica de armamento na Sérvia faz 11 mortos e 1.600 feridos. Cidade evacuada",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/explosao-em-fabrica-de-armamento-na-servia-faz-mil-feridos-cidade-inteira-foi-evacuada"
   },
   {
@@ -73,14 +89,6 @@
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/santos-pereira-diz-que-fraude-digital-constitui-desafio-complexo-e-exige-combate-coordenado"
   },
   {
-   "date": "2026-12-11T21:39:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Falha de segurança expõe dados pessoais de 500.000 passageiros da Ryanair",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/falha-de-seguranca-expoe-dados-pessoais-de-500-000-passageiros-da-ryanair"
-  },
-  {
    "date": "2026-12-11T18:54:55Z",
    "source": "ECO",
    "kind": "press",
@@ -119,14 +127,6 @@
    "lang": "pt",
    "title": "António Afonso escolhido para novo presidente do Conselho das Finanças Públicas",
    "url": "https://www.publico.pt/2026/12/11/economia/noticia/antonio-afonso-escolhido-novo-presidente-conselho-financas-publicas-2197990"
-  },
-  {
-   "date": "2026-12-11T14:54:11Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Garantia pública para jovens: já só restam 6,5 milhões para distribuir pelos bancos",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/garantia-publica-jovens-ja-so-restam-65-milhoes-distribuir-bancos-2197991"
   },
   {
    "date": "2026-12-11T14:34:20Z",
@@ -233,14 +233,6 @@
    "url": "https://expresso.pt/economia/2026-12-11-preco-do-azeite-nao-deve-subir-em-2027-b9850669"
   },
   {
-   "date": "2026-12-10T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mundo enfrenta quadro geopolítico mais complexo",
-   "url": "https://expresso.pt/economia/2026-12-10-mundo-enfrenta-quadro-geopolitico-mais-complexo-c67bf46c"
-  },
-  {
    "date": "2026-12-10T11:00:00Z",
    "source": "INE",
    "kind": "official",
@@ -269,6 +261,14 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
+   "title": "The risk of poverty has increased mainly for the employed population and households with children",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
    "title": "Industry Turnover increased by 10.8%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
   },
@@ -277,16 +277,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "New housing construction costs rose by 7.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770407944&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The risk of poverty has increased mainly for the employed population and households with children",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
+   "title": "Exports and imports growth accelerated",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770584020&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
