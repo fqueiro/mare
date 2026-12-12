@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-12T00:03:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Uma reforma de class(e): inglês desde o primeiro dia",
+   "url": "https://observador.pt/opiniao/uma-reforma-de-classe-ingles-desde-o-primeiro-dia/"
+  },
+  {
+   "date": "2026-12-11T23:50:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estudo da Nova SBE propõe rever incentivos à compra de elétricos",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-rever-incentivos-a-compra-de-eletricos"
+  },
+  {
    "date": "2026-12-11T23:15:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -41,14 +57,6 @@
    "url": "https://observador.pt/especiais/os-tres-possiveis-desfechos-do-orcamento-que-so-chega-a-belem-na-terca-feira/"
   },
   {
-   "date": "2026-12-11T21:51:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estudo da Nova SBE propõe rever incentivos à compra de elétricos",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-rever-incentivos-a-compra-de-eletricos"
-  },
-  {
    "date": "2026-12-11T21:44:13Z",
    "source": "Observador",
    "kind": "press",
@@ -87,22 +95,6 @@
    "lang": "pt",
    "title": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
-  },
-  {
-   "date": "2026-12-11T20:03:05Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António Afonso nomeado para presidente do Conselho das Finanças Públicas",
-   "url": "https://expresso.pt/economia/2026-12-11-antonio-afonso-nomeado-para-presidente-do-conselho-das-financas-publicas-f541a9a3"
-  },
-  {
-   "date": "2026-12-11T19:44:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Galp ataca taxa \"feita à medida\" sobre refinaria de Sines",
-   "url": "https://observador.pt/2026/12/11/nao-podemos-dizer-que-ativos-sao-estrategicos-e-criar-instabilidade-galp-ataca-taxa-feita-a-medida-sobre-refinaria-de-sines/"
   },
   {
    "date": "2026-12-11T18:54:55Z",
