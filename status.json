@@ -848,7 +848,9 @@
   "changed_at": "2026-12-12T04:11:03Z",
   "last_period": "2026-12-11",
   "due": "2026-12-20",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 503 from https://live.euronext.com/en/ajax/AwlHistoricalPrice/getFullDownloadAjax/PTING0200002-XLIS?format=csv&decimal_separator=.&date_form=d%2Fm%2FY&op=&adjusted=&base100=&startdate=2024-12-12&enddate=2026-12-12",
+  "since": "2026-12-12T08:12:02Z"
  },
  "pt10y": {
   "changed_at": "2026-12-07T22:12:02Z",
