@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-12T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "JPMorgan avança com projeto faraónico para nova sede em Londres",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/jpmorgan-avanca-com-projeto-faraonico-para-nova-sede-em-londres"
+  },
+  {
+   "date": "2026-12-12T18:50:34Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Milhares de pessoas marcharam nas ruas de 18 cidades pela habitação",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/milhares-de-pessoas-marcharam-nas-ruas-de-18-cidades-pela-habitacao"
+  },
+  {
+   "date": "2026-12-12T18:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Explicador: O euro digital",
+   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-o-euro-digital"
+  },
+  {
+   "date": "2026-12-12T17:32:55Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Disparam as reclamações sobre a CP e regulador averigua o que se passa nos horários dos suburbanos",
+   "url": "https://www.publico.pt/2026/12/12/economia/noticia/disparam-reclamacoes-cp-regulador-averigua-passa-horarios-suburbanos-2198121"
+  },
+  {
+   "date": "2026-12-12T16:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pacto para Saúde prevê critérios transparentes para recorrer a privados fora do SNS",
+   "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/pacto-para-saude-preve-criterios-transparentes-para-recorrer-a-privados-fora-do-sns"
+  },
+  {
+   "date": "2026-12-12T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O euro digital em cinco perguntas e respostas",
+   "url": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/o-euro-digital-em-cinco-perguntas-e-respostas"
+  },
+  {
    "date": "2026-12-12T14:10:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -15,14 +63,6 @@
    "lang": "pt",
    "title": "Redução do desconto pelo Governo faz combustíveis descerem menos na próxima semana",
    "url": "https://www.publico.pt/2026/12/12/economia/noticia/reducao-desconto-governo-faz-combustiveis-descerem-menos-proxima-semana-2198110"
-  },
-  {
-   "date": "2026-12-12T12:05:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Novo balanço. Explosão em fábrica de armamento na Sérvia faz 11 mortos e 1.600 feridos. Cidade evacuada",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/explosao-em-fabrica-de-armamento-na-servia-faz-mil-feridos-cidade-inteira-foi-evacuada"
   },
   {
    "date": "2026-12-12T11:33:29Z",
@@ -41,52 +81,12 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2553/"
   },
   {
-   "date": "2026-12-12T09:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Barómetro: Carneiro não capitaliza OE e perde terreno para Ventura como líder da oposição",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/barometro-carneiro-nao-capitaliza-oe-e-perde-terreno-para-ventura-como-lider-da-oposicao"
-  },
-  {
-   "date": "2026-12-12T06:15:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "6h. Habitação. Plataforma Casa para viver sai hoje à rua",
-   "url": "https://observador.pt/programas/noticiario/6h-habitacao-plataforma-casa-para-viver-sai-hoje-a-rua-em-18-cidades-diferentes/"
-  },
-  {
    "date": "2026-12-12T06:08:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Governo tem cinco presidentes de reguladores para mudar em 2027",
    "url": "https://www.publico.pt/2026/12/12/economia/noticia/governo-cinco-presidentes-reguladores-mudar-2027-2198024"
-  },
-  {
-   "date": "2026-12-11T23:50:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estudo da Nova SBE propõe rever incentivos à compra de elétricos",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/estudo-propoe-rever-incentivos-a-compra-de-eletricos"
-  },
-  {
-   "date": "2026-12-11T23:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo aprova medidas para proteger terrenos para construção da alta velocidade",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-medidas-para-proteger-terrenos-para-construcao-da-alta-velocidade"
-  },
-  {
-   "date": "2026-12-11T22:23:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Santos Pereira diz que fraude digital constitui desafio complexo e exige combate coordenado",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/santos-pereira-diz-que-fraude-digital-constitui-desafio-complexo-e-exige-combate-coordenado"
   },
   {
    "date": "2026-12-11T18:54:55Z",
@@ -119,14 +119,6 @@
    "lang": "pt",
    "title": "Confederação da Agricultura do Brasil vê riscos de Justiça vetar acordo Mercosul-UE",
    "url": "https://www.publico.pt/2026/12/11/publico-brasil/noticia/confederacao-agricultura-brasil-ve-riscos-justica-vetar-acordo-mercosulue-2197985"
-  },
-  {
-   "date": "2026-12-11T15:26:43Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António Afonso escolhido para novo presidente do Conselho das Finanças Públicas",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/antonio-afonso-escolhido-novo-presidente-conselho-financas-publicas-2197990"
   },
   {
    "date": "2026-12-11T14:34:20Z",
@@ -165,8 +157,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
+   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -181,8 +173,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -261,14 +253,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "The risk of poverty has increased mainly for the employed population and households with children",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
    "title": "Industry Turnover increased by 10.8%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
   },
@@ -277,8 +261,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Exports and imports growth accelerated",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770584020&DESTAQUESmodo=2&xlang=en"
+   "title": "New housing construction costs rose by 7.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770407944&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The risk of poverty has increased mainly for the employed population and households with children",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
