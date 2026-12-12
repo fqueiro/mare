@@ -1,6 +1,22 @@
 {
- "checked_at": "2026-12-11T12:03:43+00:00",
+ "checked_at": "2026-12-12T12:03:56+00:00",
  "items": [
+  {
+   "date": "2026-12-11T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal promove primeira reunião da Plataforma de Acompanhamento da Fraude Digital",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-promove-primeira-reuniao-da-plataforma-de-acompanhamento-da-fraude"
+  },
+  {
+   "date": "2026-12-11T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal e APB disponibilizam guia de boas práticas sobre contas de condomínio",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-apb-disponibilizam-guia-de-boas-praticas-sobre-contas-de-condominio"
+  },
   {
    "date": "2026-12-10T12:00:00Z",
    "source": "Banco de Portugal",
@@ -8,14 +24,6 @@
    "lang": "pt",
    "title": "Crédito à habitação: quem reagiu à subida de juros?",
    "url": "https://www.bportugal.pt/comunicado/credito-habitacao-quem-reagiu-subida-de-juros"
-  },
-  {
-   "date": "2026-12-10T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mercado da habitação em Portugal: explore os dados na nova página do BPstat",
-   "url": "https://www.bportugal.pt/comunicado/mercado-da-habitacao-em-portugal-explore-os-dados-na-nova-pagina-do-bpstat"
   },
   {
    "date": "2026-12-09T12:00:00Z",
@@ -56,14 +64,6 @@
    "lang": "pt",
    "title": "Banco de Portugal e Banco Nacional de Angola realizaram reunião de alto nível para reforçar cooperação",
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-banco-nacional-de-angola-realizaram-reuniao-de-alto-nivel-para"
-  },
-  {
-   "date": "2026-11-30T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal realizou 11.º Fórum para a Supervisão Comportamental Bancária",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-realizou-11o-forum-para-supervisao-comportamental-bancaria"
   },
   {
    "date": "2026-12-10T12:00:00Z",
