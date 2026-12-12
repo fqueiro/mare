@@ -102,7 +102,7 @@
   "state": "ok"
  },
  "construction": {
-  "changed_at": "2026-12-11T10:07:26Z",
+  "changed_at": "2026-12-12T12:07:47Z",
   "last_period": "2026-09",
   "due": "2026-12-25",
   "state": "ok"
@@ -298,15 +298,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-11T06:01:05Z",
-  "last_period": "2026-12-10",
-  "due": "2026-12-19",
+  "changed_at": "2026-12-12T12:11:08Z",
+  "last_period": "2026-12-11",
+  "due": "2026-12-20",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-11T06:04:54Z",
-  "last_period": "2026-12-10",
-  "due": "2026-12-19",
+  "changed_at": "2026-12-12T12:15:43Z",
+  "last_period": "2026-12-11",
+  "due": "2026-12-20",
   "state": "ok"
  },
  "emigration": {
@@ -406,9 +406,9 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-12-11T10:12:41Z",
-  "last_period": "2026-12-10",
-  "due": "2026-12-19",
+  "changed_at": "2026-12-12T12:16:08Z",
+  "last_period": "2026-12-11",
+  "due": "2026-12-20",
   "state": "ok"
  },
  "gdp_growth": {
@@ -848,9 +848,7 @@
   "changed_at": "2026-12-12T04:11:03Z",
   "last_period": "2026-12-11",
   "due": "2026-12-20",
-  "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://live.euronext.com/en/ajax/AwlHistoricalPrice/getFullDownloadAjax/PTING0200002-XLIS?format=csv&decimal_separator=.&date_form=d%2Fm%2FY&op=&adjusted=&base100=&startdate=2024-12-12&enddate=2026-12-12",
-  "since": "2026-12-12T08:12:02Z"
+  "state": "ok"
  },
  "pt10y": {
   "changed_at": "2026-12-07T22:12:02Z",
@@ -923,9 +921,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-11T12:12:17Z",
-  "last_period": "2026-12-11",
-  "due": "2026-12-19",
+  "changed_at": "2026-12-12T12:16:59Z",
+  "last_period": "2026-12-12",
+  "due": "2026-12-20",
   "state": "ok"
  },
  "sns_arrears": {
