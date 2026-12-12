@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T12:06:34+00:00",
+ "lead": {
+  "pt": {
+   "head": "Emprego recua no Verão; Portugal com a segunda maior queda na UE",
+   "dek": "A folga do mercado de trabalho subiu para 9,7% no terceiro trimestre, de 9,4% no segundo, e a taxa de desemprego chegou a 5,7% em Outubro."
+  },
+  "en": {
+   "head": "Employment slips in summer, the second-largest fall in the EU",
+   "dek": "Labour market slack rose to 9.7% in the third quarter, from 9.4% in the second, and the unemployment rate reached 5.7% in October."
+  },
+  "series": [
+   "labour_slack",
+   "unemployment"
+  ]
+ },
+ "topics": [
+  {
+   "id": "employment-q3-eurostat",
+   "title": {
+    "pt": "Taxa de emprego cai no terceiro trimestre, a segunda maior descida na UE",
+    "en": "Employment rate falls in the third quarter, the second-largest drop in the EU"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, a taxa de emprego dos 20 aos 64 anos em Portugal caiu 0,5 pontos percentuais entre o segundo e o terceiro trimestres. Foi a segunda maior descida na União Europeia, depois da Estónia. Na UE, a taxa manteve-se em 76,4%.\n\nOs números do painel apontam no mesmo sentido. A folga do mercado de trabalho, que junta aos desempregados quem trabalha a tempo parcial e quer mais horas e quem quer trabalhar mas não procura ou não está disponível, subiu para 9,7% no terceiro trimestre, de 9,4% no segundo. A taxa de desemprego estimada pelo INE subiu para 5,7% em Outubro, de 5,5% em Setembro. O Eurostat publica a 16 de Dezembro as vagas de emprego do terceiro trimestre.",
+    "en": "According to Eurostat, Portugal's employment rate for people aged 20 to 64 fell by 0.5 percentage points between the second and third quarters. This was the second-largest drop in the European Union, after Estonia. Across the EU the rate held at 76.4%.\n\nThe dashboard's figures point the same way. Labour market slack rose to 9.7% in the third quarter, from 9.4% in the second. Slack adds to the unemployed those working part-time who want more hours and those who want work but are not searching or not available. The unemployment rate estimated by INE rose to 5.7% in October, from 5.5% in September. Eurostat publishes third-quarter job vacancies on 16 December."
+   },
+   "series": [
+    "labour_slack",
+    "unemployment"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Employment rate stable in Q3 2026",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Portugal entre os países da UE onde emprego mais desceu nos meses de verão",
+     "url": "https://eco.sapo.pt/2026/12/11/portugal-entre-paises-da-ue-onde-emprego-mais-desceu-no-terceiro-trimestre/"
+    }
+   ]
+  },
+  {
+   "id": "youth-mortgage-guarantee",
+   "title": {
+    "pt": "Garantia pública para a casa dos jovens está quase esgotada",
+    "en": "Public guarantee for young home buyers is almost used up"
+   },
+   "body": {
+    "pt": "Segundo o Público, restam menos de 6,5 milhões de euros do montante que o Estado afectou à garantia pública. A garantia permite a quem tem até 35 anos financiar a compra de casa a 100%. Um despacho publicado a 11 de Dezembro autorizou mais 60 milhões de euros para o BCP.\n\nO Secretário de Estado do Tesouro e Finanças, João Silva Lopes, disse que a medida permitiu quase cinquenta mil contratos e que será prorrogada em 2027 por portaria. Não referiu um reforço do tecto. Nos dados do painel, os bancos concederam 2,1 mil milhões de euros em novos créditos à habitação em Outubro, a uma taxa de juro de 3,14%.",
+    "en": "According to Público, less than €6.5 million is left of the amount the State set aside for the public guarantee. The guarantee lets buyers aged up to 35 borrow the full price of a home. A dispatch published on 11 December granted BCP another €60 million.\n\nJoão Silva Lopes, Secretary of State for the Treasury and Finance, said the scheme has backed almost fifty thousand contracts. He said it will be extended into 2027 by ministerial order but did not mention a higher ceiling. On the dashboard's figures, banks lent €2.1bn in new mortgages in October, at an interest rate of 3.14%."
+   },
+   "series": [
+    "mortgage_new_m",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Garantia pública para jovens: já só restam 6,5 milhões para distribuir pelos bancos",
+     "url": "https://www.publico.pt/2026/12/11/economia/noticia/garantia-publica-jovens-ja-so-restam-65-milhoes-distribuir-bancos-2197991"
+    }
+   ]
+  },
+  {
+   "id": "cpi-november-final",
+   "title": {
+    "pt": "INE confirma na segunda-feira a inflação de Novembro",
+    "en": "INE confirms November inflation on Monday"
+   },
+   "body": {
+    "pt": "O INE publica na segunda-feira, 14 de Dezembro, os dados definitivos dos preços no consumidor de Novembro. Segundo a estimativa rápida, citada pelo simula.pt, a inflação abrandou para 3,4%, de 3,8% em Outubro, e a inflação subjacente desceu para 2,4%, de 2,8%. Os preços da energia subiram 14,3% num ano, contra 17,4% em Outubro. De Outubro para Novembro, os preços caíram 0,7%.\n\nO índice harmonizado também ficou em 3,4% em Novembro, abaixo dos 3,9% de Outubro. O Eurostat publica a 17 de Dezembro a inflação final da zona euro.",
+    "en": "INE publishes final consumer price data for November on Monday, 14 December. The flash estimate, as reported by simula.pt, put inflation at 3.4%, down from 3.8% in October. Core inflation eased to 2.4%, from 2.8%. Energy prices were 14.3% higher than a year earlier, against 17.4% in October. Prices fell 0.7% from October to November.\n\nThe harmonised index also stood at 3.4% in November, down from 3.9% in October. Eurostat publishes final euro area inflation on 17 December."
+   },
+   "series": [
+    "cpi",
+    "cpi_core",
+    "cpi_energy",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "simula.pt",
+     "title": "Inflação de Novembro de 2026: estimativa rápida",
+     "url": "https://simula.pt/noticias/inflacao-novembro-2026-estimativa-rapida/"
+    }
+   ]
+  },
+  {
+   "id": "cfp-president",
+   "title": {
+    "pt": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
+    "en": "António Afonso named president of the Public Finance Council"
+   },
+   "body": {
+    "pt": "O Conselho de Ministros nomeou o economista António Afonso, professor catedrático do ISEG, presidente do Conselho das Finanças Públicas (CFP), a entidade independente que avalia as contas públicas. Segundo o ECO, a proposta veio do Banco de Portugal e do Tribunal de Contas, e o mandato, de sete anos, começa em Janeiro. Sucede a Nazaré da Costa Cabral, cujo mandato terminou em Março. Afonso foi economista do Banco Central Europeu entre 2002 e 2014.\n\nAs alterações ao estatuto do CFP em discussão no Parlamento, que prevêem uma audição obrigatória, não se aplicam a esta nomeação. Nos dados do painel, o saldo orçamental dos últimos quatro trimestres era de 0,5% do PIB no segundo trimestre.",
+    "en": "The Council of Ministers has named the economist António Afonso, a full professor at ISEG, president of the Conselho das Finanças Públicas (CFP), the independent body that assesses the public accounts. According to ECO, Banco de Portugal and the Court of Auditors put his name forward, and the seven-year term starts in January. He succeeds Nazaré da Costa Cabral, whose term ended in March. Afonso was an economist at the European Central Bank from 2002 to 2014.\n\nChanges to the CFP's statute under discussion in Parliament, which provide for a compulsory hearing, do not apply to this appointment. On the dashboard's figures, the budget balance over the last four quarters stood at 0.5% of GDP in the second quarter."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
+     "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
+    }
+   ]
+  }
+ ]
+}
