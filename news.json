@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-12-13T10:19:55Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Natal representa quase um terço do consumo anual de bacalhau. Preço disparou 35%",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/natal-representa-quase-um-terco-do-consumo-anual-de-bacalhau-preco-disparou-35"
+  },
+  {
+   "date": "2026-12-13T10:17:03Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PR promulga diploma que regula novas regras para desbloquear heranças indivisas",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pr-promulga-diploma-que-regula-novas-regras-para-desbloquear-herancas-indivisas"
+  },
+  {
+   "date": "2026-12-13T10:12:27Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PSP interveio sobre a Acampada de Lisboa na Praça do Município",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/psp-interveio-sobre-a-acampada-de-lisboa-na-praca-do-municipio"
+  },
+  {
+   "date": "2026-12-13T10:08:44Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais",
+   "url": "https://eco.sapo.pt/2026/12/13/bacalhau-pode-voltar-a-ficar-mais-caro-devido-a-distorcoes-comerciais/"
+  },
+  {
+   "date": "2026-12-13T09:54:20Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PCP: Governo \"embrenhado de espírito natalício duvidoso\"",
+   "url": "https://observador.pt/2026/12/13/espirito-natalicio-duvidoso-raimundo-diz-que-governo-vendeu-tap-aos-alemaes-saude-aos-privados-e-habitacao-a-banca/"
+  },
+  {
+   "date": "2026-12-13T09:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Barómetro: Maioria entende que Governo deve executar o IVA Zero",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/barometro-maioria-entende-que-governo-deve-executar-o-iva-zero"
+  },
+  {
+   "date": "2026-12-13T07:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Burocracia e obras nas linhas travam certificação dos novos comboios da CP",
+   "url": "https://www.publico.pt/2026/12/13/economia/noticia/burocracia-obras-linhas-travam-certificacao-novos-comboios-cp-2198063"
+  },
+  {
+   "date": "2026-12-13T06:35:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Porque é que a idade da reforma está a aumentar?",
+   "url": "https://www.publico.pt/2026/12/13/economia/noticia/idade-reforma-aumentar-2198018"
+  },
+  {
+   "date": "2026-12-13T06:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal está entre os países da OCDE com idade da reforma mais alta",
+   "url": "https://www.publico.pt/2026/12/13/economia/noticia/portugal-paises-ocde-idade-reforma-alta-2198017"
+  },
+  {
    "date": "2026-12-12T21:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -17,44 +89,12 @@
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/protecao-civil-paga-divida-de-30-milhoes-a-associacoes-humanitarias-nos-proximos-dias"
   },
   {
-   "date": "2026-12-12T19:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "JPMorgan avança com projeto faraónico para nova sede em Londres",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/jpmorgan-avanca-com-projeto-faraonico-para-nova-sede-em-londres"
-  },
-  {
-   "date": "2026-12-12T18:50:34Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Milhares de pessoas marcharam nas ruas de 18 cidades pela habitação",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/milhares-de-pessoas-marcharam-nas-ruas-de-18-cidades-pela-habitacao"
-  },
-  {
-   "date": "2026-12-12T18:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Explicador: O euro digital",
-   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-o-euro-digital"
-  },
-  {
    "date": "2026-12-12T17:32:55Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Disparam as reclamações sobre a CP e regulador averigua o que se passa nos horários dos suburbanos",
    "url": "https://www.publico.pt/2026/12/12/economia/noticia/disparam-reclamacoes-cp-regulador-averigua-passa-horarios-suburbanos-2198121"
-  },
-  {
-   "date": "2026-12-12T16:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pacto para Saúde prevê critérios transparentes para recorrer a privados fora do SNS",
-   "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/pacto-para-saude-preve-criterios-transparentes-para-recorrer-a-privados-fora-do-sns"
   },
   {
    "date": "2026-12-12T13:44:47Z",
@@ -79,30 +119,6 @@
    "lang": "pt",
    "title": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
    "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
-  },
-  {
-   "date": "2026-12-11T16:44:44Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Easyjet com greve marcada entre 30 de Dezembro e 3 de Janeiro em Portugal",
-   "url": "https://www.publico.pt/2026/12/11/economia/noticia/easyjet-greve-marcada-30-dezembro-3-janeiro-portugal-2198026"
-  },
-  {
-   "date": "2026-12-11T16:05:23Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Indústrias do vidro e cerâmica isentas na reforma do comércio de emissões da UE",
-   "url": "https://www.publico.pt/2026/12/11/azul/noticia/industrias-vidro-ceramica-isentas-reforma-comercio-emissoes-ue-2197992"
-  },
-  {
-   "date": "2026-12-11T15:36:35Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Confederação da Agricultura do Brasil vê riscos de Justiça vetar acordo Mercosul-UE",
-   "url": "https://www.publico.pt/2026/12/11/publico-brasil/noticia/confederacao-agricultura-brasil-ve-riscos-justica-vetar-acordo-mercosulue-2197985"
   },
   {
    "date": "2026-12-11T14:34:20Z",
@@ -191,22 +207,6 @@
    "lang": "pt",
    "title": "Portugal entre os países da UE onde emprego mais desceu nos meses de verão",
    "url": "https://eco.sapo.pt/2026/12/11/portugal-entre-paises-da-ue-onde-emprego-mais-desceu-no-terceiro-trimestre/"
-  },
-  {
-   "date": "2026-12-11T09:54:50Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCP recebe mais 60 milhões de garantia pública para jovens financiarem até 100% compra de casa",
-   "url": "https://eco.sapo.pt/2026/12/11/bcp-recebe-mais-60-milhoes-de-garantia-publica-para-jovens-financiarem-ate-100-compra-de-casa/"
-  },
-  {
-   "date": "2026-12-11T08:29:11Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preço do azeite não deve subir em 2027",
-   "url": "https://expresso.pt/economia/2026-12-11-preco-do-azeite-nao-deve-subir-em-2027-b9850669"
   },
   {
    "date": "2026-12-10T11:00:00Z",
