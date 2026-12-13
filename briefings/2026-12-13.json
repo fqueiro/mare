@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T12:07:28+00:00",
+ "lead": {
+  "pt": {
+   "head": "Gasóleo desce cerca de 5 cêntimos, menos do que o previsto",
+   "dek": "O Governo reduziu o desconto no ISP e a descida do gasóleo na segunda-feira fica abaixo da primeira estimativa. No painel, o litro custava 1,98 € a 7 de Dezembro."
+  },
+  "en": {
+   "head": "Diesel to fall about 5 cents, less than first expected",
+   "dek": "The Government cut its fuel-tax discount, so Monday's fall in diesel prices is smaller than first estimated. On the dashboard, a litre cost €1.98 on 7 December."
+  },
+  "series": [
+   "diesel"
+  ]
+ },
+ "topics": [
+  {
+   "id": "fuel-discount",
+   "title": {
+    "pt": "Desconto no ISP encolhe e trava descida dos combustíveis",
+    "en": "Smaller fuel-tax discount limits the fall in fuel prices"
+   },
+   "body": {
+    "pt": "Segundo o Público, com dados da DGEG e da Anarec, o gasóleo deve descer cerca de 5 cêntimos por litro na segunda-feira, para perto de 1,93 euros. A gasolina desce meio cêntimo. As descidas ficam abaixo das estimativas iniciais porque o Governo reduziu o desconto no imposto sobre os produtos petrolíferos (ISP), por portaria de 11 de Dezembro. No gasóleo, o corte é de 1,303 cêntimos por litro.\n\nO Governo tem reduzido o desconto quando os preços descem. A referência são os preços da semana anterior ao ataque ao Irão, em Março. No painel, o gasóleo custava 1,98 € a 7 de Dezembro. A próxima revisão do desconto acompanha a evolução do petróleo.",
+    "en": "According to Público, citing data from the DGEG energy directorate and the fuel retailers' association Anarec, diesel should fall by about 5 cents a litre on Monday, to around €1.93. Petrol falls by half a cent. Both falls are smaller than first estimated because the Government trimmed its discount on the tax on petroleum products (ISP) by an order dated 11 December. For diesel, the cut is 1.303 cents a litre.\n\nThe Government has been trimming the discount as prices fall. Its benchmark is prices in the week before the attack on Iran, in March. On the dashboard, diesel cost €1.98 on 7 December. The next review of the discount will follow the price of oil."
+   },
+   "series": [
+    "diesel"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Redução do desconto pelo Governo faz combustíveis descerem menos na próxima semana",
+     "url": "https://www.publico.pt/2026/12/12/economia/noticia/reducao-desconto-governo-faz-combustiveis-descerem-menos-proxima-semana-2198110"
+    }
+   ]
+  },
+  {
+   "id": "retirement-age",
+   "title": {
+    "pt": "Idade da reforma deverá chegar aos 67 anos em 2028",
+    "en": "Retirement age set to reach 67 in 2028"
+   },
+   "body": {
+    "pt": "A idade normal de acesso à pensão deverá subir para 67 anos em 2028, o nível mais alto de sempre. A Lusa fez o cálculo a partir da estimativa provisória do INE para a esperança de vida aos 65 anos, de 20,29 anos no triénio 2024-2026. Em 2027, a idade será de 66 anos e 11 meses. O valor de 2028 só fica fixado quando for publicada a portaria.\n\nSegundo o Público, Portugal está entre os países da OCDE com idade da reforma mais alta. A ligação directa entre a idade da reforma e a esperança de vida vigora desde 2013. No painel, a esperança de vida à nascença era de 82,8 anos em 2024 e o índice de dependência de idosos era de 35,8 em 2025.",
+    "en": "The normal pension age is set to rise to 67 in 2028, its highest level ever. The news agency Lusa made the calculation from Statistics Portugal's (INE) provisional estimate of life expectancy at 65, which is 20.29 years for 2024-2026. In 2027 the age will be 66 years and 11 months. The 2028 figure becomes final only when the government order setting it is published.\n\nAccording to Público, Portugal is among the OECD countries with the highest retirement ages. The direct link between the retirement age and life expectancy has applied since 2013. On the dashboard, life expectancy at birth was 82.8 years in 2024 and the old-age dependency ratio was 35.8 in 2025."
+   },
+   "series": [
+    "life_expectancy",
+    "old_age_dependency"
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Idade da reforma em Portugal pode chegar aos 67 anos em 2028",
+     "url": "https://pt.euronews.com/2026/11/27/idade-da-reforma-em-portugal-pode-chegar-aos-67-anos-em-2028"
+    },
+    {
+     "publisher": "Público",
+     "title": "Portugal está entre os países da OCDE com idade da reforma mais alta",
+     "url": "https://www.publico.pt/2026/12/13/economia/noticia/portugal-paises-ocde-idade-reforma-alta-2198017"
+    },
+    {
+     "publisher": "Público",
+     "title": "Porque é que a idade da reforma está a aumentar?",
+     "url": "https://www.publico.pt/2026/12/13/economia/noticia/idade-reforma-aumentar-2198018"
+    }
+   ]
+  },
+  {
+   "id": "bacalhau-prices",
+   "title": {
+    "pt": "Bacalhau chega ao Natal mais caro e pode voltar a subir",
+    "en": "Cod reaches Christmas dearer and may rise again"
+   },
+   "body": {
+    "pt": "Segundo a Associação dos Industriais do Bacalhau (AIB), o preço médio do bacalhau salgado seco subiu 35,5% nos primeiros nove meses do ano. A época natalícia representa cerca de 30% do consumo anual. A AIB admite novas subidas em 2027, apesar de a quota de pesca no mar de Barents aumentar 14%. Desde 2024, a matéria-prima de origem russa destinada a transformação na UE paga um direito aduaneiro de 12%.\n\nNo painel, a inflação medida pelo índice de preços no consumidor foi de 3,8% em Outubro. O INE publica os dados de Novembro na segunda-feira.",
+    "en": "According to the cod processors' association AIB, the average price of salted dried cod rose by 35.5% in the first nine months of the year. The Christmas season accounts for about 30% of annual consumption. The AIB says prices may rise again in 2027, even though the fishing quota in the Barents Sea is increasing by 14%. Since 2024, raw material of Russian origin that is processed in the EU has paid a customs duty of 12%.\n\nOn the dashboard, consumer price inflation was 3.8% in October. Statistics Portugal (INE) publishes the November figures on Monday."
+   },
+   "series": [
+    "cpi"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Natal representa quase um terço do consumo anual de bacalhau. Preço disparou 35%",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/natal-representa-quase-um-terco-do-consumo-anual-de-bacalhau-preco-disparou-35"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais",
+     "url": "https://eco.sapo.pt/2026/12/13/bacalhau-pode-voltar-a-ficar-mais-caro-devido-a-distorcoes-comerciais/"
+    }
+   ]
+  },
+  {
+   "id": "services-turnover",
+   "title": {
+    "pt": "Volume de negócios nos serviços acelera em Outubro",
+    "en": "Services turnover picks up in October"
+   },
+   "body": {
+    "pt": "Segundo o INE, o volume de negócios nos serviços cresceu 6,5% em Outubro face ao mesmo mês de 2025. A preços constantes, o aumento foi de 1,2%, depois de uma descida de 0,1% em Setembro. O emprego no sector variou −0,1% e as remunerações subiram 5,9%. As horas trabalhadas não se alteraram.\n\nA diferença entre o crescimento nominal e o real corresponde ao efeito dos preços. No painel, os preços dos serviços no índice de preços no consumidor subiram 4,7% em Outubro. Os dados de Novembro saem na segunda-feira.",
+    "en": "According to Statistics Portugal (INE), services turnover rose by 6.5% in October from the same month of 2025. At constant prices it rose by 1.2%, after a fall of 0.1% in September. Employment in the sector changed by −0.1% and pay rose by 5.9%. Hours worked were unchanged.\n\nThe gap between nominal and real growth is the effect of prices. On the dashboard, services prices in the consumer price index rose by 4.7% in October. The November figures come out on Monday."
+   },
+   "series": [
+    "cpi_services"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Volume de Negócios nos Serviços cresceu 6,5%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+    }
+   ]
+  }
+ ]
+}
