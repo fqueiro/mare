@@ -92,6 +92,6 @@
   }
  ],
  "errors": [
-  "INE: URLError: <urlopen error timed out>"
+  "INE: HTTPError: HTTP Error 503: Service Unavailable"
  ]
 }
