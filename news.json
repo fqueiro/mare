@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-14T17:37:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rússia e Ucrânia \"querem chegar a acordo\", garante Trump no G20",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/russia-e-ucrania-querem-chegar-a-acordo-garante-trump-no-g20"
+  },
+  {
+   "date": "2026-12-14T17:29:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal acolhe unidade pioneira mundial de corvina num investimento de 24 milhões",
+   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/portugal-acolhe-unidade-pioneira-mundial-de-corvina-num-investimento-de-24-milhoes"
+  },
+  {
    "date": "2026-12-14T17:19:05Z",
    "source": "Público",
    "kind": "press",
@@ -37,7 +53,7 @@
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Aves e rios. Já são conhecidas as novas notas de euro",
+   "title": "Rios e aves. Já são conhecidas as novas notas de euro",
    "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/aves-e-rios-ja-sao-conhecidas-as-novas-notas-de-euro"
   },
   {
@@ -79,22 +95,6 @@
    "lang": "pt",
    "title": "Arrastões deixam de pagar até 11 milhões de euros por ano em impostos sobre o gasóleo",
    "url": "https://www.publico.pt/2026/12/14/azul/noticia/arrastoes-deixam-pagar-ate-11-milhoes-euros-ano-impostos-gasoleo-2198239"
-  },
-  {
-   "date": "2026-12-14T16:09:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "LME volta a endurecer regras de grandes posições para fazer face à escassez de alumínio",
-   "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/detalhe/lme-volta-a-endurecer-regras-de-grandes-posicoes-para-fazer-face-a-escassez-de-aluminio"
-  },
-  {
-   "date": "2026-12-14T16:02:29Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Miranda Sarmento justifica carga fiscal estável com aumento do volume de contribuições sociais",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/miranda-sarmento-justifica-carga-fiscal-estavel-com-aumento-do-volume-de-contribuicoes-sociais"
   },
   {
    "date": "2026-12-14T15:41:53Z",
@@ -189,14 +189,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
@@ -207,6 +199,46 @@
    "lang": "pt",
    "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Movement of passengers at airports increased by 1.2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Production in Construction grew 0.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-14T10:59:08Z",
@@ -229,8 +261,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -239,6 +271,22 @@
    "lang": "pt",
    "title": "Volume de Negócios nos Serviços cresceu 6,5%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Agricultural income is expected to increase by 0.8% in 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -385,12 +433,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }

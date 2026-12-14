@@ -91,9 +91,7 @@
   "changed_at": "2026-12-14T10:12:25Z",
   "last_period": "2026",
   "due": "2028-01-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "coinc_activity": {
   "last_period": "2026-10",
@@ -121,9 +119,7 @@
   "changed_at": "2026-11-30T08:51:13Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "consumer_conf": {
   "last_period": "2026-11",
@@ -172,17 +168,13 @@
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2024",
   "due": "2027-07-14",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "courts_civil": {
   "changed_at": "2026-11-29T19:03:51Z",
   "last_period": "2024",
   "due": "2027-07-14",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "cpi": {
   "changed_at": "2026-12-14T11:13:17Z",
@@ -219,7 +211,7 @@
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais: <urlopen error timed out>",
   "since": "2026-12-14T14:37:28Z"
  },
  "de10y": {
@@ -578,9 +570,7 @@
   "changed_at": "2026-12-03T13:17:05Z",
   "last_period": "2025",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "gg_jobs": {
   "changed_at": "2026-12-03T13:17:01Z",
@@ -838,17 +828,13 @@
   "changed_at": "2026-12-02T11:27:56Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "no_family_doctor_n": {
   "changed_at": "2026-12-02T11:27:56Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "npl_ratio": {
   "last_period": "2026-Q2",
@@ -867,9 +853,7 @@
   "changed_at": "2026-11-30T12:34:26Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "patents": {
   "changed_at": "2026-11-29T19:03:51Z",
@@ -884,7 +868,7 @@
   "last_period": "2026-Q2",
   "due": "2027-02-27",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Tribunais/Judiciais1Instancia/JSON/GetMovimentoProcessos: <urlopen error timed out>",
   "since": "2026-12-14T14:32:23Z"
  },
  "pisa_math": {
@@ -1045,9 +1029,7 @@
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012039&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2026-12-14T14:26:31Z"
+  "state": "ok"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
@@ -1081,17 +1063,13 @@
   "changed_at": "2026-11-30T12:34:25Z",
   "last_period": "2026-08",
   "due": "2027-01-08",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "sns_doctors": {
   "changed_at": "2026-11-30T12:34:25Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "spread10y": {
   "changed_at": "2026-12-07T22:17:11Z",
@@ -1115,17 +1093,13 @@
   "changed_at": "2026-11-30T08:51:13Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "surgery_on_time": {
   "changed_at": "2026-11-30T08:51:12Z",
   "last_period": "2026-08",
   "due": "2026-12-19",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "tax_burden": {
   "changed_at": "2026-11-30T00:15:21Z",
@@ -1205,9 +1179,7 @@
   "changed_at": "2026-11-30T12:34:26Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "vacancy_rate": {
   "changed_at": "2026-11-28T23:21:10Z",
