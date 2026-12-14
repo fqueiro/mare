@@ -1,84 +1,124 @@
 {
  "items": [
   {
+   "date": "2026-12-14T10:16:21Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+   "url": "https://eco.sapo.pt/2026/12/14/governo-prolonga-garantia-publica-para-jovens-comprarem-casa-ate-final-de-2027/"
+  },
+  {
+   "date": "2026-12-14T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IA ainda é \"ruído\" na saúde. Preocupação reside nos dados",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ia-ainda-e-ruido-na-saude-preocupacao-reside-nos-dados"
+  },
+  {
+   "date": "2026-12-14T09:54:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Explosão em mina faz um morto e deixa 48 pessoas presas",
+   "url": "https://observador.pt/2026/12/14/explosao-em-mina-de-carvao-na-india-faz-um-morto-e-deixa-pelo-menos-48-trabalhadores-presos/"
+  },
+  {
+   "date": "2026-12-14T09:44:14Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gripe das aves pode custar \"centenas de milhares\" a empresas",
+   "url": "https://observador.pt/2026/12/14/gripe-das-aves-pode-custar-centenas-de-milhares-de-euros-as-empresas/"
+  },
+  {
+   "date": "2026-12-14T09:38:15Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fred Vasseur demite-se como chefe de equipa da Ferrari quatro anos depois",
+   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/fred-vasseur-demite-se-como-chefe-de-equipa-da-ferrari-quatro-anos-depois"
+  },
+  {
+   "date": "2026-12-14T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Incerteza trava consumo das famílias sobretudo em municípios mais turísticos",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/incerteza-trava-consumo-das-familias-sobretudo-em-municipios-mais-turisticos"
+  },
+  {
+   "date": "2026-12-14T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/formalizada-extensao-da-garantia-publica-no-credito-jovem-ate-31-de-dezembro-de-2027"
+  },
+  {
+   "date": "2026-12-14T09:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Europa negoceia com ganhos tímidos. Juros aliviam em praticamente toda a linha na Zona Euro",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-verde-em-arranque-de-semana-de-decisao-de-bancos-centrais-e-contas-de-tecnologicas"
+  },
+  {
+   "date": "2026-12-14T09:01:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gripe das aves pode custar \"centenas de milhares\" de euros às empresas",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/gripe-das-aves-pode-custar-centenas-de-milhares-de-euros-as-empresas"
+  },
+  {
+   "date": "2026-12-14T07:18:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Orçamento da Madeira começa a ser debatido esta segunda",
+   "url": "https://observador.pt/2026/12/14/orcamento-e-plano-de-investimentos-da-madeira-comecam-esta-segunda-feira-a-ser-debatidos/"
+  },
+  {
+   "date": "2026-12-14T07:15:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Montenegro contrariou Parlamento e nomeou-o para a AMT, mas esteve pouco mais de um ano no cargo",
+   "url": "https://www.publico.pt/2026/12/14/economia/noticia/montenegro-contrariou-parlamento-nomeouo-amt-ano-cargo-2198149"
+  },
+  {
+   "date": "2026-12-14T07:06:52Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 14 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/14/o-dia-em-direto-nos-mercados-e-na-economia-14-de-dezembro-2/"
+  },
+  {
+   "date": "2026-12-14T07:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nazaré da Costa Cabral: “Temos de repensar as regras de actualização das pensões”",
+   "url": "https://www.publico.pt/2026/12/14/economia/entrevista/repensar-regras-actualizacao-pensoes-2198071"
+  },
+  {
+   "date": "2026-12-14T06:34:59Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gripe das aves confina galinhas e pressiona preços dos ovos para o Natal",
+   "url": "https://eco.sapo.pt/2026/12/14/gripe-das-aves-confina-galinhas-e-pressiona-precos-dos-ovos-para-o-natal/"
+  },
+  {
    "date": "2026-12-14T05:02:36Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Porque é que não se constroem casas mais baratas?",
    "url": "https://observador.pt/programas/a-hist-ria-do-dia/porque-e-que-nao-se-constroem-casas-mais-baratas/"
-  },
-  {
-   "date": "2026-12-14T00:02:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Assim não vamos lá",
-   "url": "https://observador.pt/opiniao/assim-nao-vamos-la-3/"
-  },
-  {
-   "date": "2026-12-14T00:01:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O Orçamento passa. As exceções ficam",
-   "url": "https://observador.pt/opiniao/o-orcamento-passa-as-excecoes-ficam/"
-  },
-  {
-   "date": "2026-12-13T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Metro estuda atravessar Tejo pelo túnel Algés-Trafaria",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/metro-estuda-atravessar-tejo-pelo-tunel-alges-trafaria"
-  },
-  {
-   "date": "2026-12-13T23:06:26Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Habitação: Manifestantes junto à Câmara de Lisboa recusam sair até retirada das baias",
-   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/habitacao-manifestantes-junto-a-camara-de-lisboa-recusam-sair-ate-retirada-das-baias"
-  },
-  {
-   "date": "2026-12-13T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A hora do Presidente",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/a-hora-do-presidente"
-  },
-  {
-   "date": "2026-12-13T22:37:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Há 4.417 alunos sem professores desde o início do ano letivo",
-   "url": "https://www.jornaldenegocios.pt/economia/educacao/detalhe/ha-4-417-alunos-sem-professores-desde-o-inicio-do-ano-letivo"
-  },
-  {
-   "date": "2026-12-13T22:30:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"As casas onde crescemos, hoje, já não podiam construir-se\"",
-   "url": "https://observador.pt/especiais/construcao-pouca-mao-de-obra-materiais-caros-e-requisitos-cada-vez-mais-exigentes-as-casas-onde-crescemos-hoje-nao-podiam-fazer-se/"
-  },
-  {
-   "date": "2026-12-13T22:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "APED: “O ano vai acabar bem nos resultados e na operação”",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/aped-o-ano-vai-acabar-bem-nos-resultados-e-na-operacao"
-  },
-  {
-   "date": "2026-12-13T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A indústria da subsidiação",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/a-industria-da-subsidiacao"
   },
   {
    "date": "2026-12-13T17:07:55Z",
@@ -129,22 +169,6 @@
    "url": "https://www.publico.pt/2026/12/13/economia/noticia/portugal-paises-ocde-idade-reforma-alta-2198017"
   },
   {
-   "date": "2026-12-12T17:32:55Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Disparam as reclamações sobre a CP e regulador averigua o que se passa nos horários dos suburbanos",
-   "url": "https://www.publico.pt/2026/12/12/economia/noticia/disparam-reclamacoes-cp-regulador-averigua-passa-horarios-suburbanos-2198121"
-  },
-  {
-   "date": "2026-12-12T13:44:47Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Redução do desconto pelo Governo faz combustíveis descerem menos na próxima semana",
-   "url": "https://www.publico.pt/2026/12/12/economia/noticia/reducao-desconto-governo-faz-combustiveis-descerem-menos-proxima-semana-2198110"
-  },
-  {
    "date": "2026-12-11T18:54:55Z",
    "source": "ECO",
    "kind": "press",
@@ -153,36 +177,12 @@
    "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
   },
   {
-   "date": "2026-12-11T14:34:20Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Da gestão do SNS por concurso aos prémios, as nove principais propostas do Pacto para a Saúde",
-   "url": "https://eco.sapo.pt/2026/12/11/da-gestao-do-sns-por-concurso-aos-premios-as-dez-principais-propostas-do-pacto-para-a-saude/"
-  },
-  {
-   "date": "2026-12-11T13:07:25Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal produz mais vinho e azeite, menos cereais e batata. Subsídios agrícolas sobem 10%",
-   "url": "https://eco.sapo.pt/2026/12/11/portugal-produz-mais-vinho-e-azeite-menos-cereais-e-batata-subsidios-agricolas-sobem-10/"
-  },
-  {
-   "date": "2026-12-11T11:41:23Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Obras licenciadas descem pelo quinto trimestre consecutivo",
-   "url": "https://eco.sapo.pt/2026/12/11/obras-licenciadas-descem-pelo-quinto-trimestre-consecutivo/"
-  },
-  {
    "date": "2026-12-11T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
+   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -197,8 +197,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
