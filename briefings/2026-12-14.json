@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T17:14:03+00:00",
+ "lead": {
+  "pt": {
+   "head": "Inflação abranda para 3,4% em Novembro com combustíveis e hotéis",
+   "dek": "Segundo o INE, a descida dos preços dos combustíveis e dos hotéis levou a inflação para 3,4%, de 3,8% em Outubro. A inflação subjacente recuou para 2,5%."
+  },
+  "en": {
+   "head": "Inflation eases to 3.4% in November as fuel and hotel prices fall",
+   "dek": "According to INE, cheaper fuel and hotels brought inflation down to 3.4% from 3.8% in October. Core inflation eased to 2.5%."
+  },
+  "series": [
+   "cpi",
+   "cpi_core"
+  ]
+ },
+ "topics": [
+  {
+   "id": "inflacao-novembro",
+   "title": {
+    "pt": "INE confirma descida da inflação para 3,4% em Novembro",
+    "en": "INE confirms inflation fell to 3.4% in November"
+   },
+   "body": {
+    "pt": "O INE confirmou que a inflação medida pelo IPC desceu para 3,4% em Novembro, de 3,8% em Outubro. Segundo o instituto, a desaceleração explica-se sobretudo pela descida dos preços dos combustíveis e dos hotéis. Os produtos energéticos subiram 14,3% face a um ano antes, contra 17,4% no mês anterior, e a inflação subjacente recuou para 2,5%. Os alimentos não transformados aceleraram para 4,4%. Em cadeia, os preços caíram 0,7%.\n\nO IHPC também ficou em 3,4%, 0,3 p.p. abaixo da estimativa do Eurostat para a área do euro. O Eurostat publica os dados finais da área do euro na quinta-feira, 17 de Dezembro.",
+    "en": "INE confirmed that consumer price inflation fell to 3.4% in November from 3.8% in October. According to the institute, the slowdown is mostly explained by lower fuel and hotel prices. Energy prices were 14.3% higher than a year earlier, against 17.4% the month before, and core inflation eased to 2.5%. Unprocessed food prices picked up to 4.4%. On the month, prices fell by 0.7%.\n\nThe harmonised index also stood at 3.4%, 0.3 p.p. below Eurostat's estimate for the euro area. Eurostat publishes final euro-area figures on Thursday, 17 December."
+   },
+   "series": [
+    "cpi",
+    "cpi_core",
+    "cpi_energy",
+    "cpi_food_unprocessed",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Índice de Preços no Consumidor – Novembro de 2026",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Descida dos combustíveis e hotéis leva inflação a cair para 3,4% em novembro",
+     "url": "https://eco.sapo.pt/2026/12/14/descida-dos-combustiveis-e-hoteis-leva-inflacao-a-abrandar-para-34-em-novembro/"
+    }
+   ]
+  },
+  {
+   "id": "euribor-bce",
+   "title": {
+    "pt": "Euribor a três meses em máximo de dois anos antes da reunião do BCE",
+    "en": "Three-month Euribor at a two-year high ahead of the ECB meeting"
+   },
+   "body": {
+    "pt": "A Euribor a três meses subiu esta segunda-feira para 2,903%, o valor mais alto desde Dezembro de 2024, segundo a Lusa, citada pelo ECO. As taxas a seis e a 12 meses recuaram ligeiramente, para 3,130% e 3,287%. Em Novembro, a média mensal a três meses foi de 2,79%, contra 2,63% em Outubro.\n\nSegundo o ECO, o mercado espera que o BCE suba as taxas de juro em 25 pontos base na reunião desta semana, a última de 2026. A taxa da facilidade de depósito está em 2,5%. A taxa de juro do crédito à habitação foi de 3,14% em Outubro, segundo os dados do painel.",
+    "en": "The three-month Euribor rose on Monday to 2.903%, its highest since December 2024, according to Lusa, as reported by ECO. The six- and 12-month rates edged down to 3.130% and 3.287%. In November the three-month monthly average was 2.79%, against 2.63% in October.\n\nAccording to ECO, markets expect the ECB to raise interest rates by 25 basis points at this week's meeting, its last of 2026. The deposit facility rate stands at 2.5%. The mortgage interest rate was 3.14% in October, according to the dashboard's figures."
+   },
+   "series": [
+    "euribor_3m",
+    "ecb_dfr",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Euribor sobe a três meses para máximo de dois anos",
+     "url": "https://eco.sapo.pt/2026/12/14/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos/"
+    }
+   ]
+  },
+  {
+   "id": "igcp-2027",
+   "title": {
+    "pt": "IGCP reduz emissão de Obrigações do Tesouro em 2027",
+    "en": "IGCP plans fewer Treasury bonds in 2027"
+   },
+   "body": {
+    "pt": "O IGCP divulgou o Programa de Financiamento da República para 2027. Segundo o ECO, a emissão bruta de Obrigações do Tesouro deverá somar 22,5 mil milhões de euros, menos do que em 2026, em três sindicatos e nove leilões. As necessidades líquidas de financiamento sobem para 16,7 mil milhões, de 13,3 mil milhões estimados para 2026, e o financiamento líquido em Bilhetes do Tesouro deverá chegar a 5,1 mil milhões.\n\nSegundo o painel, a dívida pública era de 88,2% do PIB no terceiro trimestre e a taxa de juro a 10 anos estava em 3,61% a 4 de Dezembro.",
+    "en": "IGCP, the debt agency, published the Republic's financing programme for 2027. According to ECO, gross issuance of Treasury bonds should total 22.5 billion euros, less than in 2026, through three syndicated deals and nine auctions. Net financing needs rise to 16.7 billion, from an estimated 13.3 billion in 2026, and net Treasury bill financing should reach 5.1 billion.\n\nThe dashboard shows public debt at 88.2% of GDP in the third quarter and the 10-year yield at 3.61% on 4 December."
+   },
+   "series": [
+    "gg_debt_gdp",
+    "pt10y"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Emissão de Obrigações do Tesouro cai 12,1% em 2027 para 22,5 mil milhões de euros",
+     "url": "https://eco.sapo.pt/2026/12/14/emissao-de-obrigacoes-do-tesouro-cai-121-em-2027-para-225-mil-milhoes-de-euros/"
+    },
+    {
+     "publisher": "IGCP",
+     "title": "Programa de Financiamento 2027",
+     "url": "https://www.igcp.pt/pt/noticias/programa-de-financiamento-2027"
+    }
+   ]
+  },
+  {
+   "id": "garantia-jovens-2027",
+   "title": {
+    "pt": "Garantia pública para jovens comprarem casa prolongada até ao fim de 2027",
+    "en": "Public guarantee for young home buyers extended to the end of 2027"
+   },
+   "body": {
+    "pt": "O Governo prolongou até 31 de Dezembro de 2027 a garantia pública para jovens até aos 35 anos comprarem casa, por portaria publicada esta segunda-feira, sem esperar pela promulgação do Orçamento do Estado. Segundo o Público, a portaria alarga o prazo mas não reforça o montante, de que 99,72% já foi atribuído aos bancos. A Caixa Geral de Depósitos disse que tenciona pedir mais.\n\nSegundo o Governo, cerca de 46,6% dos contratos de crédito à habitação de jovens até aos 35 anos beneficiam da garantia. Em Outubro, os novos empréstimos à habitação somaram 2,1 mil milhões de euros, segundo os dados do painel.",
+    "en": "The Government extended to 31 December 2027 the public guarantee that helps people aged up to 35 buy a home, through an order published on Monday, without waiting for the State Budget to be signed into law. According to Público, the order extends the deadline but does not add funds, 99.72% of which have already been allocated to banks. Caixa Geral de Depósitos has said it intends to ask for more.\n\nThe Government says about 46.6% of mortgage contracts signed by people up to 35 benefit from the guarantee. New mortgage lending reached 2.1 billion euros in October, according to the dashboard's figures."
+   },
+   "series": [
+    "mortgage_new_m"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Governo não espera pelo OE e prolonga garantia pública até final de 2027",
+     "url": "https://www.publico.pt/2026/12/14/economia/noticia/governo-nao-espera-oe-prolonga-garantia-publica-ate-final-2027-2198220"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+     "url": "https://eco.sapo.pt/2026/12/14/governo-prolonga-garantia-publica-para-jovens-comprarem-casa-ate-final-de-2027/"
+    }
+   ]
+  },
+  {
+   "id": "hospitais-2025",
+   "title": {
+    "pt": "Hospitais fizeram mais cirurgias e consultas e atenderam menos urgências em 2025",
+    "en": "Hospitals performed more surgeries and appointments, and saw fewer emergencies, in 2025"
+   },
+   "body": {
+    "pt": "Os hospitais realizaram 1,3 milhões de cirurgias em bloco operatório em 2025, mais 1,4% do que em 2024, segundo dados provisórios do INE. As consultas médicas subiram 1,5%, para 24,3 milhões. Os internamentos caíram 1,1% e os atendimentos nas urgências 6,4%.\n\nOs dados mais recentes do painel, de Agosto de 2026, mostram 288 004 inscritos na lista de espera para cirurgia e 67,9% das cirurgias realizadas dentro do tempo máximo de resposta.",
+    "en": "Hospitals performed 1.3 million surgeries in operating theatres in 2025, 1.4% more than in 2024, according to provisional INE data. Medical appointments rose by 1.5% to 24.3 million. Inpatient stays fell by 1.1% and emergency attendances by 6.4%.\n\nThe dashboard's latest figures, for August 2026, show 288,004 people on the surgery waiting list and 67.9% of surgeries performed within the maximum waiting time."
+   },
+   "series": [
+    "surgery_list",
+    "surgery_on_time"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Mais consultas e cirurgias nos hospitais portugueses em 2025",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2"
+    }
+   ]
+  }
+ ]
+}
