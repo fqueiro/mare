@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "date": "2026-12-14T00:02:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Assim não vamos lá",
+   "url": "https://observador.pt/opiniao/assim-nao-vamos-la-3/"
+  },
+  {
+   "date": "2026-12-14T00:01:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Orçamento passa. As exceções ficam",
+   "url": "https://observador.pt/opiniao/o-orcamento-passa-as-excecoes-ficam/"
+  },
+  {
+   "date": "2026-12-13T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metro estuda atravessar Tejo pelo túnel Algés-Trafaria",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/metro-estuda-atravessar-tejo-pelo-tunel-alges-trafaria"
+  },
+  {
+   "date": "2026-12-13T23:06:26Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Habitação: Manifestantes junto à Câmara de Lisboa recusam sair até retirada das baias",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/habitacao-manifestantes-junto-a-camara-de-lisboa-recusam-sair-ate-retirada-das-baias"
+  },
+  {
+   "date": "2026-12-13T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A hora do Presidente",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/a-hora-do-presidente"
+  },
+  {
+   "date": "2026-12-13T22:37:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Há 4.417 alunos sem professores desde o início do ano letivo",
+   "url": "https://www.jornaldenegocios.pt/economia/educacao/detalhe/ha-4-417-alunos-sem-professores-desde-o-inicio-do-ano-letivo"
+  },
+  {
+   "date": "2026-12-13T22:30:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"As casas onde crescemos, hoje, já não podiam construir-se\"",
+   "url": "https://observador.pt/especiais/construcao-pouca-mao-de-obra-materiais-caros-e-requisitos-cada-vez-mais-exigentes-as-casas-onde-crescemos-hoje-nao-podiam-fazer-se/"
+  },
+  {
    "date": "2026-12-13T22:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -17,30 +73,6 @@
    "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/a-industria-da-subsidiacao"
   },
   {
-   "date": "2026-12-13T20:51:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal e Roménia defendem apoios à coesão e Seguro critica líderes europeus",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/portugal-e-romenia-defendem-apoios-a-coesao-e-seguro-critica-lideres-europeus"
-  },
-  {
-   "date": "2026-12-13T20:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OCDE ainda não vê impacto da IA nos níveis de emprego",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ocde-ainda-nao-ve-impacto-da-ia-nos-niveis-de-emprego"
-  },
-  {
-   "date": "2026-12-13T19:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IVA Zero “incompleto” sem apoios à agricultura",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/iva-zero-incompleto-sem-apoios-a-agricultura"
-  },
-  {
    "date": "2026-12-13T18:50:18Z",
    "source": "Observador",
    "kind": "press",
@@ -49,36 +81,12 @@
    "url": "https://observador.pt/2026/12/13/despiste-de-autocarro-na-alemanha-provoca-dois-mortos-e-20-feridos/"
   },
   {
-   "date": "2026-12-13T18:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A sua semana dia a dia: Últimas reuniões dos bancos centrais e o dividendo da REN",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-ultimas-reunioes-dos-bancos-centrais-e-o-dividendo-da-ren"
-  },
-  {
    "date": "2026-12-13T17:07:55Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "ECO da Semana: Subida do BCE, OE2027 viaja para Belém e G20 em Miami",
    "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/"
-  },
-  {
-   "date": "2026-12-13T15:48:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Amodei, o CEO que passa “a noite acordado” a pensar na IA",
-   "url": "https://observador.pt/especiais/dario-amodei-o-ceo-que-passa-a-noite-acordado-a-temer-as-decisoes-erradas-na-tecnologia-imprevisivel-da-inteligencia-artificial/"
-  },
-  {
-   "date": "2026-12-13T14:13:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "14h. Segunda-feira com nova descida dos combustíveis",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2561/"
   },
   {
    "date": "2026-12-13T10:48:20Z",
@@ -167,102 +175,6 @@
    "lang": "pt",
    "title": "Obras licenciadas descem pelo quinto trimestre consecutivo",
    "url": "https://eco.sapo.pt/2026/12/11/obras-licenciadas-descem-pelo-quinto-trimestre-consecutivo/"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Services Turnover Index increased by 6.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593525&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Agricultural income is expected to increase by 0.8% in 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Custos de construção de habitação nova aumentaram 7,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285144&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento das exportações e das importações acelerou",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industry Turnover increased by 10.8%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "New housing construction costs rose by 7.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770407944&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The risk of poverty has increased mainly for the employed population and households with children",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -409,5 +321,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }

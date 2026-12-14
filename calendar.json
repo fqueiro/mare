@@ -1,86 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Atividade dos Transportes - Estatísticas rápidas do transporte aéreo (Outubro de 2026)",
-   "title_en": "Atividade dos Transportes - Estatísticas rápidas do transporte aéreo (Outubro de 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Consumer price index (November 2026)",
-   "title_en": "Consumer price index (November 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas dos Hospitais (2025)",
-   "title_en": "Estatísticas dos Hospitais (2025)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Hospitals statistics (2025)",
-   "title_en": "Hospitals statistics (2025)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Indices of Production, Employment and Wages in Construction (October 2026)",
-   "title_en": "Indices of Production, Employment and Wages in Construction (October 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Transport activities - Air Transport Flash Statistics (October 2026)",
-   "title_en": "Transport activities - Air Transport Flash Statistics (October 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Preços no Consumidor (Novembro de 2026)",
-   "title_en": "Índice de Preços no Consumidor (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índices de Produção, Emprego, Remunerações na Construção (Outubro de 2026)",
-   "title_en": "Índices de Produção, Emprego, Remunerações na Construção (Outubro de 2026)"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Well-being Index (2025)",
-   "title_en": "Well-being Index (2025)"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Bem Estar (2025)",
-   "title_en": "Índice de Bem Estar (2025)"
-  },
-  {
    "date": "2026-12-15",
    "time": "10:00",
    "source": "Eurostat",
@@ -97,38 +17,6 @@
   },
   {
    "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas da Produção Industrial (2025)",
-   "title_en": "Estatísticas da Produção Industrial (2025)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Industrial production price index (November 2026)",
-   "title_en": "Industrial production price index (November 2026)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Industrial production statistics (2025)",
-   "title_en": "Industrial production statistics (2025)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índices de Preços na Produção Industrial (Novembro de 2026)",
-   "title_en": "Índices de Preços na Produção Industrial (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-16",
    "time": "10:00",
    "source": "Eurostat",
    "title_pt": "International trade in goods (October 2026)",
@@ -142,54 +30,6 @@
    "title_pt": "Job vacancy (Q3/2026)",
    "title_en": "Job vacancy (Q3/2026)",
    "lang_missing": "pt"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Construction and Housing Statistics - Enterprises (2025)",
-   "title_en": "Construction and Housing Statistics - Enterprises (2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Contas Regionais - Dados preliminares (2025)",
-   "title_en": "Contas Regionais - Dados preliminares (2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas da Construção e Habitação - Empresas (2025)",
-   "title_en": "Estatísticas da Construção e Habitação - Empresas (2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Paridades de Poder de Compra (2025)",
-   "title_en": "Paridades de Poder de Compra (2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Purchasing Power Parities (2025)",
-   "title_en": "Purchasing Power Parities (2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Regional accounts - Preliminary data (2025)",
-   "title_en": "Regional accounts - Preliminary data (2025)"
   },
   {
    "date": "2026-12-17",
@@ -216,78 +56,6 @@
   },
   {
    "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Business activities statistics (2025)",
-   "title_en": "Business activities statistics (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Conta Satélite da Economia Social (2023)",
-   "title_en": "Conta Satélite da Economia Social (2023)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Demographic statistics (2025)",
-   "title_en": "Demographic statistics (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Environment statistics (2025)",
-   "title_en": "Environment statistics (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas Demográficas (2025)",
-   "title_en": "Estatísticas Demográficas (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas Vitais - Dados mensais (Novembro de 2026)",
-   "title_en": "Estatísticas Vitais - Dados mensais (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas do Ambiente (2025)",
-   "title_en": "Estatísticas do Ambiente (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas dos Serviços Prestados às Empresas (2025)",
-   "title_en": "Estatísticas dos Serviços Prestados às Empresas (2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Vital Statistics - Monthly data (November 2026)",
-   "title_en": "Vital Statistics - Monthly data (November 2026)"
-  },
-  {
-   "date": "2026-12-18",
    "time": "10:00",
    "source": "Eurostat",
    "title_pt": "Production in construction (October 2026)",
@@ -302,171 +70,11 @@
    "title_en": "Balance of payments - monthly"
   },
   {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Carta de Equipamentos e Serviços de interesse geral",
-   "title_en": "Carta de Equipamentos e Serviços de interesse geral"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas do Comércio (2025)",
-   "title_en": "Estatísticas do Comércio (2025)"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Interest rates implied in housing loans (November 2026)",
-   "title_en": "Interest rates implied in housing loans (November 2026)"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Map on Facilities and Services of General Interest",
-   "title_en": "Map on Facilities and Services of General Interest"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Statistics on Distributive Trade (2025)",
-   "title_en": "Statistics on Distributive Trade (2025)"
-  },
-  {
-   "date": "2026-12-21",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Taxas de Juro Implícitas no Crédito à Habitação (Novembro de 2026)",
-   "title_en": "Taxas de Juro Implícitas no Crédito à Habitação (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Anuários Estatísticos Regionais (2025)",
-   "title_en": "Anuários Estatísticos Regionais (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Conta de Fluxos de Materiais (2025)",
-   "title_en": "Conta de Fluxos de Materiais (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Material flow accounts (2025)",
-   "title_en": "Material flow accounts (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Regional statistical yearbooks (2025)",
-   "title_en": "Regional statistical yearbooks (2025)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)",
-   "title_en": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "House Price Index (3rd Quarter 2026)",
-   "title_en": "House Price Index (3rd Quarter 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Quarterly National Sector Accounts (3rd Quarter 2026)",
-   "title_en": "Quarterly National Sector Accounts (3rd Quarter 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Preços da Habitação (3.º Trimestre de 2026)",
-   "title_en": "Índice de Preços da Habitação (3.º Trimestre de 2026)"
-  },
-  {
    "date": "2026-12-23",
    "time": "10:30",
    "source": "Banco de Portugal",
    "title_pt": "Dívida das administrações públicas | detalhes adicionais - mensal",
    "title_en": "General government debt | additional details - monthly"
-  },
-  {
-   "date": "2026-12-28",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Trade Turnover, Employment, Wages and Salaries and Hours worked Indexes (November 2026)",
-   "title_en": "Trade Turnover, Employment, Wages and Salaries and Hours worked Indexes (November 2026)"
-  },
-  {
-   "date": "2026-12-28",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Volume de Negócios, Emprego, Remunerações e Horas Trabalhadas no Comércio (Novembro de 2026)",
-   "title_en": "Índice de Volume de Negócios, Emprego, Remunerações e Horas Trabalhadas no Comércio (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-29",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Inquérito à Avaliação Bancária na Habitação (Novembro de 2026)",
-   "title_en": "Inquérito à Avaliação Bancária na Habitação (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-29",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Survey on bank evaluation on housing (November 2026)",
-   "title_en": "Survey on bank evaluation on housing (November 2026)"
-  },
-  {
-   "date": "2026-12-30",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Atividade Turística - Estimativa Rápida (Novembro de 2026)",
-   "title_en": "Atividade Turística - Estimativa Rápida (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-30",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Tourism activity - Flash Estimate (November 2026)",
-   "title_en": "Tourism activity - Flash Estimate (November 2026)"
   },
   {
    "date": "2026-12-30",
@@ -477,43 +85,13 @@
   },
   {
    "date": "2026-12-31",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Consumer price index - Flash Estimate (December 2026)",
-   "title_en": "Consumer price index - Flash Estimate (December 2026)"
-  },
-  {
-   "date": "2026-12-31",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Contas dos Ecossistemas (2024)",
-   "title_en": "Contas dos Ecossistemas (2024)"
-  },
-  {
-   "date": "2026-12-31",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Ecosystem Accounts (2024)",
-   "title_en": "Ecosystem Accounts (2024)"
-  },
-  {
-   "date": "2026-12-31",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Preços no Consumidor - Estimativa Rápida (Dezembro de 2026)",
-   "title_en": "Índice de Preços no Consumidor - Estimativa Rápida (Dezembro de 2026)"
-  },
-  {
-   "date": "2026-12-31",
    "time": "10:30",
    "source": "Banco de Portugal",
    "title_pt": "Indicador preliminar das viagens e turismo da balança de pagamentos - mensal",
    "title_en": "Preliminary indicator for the travel item of balance of payments - monthly"
   }
  ],
- "errors": []
+ "errors": [
+  "INE: URLError: <urlopen error timed out>"
+ ]
 }
