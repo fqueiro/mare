@@ -258,7 +258,8 @@ def recent_block(data: Path) -> str:
 # ---------------------------------------------------------------- checks
 
 def _number(s: str, lang: str) -> tuple[float, int]:
-    core = re.sub(r"[^\d.,]", "", s)
+    # The figure alone: the dots of a unit ("0.3 p.p.", "15 p.b.") are no decimals.
+    core = re.sub(r"[^\d.,]", "", re.search(r"\d[\d.,   ]*", s).group(0).rstrip(".,   "))
     if lang == "pt":
         core = core.replace(".", "").replace(",", ".")
     else:
