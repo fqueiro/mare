@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-13T12:05:30+00:00",
+ "checked_at": "2026-12-14T12:06:35+00:00",
  "items": [
+  {
+   "date": "2026-12-14T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Transportes e armazenagem em Portugal: o que mudou desde a pandemia?",
+   "url": "https://www.bportugal.pt/comunicado/transportes-e-armazenagem-em-portugal-o-que-mudou-desde-pandemia"
+  },
   {
    "date": "2026-12-11T12:00:00Z",
    "source": "Banco de Portugal",
@@ -58,12 +66,12 @@
    "url": "https://www.bportugal.pt/comunicado/moeda-de-colecao-portugal-40-anos-uniao-europeia-entra-em-circulacao-em-15-de-dezembro"
   },
   {
-   "date": "2026-12-04T12:00:00Z",
+   "date": "2026-12-14T12:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal e Banco Nacional de Angola realizaram reunião de alto nível para reforçar cooperação",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-banco-nacional-de-angola-realizaram-reuniao-de-alto-nivel-para"
+   "lang": "en",
+   "title": "Transportation and storage in Portugal: what has changed since the pandemic?",
+   "url": "https://www.bportugal.pt/en/comunicado/transportation-and-storage-portugal-what-has-changed-pandemic"
   },
   {
    "date": "2026-12-10T12:00:00Z",
@@ -80,14 +88,6 @@
    "lang": "en",
    "title": "From telecommunications to computer programming: how has the sector changed over the last 20 years?",
    "url": "https://www.bportugal.pt/en/comunicado/telecommunications-computer-programming-how-has-sector-changed-over-last-20-years"
-  },
-  {
-   "date": "2026-11-04T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Construction in Portugal: what has changed over the last 20 years?",
-   "url": "https://www.bportugal.pt/en/comunicado/construction-portugal-what-has-changed-over-last-20-years"
   }
  ],
  "errors": []
