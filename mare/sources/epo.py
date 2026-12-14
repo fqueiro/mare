@@ -17,6 +17,7 @@ the previous file.
 import io
 import json
 import re
+import time
 import warnings
 
 import openpyxl
@@ -41,7 +42,14 @@ def _workbook() -> bytes:
     found = sorted({(int(m.group(2)), m.group(0)) for m in WORKBOOK.finditer(html)})
     if not found:
         raise ValueError(f"EPO: no applications-per-country workbook linked from {PAGE}")
-    return net.get_bytes(found[-1][1])
+    # The download link answers about one request in four with a web page in
+    # place of the file (seen in Dec 2026), so a page is asked for again.
+    for wait in (0, *net.WAITS):
+        time.sleep(wait)
+        raw = net.get_bytes(found[-1][1])
+        if raw.startswith(b"PK"):
+            return raw
+    raise ValueError(f"EPO: {found[-1][1]} answered with a web page, not the workbook, three times")
 
 
 def _counts(raw: bytes) -> dict[str, dict[str, float]]:
