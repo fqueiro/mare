@@ -11,7 +11,9 @@
   "changed_at": "2026-11-28T13:28:11Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "bankruptcies": {
   "changed_at": "2026-12-11T10:16:16Z",
@@ -85,7 +87,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:54Z"
  },
  "cohesion_paid": {
   "changed_at": "2026-12-14T10:12:25Z",
@@ -124,7 +128,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:54Z"
  },
  "core_hicp": {
   "changed_at": "2026-12-01T10:10:08Z",
@@ -136,25 +142,21 @@
   "changed_at": "2026-11-30T19:39:44Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T14:42:36Z"
+  "state": "ok"
  },
  "corruption_inquiries": {
   "changed_at": "2026-11-30T19:39:45Z",
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/PoliciaJudiciaria/JSON/GetMovimentoProcessosPorcrime: <urlopen error timed out>",
   "since": "2026-12-14T14:42:36Z"
  },
  "corruption_widespread": {
   "changed_at": "2026-11-30T19:39:43Z",
   "last_period": "2026",
   "due": "2027-08-03",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T14:42:36Z"
+  "state": "ok"
  },
  "corruption_witnessed": {
   "changed_at": "2026-11-30T19:39:45Z",
@@ -180,31 +182,41 @@
   "changed_at": "2026-12-14T11:13:17Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:03Z"
  },
  "cpi_core": {
   "changed_at": "2026-12-14T11:13:17Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:03Z"
  },
  "cpi_energy": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:05Z"
  },
  "cpi_food_unprocessed": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:05Z"
  },
  "cpi_services": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:05Z"
  },
  "crimes_registered": {
   "changed_at": "2026-11-30T11:49:59Z",
@@ -250,12 +262,16 @@
   "changed_at": "2026-12-10T09:52:43Z",
   "last_period": "2026-10",
   "due": "2027-03-18",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
@@ -269,7 +285,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011130&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
   "since": "2026-12-14T14:26:35Z"
  },
  "ecb_dfr": {
@@ -398,7 +414,9 @@
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:59Z"
  },
  "employment_expectations": {
   "changed_at": "2026-11-30T00:09:24Z",
@@ -486,7 +504,9 @@
   "changed_at": "2026-11-30T14:07:16Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer",
+  "since": "2026-12-14T21:06:46Z"
  },
  "gdp_nominal_q": {
   "changed_at": "2026-12-02T21:07:05Z",
@@ -541,12 +561,16 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer",
+  "since": "2026-12-14T21:06:09Z"
  },
  "gg_balance": {
   "last_period": "2026-Q2",
   "due": "2026-12-31",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:43Z"
  },
  "gg_budget_balance": {
   "changed_at": "2026-12-03T11:18:31Z",
@@ -576,7 +600,9 @@
   "changed_at": "2026-12-03T13:17:01Z",
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:49Z"
  },
  "gini": {
   "changed_at": "2026-11-29T16:39:29Z",
@@ -620,9 +646,7 @@
   "changed_at": "2026-11-30T11:50:01Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "hours_wa": {
   "changed_at": "2026-12-07T12:18:43Z",
@@ -665,17 +689,23 @@
  "hpi": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:07Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "hpi_vs_earnings": {
   "changed_at": "2026-11-28T22:06:25Z",
@@ -707,7 +737,9 @@
   "changed_at": "2026-12-02T11:19:12Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:54Z"
  },
  "labour_share": {
   "changed_at": "2026-12-07T12:22:46Z",
@@ -928,12 +960,16 @@
  "ppi_domestic": {
   "last_period": "2026-10",
   "due": "2026-12-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:05Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:05Z"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -974,9 +1010,9 @@
   "state": "ok"
  },
  "pt10y": {
-  "changed_at": "2026-12-07T22:12:02Z",
-  "last_period": "2026-12-04",
-  "due": "2026-12-17",
+  "changed_at": "2026-12-14T21:07:17Z",
+  "last_period": "2026-12-11",
+  "due": "2026-12-24",
   "state": "ok"
  },
  "public_investment": {
@@ -1024,20 +1060,22 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:07:08Z"
  },
  "retail": {
   "last_period": "2026-10",
   "due": "2027-01-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:54Z"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "s80s20": {
   "changed_at": "2026-11-29T19:03:53Z",
@@ -1072,9 +1110,9 @@
   "state": "ok"
  },
  "spread10y": {
-  "changed_at": "2026-12-07T22:17:11Z",
-  "last_period": "2026-12-04",
-  "due": "2026-12-17",
+  "changed_at": "2026-12-14T21:28:24Z",
+  "last_period": "2026-12-11",
+  "due": "2026-12-24",
   "state": "ok"
  },
  "strike_notices": {
@@ -1112,7 +1150,7 @@
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais: <urlopen error timed out>",
   "since": "2026-12-14T14:42:36Z"
  },
  "teachers_50": {
@@ -1143,7 +1181,9 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:57Z"
  },
  "tourism_nonres_share": {
   "changed_at": "2026-11-30T14:31:02Z",
@@ -1155,13 +1195,17 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:57Z"
  },
  "unemployment": {
   "changed_at": "2026-11-30T11:44:06Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:58Z"
  },
  "unemployment_eu": {
   "changed_at": "2026-12-02T11:23:21Z",
@@ -1173,7 +1217,9 @@
   "changed_at": "2026-11-30T11:44:07Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: [Errno 104] Connection reset by peer)",
+  "since": "2026-12-14T21:06:59Z"
  },
  "unmet_medical": {
   "changed_at": "2026-11-30T12:34:26Z",
@@ -1191,9 +1237,7 @@
   "changed_at": "2026-11-30T19:39:42Z",
   "last_period": "2024",
   "due": "2027-02-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-14T17:30:52Z"
+  "state": "ok"
  },
  "vc_gdp": {
   "changed_at": "2026-11-29T19:03:48Z",

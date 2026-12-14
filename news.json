@@ -1,20 +1,116 @@
 {
  "items": [
   {
-   "date": "2026-12-14T17:37:00Z",
+   "date": "2026-12-14T21:11:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Rússia e Ucrânia \"querem chegar a acordo\", garante Trump no G20",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/russia-e-ucrania-querem-chegar-a-acordo-garante-trump-no-g20"
+   "title": "Wall Street desliza antes de mais dados da inflação",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-desliza-antes-de-mais-dados-da-inflacao"
   },
   {
-   "date": "2026-12-14T17:29:21Z",
+   "date": "2026-12-14T21:10:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Caracas com maior produção de petróleo desde 2019",
+   "url": "https://observador.pt/2026/12/14/venezuela-presidente-interina-anuncia-que-producao-petrolifera-atinge-1303-milhoes-de-barris-por-dia/"
+  },
+  {
+   "date": "2026-12-14T20:46:19Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Portugal acolhe unidade pioneira mundial de corvina num investimento de 24 milhões",
-   "url": "https://www.jornaldenegocios.pt/empresas/agricultura-e-pescas/detalhe/portugal-acolhe-unidade-pioneira-mundial-de-corvina-num-investimento-de-24-milhoes"
+   "title": "“Foi bonita a festa, pá” do Lisbon MBA",
+   "url": "https://www.jornaldenegocios.pt/opiniao/deans-corner/filipe-santos/detalhe/foi-bonita-a-festa-pa-do-lisbon-mba"
+  },
+  {
+   "date": "2026-12-14T20:41:55Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CP alerta para perturbações devido a greve dos maquinistas a partir de quinta-feira",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/cp-alerta-para-perturbacoes-devido-a-greve-dos-maquinistas-a-partir-de-quinta-feira"
+  },
+  {
+   "date": "2026-12-14T20:33:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EDP assina acordo para aquisição de empresa brasileira no estado do Espírito Santo",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/edp-assina-acordo-para-aquisicao-de-empresa-brasileira-no-estado-do-espirito-santo"
+  },
+  {
+   "date": "2026-12-14T20:31:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Acampada. Bloco pede Aguiar-Branco como \"voz de protesto\"",
+   "url": "https://observador.pt/2026/12/14/habitacao-pureza-exige-que-par-seja-voz-de-protesto-e-defenda-mandato-dos-deputados/"
+  },
+  {
+   "date": "2026-12-14T20:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trabalhadores do Duty Free dos aeroportos marcam greve para 23 e 24 de dezembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/trabalhadores-do-duty-free-marcam-greve-para-23-e-24-de-dezembro"
+  },
+  {
+   "date": "2026-12-14T20:14:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo prolonga por três anos apoio aos antigos trabalhadores da Central do Pego",
+   "url": "https://eco.sapo.pt/2026/12/14/governo-prolonga-por-tres-anos-apoio-aos-antigos-trabalhadores-da-central-do-pego/"
+  },
+  {
+   "date": "2026-12-14T20:13:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Funicular da Graça fecha para manutenção entre terça e sexta",
+   "url": "https://observador.pt/2026/12/14/funicular-da-graca-encerra-para-manutencao-entre-terca-e-sexta-feira-mais-de-um-ano-apos-acidente-da-gloria/"
+  },
+  {
+   "date": "2026-12-14T20:04:01Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Meloni pede a Putin para aceitar cessar-fogo e negociar fim da guerra na Ucrânia",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/meloni-pede-a-putin-para-aceitar-cessar-fogo-e-negociar-fim-da-guerra-na-ucrania"
+  },
+  {
+   "date": "2026-12-14T20:00:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "19h. Novas greves na CP arrancam já esta semana",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2249/"
+  },
+  {
+   "date": "2026-12-14T19:37:09Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministro da Agricultura diz que prioridade é conter gripe das aves",
+   "url": "https://eco.sapo.pt/2026/12/14/ministro-da-agricultura-diz-que-prioridade-e-conter-gripe-das-aves/"
+  },
+  {
+   "date": "2026-12-14T19:20:21Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Armazenamento em baterias está muito aquém da meta para 2030",
+   "url": "https://observador.pt/2026/12/14/governo-reconhece-que-capacidade-de-armazenamento-em-baterias-esta-muito-aquem-mas-mantem-meta-para-2030/"
+  },
+  {
+   "date": "2026-12-14T18:55:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Guardas prisionais prolongam greve até 31 de janeiro de 2027",
+   "url": "https://observador.pt/2026/12/14/guardas-prisionais-prolongam-greve-ate-31-de-janeiro-para-exigir-pagamento-de-horas-extraordinarias/"
   },
   {
    "date": "2026-12-14T17:19:05Z",
@@ -25,52 +121,12 @@
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/novas-notas-euro-terao-aves-rios-2198274"
   },
   {
-   "date": "2026-12-14T17:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa fecha em baixa com grupo EDP a pressionar",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-fecha-em-baixa-com-grupo-edp-a-pressionar"
-  },
-  {
    "date": "2026-12-14T16:58:51Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Trump anuncia três períodos de cessar-fogo na Ucrânia",
    "url": "https://eco.sapo.pt/2026/12/14/trump-anuncia-tres-periodos-de-cessar-fogo-na-ucrania/"
-  },
-  {
-   "date": "2026-12-14T16:55:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Arrancou o G20. Estes são os três pontos quentes da reunião",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/arrancou-o-g20-estes-sao-os-tres-pontos-quentes-da-reuniao"
-  },
-  {
-   "date": "2026-12-14T16:51:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rios e aves. Já são conhecidas as novas notas de euro",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/aves-e-rios-ja-sao-conhecidas-as-novas-notas-de-euro"
-  },
-  {
-   "date": "2026-12-14T16:39:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Rios e aves\". Estas são as futuras notas de euro",
-   "url": "https://observador.pt/2026/12/14/rios-e-aves-christine-lagarde-revela-aparencia-das-futuras-notas-de-euro/"
-  },
-  {
-   "date": "2026-12-14T16:30:39Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Christine Lagarde apresenta novas notas do euro. Acompanhe em direto",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/christine-lagarde-apresenta-novas-notas-do-euro-acompanhe-em-direto"
   },
   {
    "date": "2026-12-14T16:29:01Z",
@@ -81,52 +137,12 @@
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/alivio-fiscal-combustiveis-custou-01-pib-estado-ano-2198253"
   },
   {
-   "date": "2026-12-14T16:23:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS acusa Moedas de pressionar juntas sobre orçamento",
-   "url": "https://observador.pt/2026/12/14/ps-lisboa-acusa-moedas-de-envolver-freguesias-em-disputa-politica-sobre-orcamento/"
-  },
-  {
    "date": "2026-12-14T16:12:03Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Arrastões deixam de pagar até 11 milhões de euros por ano em impostos sobre o gasóleo",
+   "title": "Arrastões deviam pagar até 11 milhões de euros por ano em impostos sobre o gasóleo",
    "url": "https://www.publico.pt/2026/12/14/azul/noticia/arrastoes-deixam-pagar-ate-11-milhoes-euros-ano-impostos-gasoleo-2198239"
-  },
-  {
-   "date": "2026-12-14T15:41:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE27. IL defende decisão rápida do Presidente da República",
-   "url": "https://observador.pt/2026/12/14/oe2027-il-defende-decisao-rapida-do-presidente-da-republica/"
-  },
-  {
-   "date": "2026-12-14T15:39:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministro insiste na revisão do Código do Trabalho",
-   "url": "https://observador.pt/2026/12/14/ministro-das-financas-afirma-que-pais-continua-a-precisar-de-rever-codigo-do-trabalho/"
-  },
-  {
-   "date": "2026-12-14T15:38:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sarmento afirma carga fiscal estável devido a contribuições",
-   "url": "https://observador.pt/2026/12/14/ministro-das-financas-justifica-carga-fiscal-estavel-com-aumento-do-volume-de-contribuicoes-sociais/"
-  },
-  {
-   "date": "2026-12-14T15:37:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Espaço é tão crítico para Europa como energia",
-   "url": "https://observador.pt/2026/12/14/espaco-e-tao-critico-para-europa-como-energia-para-92-de-lideres-empresariais-diz-estudo-da-open-cosmos/"
   },
   {
    "date": "2026-12-14T15:21:12Z",
@@ -169,124 +185,12 @@
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/governo-nao-espera-oe-prolonga-garantia-publica-ate-final-2027-2198220"
   },
   {
-   "date": "2026-12-14T11:14:52Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Descida dos combustíveis e hotéis leva inflação a cair para 3,4% em novembro",
-   "url": "https://eco.sapo.pt/2026/12/14/descida-dos-combustiveis-e-hoteis-leva-inflacao-a-abrandar-para-34-em-novembro/"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Movement of passengers at airports increased by 1.2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Production in Construction grew 0.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T10:59:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor sobe a três meses para máximo de dois anos",
-   "url": "https://eco.sapo.pt/2026/12/14/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos/"
-  },
-  {
    "date": "2026-12-14T07:15:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Montenegro contrariou Parlamento e nomeou-o para a AMT, mas esteve pouco mais de um ano no cargo",
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/montenegro-contrariou-parlamento-nomeouo-amt-ano-cargo-2198149"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Agricultural income is expected to increase by 0.8% in 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -433,5 +337,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error [Errno 104] Connection reset by peer>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: [Errno 104] Connection reset by peer"
+  }
+ ]
 }
