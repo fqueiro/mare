@@ -1,6 +1,158 @@
 {
  "items": [
   {
+   "date": "2026-12-14T11:16:54Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação em novembro ficou nos 3,4%, confirma o INE",
+   "url": "https://observador.pt/2026/12/14/inflacao-em-novembro-ficou-nos-34-com-descida-dos-combustiveis-e-hoteis/"
+  },
+  {
+   "date": "2026-12-14T11:14:52Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Descida dos combustíveis e hotéis leva inflação a abrandar para 3,4% em novembro",
+   "url": "https://eco.sapo.pt/2026/12/14/descida-dos-combustiveis-e-hoteis-leva-inflacao-a-abrandar-para-34-em-novembro/"
+  },
+  {
+   "date": "2026-12-14T11:07:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Maior parte das pensões vai mesmo subir 3,4% em janeiro",
+   "url": "https://observador.pt/2026/12/14/maior-parte-das-pensoes-de-reforma-vai-mesmo-subir-34-em-janeiro/"
+  },
+  {
+   "date": "2026-12-14T11:06:47Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Confirmado aumento de 3,4% para a maioria das pensões",
+   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/confirmado-aumento-de-3-4-para-a-maioria-das-pensoes"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Movement of passengers at airports increased by 1.2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Production in Construction grew 0.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A escala também se constrói a partir da Europa",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/a-escala-tambem-se-constroi-a-partir-da-europa"
+  },
+  {
+   "date": "2026-12-14T10:59:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor sobe a três meses para máximo de dois anos",
+   "url": "https://eco.sapo.pt/2026/12/14/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos/"
+  },
+  {
+   "date": "2026-12-14T10:52:42Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sotécnica: 75 anos de inovação na engenharia",
+   "url": "https://observador.pt/especiais/sotecnica-75-anos-de-inovacao-na-engenharia/"
+  },
+  {
+   "date": "2026-12-14T10:51:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Poupanças dos moçambicanos recuperam em outubro",
+   "url": "https://observador.pt/2026/12/14/poupancas-dos-mocambicanos-recuperam-em-outubro-apos-cinco-meses-de-quedas/"
+  },
+  {
+   "date": "2026-12-14T10:50:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tetraneto do \"pai do futebol português\" investe 28 milhões no Estoril",
+   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/tetraneto-do-pai-do-futebol-portugues-investe-28-milhoes-no-estoril"
+  },
+  {
+   "date": "2026-12-14T10:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Grandes talentos, pequenas ambições",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/antonio-moita/detalhe/grandes-talentos-pequenas-ambicoes"
+  },
+  {
+   "date": "2026-12-14T10:22:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cotações no site do Negócios indisponíveis",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/o-negocios/detalhe/20261214-102209-cotacoes-no-site-do-negocios-indisponiveis"
+  },
+  {
    "date": "2026-12-14T10:16:21Z",
    "source": "ECO",
    "kind": "press",
@@ -9,12 +161,20 @@
    "url": "https://eco.sapo.pt/2026/12/14/governo-prolonga-garantia-publica-para-jovens-comprarem-casa-ate-final-de-2027/"
   },
   {
-   "date": "2026-12-14T10:00:00Z",
+   "date": "2026-12-14T10:08:59Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "IA ainda é \"ruído\" na saúde. Preocupação reside nos dados",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ia-ainda-e-ruido-na-saude-preocupacao-reside-nos-dados"
+   "title": "Momentos de tensão entre manifestantes pela habitação em Lisboa e a polícia",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/momentos-de-tensao-entre-manifestantes-pela-habitacao-em-lisboa-e-a-policia"
+  },
+  {
+   "date": "2026-12-14T10:00:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Colisão entre seis viaturas corta acesso ao IC5 em Alijó",
+   "url": "https://observador.pt/2026/12/14/colisao-entre-seis-viaturas-corta-acesso-ao-ic5-perto-de-alijo/"
   },
   {
    "date": "2026-12-14T09:54:29Z",
@@ -23,62 +183,6 @@
    "lang": "pt",
    "title": "Explosão em mina faz um morto e deixa 48 pessoas presas",
    "url": "https://observador.pt/2026/12/14/explosao-em-mina-de-carvao-na-india-faz-um-morto-e-deixa-pelo-menos-48-trabalhadores-presos/"
-  },
-  {
-   "date": "2026-12-14T09:44:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gripe das aves pode custar \"centenas de milhares\" a empresas",
-   "url": "https://observador.pt/2026/12/14/gripe-das-aves-pode-custar-centenas-de-milhares-de-euros-as-empresas/"
-  },
-  {
-   "date": "2026-12-14T09:38:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fred Vasseur demite-se como chefe de equipa da Ferrari quatro anos depois",
-   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/fred-vasseur-demite-se-como-chefe-de-equipa-da-ferrari-quatro-anos-depois"
-  },
-  {
-   "date": "2026-12-14T09:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Incerteza trava consumo das famílias sobretudo em municípios mais turísticos",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/incerteza-trava-consumo-das-familias-sobretudo-em-municipios-mais-turisticos"
-  },
-  {
-   "date": "2026-12-14T09:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/formalizada-extensao-da-garantia-publica-no-credito-jovem-ate-31-de-dezembro-de-2027"
-  },
-  {
-   "date": "2026-12-14T09:20:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Europa negoceia com ganhos tímidos. Juros aliviam em praticamente toda a linha na Zona Euro",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-verde-em-arranque-de-semana-de-decisao-de-bancos-centrais-e-contas-de-tecnologicas"
-  },
-  {
-   "date": "2026-12-14T09:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gripe das aves pode custar \"centenas de milhares\" de euros às empresas",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/gripe-das-aves-pode-custar-centenas-de-milhares-de-euros-as-empresas"
-  },
-  {
-   "date": "2026-12-14T07:18:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Orçamento da Madeira começa a ser debatido esta segunda",
-   "url": "https://observador.pt/2026/12/14/orcamento-e-plano-de-investimentos-da-madeira-comecam-esta-segunda-feira-a-ser-debatidos/"
   },
   {
    "date": "2026-12-14T07:15:00Z",
@@ -113,14 +217,6 @@
    "url": "https://eco.sapo.pt/2026/12/14/gripe-das-aves-confina-galinhas-e-pressiona-precos-dos-ovos-para-o-natal/"
   },
   {
-   "date": "2026-12-14T05:02:36Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Porque é que não se constroem casas mais baratas?",
-   "url": "https://observador.pt/programas/a-hist-ria-do-dia/porque-e-que-nao-se-constroem-casas-mais-baratas/"
-  },
-  {
    "date": "2026-12-13T17:07:55Z",
    "source": "ECO",
    "kind": "press",
@@ -135,14 +231,6 @@
    "lang": "pt",
    "title": "António José Seguro promulga diploma que regula novas regras das heranças indivisas",
    "url": "https://www.publico.pt/2026/12/13/economia/noticia/antonio-jose-seguro-promulga-diploma-regula-novas-regras-herancas-indivisas-2198145"
-  },
-  {
-   "date": "2026-12-13T10:08:44Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais",
-   "url": "https://eco.sapo.pt/2026/12/13/bacalhau-pode-voltar-a-ficar-mais-caro-devido-a-distorcoes-comerciais/"
   },
   {
    "date": "2026-12-13T07:30:00Z",
@@ -169,14 +257,6 @@
    "url": "https://www.publico.pt/2026/12/13/economia/noticia/portugal-paises-ocde-idade-reforma-alta-2198017"
   },
   {
-   "date": "2026-12-11T18:54:55Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "António Afonso nomeado presidente do Conselho das Finanças Públicas",
-   "url": "https://eco.sapo.pt/2026/12/11/antonio-afonso-escolhido-para-ser-o-novo-presidente-do-conselho-das-financas-publicas/"
-  },
-  {
    "date": "2026-12-11T11:00:00Z",
    "source": "INE",
    "kind": "official",
@@ -196,14 +276,6 @@
    "date": "2026-12-11T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
    "lang": "en",
    "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
@@ -213,64 +285,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Services Turnover Index increased by 6.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593525&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
    "title": "Agricultural income is expected to increase by 0.8% in 2026",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O risco de pobreza aumentou principalmente para a população empregada e para as famílias com crianças",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Custos de construção de habitação nova aumentaram 7,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285144&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento das exportações e das importações acelerou",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770286224&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industry Turnover increased by 10.8%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770610081&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "New housing construction costs rose by 7.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770407944&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-10T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The risk of poverty has increased mainly for the employed population and households with children",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772068337&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
