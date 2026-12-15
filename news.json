@@ -1,44 +1,180 @@
 {
  "items": [
   {
-   "date": "2026-12-15T16:19:18Z",
+   "date": "2026-12-15T20:12:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo de Meloni prepara-se para limitar fortemente proposta de “imposto de saída”",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/governo-de-meloni-prepara-se-para-limitar-fortemente-proposta-de-imposto-de-saida"
+  },
+  {
+   "date": "2026-12-15T20:10:53Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Efeito Huang esfumou-se em três semanas e Nvidia já está em mínimos de maio de 2025",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/efeito-huang-esfumou-se-em-tres-semanas-e-nvidia-ja-esta-em-minimos-de-maio-de-2025"
+  },
+  {
+   "date": "2026-12-15T20:06:41Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Desafio é “reduzir a sazonalidade”, diz ministro da Economia. Mas rejeita que haja turismo a mais",
+   "url": "https://eco.sapo.pt/2026/12/15/desafio-e-reduzir-a-saturacao-diz-ministro-da-economia-mas-rejeita-que-haja-turismo-a-mais/"
+  },
+  {
+   "date": "2026-12-15T20:00:04Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BdP notifica instituições financeiras sobre requisitos de produtos de retalho \"verdes\"",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/bdp-notifica-instituicoes-financeiras-sobre-requisitos-de-produtos-de-retalho-verdes"
+  },
+  {
+   "date": "2026-12-15T19:59:07Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "“Pedro Nuno Santos? Os socialistas estão com o seu líder”",
-   "url": "https://observador.pt/programas/o-sof-do-parlamento/carla-tavares-recusa-papao-pedro-nuno-santos-temos-de-olhar-com-naturalidade-os-socialistas-estao-com-o-seu-lider/"
+   "title": "Greves todas as semanas na CP infernizam passageiros",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/greves-todas-as-semanas-na-cp-infernizam-passageiros/"
   },
   {
-   "date": "2026-12-15T16:11:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo afasta reforma das pensões \"sem base de apoio parlamentar muito relevante\"",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/governo-afasta-reforma-das-pensoes-sem-base-de-apoio-parlamentar-muito-relevante"
-  },
-  {
-   "date": "2026-12-15T16:05:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street recupera à boleia da Oracle. Petróleo desce mais de 1%",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-vermelho-com-investidores-de-olho-em-subidas-dos-juros"
-  },
-  {
-   "date": "2026-12-15T15:44:45Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS reúne-se com Lufthansa sobre \"futura parceria\" entre companhia aérea alemã e TAP",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ps-reune-se-com-lufthansa-sobre-futura-parceria-entre-companhia-aerea-alema-e-tap"
-  },
-  {
-   "date": "2026-12-15T15:15:05Z",
+   "date": "2026-12-15T19:36:57Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "OE2027. Decreto em Belém, PR tem 20 dias para promulgar",
-   "url": "https://observador.pt/liveblogs/oe2027-decreto-saiu-para-belem-pr-tem-20-dias-para-promulgar-e-oito-para-eventual-pedido-ao-tc/"
+   "title": "Sistema de pensões \"não garante uma proteção adequada\"",
+   "url": "https://observador.pt/2026/12/15/sistema-de-pensoes-nao-garante-uma-protecao-adequada-aos-portugueses-diz-ministra-do-trabalho/"
+  },
+  {
+   "date": "2026-12-15T19:34:21Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministra apela a consenso na reforma da Segurança Social",
+   "url": "https://observador.pt/2026/12/15/reforma-da-seguranca-social-ministra-desafia-partidos-a-chegarem-a-consenso-e-divulga-contributos-quarta-feira/"
+  },
+  {
+   "date": "2026-12-15T19:28:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump diz rejeitar \"categoricamente\" qualquer forma de regulação global da IA",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-diz-rejeitar-categoricamente-qualquer-forma-de-regulacao-global-da-ia"
+  },
+  {
+   "date": "2026-12-15T19:17:38Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fraudes digitais: bancos serão obrigados a reforçar segurança ou a assumir perdas",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/fraudes-digitais-bancos-serao-obrigados-reforcar-seguranca-assumir-perdas-2198418"
+  },
+  {
+   "date": "2026-12-15T19:14:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consórcio da Mota-Engil disputa nova concessão rodoviária no Brasil, agora de 2,3 mil milhões de euros",
+   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/consorcio-da-mota-engil-disputa-nova-concessao-rodoviaria-no-brasil-agora-de-2-3-mil-milhoes-de-euros"
+  },
+  {
+   "date": "2026-12-15T19:08:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estratégia para Turismo 2035 quer receitas a crescer 8% ao ano e há programa de 500 milhões para as empresas",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/estrategia-do-turismo-2035-quer-receitas-a-crescer-8-ao-ano-e-ha-programa-de-500-milhoes-para-as-empresas"
+  },
+  {
+   "date": "2026-12-15T19:05:22Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Comissão Europeia trava despedimentos de trabalhadores e sanções disciplinares por algoritmos",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/comissao-europeia-trava-despedimentos-trabalhadores-sancoes-disciplinares-algoritmos-2198400"
+  },
+  {
+   "date": "2026-12-15T19:03:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Meta 2035. Subir mais as receitas do que número de turistas",
+   "url": "https://observador.pt/2026/12/15/nao-temos-turismo-a-mais-estrategia-do-turismo-para-2035-quer-aumentar-mais-as-receitas-do-que-os-turistas/"
+  },
+  {
+   "date": "2026-12-15T18:57:35Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estratégia Turismo 2035 prevê 500 milhões para financiar empresas do setor",
+   "url": "https://eco.sapo.pt/2026/12/15/estrategia-turismo-2035-preve-500-milhoes-para-financiar-empresas-do-setor/"
+  },
+  {
+   "date": "2026-12-15T18:54:32Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas vai autorizar levantamentos entre 100 e 150 euros em mercearias",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/bruxelas-vai-autorizar-levantamentos-100-150-euros-mercearias-2198396"
+  },
+  {
+   "date": "2026-12-15T18:43:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Uma concessão pode aumentar a concorrência?",
+   "url": "https://observador.pt/programas/explicador/uma-concessao-pode-aumentar-a-concorrencia/"
+  },
+  {
+   "date": "2026-12-15T17:40:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo trabalha medidas para garantir cinema em todo o país",
+   "url": "https://observador.pt/2026/12/15/governo-quer-cinema-regular-em-2027-nos-distritos-sem-oferta-e-reve-lei-que-penaliza-operadores/"
+  },
+  {
+   "date": "2026-12-15T17:14:26Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Videojogos criados em Portugal geram 76,7 milhões de euros e reclamam incentivos",
+   "url": "https://www.publico.pt/2026/12/15/enter/noticia/videojogos-criados-portugal-geram-767-milhoes-euros-reclamam-incentivos-2198407"
+  },
+  {
+   "date": "2026-12-15T17:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Inflação em Portugal",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
+  },
+  {
+   "date": "2026-12-15T17:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Inflation in Portugal",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
+  },
+  {
+   "date": "2026-12-15T16:53:27Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministra condiciona “mudança radical” do sistema de pensões a acordo parlamentar",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/ministra-condiciona-mudanca-radical-sistema-pensoes-acordo-parlamentar-2198403"
+  },
+  {
+   "date": "2026-12-15T16:00:12Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "De cada 10 brasileiros de alta renda, 4 pretendem gastar € 8 mil por pessoa em viagem",
+   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/10-brasileiros-alta-renda-4-pretendem-gastar-8-mil-pessoa-viagem-2198391"
   },
   {
    "date": "2026-12-15T15:14:54Z",
@@ -47,62 +183,6 @@
    "lang": "pt",
    "title": "Coletivo têxtil ‘ocupa’ sete países para vender moda e fábricas portuguesas",
    "url": "https://eco.sapo.pt/2026/12/15/coletivo-textil-ocupa-sete-paises-para-vender-moda-e-fabricas-portuguesas/"
-  },
-  {
-   "date": "2026-12-15T15:08:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Reclamações nos transportes aumentam para 89 por dia",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/reclamacoes-nos-transportes-aumentam-para-89-por-dia"
-  },
-  {
-   "date": "2026-12-15T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "61% dos investidores dos Estados Unidos antecipam crescimento no ESG",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/61-dos-investidores-dos-estados-unidos-antecipam-crescimento-no-esg"
-  },
-  {
-   "date": "2026-12-15T14:48:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como se conquista a atenção num setor saturado?",
-   "url": "https://observador.pt/programas/brainstorming/como-se-conquista-a-atencao-num-setor-saturado/"
-  },
-  {
-   "date": "2026-12-15T14:30:35Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Veja como vão ser as novas notas de euro",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-como-vao-ser-as-novas-notas-de-euro"
-  },
-  {
-   "date": "2026-12-15T13:42:24Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Com o emprego a cair, dívida pública pode voltar a subir na próxima década",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/emprego-cair-divida-publica-voltar-subir-proxima-decada-2198370"
-  },
-  {
-   "date": "2026-12-15T13:33:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Produção industrial recua na zona euro e aumenta na UE",
-   "url": "https://observador.pt/2026/12/15/producao-industrial-recua-em-outubro-na-zona-euro-e-aumenta-na-ue/"
-  },
-  {
-   "date": "2026-12-15T13:31:01Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Deco pede redução da penalização por atraso no pagamento da factura de telecomunicações",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/deco-pede-reducao-penalizacao-atraso-pagamento-factura-telecomunicacoes-2198365"
   },
   {
    "date": "2026-12-15T13:12:14Z",
@@ -119,22 +199,6 @@
    "lang": "pt",
    "title": "Crescimento da economia portuguesa cai para metade na próxima década. País perde 340 mil pessoas em idade ativa",
    "url": "https://eco.sapo.pt/2026/12/15/crescimento-da-economia-portuguesa-cai-para-metade-na-proxima-decada-pais-perde-340-mil-pessoas-em-idade-ativa/"
-  },
-  {
-   "date": "2026-12-15T13:00:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CFP vê crescimento fraco até 2040 e dívida pública a subir",
-   "url": "https://observador.pt/2026/12/15/cfp-ve-crescimento-tenuo-da-economia-ate-2040-e-racio-da-divida-a-voltar-a-subir-apos-2034-agir-cedo-reduz-o-esforco-necessario-alerta/"
-  },
-  {
-   "date": "2026-12-15T12:48:35Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IA gera otimismo na saúde, mas divide opiniões no trabalho",
-   "url": "https://observador.pt/2026/12/15/impacto-da-ia-e-positivo-na-saude-mas-divide-opinioes-na-area-do-trabalho/"
   },
   {
    "date": "2026-12-15T11:45:18Z",
@@ -169,22 +233,6 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-15T10:59:17Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor sobe a três meses para novo máximo de mais de dois anos",
-   "url": "https://eco.sapo.pt/2026/12/15/euribor-sobe-a-tres-meses-para-novo-maximo-de-mais-de-dois-anos/"
-  },
-  {
-   "date": "2026-12-15T10:19:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Indústria nacional de videojogos fatura 76,7 milhões de euros em 2025",
-   "url": "https://eco.sapo.pt/2026/12/15/industria-nacional-de-videojogos-fatura-767-milhoes-de-euros-em-2025/"
-  },
-  {
    "date": "2026-12-15T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -193,36 +241,12 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   },
   {
-   "date": "2026-12-15T09:22:00Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Avenida do Brasil: “Fali, mas me reconstruí no mercado imobiliário”, diz brasileira",
-   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/avenida-brasil-fali-reconstrui-mercado-imobiliario-brasileira-2198042"
-  },
-  {
-   "date": "2026-12-15T07:45:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gosto brasileiro incentiva produção de tender e chester em Portugal",
-   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/gosto-brasileiro-incentiva-producao-tender-chester-portugal-2198215"
-  },
-  {
-   "date": "2026-12-15T06:00:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Primeiro dividendo da nova era da REN paga 1,5% do investimento feito pelo Estado",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/dividendo-nova-ren-paga-15-investimento-estado-2198170"
-  },
-  {
-   "date": "2026-12-14T17:19:05Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Novas notas do euro terão aves e rios",
-   "url": "https://www.publico.pt/2026/12/14/economia/noticia/novas-notas-euro-terao-aves-rios-2198274"
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -237,14 +261,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
   },
@@ -253,8 +269,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -293,8 +309,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -357,24 +373,16 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Quer saber mais sobre as taxas de juro dos empréstimos à habitação em Portugal? O Banco de Portugal publica esta informação",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
    "title": "Dívida pública: nota de informação estatística de outubro de 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+  },
+  {
+   "date": "2026-12-02T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Quer saber mais sobre as taxas de juro dos empréstimos à habitação em Portugal? O Banco de Portugal publica esta informação",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -388,16 +396,8 @@
    "date": "2026-12-02T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
-   "lang": "en",
-   "title": "Do you want to know more about interest rates of loans for house purchase in Portugal? Banco de Portugal publishes this data",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
+   "lang": "pt",
+   "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de outubro de 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   },
   {
@@ -413,8 +413,24 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
+   "title": "Do you want to know more about interest rates of loans for house purchase in Portugal? Banco de Portugal publishes this data",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
+  },
+  {
+   "date": "2026-12-02T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
    "title": "Do you want to know more about consumer credit? The Banco de Portugal publishes this data",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
+  },
+  {
+   "date": "2026-12-02T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   },
   {
    "date": "2026-12-02T10:00:00Z",
@@ -423,22 +439,6 @@
    "lang": "en",
    "title": "Euro area unemployment at 6.6%",
    "url": "https://ec.europa.eu/eurostat/product?code=3-02122026-ap"
-  },
-  {
-   "date": "2026-11-30T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Investimento direto: nota de informação estatística de setembro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
-  },
-  {
-   "date": "2026-11-30T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Direct investment: statistical press release – September 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
  "errors": []

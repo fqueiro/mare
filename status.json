@@ -73,8 +73,9 @@
   "state": "ok"
  },
  "car_registrations": {
-  "last_period": "2026-10",
-  "due": "2026-12-23",
+  "last_period": "2026-11",
+  "due": "2027-01-23",
+  "changed_at": "2026-12-15T20:07:16Z",
   "state": "ok"
  },
  "card_purchases": {
