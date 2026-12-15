@@ -17,6 +17,22 @@
    "url": "https://observador.pt/opiniao/a-tap-portuguesa-ou-uma-tap-em-portugal/"
   },
   {
+   "date": "2026-12-15T00:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Buffett distribuiu parte da fortuna pela família e colaboradores. Assistente recebe três milhões de dólares",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/buffett-distribui-parte-da-fortuna-pela-familia-e-colaboradores-assistente-recebe-tres-milhoes-de-dolares"
+  },
+  {
+   "date": "2026-12-14T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Concorrência dos neobancos puxa pelos juros dos depósitos",
+   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/concorrencia-dos-neobancos-puxa-pelos-juros-dos-depositos"
+  },
+  {
    "date": "2026-12-14T23:20:34Z",
    "source": "Observador",
    "kind": "press",
@@ -41,12 +57,36 @@
    "url": "https://observador.pt/2026/12/14/madeira-exige-servicos-minimos-a-100-na-greve-da-easyjet-na-passagem-de-ano-28-voos-e-5-208-lugares-em-risco/"
   },
   {
-   "date": "2026-12-14T21:10:02Z",
-   "source": "Observador",
+   "date": "2026-12-14T23:00:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Caracas com maior produção de petróleo desde 2019",
-   "url": "https://observador.pt/2026/12/14/venezuela-presidente-interina-anuncia-que-producao-petrolifera-atinge-1303-milhoes-de-barris-por-dia/"
+   "title": "Concorrência nas poupanças",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/concorrencia-nas-poupancas"
+  },
+  {
+   "date": "2026-12-14T22:56:54Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Zelensky agradece a líderes do G20 pelas respostas a intervenção de Putin sobre guerra",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-agradece-a-lideres-do-g20-pelas-respostas-a-intervencao-de-putin-sobre-guerra"
+  },
+  {
+   "date": "2026-12-14T22:32:57Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump anuncia que vai assinar acordo comercial com a Índia no G20",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-anuncia-que-vai-assinar-acordo-comercial-com-a-india-no-g20"
+  },
+  {
+   "date": "2026-12-14T21:59:43Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Von der Leyen diz no G20 que apenas a Rússia constitui um obstáculo à paz na Ucrânia",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/von-der-leyen-diz-no-g20-que-apenas-a-russia-constitui-um-obstaculo-a-paz-na-ucrania"
   },
   {
    "date": "2026-12-14T20:14:00Z",
@@ -137,12 +177,108 @@
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/governo-nao-espera-oe-prolonga-garantia-publica-ate-final-2027-2198220"
   },
   {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Movement of passengers at airports increased by 1.2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Production in Construction grew 0.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-14T07:15:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Montenegro contrariou Parlamento e nomeou-o para a AMT, mas esteve pouco mais de um ano no cargo",
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/montenegro-contrariou-parlamento-nomeouo-amt-ano-cargo-2198149"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-11T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Agricultural income is expected to increase by 0.8% in 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -289,24 +425,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: <urlopen error timed out>"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
