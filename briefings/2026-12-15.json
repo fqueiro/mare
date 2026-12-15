@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T12:11:05+00:00",
+ "lead": {
+  "pt": {
+   "head": "Comprar casa fica fora do alcance da maioria dos jovens, diz o BdP",
+   "dek": "O Banco de Portugal mede o peso da prestação e da renda nos salários dos jovens e conclui que a sobrecarga se generalizou. Os preços da habitação subiam 16,5% no segundo trimestre."
+  },
+  "en": {
+   "head": "Buying a home is beyond most young workers, says Banco de Portugal",
+   "dek": "Banco de Portugal measures the weight of mortgage payments and rents on young people's pay and finds the burden has become widespread. House prices rose 16.5% in the second quarter."
+  },
+  "series": [
+   "house_prices"
+  ]
+ },
+ "topics": [
+  {
+   "id": "young-housing-bdp",
+   "title": {
+    "pt": "Banco de Portugal: só 18% dos jovens podem comprar casa onde trabalham",
+    "en": "Banco de Portugal: only 18% of young workers can buy a home where they work"
+   },
+   "body": {
+    "pt": "O Banco de Portugal analisa no Boletim Económico de Dezembro o acesso dos jovens à habitação. A prestação de uma casa de 70 m² pesava, em 2025, 58% do salário líquido mediano de um jovem, acima do limiar de 40% que o banco usa para sinalizar sobrecarga. Cerca de 18% dos jovens trabalhadores poderiam comprar essa casa no município onde trabalham, contra cerca de 60% em 2017. As famílias jovens proprietárias passaram de 59% em 2010 para 37% em 2024.\n\nNo painel, os preços da habitação subiam 16,5% em termos homólogos no segundo trimestre e a taxa de juro do crédito à habitação era de 3,14% em Outubro. O BCE decide os juros na quinta-feira e o INE divulga os preços do terceiro trimestre a 23 de Dezembro.",
+    "en": "Banco de Portugal looks at young people's access to housing in its December Economic Bulletin. In 2025 the payment on a 70 m² home took 58% of a young worker's median net pay, above the 40% threshold the bank uses to signal overburden. About 18% of young workers could buy such a home in the municipality where they work, against about 60% in 2017. The share of young families owning their home fell from 59% in 2010 to 37% in 2024.\n\nOn the dashboard, house prices rose 16.5% year on year in the second quarter and the mortgage interest rate was 3.14% in October. The ECB sets rates on Thursday, and INE publishes third-quarter house prices on 23 December."
+   },
+   "series": [
+    "house_prices",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Jovens sem casa própria crescem em Portugal ao triplo do ritmo da Europa",
+     "url": "https://eco.sapo.pt/2026/12/14/jovens-sem-casa-propria-cresce-em-portugal-ao-triplo-do-ritmo-da-europa/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Só 18% dos jovens conseguem comprar casa sem ficar em sobrecarga financeira",
+     "url": "https://www.publico.pt/2026/12/14/economia/noticia/so-18-jovens-consegue-comprar-casa-ficar-sobrecarga-financeira-2198242"
+    },
+    {
+     "publisher": "Rankia",
+     "title": "Próxima reunião do BCE (17/12): taxas, Euribor e calendário",
+     "url": "https://www.rankia.pt/bolsa/proxima-reuniao-do-bce/"
+    }
+   ]
+  },
+  {
+   "id": "fuel-tax-bdp",
+   "title": {
+    "pt": "Banco de Portugal estima que o desconto no ISP custe 0,1% do PIB este ano",
+    "en": "Banco de Portugal puts this year's fuel-tax relief at 0.1% of GDP"
+   },
+   "body": {
+    "pt": "Numa análise do Boletim Económico, o Banco de Portugal estima que as reduções do ISP custem 361 milhões de euros em 2026, ou 0,1% do PIB, contra 1,3% do PIB acumulado entre 2022 e 2024. O banco recomenda que futuras respostas a choques nos combustíveis privilegiem apoios atempados, temporários e direccionados aos consumidores vulneráveis: os cortes gerais de impostos beneficiam todos e reduzem o incentivo a ajustar o consumo. Conclui ainda que as variações dos preços internacionais passam quase por inteiro aos preços antes de impostos em cerca de duas semanas.\n\nNo painel, o gasóleo custava 1,98 € por litro a 7 de Dezembro e os preços da energia subiam 14,3% em Novembro. O INE publica amanhã os preços na produção industrial de Novembro.",
+    "en": "In an analysis in its Economic Bulletin, Banco de Portugal estimates that the fuel-tax (ISP) cuts will cost €361 million in 2026, or 0.1% of GDP, against a cumulative 1.3% of GDP between 2022 and 2024. The bank recommends that future responses to fuel shocks favour timely, temporary support aimed at vulnerable consumers: across-the-board tax cuts benefit everyone and weaken the incentive to adjust consumption. It also finds that changes in international prices pass almost fully into pre-tax prices within about two weeks.\n\nOn the dashboard, diesel cost €1.98 a litre on 7 December and energy prices rose 14.3% in November. INE publishes November industrial producer prices tomorrow."
+   },
+   "series": [
+    "diesel",
+    "cpi_energy"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Banco de Portugal pede menos descontos no ISP e mais ajuda a quem precisa",
+     "url": "https://eco.sapo.pt/2026/12/14/banco-de-portugal-pede-menos-descontos-no-isp-e-mais-ajuda-a-quem-precisa/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Alívio fiscal nos combustíveis custou 0,1% do PIB ao Estado este ano",
+     "url": "https://www.publico.pt/2026/12/14/economia/noticia/alivio-fiscal-combustiveis-custou-01-pib-estado-ano-2198253"
+    }
+   ]
+  },
+  {
+   "id": "construction-october",
+   "title": {
+    "pt": "Produção na construção abranda para 0,9% em Outubro",
+    "en": "Construction output growth slows to 0.9% in October"
+   },
+   "body": {
+    "pt": "Segundo o INE, a produção na construção cresceu 0,9% em termos homólogos em Outubro, numa média móvel de três meses, 1,1 pontos percentuais abaixo do ritmo de Setembro. O emprego no sector subiu 2,5% e as remunerações 12,1%, contra 2,4% e 12,3% no mês anterior.\n\nNo painel, que usa a série do Eurostat e vai até Setembro, o índice da produção na construção estava em 115,6. O Eurostat publica os dados de Outubro a 18 de Dezembro, e o INE divulga na véspera as estatísticas das empresas de construção e habitação de 2025.",
+    "en": "According to INE, construction output grew 0.9% year on year in October, on a three-month moving average, 1.1 percentage points below the pace of September. Employment in the sector rose 2.5% and wages 12.1%, against 2.4% and 12.3% the month before.\n\nOn the dashboard, which uses the Eurostat series and runs to September, the construction output index stood at 115.6. Eurostat publishes the October figures on 18 December, and INE releases its 2025 statistics on construction and housing enterprises the day before."
+   },
+   "series": [
+    "construction"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Produção na Construção cresceu 0,9%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "INE",
+     "title": "Production in Construction grew 0.9%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
+    }
+   ]
+  }
+ ]
+}
