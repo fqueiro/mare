@@ -1,20 +1,164 @@
 {
  "items": [
   {
-   "date": "2026-12-15T09:15:00Z",
+   "date": "2026-12-15T12:21:25Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "A Liga dos 15 a 1",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/jose-sa-reis/detalhe/a-liga-dos-15-a-1"
+   "title": "Parlamento Europeu dá \"luz verde\" a Pablo Hernández de Cos como novo presidente do BCE",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/parlamento-europeu-da-luz-verde-a-pablo-hernandez-de-cos-como-novo-presidente-do-bce"
   },
   {
-   "date": "2026-12-15T09:13:00Z",
+   "date": "2026-12-15T12:19:17Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Europa negoceia com perdas. Juros registam ligeiros agravamentos na Zona Euro",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-vermelho-com-investidores-de-olho-em-subidas-dos-juros"
+   "title": "Índice de Bem Estar da população atinge o valor mais elevado",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/indice-de-bem-estar-da-populacao-atinge-o-valor-mais-elevado"
+  },
+  {
+   "date": "2026-12-15T12:10:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Subsídio de Natal: gastar, poupar ou investir?",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/subsidio-de-natal-gastar-poupar-ou-investir/"
+  },
+  {
+   "date": "2026-12-15T12:04:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Mais um trimestre forte\" leva Barclays a subir preço-alvo da Sonae",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/mais-um-trimestre-forte-leva-barclays-a-subir-preco-alvo-da-sonae"
+  },
+  {
+   "date": "2026-12-15T12:01:54Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Jazigos nos cemitérios pagam imposto de mais-valias",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/jazigos-nos-cemiterios-pagam-imposto-de-mais-valias/"
+  },
+  {
+   "date": "2026-12-15T12:00:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Produtos alimentares subiram 2,9% em Dezembro",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/produtos-alimentares-subiram-29-em-dezembro/"
+  },
+  {
+   "date": "2026-12-15T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Há potencial para “atrair setores de elevado valor acrescentado”",
+   "url": "https://www.jornaldenegocios.pt/economia/diaspora/detalhe/ha-potencial-para-atrair-setores-de-elevado-valor-acrescentado"
+  },
+  {
+   "date": "2026-12-15T11:54:27Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Stellantis vai indemnizar clientes em França devido a defeito nos airbags",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/stellantis-vai-indemnizar-clientes-em-franca-devido-a-defeito-nos-airbags"
+  },
+  {
+   "date": "2026-12-15T11:45:18Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento Europeu aprova Pablo Hernández de Cos para novo presidente do BCE",
+   "url": "https://eco.sapo.pt/2026/12/15/parlamento-europeu-aprova-pablo-hernandez-de-cos-para-novo-presidente-do-bce/"
+  },
+  {
+   "date": "2026-12-15T11:32:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo tem de cumprir OE e cabe a Seguro decidir sobre apreciação, avisa Jorge Miranda",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-tem-de-cumprir-oe-e-cabe-a-seguro-decidir-sobre-apreciacao-entende-jorge-miranda"
+  },
+  {
+   "date": "2026-12-15T11:20:29Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Regulador alerta para “riscos significativos” de ter criptoativos em empresas sem licença",
+   "url": "https://eco.sapo.pt/2026/12/15/esma-alerta-investidores-para-riscos-significativos-de-ter-criptoativos-em-empresas-sem-licenca/"
+  },
+  {
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025 o Índice de Bem-estar alcançou o valor mais elevado",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296999&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, the Well-being Index achieved its highest value",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-15T10:59:17Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor sobe a três meses para novo máximo de mais de dois anos",
+   "url": "https://eco.sapo.pt/2026/12/15/euribor-sobe-a-tres-meses-para-novo-maximo-de-mais-de-dois-anos/"
+  },
+  {
+   "date": "2026-12-15T10:57:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Warren Buffett deixou parte da fortuna a funcionários",
+   "url": "https://observador.pt/2026/12/15/warren-buffett-deixou-parte-da-fortuna-a-trabalhadores-assistente-pessoal-de-longa-data-vai-receber-3-milhoes-de-dolares/"
+  },
+  {
+   "date": "2026-12-15T10:46:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rever a fatura da luz é uma decisão estratégica para as PME",
+   "url": "https://observador.pt/2026/12/15/competitividade-energetica-para-as-pme/"
+  },
+  {
+   "date": "2026-12-15T10:27:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Presidente da República vai resolver polémica com OE?",
+   "url": "https://observador.pt/programas/explicador/presidente-da-republica-vai-resolver-polemica-com-oe/"
+  },
+  {
+   "date": "2026-12-15T10:19:51Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Indústria nacional de videojogos fatura 76,7 milhões de euros em 2025",
+   "url": "https://eco.sapo.pt/2026/12/15/industria-nacional-de-videojogos-fatura-767-milhoes-de-euros-em-2025/"
+  },
+  {
+   "date": "2026-12-15T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial production up by 0.2% in the euro area and stable in the EU",
+   "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
+  },
+  {
+   "date": "2026-12-15T09:22:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Avenida do Brasil: “Fali, mas me reconstruí no mercado imobiliário”, diz brasileira",
+   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/avenida-brasil-fali-reconstrui-mercado-imobiliario-brasileira-2198042"
   },
   {
    "date": "2026-12-15T09:05:37Z",
@@ -25,76 +169,12 @@
    "url": "https://eco.sapo.pt/2026/12/15/eua-e-china-preparam-se-para-negociacoes-comerciais-num-g20-em-que-xi-tem-lugar-de-honra/"
   },
   {
-   "date": "2026-12-15T09:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IA: Espera-se do Estado “uma varinha mágica”",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ia-espera-se-do-estado-uma-varinha-magica"
-  },
-  {
-   "date": "2026-12-15T08:58:52Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-preparam-troca-de-mais-de-3-400-prisioneiros"
-  },
-  {
-   "date": "2026-12-15T08:56:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Os ativistas da acampada o que querem é fazer-nos de parvos",
-   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/os-ativistas-da-acampada-o-que-querem-e-fazer-nos-de-parvos/"
-  },
-  {
-   "date": "2026-12-15T08:40:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Litoral já só tem cinco concelhos onde jovens conseguem pagar casa",
-   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/litoral-ja-so-tem-cinco-concelhos-onde-jovens-conseguem-pagar-casa"
-  },
-  {
-   "date": "2026-12-15T08:27:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Energia segura bolsa de Lisboa no verde. Galp e EDPR lideram ganhos",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/energia-segura-bolsa-de-lisboa-no-verde-galp-e-edpr-lideram-ganhos"
-  },
-  {
-   "date": "2026-12-15T07:52:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Marques Mendes está de regresso aos ecrãs?",
-   "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/marques-mendes-esta-de-regresso-aos-ecras/"
-  },
-  {
-   "date": "2026-12-15T07:51:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"As sanções da Europa trazem um custo muito grande à Rússia\"",
-   "url": "https://observador.pt/programas/gabinete-de-guerra/as-sancoes-da-europa-trazem-um-custo-muito-grande-a-russia/"
-  },
-  {
    "date": "2026-12-15T07:45:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Gosto brasileiro incentiva produção de tender e chester em Portugal",
    "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/gosto-brasileiro-incentiva-producao-tender-chester-portugal-2198215"
-  },
-  {
-   "date": "2026-12-15T07:16:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "7h. Várias greves marcadas para o mês de dezembro",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2594/"
   },
   {
    "date": "2026-12-15T07:02:45Z",
@@ -105,14 +185,6 @@
    "url": "https://eco.sapo.pt/2026/12/15/o-dia-em-direto-nos-mercados-e-na-economia-15-de-dezembro-3/"
   },
   {
-   "date": "2026-12-15T06:30:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Jovens gastam 58% do salário a comprar ou a arrendar casa",
-   "url": "https://observador.pt/programas/conferencia-de-imprensa/jovens-gastam-58-do-salario-a-comprar-ou-a-arrendar-casa/"
-  },
-  {
    "date": "2026-12-15T06:00:00Z",
    "source": "Público",
    "kind": "press",
@@ -121,44 +193,12 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/dividendo-nova-ren-paga-15-investimento-estado-2198170"
   },
   {
-   "date": "2026-12-15T00:25:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que aconteceu ao PS?",
-   "url": "https://observador.pt/opiniao/o-que-aconteceu-ao-ps/"
-  },
-  {
-   "date": "2026-12-14T20:14:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo prolonga por três anos apoio aos antigos trabalhadores da Central do Pego",
-   "url": "https://eco.sapo.pt/2026/12/14/governo-prolonga-por-tres-anos-apoio-aos-antigos-trabalhadores-da-central-do-pego/"
-  },
-  {
-   "date": "2026-12-14T19:37:09Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministro da Agricultura diz que prioridade é conter gripe das aves",
-   "url": "https://eco.sapo.pt/2026/12/14/ministro-da-agricultura-diz-que-prioridade-e-conter-gripe-das-aves/"
-  },
-  {
    "date": "2026-12-14T17:19:05Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Novas notas do euro terão aves e rios",
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/novas-notas-euro-terao-aves-rios-2198274"
-  },
-  {
-   "date": "2026-12-14T16:58:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump anuncia três períodos de cessar-fogo na Ucrânia",
-   "url": "https://eco.sapo.pt/2026/12/14/trump-anuncia-tres-periodos-de-cessar-fogo-na-ucrania/"
   },
   {
    "date": "2026-12-14T16:29:01Z",
@@ -177,36 +217,12 @@
    "url": "https://www.publico.pt/2026/12/14/azul/noticia/arrastoes-deixam-pagar-ate-11-milhoes-euros-ano-impostos-gasoleo-2198239"
   },
   {
-   "date": "2026-12-14T15:21:12Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco de Portugal pede menos descontos no ISP e mais ajuda a quem precisa",
-   "url": "https://eco.sapo.pt/2026/12/14/banco-de-portugal-pede-menos-descontos-no-isp-e-mais-ajuda-a-quem-precisa/"
-  },
-  {
-   "date": "2026-12-14T15:01:02Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Só 18% dos jovens conseguem comprar casa sem ficar em sobrecarga financeira",
-   "url": "https://www.publico.pt/2026/12/14/economia/noticia/so-18-jovens-consegue-comprar-casa-ficar-sobrecarga-financeira-2198242"
-  },
-  {
    "date": "2026-12-14T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -221,8 +237,24 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change decreased to 3.4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -245,14 +277,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "CPI annual rate of change decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
    "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
   },
@@ -261,24 +285,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Fogos licenciados e concluídos continuam a aumentar em termos homólogos, enquanto diminui o número de edifícios",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285708&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Volume de Negócios nos Serviços cresceu 6,5%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The number of dwellings licensed and completed continued to increase year-on-year, while the number of buildings decreased",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604102&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -407,14 +415,6 @@
    "lang": "en",
    "title": "Euro area unemployment at 6.6%",
    "url": "https://ec.europa.eu/eurostat/product?code=3-02122026-ap"
-  },
-  {
-   "date": "2026-12-01T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Euro area annual inflation down to 3.7%",
-   "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
   },
   {
    "date": "2026-11-30T10:55:00Z",

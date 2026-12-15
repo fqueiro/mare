@@ -2,22 +2,6 @@
  "items": [
   {
    "date": "2026-12-15",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Well-being Index (2025)",
-   "title_en": "Well-being Index (2025)"
-  },
-  {
-   "date": "2026-12-15",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Bem Estar (2025)",
-   "title_en": "Índice de Bem Estar (2025)"
-  },
-  {
-   "date": "2026-12-15",
    "time": "10:00",
    "source": "Eurostat",
    "title_pt": "Industrial production (October 2026)",
