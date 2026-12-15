@@ -1,92 +1,132 @@
 {
  "items": [
   {
+   "date": "2026-12-15T09:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A Liga dos 15 a 1",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/jose-sa-reis/detalhe/a-liga-dos-15-a-1"
+  },
+  {
+   "date": "2026-12-15T09:13:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Europa negoceia com perdas. Juros registam ligeiros agravamentos na Zona Euro",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-vermelho-com-investidores-de-olho-em-subidas-dos-juros"
+  },
+  {
+   "date": "2026-12-15T09:05:37Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EUA e China preparam-se para negociações comerciais num G20 em que Xi tem lugar de honra",
+   "url": "https://eco.sapo.pt/2026/12/15/eua-e-china-preparam-se-para-negociacoes-comerciais-num-g20-em-que-xi-tem-lugar-de-honra/"
+  },
+  {
+   "date": "2026-12-15T09:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IA: Espera-se do Estado “uma varinha mágica”",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ia-espera-se-do-estado-uma-varinha-magica"
+  },
+  {
+   "date": "2026-12-15T08:58:52Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-preparam-troca-de-mais-de-3-400-prisioneiros"
+  },
+  {
+   "date": "2026-12-15T08:56:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Os ativistas da acampada o que querem é fazer-nos de parvos",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/os-ativistas-da-acampada-o-que-querem-e-fazer-nos-de-parvos/"
+  },
+  {
+   "date": "2026-12-15T08:40:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Litoral já só tem cinco concelhos onde jovens conseguem pagar casa",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/litoral-ja-so-tem-cinco-concelhos-onde-jovens-conseguem-pagar-casa"
+  },
+  {
+   "date": "2026-12-15T08:27:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Energia segura bolsa de Lisboa no verde. Galp e EDPR lideram ganhos",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/energia-segura-bolsa-de-lisboa-no-verde-galp-e-edpr-lideram-ganhos"
+  },
+  {
+   "date": "2026-12-15T07:52:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Marques Mendes está de regresso aos ecrãs?",
+   "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/marques-mendes-esta-de-regresso-aos-ecras/"
+  },
+  {
+   "date": "2026-12-15T07:51:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"As sanções da Europa trazem um custo muito grande à Rússia\"",
+   "url": "https://observador.pt/programas/gabinete-de-guerra/as-sancoes-da-europa-trazem-um-custo-muito-grande-a-russia/"
+  },
+  {
+   "date": "2026-12-15T07:45:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gosto brasileiro incentiva produção de tender e chester em Portugal",
+   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/gosto-brasileiro-incentiva-producao-tender-chester-portugal-2198215"
+  },
+  {
+   "date": "2026-12-15T07:16:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "7h. Várias greves marcadas para o mês de dezembro",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2594/"
+  },
+  {
+   "date": "2026-12-15T07:02:45Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 15 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/15/o-dia-em-direto-nos-mercados-e-na-economia-15-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-15T06:30:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Jovens gastam 58% do salário a comprar ou a arrendar casa",
+   "url": "https://observador.pt/programas/conferencia-de-imprensa/jovens-gastam-58-do-salario-a-comprar-ou-a-arrendar-casa/"
+  },
+  {
+   "date": "2026-12-15T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Primeiro dividendo da nova era da REN paga 1,5% do investimento feito pelo Estado",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/dividendo-nova-ren-paga-15-investimento-estado-2198170"
+  },
+  {
    "date": "2026-12-15T00:25:57Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "O que aconteceu ao PS?",
    "url": "https://observador.pt/opiniao/o-que-aconteceu-ao-ps/"
-  },
-  {
-   "date": "2026-12-15T00:13:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A TAP portuguesa ou uma TAP em Portugal?",
-   "url": "https://observador.pt/opiniao/a-tap-portuguesa-ou-uma-tap-em-portugal/"
-  },
-  {
-   "date": "2026-12-15T00:02:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Buffett distribuiu parte da fortuna pela família e colaboradores. Assistente recebe três milhões de dólares",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/buffett-distribui-parte-da-fortuna-pela-familia-e-colaboradores-assistente-recebe-tres-milhoes-de-dolares"
-  },
-  {
-   "date": "2026-12-14T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Concorrência dos neobancos puxa pelos juros dos depósitos",
-   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/concorrencia-dos-neobancos-puxa-pelos-juros-dos-depositos"
-  },
-  {
-   "date": "2026-12-14T23:20:34Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicatos exigem garantias na reforma do ensino",
-   "url": "https://observador.pt/2026/12/14/sindicatos-de-professores-saem-sem-respostas-da-reuniao-sobre-reforma-do-ensino-obrigatorio-e-pedem-garantias/"
-  },
-  {
-   "date": "2026-12-14T23:04:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "G20. Lula critica uso do \"comércio como arma\"",
-   "url": "https://observador.pt/2026/12/14/cimeira-do-g20-lula-condena-uso-do-comercio-como-arma-e-critica-exclusao-da-africa-do-sul/"
-  },
-  {
-   "date": "2026-12-14T23:01:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Madeira exige 100% de serviços mínimos na greve da easyJet",
-   "url": "https://observador.pt/2026/12/14/madeira-exige-servicos-minimos-a-100-na-greve-da-easyjet-na-passagem-de-ano-28-voos-e-5-208-lugares-em-risco/"
-  },
-  {
-   "date": "2026-12-14T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Concorrência nas poupanças",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/concorrencia-nas-poupancas"
-  },
-  {
-   "date": "2026-12-14T22:56:54Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Zelensky agradece a líderes do G20 pelas respostas a intervenção de Putin sobre guerra",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-agradece-a-lideres-do-g20-pelas-respostas-a-intervencao-de-putin-sobre-guerra"
-  },
-  {
-   "date": "2026-12-14T22:32:57Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump anuncia que vai assinar acordo comercial com a Índia no G20",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-anuncia-que-vai-assinar-acordo-comercial-com-a-india-no-g20"
-  },
-  {
-   "date": "2026-12-14T21:59:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Von der Leyen diz no G20 que apenas a Rússia constitui um obstáculo à paz na Ucrânia",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/von-der-leyen-diz-no-g20-que-apenas-a-russia-constitui-um-obstaculo-a-paz-na-ucrania"
   },
   {
    "date": "2026-12-14T20:14:00Z",
@@ -145,36 +185,12 @@
    "url": "https://eco.sapo.pt/2026/12/14/banco-de-portugal-pede-menos-descontos-no-isp-e-mais-ajuda-a-quem-precisa/"
   },
   {
-   "date": "2026-12-14T15:06:41Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Revisão do Código de Trabalho? “É algo de que o país precisa”, insiste Miranda Sarmento",
-   "url": "https://eco.sapo.pt/2026/12/14/revisao-do-codigo-de-trabalho-e-algo-de-que-o-pais-precisa-insiste-miranda-sarmento/"
-  },
-  {
    "date": "2026-12-14T15:01:02Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Só 18% dos jovens conseguem comprar casa sem ficar em sobrecarga financeira",
    "url": "https://www.publico.pt/2026/12/14/economia/noticia/so-18-jovens-consegue-comprar-casa-ficar-sobrecarga-financeira-2198242"
-  },
-  {
-   "date": "2026-12-14T12:42:52Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Emissão de Obrigações do Tesouro cai 12,1% em 2027 para 22,5 mil milhões de euros",
-   "url": "https://eco.sapo.pt/2026/12/14/emissao-de-obrigacoes-do-tesouro-cai-121-em-2027-para-225-mil-milhoes-de-euros/"
-  },
-  {
-   "date": "2026-12-14T12:14:42Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo não espera pelo OE e prolonga garantia pública até final de 2027",
-   "url": "https://www.publico.pt/2026/12/14/economia/noticia/governo-nao-espera-oe-prolonga-garantia-publica-ate-final-2027-2198220"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -239,14 +255,6 @@
    "lang": "en",
    "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T07:15:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Montenegro contrariou Parlamento e nomeou-o para a AMT, mas esteve pouco mais de um ano no cargo",
-   "url": "https://www.publico.pt/2026/12/14/economia/noticia/montenegro-contrariou-parlamento-nomeouo-amt-ano-cargo-2198149"
   },
   {
    "date": "2026-12-11T11:00:00Z",

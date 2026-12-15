@@ -88,7 +88,7 @@
   "state": "ok"
  },
  "cohesion_paid": {
-  "changed_at": "2026-12-14T10:12:25Z",
+  "changed_at": "2026-12-15T09:15:35Z",
   "last_period": "2026",
   "due": "2028-01-30",
   "state": "ok"
@@ -341,15 +341,15 @@
   "since": "2026-12-14T14:42:36Z"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-14T06:10:14Z",
-  "last_period": "2026-12-13",
-  "due": "2026-12-22",
+  "changed_at": "2026-12-15T09:10:19Z",
+  "last_period": "2026-12-14",
+  "due": "2026-12-23",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-14T06:14:09Z",
-  "last_period": "2026-12-13",
-  "due": "2026-12-22",
+  "changed_at": "2026-12-15T09:13:37Z",
+  "last_period": "2026-12-14",
+  "due": "2026-12-23",
   "state": "ok"
  },
  "emigration": {
@@ -469,9 +469,9 @@
   "since": "2026-12-14T14:42:36Z"
  },
  "gas_industry": {
-  "changed_at": "2026-12-14T10:10:38Z",
-  "last_period": "2026-12-13",
-  "due": "2026-12-22",
+  "changed_at": "2026-12-15T09:13:55Z",
+  "last_period": "2026-12-14",
+  "due": "2026-12-23",
   "state": "ok"
  },
  "gdp_growth": {
@@ -618,7 +618,9 @@
   "changed_at": "2026-11-30T11:50:01Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-15T09:25:51Z"
  },
  "hours_wa": {
   "changed_at": "2026-12-07T12:18:43Z",
@@ -1031,7 +1033,9 @@
   "changed_at": "2026-11-30T12:34:32Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-15T09:25:51Z"
  },
  "s80s20": {
   "changed_at": "2026-11-29T19:03:53Z",
@@ -1106,7 +1110,7 @@
   "last_period": "2025",
   "due": "2027-05-30",
   "state": "error",
-  "message": "RuntimeError: no answer from https://apiestatisticas.justica.gov.pt/OpenData/api/PT/Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais: <urlopen error timed out>",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
   "since": "2026-12-14T14:42:36Z"
  },
  "teachers_50": {
@@ -1185,7 +1189,9 @@
   "changed_at": "2026-11-30T19:39:42Z",
   "last_period": "2024",
   "due": "2027-02-04",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-15T09:25:51Z"
  },
  "vc_gdp": {
   "changed_at": "2026-11-29T19:03:48Z",
