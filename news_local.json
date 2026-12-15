@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T17:11:24+00:00",
+ "checked_at": "2026-12-15T12:08:13+00:00",
  "items": [
   {
    "date": "2026-12-14T12:00:00Z",
@@ -64,9 +64,31 @@
    "lang": "pt",
    "title": "Entidade não habilitada a conceder crédito e a desenvolver as atividades de intermediação de crédito e de prestação de serviços de consultoria relativamente a contratos de crédito: “Crédito Leal”",
    "url": "https://www.bportugal.pt/comunicado/entidade-nao-habilitada-conceder-credito-e-desenvolver-atividades-de-intermediacao-de-9"
+  },
+  {
+   "date": "2026-12-14T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Transportation and storage in Portugal: what has changed since the pandemic?",
+   "url": "https://www.bportugal.pt/en/comunicado/transportation-and-storage-portugal-what-has-changed-pandemic"
+  },
+  {
+   "date": "2026-12-10T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Loans for house purchase: who reacted to rising interest rates?",
+   "url": "https://www.bportugal.pt/en/comunicado/loans-house-purchase-who-reacted-rising-interest-rates"
+  },
+  {
+   "date": "2026-11-11T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "From telecommunications to computer programming: how has the sector changed over the last 20 years?",
+   "url": "https://www.bportugal.pt/en/comunicado/telecommunications-computer-programming-how-has-sector-changed-over-last-20-years"
   }
  ],
- "errors": [
-  "Banco de Portugal (en): TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bportugal.pt/en/comunicados/media/banco-de-portugal\", waiting until \"domcontentloaded\"\n"
- ]
+ "errors": []
 }
