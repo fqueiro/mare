@@ -1,28 +1,172 @@
 {
  "items": [
   {
+   "date": "2026-12-16T12:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Produtores europeus alertam que produção chinesa vai criar excesso de alumínio",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/produtores-europeus-alertam-que-producao-chinesa-vai-criar-excesso-de-aluminio"
+  },
+  {
+   "date": "2026-12-16T12:12:50Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CAF aprova 125 milhões de dólares para impulsionar projetos da Mota-Engil na América Latina e Caraíbas",
+   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/caf-aprova-125-milhoes-de-dolares-para-impulsionar-projetos-da-mota-engil-na-america-latina-e-caraibas"
+  },
+  {
+   "date": "2026-12-16T12:11:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Britânica Nadara assina contrato de energia de 10 anos em Portugal com a dinamarquesa NKT",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/britanica-nadara-assina-contrato-de-energia-de-10-anos-em-portugal-com-a-dinamarquesa-nkt"
+  },
+  {
+   "date": "2026-12-16T12:09:20Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "APFIPP propõe taxa anual de 0,56% e isenção até 10 mil euros para conta poupança e investimento",
+   "url": "https://eco.sapo.pt/2026/12/16/apfipp-propoe-taxa-anual-de-056-e-isencao-ate-10-mil-euros-para-conta-poupanca-e-investimento/"
+  },
+  {
+   "date": "2026-12-16T12:09:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor sobe a três e seis meses para novos máximos",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-sem-tendencia-definida-com-politica-monetaria-e-tecnologicas-a-centrar-atencoes"
+  },
+  {
+   "date": "2026-12-16T12:07:57Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE acorda reforço das inspeções laborais e proteção dos trabalhadores que atravessam fronteiras",
+   "url": "https://eco.sapo.pt/2026/12/16/ue-acorda-reforco-das-inspecoes-laborais-e-protecao-dos-trabalhadores-que-atravessam-fronteiras/"
+  },
+  {
+   "date": "2026-12-16T12:05:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas insta Portugal a cumprir regras da UE na concessão de autoestradas da Brisa",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bruxelas-insta-portugal-a-cumprir-regras-da-ue-na-concessao-de-autoestradas-da-brisa"
+  },
+  {
+   "date": "2026-12-16T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "De Espanha podem não vir bons ventos, mas têm vindo investimentos (e há potenciais a caminho)",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/de-espanha-podem-nao-vir-bons-ventos-mas-tem-vindo-investimentos-e-ha-potenciais-a-caminho"
+  },
+  {
+   "date": "2026-12-16T11:24:02Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preços na indústria sobem 10% em novembro com energia a disparar 37,8%",
+   "url": "https://eco.sapo.pt/2026/12/16/precos-na-industria-sobem-10-em-novembro-com-energia-a-disparar-378/"
+  },
+  {
+   "date": "2026-12-16T11:20:21Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Semear promove emprego inclusivo com apoio da Santa Casa",
+   "url": "https://observador.pt/2026/12/16/semear-promove-emprego-inclusivo-com-apoio-da-santa-casa/"
+  },
+  {
+   "date": "2026-12-16T11:19:14Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Turismo em Portugal é caro para portugueses?",
+   "url": "https://observador.pt/programas/explicador/turismo-em-portugal-e-caro-para-portugueses/"
+  },
+  {
+   "date": "2026-12-16T11:16:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Taxa de vagas de emprego recua para 2% na Zona Euro no terceiro trimestre",
+   "url": "https://eco.sapo.pt/2026/12/16/taxa-de-vagas-de-emprego-recua-para-2-na-zona-euro-no-terceiro-trimestre/"
+  },
+  {
+   "date": "2026-12-16T11:01:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fenómenos climáticos extremos podem quase triplicar perdas dos bancos portugueses",
+   "url": "https://www.publico.pt/2026/12/16/azul/noticia/exposicao-bancos-riscos-climaticos-limitada-nao-eventos-extremos-2198456"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços na Produção Industrial aumentaram 10,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283980&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas de produtos e prestação de serviços industriais diminuíram 2,1%, em termos nominais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Prices increased by 10.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-16T10:58:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal entre os cinco países europeus com subida na produtividade agrícola",
+   "url": "https://eco.sapo.pt/2026/12/16/portugal-entre-os-cinco-paises-europeus-com-subida-na-produtividade-agricola/"
+  },
+  {
+   "date": "2026-12-16T10:45:23Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Iberdrola de olho na armazenagem hídrica com novo projeto",
+   "url": "https://observador.pt/2026/12/16/iberdrola-equaciona-concorrer-a-armazenagem-hidrica-com-novo-reservatorio-ligado-ao-alto-tamega-e-estuda-cabril-e-girabolhos/"
+  },
+  {
+   "date": "2026-12-16T10:33:41Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Deco denuncia Via Verde por não informar devidamente os clientes do valor do aumento",
+   "url": "https://www.publico.pt/2026/12/16/economia/noticia/deco-denuncia-via-verde-nao-informar-devidamente-clientes-valor-aumento-2198472"
+  },
+  {
    "date": "2026-12-16T10:17:49Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Atividade da Zona Euro abranda para mínimos de seis meses",
    "url": "https://eco.sapo.pt/2026/12/16/atividade-da-zona-euro-abranda-para-minimos-de-seis-meses/"
-  },
-  {
-   "date": "2026-12-16T10:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Liderar: o legado",
-   "url": "https://www.jornaldenegocios.pt/opiniao/deans-corner/maria-de-fatima-carioca/detalhe/liderar-o-legado"
-  },
-  {
-   "date": "2026-12-16T10:13:54Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal é o terceiro país da UE com menos circularidade",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/portugal-e-o-terceiro-pais-da-ue-com-menos-circularidade"
   },
   {
    "date": "2026-12-16T10:13:10Z",
@@ -65,52 +209,12 @@
    "url": "https://ec.europa.eu/eurostat/product?code=3-16122026-bp"
   },
   {
-   "date": "2026-12-16T10:00:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-16T09:58:07Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Sonae investe 20 milhões “verdes” em Portugal, 10 anos após casamento com a chilena Arauco",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/sonae-investe-20-milhoes-verdes-em-portugal-10-anos-apos-casamento-com-a-chilena-arauco"
-  },
-  {
-   "date": "2026-12-16T09:48:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "New Street Research corta recomendação sobre ações da Nos para \"vender\"",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/new-street-research-passa-a-recomendar-venda-dos-titulos-da-nos"
-  },
-  {
-   "date": "2026-12-16T09:43:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicato dos trabalhadores da CGD convoca greve para 18 de dezembro",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/20261216-094354-sindicato-dos-trabalhadores-da-cgd-convoca-greve-para-18-de-dezembro"
-  },
-  {
-   "date": "2026-12-16T09:32:58Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "DBRS alerta para riscos financeiros das renováveis por falta de capacidade nas redes",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/dbrs-alerta-para-riscos-financeiros-das-renovaveis-por-falta-de-capacidade-nas-redes"
-  },
-  {
-   "date": "2026-12-16T09:10:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Deco faz denúncia à ASAE após aumento de preços da Via Verde",
-   "url": "https://observador.pt/2026/12/16/deco-apresenta-denuncia-a-asae-apos-novo-anuncio-de-aumento-de-precos-pela-via-verde/"
-  },
-  {
-   "date": "2026-12-16T09:00:33Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Subida de preços pressiona reservas no período do Natal e Ano Novo",
-   "url": "https://eco.sapo.pt/2026/12/16/subida-de-precos-pressiona-reservas-no-periodo-do-natal-e-ano-novo/"
+   "title": "Pescadores portugueses vão poder capturar mais 8400 toneladas em 2027",
+   "url": "https://www.publico.pt/2026/12/16/economia/noticia/pescadores-portugueses-vao-capturar-8400-toneladas-2027-2198470"
   },
   {
    "date": "2026-12-16T08:30:00Z",
@@ -119,54 +223,6 @@
    "lang": "pt",
    "title": "‘Sangria’ na indústria automóvel europeia continua: CEO da Volvo diz que a situação na empresa é “crítica”",
    "url": "https://expresso.pt/economia/2026-12-16-sangria-na-industria-automovel-europeia-continua-ceo-da-volvo-diz-que-a-situacao-na-empresa-e-critica-bdbc078d"
-  },
-  {
-   "date": "2026-12-16T08:28:21Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Turistas portugueses no Brasil são o maior emissor europeu e aumentam 17,7% até novembro",
-   "url": "https://eco.sapo.pt/2026/12/16/turistas-portugueses-no-brasil-sao-o-maior-emissor-europeu-e-aumentam-177-ate-novembro/"
-  },
-  {
-   "date": "2026-12-16T08:17:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ceia de Natal cara, inflação dos ovos e a vida em Marte",
-   "url": "https://observador.pt/programas/momentos-de-glria/ceia-de-natal-cara-inflacao-dos-ovos-e-a-vida-em-marte/"
-  },
-  {
-   "date": "2026-12-16T07:20:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "União Europeia chega a acordo sobre quotas de pesca para 2027",
-   "url": "https://eco.sapo.pt/2026/12/16/uniao-europeia-chega-a-acordo-sobre-quotas-de-pesca-para-2027/"
-  },
-  {
-   "date": "2026-12-16T07:15:15Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China e EUA acordam cooperação no setor dos semicondutores",
-   "url": "https://eco.sapo.pt/2026/12/16/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores/"
-  },
-  {
-   "date": "2026-12-16T07:00:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 16 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/16/o-dia-em-direto-nos-mercados-e-na-economia-16-de-dezembro-3/"
-  },
-  {
-   "date": "2026-12-16T06:53:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Defesa vai disparar dívida pública para os 100% até 2035",
-   "url": "https://observador.pt/programas/conferencia-de-imprensa/defesa-vai-fazer-disparar-divida-publica-para-os-100-ate-2035/"
   },
   {
    "date": "2026-12-16T06:00:00Z",
@@ -191,30 +247,6 @@
    "lang": "pt",
    "title": "Dispersão de turistas pelo país “ainda é um desafio para vencer”",
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/dispersao-turistas-pais-desafio-vencer-2198451"
-  },
-  {
-   "date": "2026-12-15T20:53:31Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo apresenta alterações ao jogo online no início de 2027",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/governo-apresenta-alteracoes-jogo-online-inicio-2027-2198445"
-  },
-  {
-   "date": "2026-12-15T19:17:38Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fraudes digitais: bancos serão obrigados a reforçar segurança ou a assumir perdas",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/fraudes-digitais-bancos-serao-obrigados-reforcar-seguranca-assumir-perdas-2198418"
-  },
-  {
-   "date": "2026-12-15T19:05:22Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Comissão Europeia trava despedimentos de trabalhadores e sanções disciplinares por algoritmos",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/comissao-europeia-trava-despedimentos-trabalhadores-sancoes-disciplinares-algoritmos-2198400"
   },
   {
    "date": "2026-12-15T17:00:00Z",
@@ -269,16 +301,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -293,16 +317,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change decreased to 3.4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571198&DESTAQUESmodo=2&xlang=en"
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -327,22 +343,6 @@
    "lang": "en",
    "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-11T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Agricultural income is expected to increase by 0.8% in 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771934266&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",

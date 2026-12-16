@@ -2,38 +2,6 @@
  "items": [
   {
    "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Estatísticas da Produção Industrial (2025)",
-   "title_en": "Estatísticas da Produção Industrial (2025)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Industrial production price index (November 2026)",
-   "title_en": "Industrial production price index (November 2026)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Industrial production statistics (2025)",
-   "title_en": "Industrial production statistics (2025)"
-  },
-  {
-   "date": "2026-12-16",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índices de Preços na Produção Industrial (Novembro de 2026)",
-   "title_en": "Índices de Preços na Produção Industrial (Novembro de 2026)"
-  },
-  {
-   "date": "2026-12-16",
    "time": "10:00",
    "source": "Eurostat",
    "title_pt": "International trade in goods (October 2026)",
