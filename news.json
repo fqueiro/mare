@@ -1,28 +1,84 @@
 {
  "items": [
   {
-   "date": "2026-12-16T12:20:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-16T15:07:00Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Produtores europeus alertam que produção chinesa vai criar excesso de alumínio",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/produtores-europeus-alertam-que-producao-chinesa-vai-criar-excesso-de-aluminio"
+   "title": "Sogrape: De um grupo de amigos a uma referência mundial",
+   "url": "https://observador.pt/programas/negocios-de-familia/sogrape-de-um-grupo-de-amigos-a-uma-referencia-mundial-do-vinho/"
   },
   {
-   "date": "2026-12-16T12:12:50Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-16T15:04:07Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "CAF aprova 125 milhões de dólares para impulsionar projetos da Mota-Engil na América Latina e Caraíbas",
-   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/caf-aprova-125-milhoes-de-dolares-para-impulsionar-projetos-da-mota-engil-na-america-latina-e-caraibas"
+   "title": "De um grupo de amigos a uma referência no vinho",
+   "url": "https://observador.pt/programas/negocios-de-familia/de-um-grupo-de-amigos-a-uma-referencia-no-vinho/"
   },
   {
-   "date": "2026-12-16T12:11:29Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-16T14:38:20Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Britânica Nadara assina contrato de energia de 10 anos em Portugal com a dinamarquesa NKT",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/britanica-nadara-assina-contrato-de-energia-de-10-anos-em-portugal-com-a-dinamarquesa-nkt"
+   "title": "Autarca de Beja insiste em melhores ligações ferroviárias",
+   "url": "https://observador.pt/2026/12/16/autarca-de-beja-quer-ver-resolvida-luta-de-ha-muitos-anos-por-melhores-comboios/"
+  },
+  {
+   "date": "2026-12-16T14:37:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Complexo hoteleiro com 29 piscinas recebe muitas objeções",
+   "url": "https://observador.pt/2026/12/16/complexo-hoteleiro-com-29-piscinas-na-comporta-recebe-280-participacoes-em-consulta-publica/"
+  },
+  {
+   "date": "2026-12-16T14:28:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas exige fim da discriminação salarial no Estado",
+   "url": "https://observador.pt/2026/12/16/bruxelas-da-prazo-a-portugal-para-corrigir-discriminacao-salarial-no-estado/"
+  },
+  {
+   "date": "2026-12-16T14:15:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "14h. PM anuncia pagamento extraordinário de abono de família",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2564/"
+  },
+  {
+   "date": "2026-12-16T13:40:04Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas dá dois meses a Portugal para acabar com discriminação salarial no setor público",
+   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-da-dois-meses-a-portugal-para-acabar-com-discriminacao-salarial-no-setor-publico/"
+  },
+  {
+   "date": "2026-12-16T12:52:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas exorta Portugal a transpor regras orçamentais e instrumento de resposta a crises",
+   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-exorta-portugal-a-transpor-regras-orcamentais-e-instrumento-de-resposta-a-crises/"
+  },
+  {
+   "date": "2026-12-16T12:51:58Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas pede que Portugal corrija regras de isenção de IVA para PME exportadoras",
+   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-pede-que-portugal-corrija-regras-de-isencao-de-iva-para-pme-exportadoras/"
+  },
+  {
+   "date": "2026-12-16T12:47:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas propõe novas regras de IVA para viagens que podem gerar poupanças de 5,7 mil milhões por ano",
+   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-propoe-novas-regras-de-iva-para-viagens-que-podem-gerar-poupancas-de-57-mil-milhoes-por-ano/"
   },
   {
    "date": "2026-12-16T12:09:20Z",
@@ -33,68 +89,12 @@
    "url": "https://eco.sapo.pt/2026/12/16/apfipp-propoe-taxa-anual-de-056-e-isencao-ate-10-mil-euros-para-conta-poupanca-e-investimento/"
   },
   {
-   "date": "2026-12-16T12:09:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor sobe a três e seis meses para novos máximos",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-sem-tendencia-definida-com-politica-monetaria-e-tecnologicas-a-centrar-atencoes"
-  },
-  {
    "date": "2026-12-16T12:07:57Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "UE acorda reforço das inspeções laborais e proteção dos trabalhadores que atravessam fronteiras",
    "url": "https://eco.sapo.pt/2026/12/16/ue-acorda-reforco-das-inspecoes-laborais-e-protecao-dos-trabalhadores-que-atravessam-fronteiras/"
-  },
-  {
-   "date": "2026-12-16T12:05:10Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas insta Portugal a cumprir regras da UE na concessão de autoestradas da Brisa",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bruxelas-insta-portugal-a-cumprir-regras-da-ue-na-concessao-de-autoestradas-da-brisa"
-  },
-  {
-   "date": "2026-12-16T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "De Espanha podem não vir bons ventos, mas têm vindo investimentos (e há potenciais a caminho)",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/de-espanha-podem-nao-vir-bons-ventos-mas-tem-vindo-investimentos-e-ha-potenciais-a-caminho"
-  },
-  {
-   "date": "2026-12-16T11:24:02Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preços na indústria sobem 10% em novembro com energia a disparar 37,8%",
-   "url": "https://eco.sapo.pt/2026/12/16/precos-na-industria-sobem-10-em-novembro-com-energia-a-disparar-378/"
-  },
-  {
-   "date": "2026-12-16T11:20:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Semear promove emprego inclusivo com apoio da Santa Casa",
-   "url": "https://observador.pt/2026/12/16/semear-promove-emprego-inclusivo-com-apoio-da-santa-casa/"
-  },
-  {
-   "date": "2026-12-16T11:19:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Turismo em Portugal é caro para portugueses?",
-   "url": "https://observador.pt/programas/explicador/turismo-em-portugal-e-caro-para-portugueses/"
-  },
-  {
-   "date": "2026-12-16T11:16:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxa de vagas de emprego recua para 2% na Zona Euro no terceiro trimestre",
-   "url": "https://eco.sapo.pt/2026/12/16/taxa-de-vagas-de-emprego-recua-para-2-na-zona-euro-no-terceiro-trimestre/"
   },
   {
    "date": "2026-12-16T11:01:00Z",
@@ -105,92 +105,12 @@
    "url": "https://www.publico.pt/2026/12/16/azul/noticia/exposicao-bancos-riscos-climaticos-limitada-nao-eventos-extremos-2198456"
   },
   {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços na Produção Industrial aumentaram 10,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283980&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas de produtos e prestação de serviços industriais diminuíram 2,1%, em termos nominais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Prices increased by 10.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-16T10:58:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal entre os cinco países europeus com subida na produtividade agrícola",
-   "url": "https://eco.sapo.pt/2026/12/16/portugal-entre-os-cinco-paises-europeus-com-subida-na-produtividade-agricola/"
-  },
-  {
-   "date": "2026-12-16T10:45:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Iberdrola de olho na armazenagem hídrica com novo projeto",
-   "url": "https://observador.pt/2026/12/16/iberdrola-equaciona-concorrer-a-armazenagem-hidrica-com-novo-reservatorio-ligado-ao-alto-tamega-e-estuda-cabril-e-girabolhos/"
-  },
-  {
    "date": "2026-12-16T10:33:41Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Deco denuncia Via Verde por não informar devidamente os clientes do valor do aumento",
    "url": "https://www.publico.pt/2026/12/16/economia/noticia/deco-denuncia-via-verde-nao-informar-devidamente-clientes-valor-aumento-2198472"
-  },
-  {
-   "date": "2026-12-16T10:17:49Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Atividade da Zona Euro abranda para mínimos de seis meses",
-   "url": "https://eco.sapo.pt/2026/12/16/atividade-da-zona-euro-abranda-para-minimos-de-seis-meses/"
-  },
-  {
-   "date": "2026-12-16T10:13:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "10h. Comboio que leva PR a Beja com atraso de quase uma hora",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2557/"
-  },
-  {
-   "date": "2026-12-16T10:11:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IC2 reabriu às 7h30 depois de 14 horas cortado por acidente",
-   "url": "https://observador.pt/2026/12/16/ic2-reabriu-as-7h30-depois-de-14-horas-cortado-por-acidente/"
-  },
-  {
-   "date": "2026-12-16T10:01:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Moçambique arrecada 285 milhões de euros com gás desde 2022",
-   "url": "https://observador.pt/2026/12/16/estado-mocambicano-ja-recebeu-quase-285-milhoes-de-euros-com-exploracao-de-gas-desde-2022/"
   },
   {
    "date": "2026-12-16T10:00:00Z",
@@ -273,76 +193,12 @@
    "url": "https://expresso.pt/economia/2026-12-15-envelhecimento-da-populacao-e-juros-deverao-fazer-com-que-divida-publica-portuguesa-volte-a-aumentar-a-partir-de-2034-651bde81"
   },
   {
-   "date": "2026-12-15T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025 o Índice de Bem-estar alcançou o valor mais elevado",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296999&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-15T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, the Well-being Index achieved its highest value",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-15T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Industrial production up by 0.2% in the euro area and stable in the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Movement of passengers at airports increased by 1.2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Production in Construction grew 0.9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -389,16 +245,8 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Dívida pública: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Quer saber mais sobre as taxas de juro dos empréstimos à habitação em Portugal? O Banco de Portugal publica esta informação",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
+   "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de outubro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -413,15 +261,7 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Public debt: statistical press release – October 2026",
+   "title": "Dívida pública: nota de informação estatística de outubro de 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
   },
   {
@@ -429,8 +269,8 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Do you want to know more about interest rates of loans for house purchase in Portugal? Banco de Portugal publishes this data",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1814"
+   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -445,9 +285,44 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
+   "title": "Public debt: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+  },
+  {
+   "date": "2026-11-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Investimento direto: nota de informação estatística de setembro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
+  },
+  {
+   "date": "2026-11-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Direct investment: statistical press release – September 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
