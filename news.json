@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "date": "2026-12-16T17:23:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PCP. Abono de família extra contraria \"país ficcionado\"",
+   "url": "https://observador.pt/2026/12/16/pcp-diz-que-suplemento-extraordinario-sobre-abono-contraria-pais-ficcionado-do-governo/"
+  },
+  {
+   "date": "2026-12-16T17:16:23Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Operações de Natal e Ano Novo da PSP e GNR arrancam sábado",
+   "url": "https://observador.pt/2026/12/16/operacoes-de-natal-e-ano-novo-da-psp-e-gnr-arrancam-sabado/"
+  },
+  {
+   "date": "2026-12-16T17:14:35Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Não teremos outra oportunidade\". Pinto Luz volta a colocar venda total da TAP nas mãos dos partidos",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/nao-teremos-outra-oportunidade-pinto-luz-volta-a-colocar-venda-total-da-tap-nas-maos-dos-partidos"
+  },
+  {
+   "date": "2026-12-16T17:05:04Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CP recorda desinvestimento na ferrovia após regresso de Seguro ao Alentejo",
+   "url": "https://www.publico.pt/2026/12/16/economia/noticia/cp-recorda-desinvestimento-ferrovia-apos-regresso-seguro-alentejo-2198550"
+  },
+  {
+   "date": "2026-12-16T17:03:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa segue maré vermelha europeia antes de decisão do BCE",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-mare-vermelha-europeia-antes-de-decisao-do-bce"
+  },
+  {
+   "date": "2026-12-16T17:02:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo aprova aumento do salário mínimo para 970 euros",
+   "url": "https://observador.pt/2026/12/16/governo-aprova-aumento-do-salario-minimo-nacional-para-970-euros-em-2027/"
+  },
+  {
+   "date": "2026-12-16T16:39:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Pinto Luz concorda com Seguro sobre atrasos na CP: “Isto não é vida para ninguém”",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/pinto-luz-concorda-com-seguro-sobre-atrasos-na-cp-isto-nao-e-vida-para-ninguem"
+  },
+  {
+   "date": "2026-12-16T16:32:54Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo dá ‘luz verde’ a aumentos da Função Pública e do salário mínimo para 970 euros",
+   "url": "https://eco.sapo.pt/2026/12/16/governo-da-luz-verde-a-aumentos-da-funcao-publica-e-do-salario-minimo-para-970-euros/"
+  },
+  {
+   "date": "2026-12-16T16:25:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Imobiliárias Porta da Frente Christie’s e CBRE Portugal vão fazer negócio juntas",
+   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/imobiliarias-porta-da-frente-christies-e-cbre-portugal-casam-se-com-separacao-de-bens"
+  },
+  {
+   "date": "2026-12-16T16:18:53Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Se esta quinta-feira vir estatísticas a dizer que o nível de vida em Portugal melhorou, desconfie: os dados estão \"errados\"",
+   "url": "https://expresso.pt/economia/2026-12-16-se-esta-quinta-feira-vir-estatisticas-a-dizer-que-o-nivel-de-vida-em-portugal-melhorou-desconfie-os-dados-estao-errados-c3d786cb"
+  },
+  {
+   "date": "2026-12-16T16:08:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em terreno misto. Petróleo sobe apesar de excedente esperado para final do ano",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-sem-tendencia-definida-com-politica-monetaria-e-tecnologicas-a-centrar-atencoes"
+  },
+  {
+   "date": "2026-12-16T15:51:35Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Parlamento aprova redução da lista de paraísos fiscais de 77 para oito. Passa a ser igual à da UE",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-de-77-para-oito-passa-a-ser-igual-a-da-ue"
+  },
+  {
    "date": "2026-12-16T15:07:00Z",
    "source": "Observador",
    "kind": "press",
@@ -23,30 +119,6 @@
    "lang": "pt",
    "title": "Autarca de Beja insiste em melhores ligações ferroviárias",
    "url": "https://observador.pt/2026/12/16/autarca-de-beja-quer-ver-resolvida-luta-de-ha-muitos-anos-por-melhores-comboios/"
-  },
-  {
-   "date": "2026-12-16T14:37:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Complexo hoteleiro com 29 piscinas recebe muitas objeções",
-   "url": "https://observador.pt/2026/12/16/complexo-hoteleiro-com-29-piscinas-na-comporta-recebe-280-participacoes-em-consulta-publica/"
-  },
-  {
-   "date": "2026-12-16T14:28:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas exige fim da discriminação salarial no Estado",
-   "url": "https://observador.pt/2026/12/16/bruxelas-da-prazo-a-portugal-para-corrigir-discriminacao-salarial-no-estado/"
-  },
-  {
-   "date": "2026-12-16T14:15:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "14h. PM anuncia pagamento extraordinário de abono de família",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2564/"
   },
   {
    "date": "2026-12-16T13:40:04Z",
@@ -89,20 +161,44 @@
    "url": "https://eco.sapo.pt/2026/12/16/apfipp-propoe-taxa-anual-de-056-e-isencao-ate-10-mil-euros-para-conta-poupanca-e-investimento/"
   },
   {
-   "date": "2026-12-16T12:07:57Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE acorda reforço das inspeções laborais e proteção dos trabalhadores que atravessam fronteiras",
-   "url": "https://eco.sapo.pt/2026/12/16/ue-acorda-reforco-das-inspecoes-laborais-e-protecao-dos-trabalhadores-que-atravessam-fronteiras/"
-  },
-  {
    "date": "2026-12-16T11:01:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Fenómenos climáticos extremos podem quase triplicar perdas dos bancos portugueses",
    "url": "https://www.publico.pt/2026/12/16/azul/noticia/exposicao-bancos-riscos-climaticos-limitada-nao-eventos-extremos-2198456"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços na Produção Industrial aumentaram 10,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283980&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas de produtos e prestação de serviços industriais diminuíram 2,1%, em termos nominais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Prices increased by 10.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-16T10:33:41Z",
@@ -161,14 +257,6 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/gas-natural-aumento-adicional-cerca-2-janeiro-mercado-regulado-2198454"
   },
   {
-   "date": "2026-12-15T21:49:32Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dispersão de turistas pelo país “ainda é um desafio para vencer”",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/dispersao-turistas-pais-desafio-vencer-2198451"
-  },
-  {
    "date": "2026-12-15T17:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -185,12 +273,20 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
-   "date": "2026-12-15T13:12:14Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Envelhecimento da população e juros deverão fazer com que dívida pública portuguesa volte a aumentar a partir de 2034",
-   "url": "https://expresso.pt/economia/2026-12-15-envelhecimento-da-populacao-e-juros-deverao-fazer-com-que-divida-publica-portuguesa-volte-a-aumentar-a-partir-de-2034-651bde81"
+   "title": "Em 2025 o Índice de Bem-estar alcançou o valor mais elevado",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296999&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, the Well-being Index achieved its highest value",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-15T10:00:00Z",
@@ -199,6 +295,54 @@
    "lang": "en",
    "title": "Industrial production up by 0.2% in the euro area and stable in the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Movement of passengers at airports increased by 1.2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280533&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Production in Construction grew 0.9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-07T10:00:00Z",
@@ -305,24 +449,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
