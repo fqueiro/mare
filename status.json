@@ -103,9 +103,9 @@
   "state": "ok"
  },
  "construction": {
-  "changed_at": "2026-12-12T12:07:47Z",
-  "last_period": "2026-09",
-  "due": "2026-12-25",
+  "changed_at": "2026-12-16T00:07:20Z",
+  "last_period": "2026-10",
+  "due": "2027-01-24",
   "state": "ok"
  },
  "consults_on_time": {
@@ -767,7 +767,7 @@
   "state": "ok"
  },
  "patents": {
-  "changed_at": "2026-11-29T19:03:51Z",
+  "changed_at": "2026-12-16T00:17:36Z",
   "last_period": "2025",
   "due": "2027-03-31",
   "state": "ok"
@@ -857,9 +857,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-15T01:10:09Z",
-  "last_period": "2026-12-14",
-  "due": "2026-12-23",
+  "changed_at": "2026-12-16T00:11:07Z",
+  "last_period": "2026-12-15",
+  "due": "2026-12-24",
   "state": "ok"
  },
  "pt10y": {

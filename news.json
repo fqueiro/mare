@@ -1,20 +1,148 @@
 {
  "items": [
   {
-   "date": "2026-12-15T20:12:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-16T00:07:28Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo de Meloni prepara-se para limitar fortemente proposta de “imposto de saída”",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/governo-de-meloni-prepara-se-para-limitar-fortemente-proposta-de-imposto-de-saida"
+   "title": "Imposto sob consulta",
+   "url": "https://observador.pt/opiniao/imposto-sob-consulta/"
   },
   {
-   "date": "2026-12-15T20:10:53Z",
+   "date": "2026-12-16T00:02:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas legisla, a economia paga",
+   "url": "https://observador.pt/opiniao/bruxelas-legisla-a-economia-paga/"
+  },
+  {
+   "date": "2026-12-15T23:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Efeito Huang esfumou-se em três semanas e Nvidia já está em mínimos de maio de 2025",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/efeito-huang-esfumou-se-em-tres-semanas-e-nvidia-ja-esta-em-minimos-de-maio-de-2025"
+   "title": "Uma estratégia de valor",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/uma-estrategia-de-valor"
+  },
+  {
+   "date": "2026-12-15T22:58:18Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PM prevê \"golear\" previsões económicas dos \"velhos do Restelo\" e defende equilíbrio nas políticas",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pm-preve-golear-previsoes-economicas-dos-velhos-do-restelo-e-defende-equilibrio-nas-politicas"
+  },
+  {
+   "date": "2026-12-15T22:21:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministra faz dos transportes a aposta climática",
+   "url": "https://observador.pt/2026/12/15/transportes-sao-a-maior-prioridade-na-descarbonizacao-em-portugal-diz-ministra-do-ambiente/"
+  },
+  {
+   "date": "2026-12-15T22:16:41Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "F de Falsidade",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/edson-athayde/detalhe/f-de-falsidade"
+  },
+  {
+   "date": "2026-12-15T22:14:35Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nvidia já caiu 50% face ao máximo recorde. Perda de valor é de quase 3 biliões",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/nvidia-ja-caiu-50-face-ao-maximo-recorde-perda-de-valor-e-de-quase-3-bilioes"
+  },
+  {
+   "date": "2026-12-15T22:13:11Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eletricidade subirá 1,9% e o gás terá aumento adicional de 2% a partir de Janeiro",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/gas-natural-aumento-adicional-cerca-2-janeiro-mercado-regulado-2198454"
+  },
+  {
+   "date": "2026-12-15T21:57:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dow Jones apaga todos os ganhos do ano. Nvidia arrasta Wall Street",
+   "url": "https://eco.sapo.pt/2026/12/15/dow-jones-apaga-todos-os-ganhos-do-ano-nvidia-arrasta-wall-street/"
+  },
+  {
+   "date": "2026-12-15T21:55:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ERSE corta tarifas que Mobi.e aplica no carregamento",
+   "url": "https://observador.pt/2026/12/15/erse-forca-descida-nas-tarifas-que-a-mobi-e-aplica-a-comercializadores-e-operadores-de-postos-de-carregamento-eletrico/"
+  },
+  {
+   "date": "2026-12-15T21:52:13Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "G20: Declaração final não menciona diretamente guerras na Ucrânia e Irão",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/g20-declaracao-final-nao-menciona-diretamente-guerras-na-ucrania-e-irao"
+  },
+  {
+   "date": "2026-12-15T21:49:32Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dispersão de turistas pelo país “ainda é um desafio para vencer”",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/dispersao-turistas-pais-desafio-vencer-2198451"
+  },
+  {
+   "date": "2026-12-15T21:40:47Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gás natural também vai ficar mais caro. Faturas sobem cerca de 2% em janeiro",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/gas-natural-tambem-vai-ficar-mais-caro-faturas-sobem-cerca-de-2-em-janeiro"
+  },
+  {
+   "date": "2026-12-15T21:14:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "21h. Ministro rejeita que haja turismo a mais em Portugal",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1846/"
+  },
+  {
+   "date": "2026-12-15T21:10:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Declaração do G20 sem menção explícitas à guerra na Ucrânia e Irão. Brasil recusa assinar",
+   "url": "https://eco.sapo.pt/2026/12/15/declaracao-do-g20-sem-mencao-explicitas-a-guerra-na-ucrania-e-irao-brasil-recusa-assinar/"
+  },
+  {
+   "date": "2026-12-15T21:04:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço da luz trepa 1,9% em janeiro. Gás natural também sobe",
+   "url": "https://observador.pt/2026/12/15/precos-da-eletricidade-aumentam-19-em-janeiro/"
+  },
+  {
+   "date": "2026-12-15T20:53:31Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo apresenta alterações ao jogo online no início de 2027",
+   "url": "https://www.publico.pt/2026/12/15/economia/noticia/governo-apresenta-alteracoes-jogo-online-inicio-2027-2198445"
+  },
+  {
+   "date": "2026-12-15T20:50:33Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CIM Alentejo Central quer grande área empresarial na zona dos mármores e Alqueva",
+   "url": "https://eco.sapo.pt/2026/12/15/cim-alentejo-central-quer-grande-area-empresarial-na-zona-dos-marmores-e-alqueva/"
   },
   {
    "date": "2026-12-15T20:06:41Z",
@@ -25,46 +153,6 @@
    "url": "https://eco.sapo.pt/2026/12/15/desafio-e-reduzir-a-saturacao-diz-ministro-da-economia-mas-rejeita-que-haja-turismo-a-mais/"
   },
   {
-   "date": "2026-12-15T20:00:04Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP notifica instituições financeiras sobre requisitos de produtos de retalho \"verdes\"",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/bdp-notifica-instituicoes-financeiras-sobre-requisitos-de-produtos-de-retalho-verdes"
-  },
-  {
-   "date": "2026-12-15T19:59:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greves todas as semanas na CP infernizam passageiros",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/greves-todas-as-semanas-na-cp-infernizam-passageiros/"
-  },
-  {
-   "date": "2026-12-15T19:36:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sistema de pensões \"não garante uma proteção adequada\"",
-   "url": "https://observador.pt/2026/12/15/sistema-de-pensoes-nao-garante-uma-protecao-adequada-aos-portugueses-diz-ministra-do-trabalho/"
-  },
-  {
-   "date": "2026-12-15T19:34:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministra apela a consenso na reforma da Segurança Social",
-   "url": "https://observador.pt/2026/12/15/reforma-da-seguranca-social-ministra-desafia-partidos-a-chegarem-a-consenso-e-divulga-contributos-quarta-feira/"
-  },
-  {
-   "date": "2026-12-15T19:28:10Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump diz rejeitar \"categoricamente\" qualquer forma de regulação global da IA",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-diz-rejeitar-categoricamente-qualquer-forma-de-regulacao-global-da-ia"
-  },
-  {
    "date": "2026-12-15T19:17:38Z",
    "source": "Público",
    "kind": "press",
@@ -73,36 +161,12 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/fraudes-digitais-bancos-serao-obrigados-reforcar-seguranca-assumir-perdas-2198418"
   },
   {
-   "date": "2026-12-15T19:14:45Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consórcio da Mota-Engil disputa nova concessão rodoviária no Brasil, agora de 2,3 mil milhões de euros",
-   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/consorcio-da-mota-engil-disputa-nova-concessao-rodoviaria-no-brasil-agora-de-2-3-mil-milhoes-de-euros"
-  },
-  {
-   "date": "2026-12-15T19:08:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estratégia para Turismo 2035 quer receitas a crescer 8% ao ano e há programa de 500 milhões para as empresas",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/estrategia-do-turismo-2035-quer-receitas-a-crescer-8-ao-ano-e-ha-programa-de-500-milhoes-para-as-empresas"
-  },
-  {
    "date": "2026-12-15T19:05:22Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Comissão Europeia trava despedimentos de trabalhadores e sanções disciplinares por algoritmos",
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/comissao-europeia-trava-despedimentos-trabalhadores-sancoes-disciplinares-algoritmos-2198400"
-  },
-  {
-   "date": "2026-12-15T19:03:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Meta 2035. Subir mais as receitas do que número de turistas",
-   "url": "https://observador.pt/2026/12/15/nao-temos-turismo-a-mais-estrategia-do-turismo-para-2035-quer-aumentar-mais-as-receitas-do-que-os-turistas/"
   },
   {
    "date": "2026-12-15T18:57:35Z",
@@ -121,30 +185,6 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/bruxelas-vai-autorizar-levantamentos-100-150-euros-mercearias-2198396"
   },
   {
-   "date": "2026-12-15T18:43:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Uma concessão pode aumentar a concorrência?",
-   "url": "https://observador.pt/programas/explicador/uma-concessao-pode-aumentar-a-concorrencia/"
-  },
-  {
-   "date": "2026-12-15T17:40:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo trabalha medidas para garantir cinema em todo o país",
-   "url": "https://observador.pt/2026/12/15/governo-quer-cinema-regular-em-2027-nos-distritos-sem-oferta-e-reve-lei-que-penaliza-operadores/"
-  },
-  {
-   "date": "2026-12-15T17:14:26Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Videojogos criados em Portugal geram 76,7 milhões de euros e reclamam incentivos",
-   "url": "https://www.publico.pt/2026/12/15/enter/noticia/videojogos-criados-portugal-geram-767-milhoes-euros-reclamam-incentivos-2198407"
-  },
-  {
    "date": "2026-12-15T17:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -161,22 +201,6 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
   },
   {
-   "date": "2026-12-15T16:53:27Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ministra condiciona “mudança radical” do sistema de pensões a acordo parlamentar",
-   "url": "https://www.publico.pt/2026/12/15/economia/noticia/ministra-condiciona-mudanca-radical-sistema-pensoes-acordo-parlamentar-2198403"
-  },
-  {
-   "date": "2026-12-15T16:00:12Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "De cada 10 brasileiros de alta renda, 4 pretendem gastar € 8 mil por pessoa em viagem",
-   "url": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/10-brasileiros-alta-renda-4-pretendem-gastar-8-mil-pessoa-viagem-2198391"
-  },
-  {
    "date": "2026-12-15T15:14:54Z",
    "source": "ECO",
    "kind": "press",
@@ -191,30 +215,6 @@
    "lang": "pt",
    "title": "Envelhecimento da população e juros deverão fazer com que dívida pública portuguesa volte a aumentar a partir de 2034",
    "url": "https://expresso.pt/economia/2026-12-15-envelhecimento-da-populacao-e-juros-deverao-fazer-com-que-divida-publica-portuguesa-volte-a-aumentar-a-partir-de-2034-651bde81"
-  },
-  {
-   "date": "2026-12-15T13:02:42Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Crescimento da economia portuguesa cai para metade na próxima década. País perde 340 mil pessoas em idade ativa",
-   "url": "https://eco.sapo.pt/2026/12/15/crescimento-da-economia-portuguesa-cai-para-metade-na-proxima-decada-pais-perde-340-mil-pessoas-em-idade-ativa/"
-  },
-  {
-   "date": "2026-12-15T11:45:18Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Parlamento Europeu aprova Pablo Hernández de Cos para novo presidente do BCE",
-   "url": "https://eco.sapo.pt/2026/12/15/parlamento-europeu-aprova-pablo-hernandez-de-cos-para-novo-presidente-do-bce/"
-  },
-  {
-   "date": "2026-12-15T11:20:29Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Regulador alerta para “riscos significativos” de ter criptoativos em empresas sem licença",
-   "url": "https://eco.sapo.pt/2026/12/15/esma-alerta-investidores-para-riscos-significativos-de-ter-criptoativos-em-empresas-sem-licenca/"
   },
   {
    "date": "2026-12-15T11:00:00Z",
@@ -245,16 +245,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -269,8 +269,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -309,8 +309,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
+   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",

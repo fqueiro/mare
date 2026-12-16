@@ -1,21 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-15",
-   "time": "10:00",
-   "source": "Eurostat",
-   "title_pt": "Industrial production (October 2026)",
-   "title_en": "Industrial production (October 2026)",
-   "lang_missing": "pt"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "17:00",
-   "source": "Banco de Portugal",
-   "title_pt": "Índice harmonizado de preços no consumidor - Mensal",
-   "title_en": "Harmonised index of consumer prices - Monthly"
-  },
-  {
    "date": "2026-12-16",
    "time": null,
    "source": "INE",
