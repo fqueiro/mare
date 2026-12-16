@@ -1,100 +1,180 @@
 {
  "items": [
   {
+   "date": "2026-12-16T10:17:49Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Atividade da Zona Euro abranda para mínimos de seis meses",
+   "url": "https://eco.sapo.pt/2026/12/16/atividade-da-zona-euro-abranda-para-minimos-de-seis-meses/"
+  },
+  {
+   "date": "2026-12-16T10:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Liderar: o legado",
+   "url": "https://www.jornaldenegocios.pt/opiniao/deans-corner/maria-de-fatima-carioca/detalhe/liderar-o-legado"
+  },
+  {
+   "date": "2026-12-16T10:13:54Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal é o terceiro país da UE com menos circularidade",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/portugal-e-o-terceiro-pais-da-ue-com-menos-circularidade"
+  },
+  {
+   "date": "2026-12-16T10:13:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10h. Comboio que leva PR a Beja com atraso de quase uma hora",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2557/"
+  },
+  {
+   "date": "2026-12-16T10:11:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IC2 reabriu às 7h30 depois de 14 horas cortado por acidente",
+   "url": "https://observador.pt/2026/12/16/ic2-reabriu-as-7h30-depois-de-14-horas-cortado-por-acidente/"
+  },
+  {
+   "date": "2026-12-16T10:01:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Moçambique arrecada 285 milhões de euros com gás desde 2022",
+   "url": "https://observador.pt/2026/12/16/estado-mocambicano-ja-recebeu-quase-285-milhoes-de-euros-com-exploracao-de-gas-desde-2022/"
+  },
+  {
+   "date": "2026-12-16T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Euro area international trade in goods deficit €18.3 bn",
+   "url": "https://ec.europa.eu/eurostat/product?code=6-16122026-ap"
+  },
+  {
+   "date": "2026-12-16T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Euro area job vacancy rate at 2.0%",
+   "url": "https://ec.europa.eu/eurostat/product?code=3-16122026-bp"
+  },
+  {
+   "date": "2026-12-16T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sonae investe 20 milhões “verdes” em Portugal, 10 anos após casamento com a chilena Arauco",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/sonae-investe-20-milhoes-verdes-em-portugal-10-anos-apos-casamento-com-a-chilena-arauco"
+  },
+  {
+   "date": "2026-12-16T09:48:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "New Street Research corta recomendação sobre ações da Nos para \"vender\"",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/new-street-research-passa-a-recomendar-venda-dos-titulos-da-nos"
+  },
+  {
+   "date": "2026-12-16T09:43:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicato dos trabalhadores da CGD convoca greve para 18 de dezembro",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/20261216-094354-sindicato-dos-trabalhadores-da-cgd-convoca-greve-para-18-de-dezembro"
+  },
+  {
+   "date": "2026-12-16T09:32:58Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "DBRS alerta para riscos financeiros das renováveis por falta de capacidade nas redes",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/dbrs-alerta-para-riscos-financeiros-das-renovaveis-por-falta-de-capacidade-nas-redes"
+  },
+  {
+   "date": "2026-12-16T09:10:23Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Deco faz denúncia à ASAE após aumento de preços da Via Verde",
+   "url": "https://observador.pt/2026/12/16/deco-apresenta-denuncia-a-asae-apos-novo-anuncio-de-aumento-de-precos-pela-via-verde/"
+  },
+  {
+   "date": "2026-12-16T09:00:33Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Subida de preços pressiona reservas no período do Natal e Ano Novo",
+   "url": "https://eco.sapo.pt/2026/12/16/subida-de-precos-pressiona-reservas-no-periodo-do-natal-e-ano-novo/"
+  },
+  {
+   "date": "2026-12-16T08:30:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "‘Sangria’ na indústria automóvel europeia continua: CEO da Volvo diz que a situação na empresa é “crítica”",
+   "url": "https://expresso.pt/economia/2026-12-16-sangria-na-industria-automovel-europeia-continua-ceo-da-volvo-diz-que-a-situacao-na-empresa-e-critica-bdbc078d"
+  },
+  {
+   "date": "2026-12-16T08:28:21Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Turistas portugueses no Brasil são o maior emissor europeu e aumentam 17,7% até novembro",
+   "url": "https://eco.sapo.pt/2026/12/16/turistas-portugueses-no-brasil-sao-o-maior-emissor-europeu-e-aumentam-177-ate-novembro/"
+  },
+  {
+   "date": "2026-12-16T08:17:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ceia de Natal cara, inflação dos ovos e a vida em Marte",
+   "url": "https://observador.pt/programas/momentos-de-glria/ceia-de-natal-cara-inflacao-dos-ovos-e-a-vida-em-marte/"
+  },
+  {
+   "date": "2026-12-16T07:20:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "União Europeia chega a acordo sobre quotas de pesca para 2027",
+   "url": "https://eco.sapo.pt/2026/12/16/uniao-europeia-chega-a-acordo-sobre-quotas-de-pesca-para-2027/"
+  },
+  {
+   "date": "2026-12-16T07:15:15Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China e EUA acordam cooperação no setor dos semicondutores",
+   "url": "https://eco.sapo.pt/2026/12/16/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores/"
+  },
+  {
+   "date": "2026-12-16T07:00:36Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 16 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/16/o-dia-em-direto-nos-mercados-e-na-economia-16-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-16T06:53:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Defesa vai disparar dívida pública para os 100% até 2035",
+   "url": "https://observador.pt/programas/conferencia-de-imprensa/defesa-vai-fazer-disparar-divida-publica-para-os-100-ate-2035/"
+  },
+  {
    "date": "2026-12-16T06:00:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Mercado voltou a atrasar descida dos combustíveis em Novembro",
    "url": "https://www.publico.pt/2026/12/16/economia/noticia/mercado-voltou-atrasar-descida-combustiveis-novembro-2198412"
-  },
-  {
-   "date": "2026-12-16T05:02:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Zeinal Bava: um julgamento para refrescar a memória",
-   "url": "https://observador.pt/programas/a-hist-ria-do-dia/zeinal-bava-um-julgamento-para-refrescar-a-memoria/"
-  },
-  {
-   "date": "2026-12-16T04:15:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "4h. Glória. Carris investiga responsabilidades disciplinares",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2489/"
-  },
-  {
-   "date": "2026-12-16T02:16:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2h. Luz e gás mais caros em 2027 no mercado regulado",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2499/"
-  },
-  {
-   "date": "2026-12-16T00:26:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vamos então falar de reformas",
-   "url": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/"
-  },
-  {
-   "date": "2026-12-16T00:07:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Imposto sob consulta",
-   "url": "https://observador.pt/opiniao/imposto-sob-consulta/"
-  },
-  {
-   "date": "2026-12-16T00:02:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas legisla, a economia paga",
-   "url": "https://observador.pt/opiniao/bruxelas-legisla-a-economia-paga/"
-  },
-  {
-   "date": "2026-12-15T23:32:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump diz que Zelensky deve ir a eleições. Líder ucraniano admite abandonar cargo",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/trump-diz-que-zelensky-deve-ir-a-eleicoes-lider-ucraniano-admite-abandonar-cargo"
-  },
-  {
-   "date": "2026-12-15T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Uma estratégia de valor",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/uma-estrategia-de-valor"
-  },
-  {
-   "date": "2026-12-15T22:58:18Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PM prevê \"golear\" previsões económicas dos \"velhos do Restelo\" e defende equilíbrio nas políticas",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pm-preve-golear-previsoes-economicas-dos-velhos-do-restelo-e-defende-equilibrio-nas-politicas"
-  },
-  {
-   "date": "2026-12-15T22:16:41Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "F de Falsidade",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/edson-athayde/detalhe/f-de-falsidade"
-  },
-  {
-   "date": "2026-12-15T22:14:35Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nvidia já caiu 50% face ao máximo recorde. Perda de valor é de quase 3 biliões",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/nvidia-ja-caiu-50-face-ao-maximo-recorde-perda-de-valor-e-de-quase-3-bilioes"
   },
   {
    "date": "2026-12-15T22:13:11Z",
@@ -105,22 +185,6 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/gas-natural-aumento-adicional-cerca-2-janeiro-mercado-regulado-2198454"
   },
   {
-   "date": "2026-12-15T21:57:40Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dow Jones apaga todos os ganhos do ano. Nvidia arrasta Wall Street",
-   "url": "https://eco.sapo.pt/2026/12/15/dow-jones-apaga-todos-os-ganhos-do-ano-nvidia-arrasta-wall-street/"
-  },
-  {
-   "date": "2026-12-15T21:52:13Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "G20: Declaração final não menciona diretamente guerras na Ucrânia e Irão",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/g20-declaracao-final-nao-menciona-diretamente-guerras-na-ucrania-e-irao"
-  },
-  {
    "date": "2026-12-15T21:49:32Z",
    "source": "Público",
    "kind": "press",
@@ -129,36 +193,12 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/dispersao-turistas-pais-desafio-vencer-2198451"
   },
   {
-   "date": "2026-12-15T21:10:30Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Declaração do G20 sem menção explícitas à guerra na Ucrânia e Irão. Brasil recusa assinar",
-   "url": "https://eco.sapo.pt/2026/12/15/declaracao-do-g20-sem-mencao-explicitas-a-guerra-na-ucrania-e-irao-brasil-recusa-assinar/"
-  },
-  {
    "date": "2026-12-15T20:53:31Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Governo apresenta alterações ao jogo online no início de 2027",
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/governo-apresenta-alteracoes-jogo-online-inicio-2027-2198445"
-  },
-  {
-   "date": "2026-12-15T20:50:33Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CIM Alentejo Central quer grande área empresarial na zona dos mármores e Alqueva",
-   "url": "https://eco.sapo.pt/2026/12/15/cim-alentejo-central-quer-grande-area-empresarial-na-zona-dos-marmores-e-alqueva/"
-  },
-  {
-   "date": "2026-12-15T20:06:41Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desafio é “reduzir a sazonalidade”, diz ministro da Economia. Mas rejeita que haja turismo a mais",
-   "url": "https://eco.sapo.pt/2026/12/15/desafio-e-reduzir-a-saturacao-diz-ministro-da-economia-mas-rejeita-que-haja-turismo-a-mais/"
   },
   {
    "date": "2026-12-15T19:17:38Z",
@@ -177,14 +217,6 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/comissao-europeia-trava-despedimentos-trabalhadores-sancoes-disciplinares-algoritmos-2198400"
   },
   {
-   "date": "2026-12-15T18:57:35Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Estratégia Turismo 2035 prevê 500 milhões para financiar empresas do setor",
-   "url": "https://eco.sapo.pt/2026/12/15/estrategia-turismo-2035-preve-500-milhoes-para-financiar-empresas-do-setor/"
-  },
-  {
    "date": "2026-12-15T17:00:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -199,14 +231,6 @@
    "lang": "en",
    "title": "Inflation in Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
-  },
-  {
-   "date": "2026-12-15T15:14:54Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Coletivo têxtil ‘ocupa’ sete países para vender moda e fábricas portuguesas",
-   "url": "https://eco.sapo.pt/2026/12/15/coletivo-textil-ocupa-sete-paises-para-vender-moda-e-fabricas-portuguesas/"
   },
   {
    "date": "2026-12-15T13:12:14Z",
@@ -245,16 +269,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -269,8 +293,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -309,8 +333,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de Negócios nos Serviços cresceu 6,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288816&DESTAQUESmodo=2&xlang=pt"
+   "title": "Rendimento da atividade agrícola deverá aumentar 0,8% em 2026",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295368&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-11T11:00:00Z",
@@ -359,14 +383,6 @@
    "lang": "en",
    "title": "See the GDP (expenditure approach) for the third quarter of 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
-  },
-  {
-   "date": "2026-12-03T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial producer prices up by 1.7% in both the euro area and the EU",
-   "url": "https://ec.europa.eu/eurostat/product?code=4-03122026-ap"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -431,14 +447,6 @@
    "lang": "en",
    "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
-  },
-  {
-   "date": "2026-12-02T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Euro area unemployment at 6.6%",
-   "url": "https://ec.europa.eu/eurostat/product?code=3-02122026-ap"
   }
  ],
  "errors": []
