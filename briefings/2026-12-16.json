@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T12:08:47+00:00",
+ "lead": {
+  "pt": {
+   "head": "CFP prevê que a dívida pública volte a subir a partir de 2034",
+   "dek": "O Conselho das Finanças Públicas projecta que a dívida, de 88,2% do PIB no 3.º trimestre, desça até 2033 e volte depois a subir, com os juros e o envelhecimento."
+  },
+  "en": {
+   "head": "Public finance council sees debt rising again from 2034",
+   "dek": "The Conselho das Finanças Públicas projects that debt, at 88.2% of GDP in the third quarter, falls until 2033 and then rises again, driven by interest and ageing."
+  },
+  "series": [
+   "gg_debt_gdp"
+  ]
+ },
+ "topics": [
+  {
+   "id": "cfp-debt-sustainability",
+   "title": {
+    "pt": "CFP: a descida da dívida pública não é duradoura",
+    "en": "Public finance council: the fall in debt will not last"
+   },
+   "body": {
+    "pt": "O Conselho das Finanças Públicas publicou ontem o Relatório de Sustentabilidade das Finanças Públicas de 2026. No cenário de base, de políticas invariantes, o rácio da dívida desce de 89,2% do PIB em 2025 para 77,6% em 2033 e volta a subir para 85,1% em 2040. Segundo o CFP, a despesa com juros passa de 2% para 3,3% do PIB e o envelhecimento agrava o saldo primário entre 2030 e 2040. O cenário não inclui o aumento da despesa com defesa assumido perante a NATO.\n\nNos dados do painel, a dívida pública estava em 88,2% do PIB no 3.º trimestre de 2026. O CFP pede ao Governo que actue cedo para estabilizar a trajectória.",
+    "en": "The Conselho das Finanças Públicas published its 2026 Public Finance Sustainability Report yesterday. In its baseline, with unchanged policies, the debt ratio falls from 89.2% of GDP in 2025 to 77.6% in 2033 and rises again to 85.1% in 2040. According to the council, interest spending goes from 2% to 3.3% of GDP and ageing weighs on the primary balance between 2030 and 2040. The scenario leaves out the rise in defence spending Portugal has committed to within NATO.\n\nOn the dashboard's figures, public debt stood at 88.2% of GDP in the third quarter of 2026. The council urges the Government to act early to stabilise the path."
+   },
+   "series": [
+    "gg_debt_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "Conselho das Finanças Públicas",
+     "title": "Relatório de Sustentabilidade das Finanças Públicas 2026",
+     "url": "https://www.cfp.pt/pt/publicacoes/riscos-e-sustentabilidade/relatorio-de-sustentabilidade-das-financas-publicas-2026"
+    },
+    {
+     "publisher": "RTP",
+     "title": "Conselho das Finanças Públicas. Descida do peso da dívida no PIB não é duradoura",
+     "url": "https://www.rtp.pt/noticias/economia/conselho-das-financas-publicas-descida-do-peso-da-divida-no-pib-nao-e-duradoura_n1785590"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "CFP avisa que dívida volta a subir na próxima década e pede ao Governo para agir cedo",
+     "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/cfp-avisa-que-divida-volta-a-subir-na-proxima-decada-e-pede-ao-governo-para-agir-cedo"
+    }
+   ]
+  },
+  {
+   "id": "regulated-energy-tariffs-2027",
+   "title": {
+    "pt": "Electricidade regulada sobe 1,9% e gás cerca de 2% em Janeiro",
+    "en": "Regulated electricity to rise 1.9% and gas about 2% in January"
+   },
+   "body": {
+    "pt": "A ERSE aprovou as tarifas de electricidade para 2027. Segundo o Público, o preço no mercado regulado sobe 1,9% em Janeiro, acima dos 1,5% propostos em Outubro, e as tarifas de acesso às redes descem 18,6% em baixa tensão normal. No gás natural, a factura média no mercado regulado aumenta cerca de 2% a partir de 1 de Janeiro, depois da subida média de 6,4% em vigor desde 1 de Outubro. O jornal atribui os aumentos à instabilidade no Médio Oriente.\n\nNos dados do painel, os preços da energia no IPC subiam 14,3% em Novembro e o preço grossista da electricidade era hoje de 208,06 euros por MWh. Os clientes do mercado livre podem também ter aumentos.",
+    "en": "ERSE, the energy regulator, has approved electricity tariffs for 2027. According to Público, the regulated-market price rises 1.9% in January, above the 1.5% proposed in October, while network access tariffs fall 18.6% for standard low voltage. For natural gas, the average regulated household bill rises about 2% from 1 January, on top of the average 6.4% increase in force since 1 October. The paper attributes the increases to instability in the Middle East.\n\nOn the dashboard's figures, energy prices in the CPI were up 14.3% in November, and the wholesale electricity price stood at 208.06 euros per MWh today. Customers on the liberalised market may also face increases."
+   },
+   "series": [
+    "cpi_energy",
+    "power_price"
+   ],
+   "sources": [
+    {
+     "publisher": "ERSE",
+     "title": "ERSE aprova Tarifas e Preços para a Energia Elétrica em 2027",
+     "url": "https://www.erse.pt/comunicacao/comunicados/erse-aprova-tarifas-e-precos-para-a-energia-eletrica-em-2027/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Eletricidade subirá 1,9% e o gás terá aumento adicional de 2% a partir de Janeiro",
+     "url": "https://www.publico.pt/2026/12/15/economia/noticia/gas-natural-aumento-adicional-cerca-2-janeiro-mercado-regulado-2198454"
+    }
+   ]
+  }
+ ]
+}
