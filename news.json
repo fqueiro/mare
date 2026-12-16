@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-16T04:15:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "4h. Glória. Carris investiga responsabilidades disciplinares",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2489/"
+  },
+  {
+   "date": "2026-12-16T02:16:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2h. Luz e gás mais caros em 2027 no mercado regulado",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2499/"
+  },
+  {
+   "date": "2026-12-16T00:26:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vamos então falar de reformas",
+   "url": "https://observador.pt/opiniao/vamos-entao-falar-de-reformas/"
+  },
+  {
    "date": "2026-12-16T00:07:28Z",
    "source": "Observador",
    "kind": "press",
@@ -15,6 +39,14 @@
    "lang": "pt",
    "title": "Bruxelas legisla, a economia paga",
    "url": "https://observador.pt/opiniao/bruxelas-legisla-a-economia-paga/"
+  },
+  {
+   "date": "2026-12-15T23:32:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump diz que Zelensky deve ir a eleições. Líder ucraniano admite abandonar cargo",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/trump-diz-que-zelensky-deve-ir-a-eleicoes-lider-ucraniano-admite-abandonar-cargo"
   },
   {
    "date": "2026-12-15T23:00:00Z",
@@ -73,14 +105,6 @@
    "url": "https://eco.sapo.pt/2026/12/15/dow-jones-apaga-todos-os-ganhos-do-ano-nvidia-arrasta-wall-street/"
   },
   {
-   "date": "2026-12-15T21:55:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ERSE corta tarifas que Mobi.e aplica no carregamento",
-   "url": "https://observador.pt/2026/12/15/erse-forca-descida-nas-tarifas-que-a-mobi-e-aplica-a-comercializadores-e-operadores-de-postos-de-carregamento-eletrico/"
-  },
-  {
    "date": "2026-12-15T21:52:13Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -97,36 +121,12 @@
    "url": "https://www.publico.pt/2026/12/15/economia/noticia/dispersao-turistas-pais-desafio-vencer-2198451"
   },
   {
-   "date": "2026-12-15T21:40:47Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gás natural também vai ficar mais caro. Faturas sobem cerca de 2% em janeiro",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/gas-natural-tambem-vai-ficar-mais-caro-faturas-sobem-cerca-de-2-em-janeiro"
-  },
-  {
-   "date": "2026-12-15T21:14:35Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "21h. Ministro rejeita que haja turismo a mais em Portugal",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1846/"
-  },
-  {
    "date": "2026-12-15T21:10:30Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Declaração do G20 sem menção explícitas à guerra na Ucrânia e Irão. Brasil recusa assinar",
    "url": "https://eco.sapo.pt/2026/12/15/declaracao-do-g20-sem-mencao-explicitas-a-guerra-na-ucrania-e-irao-brasil-recusa-assinar/"
-  },
-  {
-   "date": "2026-12-15T21:04:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preço da luz trepa 1,9% em janeiro. Gás natural também sobe",
-   "url": "https://observador.pt/2026/12/15/precos-da-eletricidade-aumentam-19-em-janeiro/"
   },
   {
    "date": "2026-12-15T20:53:31Z",
