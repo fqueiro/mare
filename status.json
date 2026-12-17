@@ -15,9 +15,7 @@
   "changed_at": "2026-12-11T10:16:16Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "bev_share": {
   "changed_at": "2026-12-02T22:08:59Z",
@@ -29,9 +27,7 @@
   "changed_at": "2026-11-30T12:49:00Z",
   "last_period": "2026-09",
   "due": "2027-01-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "births_12m": {
   "changed_at": "2026-11-30T14:31:03Z",
@@ -221,9 +217,7 @@
   "changed_at": "2026-11-29T19:03:54Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "diesel": {
   "changed_at": "2026-12-16T16:05:42Z",
@@ -329,25 +323,19 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "emigration_all": {
   "changed_at": "2026-12-11T00:13:14Z",
   "last_period": "2025",
   "due": "2028-02-24",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "emigration_graduates": {
   "changed_at": "2026-12-11T00:13:16Z",
   "last_period": "2025",
   "due": "2028-02-24",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "employers_55": {
   "changed_at": "2026-12-11T00:12:06Z",
@@ -401,9 +389,7 @@
   "changed_at": "2026-11-30T00:15:47Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "firm_loan_rate": {
   "changed_at": "2026-12-02T09:27:43Z",
@@ -421,17 +407,13 @@
   "changed_at": "2026-11-29T19:03:56Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "foreign_born_tertiary": {
   "changed_at": "2026-11-29T16:39:31Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "gas_industry": {
   "changed_at": "2026-12-17T10:10:29Z",
@@ -537,9 +519,7 @@
   "changed_at": "2026-11-29T16:39:29Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "goods_exports": {
   "changed_at": "2026-12-11T23:49:15Z",
@@ -638,9 +618,7 @@
   "changed_at": "2026-11-29T16:39:33Z",
   "last_period": "2024",
   "due": "2027-12-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "investment_rate": {
   "changed_at": "2026-12-07T12:09:00Z",
@@ -664,9 +642,7 @@
   "changed_at": "2026-12-07T12:22:46Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T12:38:11Z"
+  "state": "ok"
  },
  "labour_slack": {
   "changed_at": "2026-12-11T00:08:13Z",
@@ -684,9 +660,7 @@
   "changed_at": "2026-11-30T12:35:57Z",
   "last_period": "2024",
   "due": "2027-06-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "loans_households": {
   "last_period": "2026-10",
@@ -714,9 +688,7 @@
   "changed_at": "2026-11-29T16:39:28Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "min_wage_median": {
   "last_period": "2026",
@@ -745,17 +717,13 @@
   "changed_at": "2026-11-30T12:35:59Z",
   "last_period": "2024",
   "due": "2027-03-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "native_born_tertiary": {
   "changed_at": "2026-12-11T00:13:11Z",
   "last_period": "2025",
   "due": "2027-10-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "neet": {
   "changed_at": "2026-12-11T00:12:00Z",
@@ -790,9 +758,7 @@
   "changed_at": "2026-11-29T16:39:27Z",
   "last_period": "2025",
   "due": "2027-11-26",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "oop_health": {
   "changed_at": "2026-11-30T12:34:26Z",
@@ -830,33 +796,25 @@
   "changed_at": "2026-11-30T12:35:55Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "pop_migration": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "pop_natural": {
   "changed_at": "2026-11-30T12:35:56Z",
   "last_period": "2025",
   "due": "2027-08-28",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "poverty_rate": {
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "power_price": {
   "changed_at": "2026-12-17T13:23:48Z",
@@ -945,9 +903,7 @@
   "changed_at": "2026-11-30T00:07:13Z",
   "last_period": "2026-Q3",
   "due": "2027-03-01",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "rent": {
   "last_period": "2026-Q2",
@@ -969,9 +925,7 @@
   "changed_at": "2026-11-29T19:03:53Z",
   "last_period": "2024",
   "due": "2027-07-04",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "savings_certificates": {
   "changed_at": "2026-11-30T00:15:06Z",
@@ -1129,16 +1083,12 @@
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",
   "last_period": "2025",
   "due": "2027-12-06",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-17T15:27:56Z"
+  "state": "ok"
  }
 }
