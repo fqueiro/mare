@@ -1,12 +1,108 @@
 {
  "items": [
   {
-   "date": "2026-12-17T13:37:00Z",
+   "date": "2026-12-17T15:27:01Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Lagarde explica nova subida dos juros. Acompanhe em direto aqui",
-   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/20261217-133714-lagarde-explica-nova-subida-dos-juros-acompanhe-em-direto-aqui"
+   "title": "Produção automóvel à porta dos 300 mil a um mês do fim do ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/producao-automovel-a-porta-dos-300-mil-a-um-mes-do-fim-do-ano"
+  },
+  {
+   "date": "2026-12-17T15:24:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em alta impulsionada pelo regresso do apetite por IA. Nvidia pula 7%",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
+  },
+  {
+   "date": "2026-12-17T15:11:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Juros e Inflação: os grandes desafios das seguradoras",
+   "url": "https://observador.pt/opiniao/juros-e-inflacao-os-grandes-desafios-das-seguradoras/"
+  },
+  {
+   "date": "2026-12-17T15:07:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Não posso insistir o suficiente na incerteza\". Lagarde deixa futuro dos juros em aberto",
+   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/nao-posso-insistir-o-suficiente-na-incerteza-lagarde-deixa-futuro-dos-juros-em-aberto"
+  },
+  {
+   "date": "2026-12-17T15:01:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas cancela 82 comboios até às 12h00",
+   "url": "https://observador.pt/2026/12/17/greve-dos-maquinistas-cancela-82-comboios-ate-as-12h00-com-maior-impacto-no-longo-curso/"
+  },
+  {
+   "date": "2026-12-17T15:00:02Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Estamos sob uma nuvem de incerteza\", diz Lagarde",
+   "url": "https://eco.sapo.pt/2026/12/17/estamos-sob-uma-nuvem-de-incerteza-diz-lagarde-reiterando-postura-ponderada-do-bce/"
+  },
+  {
+   "date": "2026-12-17T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tempestade Kristin expôs dependência entre redes essenciais",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/tempestade-kristin-expos-dependencia-entre-redes-essenciais"
+  },
+  {
+   "date": "2026-12-17T14:50:30Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Morreu Judite Sousa, escritora e antiga jornalista",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/morreu-judite-sousa-escritora-e-antiga-jornalista"
+  },
+  {
+   "date": "2026-12-17T14:39:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Avaria marca regresso da alta velocidade em Espanha",
+   "url": "https://observador.pt/2026/12/17/regresso-da-alta-velocidade-entre-madrid-e-andaluzia-marcado-por-avaria-tecnica-no-primeiro-dia/"
+  },
+  {
+   "date": "2026-12-17T14:25:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Suíços mandam construir navio-hotel de luxo Saudade para norte-americanos no Douro",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/suicos-mandam-construir-navio-hotel-de-luxo-saudade-para-norte-americanos-no-douro"
+  },
+  {
+   "date": "2026-12-17T13:53:52Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve da CP: serviços mínimos garantidos só para sexta-feira, empresa vai recorrer",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-cp-servicos-minimos-garantidos-so-sextafeira-empresa-vai-recorrer-2198661"
+  },
+  {
+   "date": "2026-12-17T13:45:05Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lagarde explica aumento dos juros do BCE. Veja em direto",
+   "url": "https://eco.sapo.pt/2026/12/17/christine-lagarde-explica-aumento-dos-juros-do-bce-veja-em-direto/"
+  },
+  {
+   "date": "2026-12-17T13:35:53Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCE volta a subir juros. Novos aumentos em aberto para 2027",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bce-volta-subir-juros-novos-aumentos-aberto-2027-2198656"
   },
   {
    "date": "2026-12-17T13:35:15Z",
@@ -15,38 +111,6 @@
    "lang": "pt",
    "title": "CP recorre da decisão sobre serviços mínimos da greve",
    "url": "https://observador.pt/2026/12/17/cp-vai-recorrer-de-servicos-minimos-por-defender-prolongamento-a-mais-dias-de-greve/"
-  },
-  {
-   "date": "2026-12-17T13:34:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"É embaraçoso\". Congressista democrata pede a Trump que deixe de adormecer na cimeira do G20",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/e-embaracoso-congressista-democrata-pede-a-trump-que-deixe-de-adormecer-na-cimeira-do-g20"
-  },
-  {
-   "date": "2026-12-17T13:32:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE mais pessimista espera inflação nos 3,1% este ano e no próximo",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-mais-pessimista-espera-inflacao-nos-3-1-este-ano-e-no-proximo"
-  },
-  {
-   "date": "2026-12-17T13:31:29Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"A Gronelândia agora é nossa\": Trump reivindica território no final da cimeira do G20",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-gronelandia-agora-e-nossa-trump-reivindica-territorio-no-final-da-cimeira-do-g20"
-  },
-  {
-   "date": "2026-12-17T13:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "As novas Orientações da UE sobre controlo de concentrações: uma nova dinâmica",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/as-novas-orientacoes-da-ue-sobre-controlo-de-concentracoes-uma-nova-dinamica"
   },
   {
    "date": "2026-12-17T13:26:35Z",
@@ -73,12 +137,12 @@
    "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/"
   },
   {
-   "date": "2026-12-17T13:15:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-17T13:14:09Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "BCE sobe taxas pela terceira vez. Juros passam para 2,75%",
-   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/bce-sobe-taxas-pela-terceira-vez-juros-passam-para-2-75"
+   "title": "13h. Um dos dois assaltantes a Novo Banco em Lisboa em fuga",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2537/"
   },
   {
    "date": "2026-12-17T12:58:52Z",
@@ -87,14 +151,6 @@
    "lang": "pt",
    "title": "Nível de vida baixou para 82% da média europeia em 2025, e a realidade \"provavelmente é pior\"",
    "url": "https://expresso.pt/economia/2026-12-17-nivel-de-vida-baixou-para-82-da-media-europeia-em-2025-e-a-realidade-provavelmente-e-pior-50361f01"
-  },
-  {
-   "date": "2026-12-17T12:26:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A CP ainda vive dos investimentos do século XIX? — Debate",
-   "url": "https://observador.pt/programas/contra-corrente/a-cp-ainda-vive-dos-investimentos-do-seculo-xix-debate/"
   },
   {
    "date": "2026-12-17T12:09:42Z",
@@ -113,22 +169,6 @@
    "url": "https://eco.sapo.pt/2026/12/17/volume-de-negocios-das-empresas-de-construcao-aumentou-135-para-43-mil-milhoes-em-2025/"
   },
   {
-   "date": "2026-12-17T11:42:48Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Riqueza por habitante cai para 82,2% da média da UE",
-   "url": "https://eco.sapo.pt/2026/12/17/pib-per-capita-portugues-cai-para-822-da-media-da-uniao-europeia-em-2025/"
-  },
-  {
-   "date": "2026-12-17T11:35:32Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Custos com salários sobem mais em Portugal que na UE",
-   "url": "https://eco.sapo.pt/2026/12/17/custos-das-empresas-com-salarios-sobem-mais-em-portugal-que-na-ue/"
-  },
-  {
    "date": "2026-12-17T11:32:25Z",
    "source": "Público",
    "kind": "press",
@@ -137,12 +177,12 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/ryanair-perde-novo-recurso-ajudas-estado-tap-2198639"
   },
   {
-   "date": "2026-12-17T11:13:28Z",
-   "source": "Observador",
-   "kind": "press",
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "11h. Greve dos maquinistas leva à suspensão de 28 comboios",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1360/"
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-17T11:00:00Z",
@@ -151,14 +191,6 @@
    "lang": "pt",
    "title": "Em 2025, o PIB cresceu em todas as regiões e a disparidade regional do PIB per capita diminuiu ligeiramente",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295438&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-17T11:00:00Z",
@@ -183,14 +215,6 @@
    "lang": "pt",
    "title": "Greve dos maquinistas cancela 82 comboios até às 12h com maior impacto no longo curso",
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-maquinistas-suprimiu-28-comboios-ate-8h-cp-2198626"
-  },
-  {
-   "date": "2026-12-17T10:07:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China e EUA aproximaram-se, mas persistem tensões comerciais",
-   "url": "https://observador.pt/2026/12/17/china-e-eua-reforcaram-relacoes-mas-persistem-desafios-comerciais/"
   },
   {
    "date": "2026-12-17T10:02:00Z",
@@ -233,14 +257,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
   },
   {
-   "date": "2026-12-17T09:53:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Comboios de longo curso da CP podem ser afetados esta quinta",
-   "url": "https://observador.pt/2026/12/17/comboios-de-longo-curso-da-cp-podem-ser-afetados-esta-quinta-feira-por-greve-dos-maquinistas-de-sexta-feira/"
-  },
-  {
    "date": "2026-12-17T09:52:42Z",
    "source": "Público",
    "kind": "press",
@@ -255,22 +271,6 @@
    "lang": "pt",
    "title": "Preço da cortiça cai quase 39% em três anos e preocupa produtores",
    "url": "https://expresso.pt/economia/2026-12-17-preco-da-cortica-cai-quase-39-em-tres-anos-e-preocupa-produtores-36178ad9"
-  },
-  {
-   "date": "2026-12-17T06:00:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Subida dos juros continua a ameaçar Portugal, mas vulnerabilidade tem diminuído",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/subida-juros-continua-ameacar-portugal-vulnerabilidade-diminuido-2198581"
-  },
-  {
-   "date": "2026-12-17T06:00:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP diz que bancos devem assumir perda fraudulenta no limite dos cartões de crédito",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bdp-bancos-assumir-perda-fraudulenta-limite-cartoes-credito-2198509"
   },
   {
    "date": "2026-12-16T21:53:59Z",
