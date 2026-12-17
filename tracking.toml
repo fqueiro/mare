@@ -254,7 +254,7 @@ say = { pt = "o indicador diário de actividade económica", en = "the daily eco
 # bportugal.pt refuses GitHub's servers (Cloudflare), so the owner's machine fetches this
 # one, in the daily briefing task.
 explain = { pt = "Indicador do Banco de Portugal construído com dados diários, como pagamentos com cartões, consumo de electricidade e gás e tráfego de pesados nas auto-estradas, na escala do crescimento homólogo do PIB, em %. Cada valor é uma média móvel centrada de 7 dias. Mostra viragens em poucos dias, antes das estatísticas oficiais, mas oscila muito e é revisto.", en = "A Banco de Portugal indicator built from daily data, such as card payments, electricity and gas use and heavy-vehicle traffic on motorways, scaled to read like GDP growth on a year earlier, in %. Each value is a centred 7-day average. It shows turning points within days, before official statistics, but it is noisy and past days are revised." }
-fetch = { source = "dei", file = "documents/2026-10/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)", runner = "local" }
+fetch = { source = "dei", file = "documents/2026-12/dei_e.xlsx", sheet = "EN", column = "DEI (weekly moving average)", runner = "local" }
 
 [[series]]
 id = "climate"
