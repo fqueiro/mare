@@ -1,28 +1,100 @@
 {
  "items": [
   {
-   "date": "2026-12-17T12:27:24Z",
+   "date": "2026-12-17T13:37:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Presidente reage a abono de família extra: \"Todos os apoios são positivos\"",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/presidente-reage-a-abono-de-familia-extra-todos-os-apoios-sao-positivos"
+   "title": "Lagarde explica nova subida dos juros. Acompanhe em direto aqui",
+   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/20261217-133714-lagarde-explica-nova-subida-dos-juros-acompanhe-em-direto-aqui"
   },
   {
-   "date": "2026-12-17T12:21:22Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-17T13:35:15Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Trabalhadores da higiene urbana de Lisboa marcam greve para o final do ano",
-   "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/trabalhadores-da-higiene-urbana-de-lisboa-marcam-greve-para-o-final-do-ano"
+   "title": "CP recorre da decisão sobre serviços mínimos da greve",
+   "url": "https://observador.pt/2026/12/17/cp-vai-recorrer-de-servicos-minimos-por-defender-prolongamento-a-mais-dias-de-greve/"
   },
   {
-   "date": "2026-12-17T12:19:11Z",
+   "date": "2026-12-17T13:34:36Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Seguro diz que Orçamento do Estado está a ser avaliado por juristas e economistas da Casa Civil",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/seguro-diz-que-orcamento-do-estado-esta-a-ser-avaliado-por-juristas-e-economistas-da-casa-civil"
+   "title": "\"É embaraçoso\". Congressista democrata pede a Trump que deixe de adormecer na cimeira do G20",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/e-embaracoso-congressista-democrata-pede-a-trump-que-deixe-de-adormecer-na-cimeira-do-g20"
+  },
+  {
+   "date": "2026-12-17T13:32:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCE mais pessimista espera inflação nos 3,1% este ano e no próximo",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-mais-pessimista-espera-inflacao-nos-3-1-este-ano-e-no-proximo"
+  },
+  {
+   "date": "2026-12-17T13:31:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"A Gronelândia agora é nossa\": Trump reivindica território no final da cimeira do G20",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-gronelandia-agora-e-nossa-trump-reivindica-territorio-no-final-da-cimeira-do-g20"
+  },
+  {
+   "date": "2026-12-17T13:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "As novas Orientações da UE sobre controlo de concentrações: uma nova dinâmica",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/as-novas-orientacoes-da-ue-sobre-controlo-de-concentracoes-uma-nova-dinamica"
+  },
+  {
+   "date": "2026-12-17T13:26:35Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nova ferramenta apoia empresas na transparência salarial",
+   "url": "https://eco.sapo.pt/2026/12/17/dower-lanca-ferramenta-de-ia-para-ajudar-empresas-a-preparar-transparencia-salarial/"
+  },
+  {
+   "date": "2026-12-17T13:24:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação da zona euro e da UE abranda para 3,7% em novembro",
+   "url": "https://observador.pt/2026/12/17/inflacao-da-zona-euro-e-da-ue-abranda-para-37-em-novembro/"
+  },
+  {
+   "date": "2026-12-17T13:15:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCE volta a subir juros para travar inflação",
+   "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/"
+  },
+  {
+   "date": "2026-12-17T13:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BCE sobe taxas pela terceira vez. Juros passam para 2,75%",
+   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/bce-sobe-taxas-pela-terceira-vez-juros-passam-para-2-75"
+  },
+  {
+   "date": "2026-12-17T12:58:52Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nível de vida baixou para 82% da média europeia em 2025, e a realidade \"provavelmente é pior\"",
+   "url": "https://expresso.pt/economia/2026-12-17-nivel-de-vida-baixou-para-82-da-media-europeia-em-2025-e-a-realidade-provavelmente-e-pior-50361f01"
+  },
+  {
+   "date": "2026-12-17T12:26:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A CP ainda vive dos investimentos do século XIX? — Debate",
+   "url": "https://observador.pt/programas/contra-corrente/a-cp-ainda-vive-dos-investimentos-do-seculo-xix-debate/"
   },
   {
    "date": "2026-12-17T12:09:42Z",
@@ -31,30 +103,6 @@
    "lang": "pt",
    "title": "Banco de Inglaterra surpreende e deixa juros inalterados",
    "url": "https://eco.sapo.pt/2026/12/17/banco-de-inglaterra-surpreende-e-deixa-juros-inalterados/"
-  },
-  {
-   "date": "2026-12-17T12:08:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco assaltado no centro de Lisboa com reféns",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-assaltado-no-centro-de-lisboa-com-refens"
-  },
-  {
-   "date": "2026-12-17T12:00:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo contra uso exclusivo de aguardente do Douro aprovado no parlamento",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-contra-uso-exclusivo-de-aguardente-do-douro-aprovado-no-parlamento"
-  },
-  {
-   "date": "2026-12-17T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Luís Roquette Geraldes: \"Investidores nacionais têm hoje capacidade para liderar rondas\"",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/luis-roquette-geraldes-investidores-nacionais-tem-hoje-capacidade-para-liderar-rondas"
   },
   {
    "date": "2026-12-17T11:52:45Z",
@@ -79,6 +127,14 @@
    "lang": "pt",
    "title": "Custos com salários sobem mais em Portugal que na UE",
    "url": "https://eco.sapo.pt/2026/12/17/custos-das-empresas-com-salarios-sobem-mais-em-portugal-que-na-ue/"
+  },
+  {
+   "date": "2026-12-17T11:32:25Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ryanair perde novo recurso contra as ajudas de Estado à TAP",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/ryanair-perde-novo-recurso-ajudas-estado-tap-2198639"
   },
   {
    "date": "2026-12-17T11:13:28Z",
@@ -121,27 +177,11 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-17T10:56:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Famílias portuguesas estão mais perto do nível de vida da UE",
-   "url": "https://eco.sapo.pt/2026/12/17/familias-recuperam-nivel-de-vida-de-2010-face-a-europa-mas-ainda-vivem-12-abaixo-da-media-europeia/"
-  },
-  {
-   "date": "2026-12-17T10:38:23Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Primeiro-ministro britânico apresenta plano a 10 anos",
-   "url": "https://eco.sapo.pt/2026/12/17/da-nacionalizacao-da-rede-autocarros-a-habitacao-social-o-plano-a-10-anos-do-primeiro-ministro-britanico/"
-  },
-  {
    "date": "2026-12-17T10:29:45Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos maquinistas suprimiu 28 comboios até às 8h, diz CP",
+   "title": "Greve dos maquinistas cancela 82 comboios até às 12h com maior impacto no longo curso",
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-maquinistas-suprimiu-28-comboios-ate-8h-cp-2198626"
   },
   {
@@ -209,44 +249,12 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/senado-eua-aprova-proibicao-importacao-venda-veiculos-chineses-ate-2042-2198620"
   },
   {
-   "date": "2026-12-17T09:37:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vai um Orçamento a acelerar de mota enquanto o comboio para?",
-   "url": "https://observador.pt/programas/momentos-de-glria/vai-um-orcamento-a-acelerar-de-mota-enquanto-o-comboio-para/"
-  },
-  {
-   "date": "2026-12-17T09:25:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A viagem de comboio a Beja serviu para desmascarar a CP?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/a-viagem-de-comboio-a-beja-serviu-para-desmascarar-a-cp/"
-  },
-  {
-   "date": "2026-12-17T08:38:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A CP ficou muito mal na fotografia. Mas Seguro também",
-   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/a-cp-ficou-muito-mal-na-fotografia-mas-seguro-tambem/"
-  },
-  {
    "date": "2026-12-17T07:00:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Preço da cortiça cai quase 39% em três anos e preocupa produtores",
    "url": "https://expresso.pt/economia/2026-12-17-preco-da-cortica-cai-quase-39-em-tres-anos-e-preocupa-produtores-36178ad9"
-  },
-  {
-   "date": "2026-12-17T06:00:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP diz que bancos devem assumir perda fraudulenta no limite dos cartões de crédito",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bdp-bancos-assumir-perda-fraudulenta-limite-cartoes-credito-2198509"
   },
   {
    "date": "2026-12-17T06:00:00Z",
@@ -261,8 +269,8 @@
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Fraudes digitais: associações de defesa dos consumidores pedem devolução de dinheiro",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/fraudes-digitais-associacoes-defesa-consumidores-pedem-devolucao-dinheiro-2198507"
+   "title": "BdP diz que bancos devem assumir perda fraudulenta no limite dos cartões de crédito",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bdp-bancos-assumir-perda-fraudulenta-limite-cartoes-credito-2198509"
   },
   {
    "date": "2026-12-16T21:53:59Z",
