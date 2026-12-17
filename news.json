@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-17T18:17:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tejo Energia recupera 35 milhões que pagou de tarifa social",
+   "url": "https://observador.pt/2026/12/17/dona-da-antiga-central-a-carvao-do-pego-sera-compensada-por-custo-da-tarifa-social-consumidores-de-eletricidade-vao-devolver-346-milhoes/"
+  },
+  {
+   "date": "2026-12-17T18:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Europa pintada de verde pela primeira vez em seis sessões. Tecnológicas disparam 4%",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
+  },
+  {
+   "date": "2026-12-17T17:57:34Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Ser humano de enorme talento, determinação e coragem\": as reações à morte de Judite Sousa",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ser-humano-de-enorme-talento-determinacao-e-coragem-as-reacoes-a-morte-de-judite-sousa"
+  },
+  {
+   "date": "2026-12-17T17:35:49Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aeroportos nacionais não crescem em novembro afetados pela tempestade Charles",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/aeroportos-nacionais-nao-crescem-em-novembro-afetados-pela-tempestade-charles"
+  },
+  {
+   "date": "2026-12-17T17:31:10Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Anacom condiciona renovação do espetro a decisão do Governo",
+   "url": "https://eco.sapo.pt/2026/12/17/anacom-condiciona-renovacao-do-espetro-das-operadoras-a-decisao-do-governo-sobre-taxa/"
+  },
+  {
+   "date": "2026-12-17T17:18:50Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Agricultores pedem veto a mudança na Lei dos Baldios feita “nas costas dos compartes”",
+   "url": "https://www.publico.pt/2026/12/17/azul/noticia/agricultores-pedem-veto-mudanca-lei-baldios-costas-compartes-2198654"
+  },
+  {
    "date": "2026-12-17T17:02:50Z",
    "source": "Público",
    "kind": "press",
@@ -41,28 +89,12 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/planear-deslocacoes-festas-ha-greves-comboios-metros-avioes-2198688"
   },
   {
-   "date": "2026-12-17T16:29:03Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chinesa Superhisen torna-se acionista maioritária da dona dos \"Nenucos\" e das \"Barriguitas\"",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/chinesa-superhisen-torna-se-acionista-maioritaria-da-dona-dos-nenucos-e-das-barriguitas"
-  },
-  {
    "date": "2026-12-17T16:24:10Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Passes Navegante sem aumentos em 2027 na área de Lisboa",
    "url": "https://observador.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/"
-  },
-  {
-   "date": "2026-12-17T16:24:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street em alta impulsionada pelo apetite por IA. Petróleo sobe com incerteza no Médio Oriente",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
   },
   {
    "date": "2026-12-17T16:23:10Z",
@@ -97,14 +129,6 @@
    "url": "https://eco.sapo.pt/2026/12/17/producao-automovel-em-portugal-recua-82-ate-novembro/"
   },
   {
-   "date": "2026-12-17T15:58:54Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Secretário do Comércio dos EUA espera que Alice Huang seja acusada \"muito em breve\"",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/secretario-do-comercio-dos-eua-espera-que-alice-huang-seja-acusada-muito-em-breve"
-  },
-  {
    "date": "2026-12-17T15:11:32Z",
    "source": "Observador",
    "kind": "press",
@@ -127,14 +151,6 @@
    "lang": "pt",
    "title": "\"Estamos sob uma nuvem de incerteza\", diz Lagarde",
    "url": "https://eco.sapo.pt/2026/12/17/estamos-sob-uma-nuvem-de-incerteza-diz-lagarde-reiterando-postura-ponderada-do-bce/"
-  },
-  {
-   "date": "2026-12-17T14:39:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avaria marca regresso da alta velocidade em Espanha",
-   "url": "https://observador.pt/2026/12/17/regresso-da-alta-velocidade-entre-madrid-e-andaluzia-marcado-por-avaria-tecnica-no-primeiro-dia/"
   },
   {
    "date": "2026-12-17T13:53:52Z",
@@ -185,14 +201,6 @@
    "url": "https://expresso.pt/economia/2026-12-17-nivel-de-vida-baixou-para-82-da-media-europeia-em-2025-e-a-realidade-provavelmente-e-pior-50361f01"
   },
   {
-   "date": "2026-12-17T12:09:42Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco de Inglaterra surpreende e deixa juros inalterados",
-   "url": "https://eco.sapo.pt/2026/12/17/banco-de-inglaterra-surpreende-e-deixa-juros-inalterados/"
-  },
-  {
    "date": "2026-12-17T11:32:25Z",
    "source": "Público",
    "kind": "press",
@@ -231,14 +239,6 @@
    "lang": "en",
    "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-17T10:29:45Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas cancela 82 comboios até às 12h com maior impacto no longo curso",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-maquinistas-suprimiu-28-comboios-ate-8h-cp-2198626"
   },
   {
    "date": "2026-12-17T10:00:00Z",
