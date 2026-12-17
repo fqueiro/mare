@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-16T12:06:14+00:00",
+ "checked_at": "2026-12-17T12:09:55+00:00",
  "items": [
+  {
+   "date": "2026-12-17T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal e Banco de Espanha lançam portal para facilitar a transição do setor financeiro para a criptografia pós-quântica",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-banco-de-espanha-lancam-portal-para-facilitar-transicao-do-setor"
+  },
   {
    "date": "2026-12-16T12:00:00Z",
    "source": "Banco de Portugal",
@@ -56,14 +64,6 @@
    "lang": "pt",
    "title": "Banco de Portugal promove primeira reunião da Plataforma de Acompanhamento da Fraude Digital",
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-promove-primeira-reuniao-da-plataforma-de-acompanhamento-da-fraude"
-  },
-  {
-   "date": "2026-12-11T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal e APB disponibilizam guia de boas práticas sobre contas de condomínio",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-apb-disponibilizam-guia-de-boas-praticas-sobre-contas-de-condominio"
   },
   {
    "date": "2026-12-14T12:00:00Z",
