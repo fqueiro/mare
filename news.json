@@ -1,60 +1,212 @@
 {
  "items": [
   {
-   "date": "2026-12-17T03:17:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "3h. Quase três em cada dez alunos são vítimas de bullying",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2527/"
-  },
-  {
-   "date": "2026-12-17T00:53:12Z",
+   "date": "2026-12-17T10:15:11Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Dependência da China leva UE a preparar arsenal",
-   "url": "https://eco.sapo.pt/especiais/dependencia-comercial-da-china-leva-bruxelas-a-preparar-arsenal-para-retaliar/"
+   "title": "Inflação da Zona Euro cai para 3,7% em novembro",
+   "url": "https://eco.sapo.pt/2026/12/17/inflacao-da-zona-euro-cai-para-37-em-novembro/"
   },
   {
-   "date": "2026-12-17T00:50:18Z",
+   "date": "2026-12-17T10:11:28Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rede Expressos e Alsa juntam-se para lançar operação em França",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/rede-expressos-e-alsa-juntam-se-para-lancar-operacao-em-franca"
+  },
+  {
+   "date": "2026-12-17T10:07:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China e EUA aproximaram-se, mas persistem tensões comerciais",
+   "url": "https://observador.pt/2026/12/17/china-e-eua-reforcaram-relacoes-mas-persistem-desafios-comerciais/"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O Produto Interno Bruto per capita, expresso em paridades de poder de compra, foi 82,2% da média da União Europeia em 2025, inferior em 0,7 pontos percentuais a 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297958&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The per capita Gross Domestic Product (GDP-pc) volume index, expressed in purchasing power parities, represented 82.2% of the EU average in 2025, 0.7 percentage points lower than in 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770628946&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Annual increase in labour costs at 3.5% in euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=3-17122026-bp"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "Eurostat",
+   "kind": "official",
+   "lang": "en",
+   "title": "Annual inflation down to 3.7% in the euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UTAO: análise à CGA deve ter em conta anos sem descontos do Estado",
+   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/utao-analise-a-cga-deve-ter-em-conta-anos-sem-descontos-do-estado"
+  },
+  {
+   "date": "2026-12-17T09:53:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Comboios de longo curso da CP podem ser afetados esta quinta",
+   "url": "https://observador.pt/2026/12/17/comboios-de-longo-curso-da-cp-podem-ser-afetados-esta-quinta-feira-por-greve-dos-maquinistas-de-sexta-feira/"
+  },
+  {
+   "date": "2026-12-17T09:37:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vai um Orçamento a acelerar de mota enquanto o comboio para?",
+   "url": "https://observador.pt/programas/momentos-de-glria/vai-um-orcamento-a-acelerar-de-mota-enquanto-o-comboio-para/"
+  },
+  {
+   "date": "2026-12-17T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE reforça “arsenal” comercial para travar dependência da China",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/ue-reforca-arsenal-comercial-para-travar-dependencia-da-china"
+  },
+  {
+   "date": "2026-12-17T09:25:42Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A viagem de comboio a Beja serviu para desmascarar a CP?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/a-viagem-de-comboio-a-beja-serviu-para-desmascarar-a-cp/"
+  },
+  {
+   "date": "2026-12-17T09:19:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Apetite pela IA impulsiona Europa. Euro e libra valorizam em dia de decisão sobre taxas de juro",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
+  },
+  {
+   "date": "2026-12-17T09:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fácil de atacar, difícil de cumprir",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/pedro-brinca/detalhe/facil-de-atacar-dificil-de-cumprir"
+  },
+  {
+   "date": "2026-12-17T09:06:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PSP detém 17 pessoas em edifício ocupado pelo movimento \"Okupar Abril\" em Lisboa",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/17-detidos-em-operacao-da-psp-em-edificio-ocupado-pelo-movimento-okupar-abril-em-lisboa"
+  },
+  {
+   "date": "2026-12-17T09:02:53Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Quanto rende e quanto custa a Portugal o jogo online",
-   "url": "https://eco.sapo.pt/especiais/quanto-rende-e-quanto-custa-a-portugal-a-industria-do-jogo-online/"
+   "title": "\"Existe agora uma margem maior para o investimento público recuperar\"",
+   "url": "https://eco.sapo.pt/entrevista/existe-agora-uma-margem-maior-para-o-investimento-publico-recuperar/"
   },
   {
-   "date": "2026-12-17T00:47:20Z",
+   "date": "2026-12-17T09:01:28Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Lagarde ruma ao fim da \"viagem\" com 3.ª subida nos juros",
-   "url": "https://eco.sapo.pt/especiais/lagarde-ruma-ao-fim-da-viagem-no-bce-com-terceira-subida-nos-juros-e-passa-volante-a-de-cos-para-fechar-ciclo/"
+   "title": "\"Tudo o que seja feito para ajudar a concentração de empresas, é bem-vindo\"",
+   "url": "https://eco.sapo.pt/entrevista/tudo-o-que-seja-feito-para-ajudar-a-concentracao-de-empresas-e-bem-vindo/"
   },
   {
-   "date": "2026-12-17T00:08:58Z",
+   "date": "2026-12-17T09:00:20Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresas nacionais esperam investir mais do que média da UE",
+   "url": "https://eco.sapo.pt/2026/12/17/empresas-portuguesas-antecipam-aumentar-investimento-acima-da-media-europeia/"
+  },
+  {
+   "date": "2026-12-17T08:38:24Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "O país que queremos e a política que temos (1)",
-   "url": "https://observador.pt/opiniao/o-pais-que-queremos-e-a-politica-que-temos-1/"
+   "title": "A CP ficou muito mal na fotografia. Mas Seguro também",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/a-cp-ficou-muito-mal-na-fotografia-mas-seguro-tambem/"
   },
   {
-   "date": "2026-12-16T23:53:35Z",
+   "date": "2026-12-17T08:33:51Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Movimento diz que Seguro teve \"sortes\" na viagem a Beja",
-   "url": "https://observador.pt/2026/12/16/movimento-civico-diz-que-presidente-da-republica-teve-muitas-sortes-na-viagem-de-comboio-a-beja/"
+   "title": "Senhor Presidente, experimente também os suburbanos da CP",
+   "url": "https://observador.pt/programas/contra-corrente/senhor-presidente-experimente-tambem-os-suburbanos-da-cp/"
   },
   {
-   "date": "2026-12-16T23:43:39Z",
-   "source": "Observador",
+   "date": "2026-12-17T07:12:51Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Hernández de Cos aprovado como presidente do BCE",
-   "url": "https://observador.pt/2026/12/16/pablo-hernandez-de-cos-aprovado-pelo-conselho-europeu-como-proximo-presidente-do-bce-a-partir-de-fevereiro-de-2027/"
+   "title": "O dia em direto nos mercados e na economia – 17 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/17/o-dia-em-direto-nos-mercados-e-na-economia-17-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-17T07:08:41Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carga fiscal e contributiva perto de máximos",
+   "url": "https://eco.sapo.pt/especiais/carga-fiscal-e-contributiva-perto-de-maximos-das-reducoes-anunciadas-aos-aumentos-mal-explicados/"
+  },
+  {
+   "date": "2026-12-17T07:00:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço da cortiça cai quase 39% em três anos e preocupa produtores",
+   "url": "https://expresso.pt/economia/2026-12-17-preco-da-cortica-cai-quase-39-em-tres-anos-e-preocupa-produtores-36178ad9"
+  },
+  {
+   "date": "2026-12-17T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Subida dos juros continua a ameaçar Portugal, mas vulnerabilidade tem diminuído",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/subida-juros-continua-ameacar-portugal-vulnerabilidade-diminuido-2198581"
+  },
+  {
+   "date": "2026-12-17T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BdP diz que bancos devem assumir perda fraudulenta no limite dos cartões de crédito",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bdp-bancos-assumir-perda-fraudulenta-limite-cartoes-credito-2198509"
+  },
+  {
+   "date": "2026-12-17T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fraudes digitais: associações de defesa dos consumidores pedem devolução de dinheiro",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/fraudes-digitais-associacoes-defesa-consumidores-pedem-devolucao-dinheiro-2198507"
   },
   {
    "date": "2026-12-16T21:53:59Z",
@@ -81,22 +233,6 @@
    "url": "https://www.publico.pt/2026/12/16/economia/noticia/rtp-sic-tvi-propoem-desligar-tdt-fases-2028-2031-2198588"
   },
   {
-   "date": "2026-12-16T20:07:37Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE e Índia assinam \"maior acordo comercial de todos\"",
-   "url": "https://eco.sapo.pt/2026/12/16/uniao-europeia-e-india-assinam-maior-acordo-comercial-de-todos-que-reduz-maioria-das-tarifas/"
-  },
-  {
-   "date": "2026-12-16T19:49:35Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco polaco do BCP obrigado a 'almofada' de cibersegurança",
-   "url": "https://eco.sapo.pt/2026/12/16/polonia-sobe-limite-aos-dividendos-da-banca-mas-impoe-almofada-para-ciberseguranca-banco-do-bcp-cai-mais-de-7/"
-  },
-  {
    "date": "2026-12-16T18:46:31Z",
    "source": "Público",
    "kind": "press",
@@ -113,44 +249,12 @@
    "url": "https://www.publico.pt/2026/12/16/economia/noticia/vai-haver-total-integracao-alta-velocidade-rede-ferroviaria-nacional-2198571"
   },
   {
-   "date": "2026-12-16T18:06:14Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nos primeiros seis meses, registaram-se 14 acidentes diários com veículos sem seguro obrigatório",
-   "url": "https://www.publico.pt/2026/12/16/economia/noticia/seis-meses-registaramse-14-acidentes-diarios-veiculos-seguro-obrigatorio-2198561"
-  },
-  {
-   "date": "2026-12-16T17:05:04Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CP recorda desinvestimento na ferrovia após regresso de Seguro ao Alentejo",
-   "url": "https://www.publico.pt/2026/12/16/economia/noticia/cp-recorda-desinvestimento-ferrovia-apos-regresso-seguro-alentejo-2198550"
-  },
-  {
-   "date": "2026-12-16T16:32:54Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aprovados aumentos para a Função Pública e do salário mínimo",
-   "url": "https://eco.sapo.pt/2026/12/16/governo-da-luz-verde-a-aumentos-da-funcao-publica-e-do-salario-minimo-para-970-euros/"
-  },
-  {
    "date": "2026-12-16T16:18:53Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Se esta quinta-feira vir estatísticas a dizer que o nível de vida em Portugal melhorou, desconfie: os dados estão \"errados\"",
    "url": "https://expresso.pt/economia/2026-12-16-se-esta-quinta-feira-vir-estatisticas-a-dizer-que-o-nivel-de-vida-em-portugal-melhorou-desconfie-os-dados-estao-errados-c3d786cb"
-  },
-  {
-   "date": "2026-12-16T11:01:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fenómenos climáticos extremos podem quase triplicar perdas dos bancos portugueses",
-   "url": "https://www.publico.pt/2026/12/16/azul/noticia/exposicao-bancos-riscos-climaticos-limitada-nao-eventos-extremos-2198456"
   },
   {
    "date": "2026-12-16T11:00:00Z",
@@ -173,16 +277,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Industrial Production Prices increased by 10.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
+   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-16T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
+   "title": "Industrial Production Prices increased by 10.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-16T10:00:00Z",
@@ -253,16 +357,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -289,36 +385,12 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770603744&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "More medical appointments and surgeries in portuguese hospitals in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772070710&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-07T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
    "lang": "en",
    "title": "Services production up by 0.2% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-07122026-bp"
-  },
-  {
-   "date": "2026-12-07T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "GDP up by 0.4% and employment stable in the euro area",
-   "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
-  },
-  {
-   "date": "2026-12-04T10:00:00Z",
-   "source": "Eurostat",
-   "kind": "official",
-   "lang": "en",
-   "title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
-   "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap"
   },
   {
    "date": "2026-12-03T16:00:00Z",
@@ -401,12 +473,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
