@@ -2629,6 +2629,9 @@ say = { pt = "os pedidos de patente europeia", en = "European patent application
 explain = { pt = "Os pedidos de patente apresentados ao Instituto Europeu de Patentes por requerentes residentes em cada país, por milhão de habitantes, por ano. Mede invenções a que os requerentes atribuem valor comercial, porque um pedido europeu é caro. Uma única grande empresa ou universidade pode pesar muito no total de um país pequeno. A linha da área do euro soma os pedidos e a população dos países membros.", en = "Patent applications filed with the European Patent Office by applicants resident in each country, per million inhabitants, yearly. It measures inventions to which the applicants attach commercial value, since a European application is costly. A single large firm or university can weigh heavily in a small country's total. The euro-area line adds up the member countries' applications and population." }
 fetch = { source = "epo", ref = "EA" }
 
+# Eurostat's enterprise survey is coded to NACE Rev. 2.1 from 2026 (isoc_e_aits), where
+# finance is section L; its 2021-2025 values match the Rev. 2 table it replaced within
+# 0.05 points.
 [[series]]
 id = "ai_firms"
 section = "firms"
@@ -2644,7 +2647,7 @@ compare = true
 topics = ["inteligência artificial", "IA nas empresas", "artificial intelligence", "AI adoption"]
 say = { pt = "a parte das empresas que usam inteligência artificial", en = "the share of firms using artificial intelligence" }
 explain = { pt = "A percentagem das empresas com 10 ou mais pessoas que usam pelo menos uma tecnologia de inteligência artificial (análise de texto, reconhecimento de voz, geração de texto ou imagem, aprendizagem automática e outras), segundo o inquérito do Eurostat à utilização de tecnologias digitais pelas empresas. É uma medida recente e de resposta ao inquérito, mas compara a adopção entre países.", en = "The share of firms with 10 or more persons employed that use at least one artificial-intelligence technology (text mining, speech recognition, text or image generation, machine learning and others), from Eurostat's survey of digital technology use in enterprises. It is a recent, self-reported measure, but it compares adoption across countries." }
-fetch = { source = "eurostat", dataset = "isoc_eb_ai", filters = { size_emp = "GE10", nace_r2 = "C10-S951_X_K", indic_is = "E_AI_TANY", unit = "PC_ENT" } }
+fetch = { source = "eurostat", dataset = "isoc_e_aits", filters = { sizeclas = "GE10", nace_r2_1 = "C10-T951_X_L", ai_tech = "ANY", unit = "PC_ENT" } }
 
 [[series]]
 id = "firm_loan_rate"
