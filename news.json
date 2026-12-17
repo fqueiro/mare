@@ -33,14 +33,6 @@
    "url": "https://eco.sapo.pt/especiais/lagarde-ruma-ao-fim-da-viagem-no-bce-com-terceira-subida-nos-juros-e-passa-volante-a-de-cos-para-fechar-ciclo/"
   },
   {
-   "date": "2026-12-17T00:18:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Costa confiante que líderes europeus chegarão a acordo sobre orçamento da UE em janeiro",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/costa-confiante-que-lideres-europeus-chegarao-a-acordo-sobre-orcamento-da-ue-em-janeiro"
-  },
-  {
    "date": "2026-12-17T00:08:58Z",
    "source": "Observador",
    "kind": "press",
@@ -57,60 +49,12 @@
    "url": "https://observador.pt/2026/12/16/movimento-civico-diz-que-presidente-da-republica-teve-muitas-sortes-na-viagem-de-comboio-a-beja/"
   },
   {
-   "date": "2026-12-16T23:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Direitos audiovisuais: a cronologia feita pelo Benfica para explicar porque se sente lesado",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/direitos-audiovisuais-a-cronologia-feita-pelo-benfica-para-explicar-porque-se-sente-lesado"
-  },
-  {
    "date": "2026-12-16T23:43:39Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Hernández de Cos aprovado como presidente do BCE",
    "url": "https://observador.pt/2026/12/16/pablo-hernandez-de-cos-aprovado-pelo-conselho-europeu-como-proximo-presidente-do-bce-a-partir-de-fevereiro-de-2027/"
-  },
-  {
-   "date": "2026-12-16T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Concessão das Pousadas de Portugal acaba (mesmo) a 31 de dezembro",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/concessao-das-pousadas-de-portugal-acaba-mesmo-a-31-de-dezembro"
-  },
-  {
-   "date": "2026-12-16T23:20:34Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Le Pen perde recursos e arrisca condenação definitiva a dias das eleições",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/le-pen-perde-recursos-e-arrisca-condenacao-definitiva-a-dias-das-eleicoes"
-  },
-  {
-   "date": "2026-12-16T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Até onde deve ir uma discussão?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/ate-onde-deve-ir-uma-discussao"
-  },
-  {
-   "date": "2026-12-16T22:53:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Colisão entre camiões na A1 faz um morto",
-   "url": "https://observador.pt/2026/12/16/homem-de-46-anos-morre-em-colisao-entre-pesados-na-a1-na-azambuja/"
-  },
-  {
-   "date": "2026-12-16T22:38:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hernández de Cos confirmado como presidente do BCE na Cimeira Europeia",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/hernandez-de-cos-confirmado-como-presidente-do-bce-na-cimeira-europeia"
   },
   {
    "date": "2026-12-16T21:53:59Z",
@@ -309,16 +253,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produção na Construção cresceu 0,9%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -327,6 +263,14 @@
    "lang": "pt",
    "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -457,5 +401,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
