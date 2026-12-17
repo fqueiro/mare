@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T12:11:36+00:00",
+ "lead": {
+  "pt": {
+   "head": "Inflação harmonizada desce para 3,4% em Novembro",
+   "dek": "Segundo o Eurostat, a inflação harmonizada em Portugal desceu de 3,9% para 3,4% e a subjacente de 3,1% para 2,5%. O BCE reúne-se hoje para decidir as taxas de juro."
+  },
+  "en": {
+   "head": "Harmonised inflation falls to 3.4% in November",
+   "dek": "Eurostat says Portugal's harmonised inflation fell from 3.9% to 3.4% and core inflation from 3.1% to 2.5%. The ECB meets today to decide on interest rates."
+  },
+  "series": [
+   "hicp",
+   "core_hicp"
+  ]
+ },
+ "topics": [
+  {
+   "id": "hicp-november",
+   "title": {
+    "pt": "Inflação desce em Portugal e na zona euro antes da decisão do BCE",
+    "en": "Inflation eases in Portugal and the euro area ahead of the ECB decision"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, a inflação homóloga na zona euro desceu para 3,7% em Novembro, de 4,0% em Outubro, e a da energia abrandou para 17,9%. Em Portugal, a inflação harmonizada caiu para 3,4%, de 3,9%, abaixo da média da zona euro. A subjacente desceu para 2,5%, de 3,1%.\n\nA taxa de depósito do BCE está em 2,5%. O Público escreve que o BCE deverá voltar a subir os juros esta quinta-feira. Segundo o jornal, a economia portuguesa continua entre as mais expostas a essa subida, mas está menos vulnerável do que no passado porque a dívida tem descido. A estimativa rápida do INE para Dezembro sai a 30 de Dezembro.",
+    "en": "Eurostat says annual inflation in the euro area fell to 3.7% in November, from 4.0% in October, and energy inflation eased to 17.9%. In Portugal, harmonised inflation fell to 3.4%, from 3.9%, below the euro-area average. Core inflation fell to 2.5%, from 3.1%.\n\nThe ECB deposit rate stands at 2.5%. Público reports that the ECB is expected to raise rates again this Thursday. According to the paper, the Portuguese economy remains among the most exposed to a rise, but it is less vulnerable than in the past because debt has been falling. INE's flash estimate for December is due on 30 December."
+   },
+   "series": [
+    "hicp",
+    "core_hicp",
+    "ecb_dfr"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Annual inflation down to 3.7% in the euro area",
+     "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+    },
+    {
+     "publisher": "Público",
+     "title": "Subida dos juros continua a ameaçar Portugal, mas vulnerabilidade tem diminuído",
+     "url": "https://www.publico.pt/2026/12/17/economia/noticia/subida-juros-continua-ameacar-portugal-vulnerabilidade-diminuido-2198581"
+    }
+   ]
+  },
+  {
+   "id": "gdp-per-capita-pps",
+   "title": {
+    "pt": "PIB per capita cai para 82,2% da média europeia em 2025",
+    "en": "GDP per head falls to 82.2% of the EU average in 2025"
+   },
+   "body": {
+    "pt": "Segundo o INE, o PIB per capita em paridades de poder de compra foi 82,2% da média da União Europeia em 2025, 0,7 pontos percentuais abaixo de 2024, quando estava em 82,9%. Portugal manteve a 15.ª posição na zona euro e a 18.ª na União Europeia.\n\nO consumo individual efectivo per capita, que o INE considera mais próximo do bem-estar das famílias, subiu 0,9 p.p., para 87,6% da média. O país passou para a 12.ª posição na zona euro e a 14.ª na União. No painel, com dados do Eurostat, a produtividade por hora trabalhada ficou em 66,7% da média europeia em 2025.",
+    "en": "INE says GDP per head in purchasing power parities was 82.2% of the EU average in 2025, 0.7 percentage points lower than in 2024, when it stood at 82.9%. Portugal kept its 15th place in the euro area and 18th in the EU.\n\nActual individual consumption per head, which INE sees as closer to household well-being, rose by 0.9 p.p. to 87.6% of the average. Portugal moved up to 12th in the euro area and 14th in the EU. On the dashboard, with Eurostat data, labour productivity per hour worked stood at 66.7% of the EU average in 2025."
+   },
+   "series": [
+    "gdp_pps",
+    "productivity_hour"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "O Produto Interno Bruto per capita, expresso em paridades de poder de compra, foi 82,2% da média da União Europeia em 2025",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297958&DESTAQUESmodo=2&xlang=pt"
+    }
+   ]
+  },
+  {
+   "id": "labour-costs-q3",
+   "title": {
+    "pt": "Custo do trabalho sobe 5,3% em Portugal, acima da zona euro",
+    "en": "Labour costs rise 5.3% in Portugal, faster than in the euro area"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, o custo horário do trabalho em Portugal subiu 5,3% no terceiro trimestre face ao mesmo trimestre de 2025. Os salários e as componentes não salariais subiram ambos 5,3%. Na zona euro, o aumento foi de 3,5% e na União Europeia de 3,6%.\n\nNos dados do painel, o ganho médio real cresceu 1,5% em termos homólogos em Setembro, depois de 2,0% em Agosto. A taxa de desemprego subiu para 5,7% em Outubro, de 5,5% em Setembro. Os índices de emprego e remunerações no comércio de Novembro saem a 28 de Dezembro.",
+    "en": "Eurostat says hourly labour costs in Portugal rose by 5.3% in the third quarter compared with the same quarter of 2025. Wages and non-wage costs both rose by 5.3%. Labour costs rose by 3.5% in the euro area and 3.6% in the EU.\n\nOn the dashboard, real average earnings grew by 1.5% on a year earlier in September, after 2.0% in August. The unemployment rate rose to 5.7% in October, from 5.5% in September. INE's November indices of employment and pay in retail and wholesale trade are due on 28 December."
+   },
+   "series": [
+    "real_earnings",
+    "unemployment"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Annual increase in labour costs at 3.5% in euro area",
+     "url": "https://ec.europa.eu/eurostat/product?code=3-17122026-bp"
+    }
+   ]
+  },
+  {
+   "id": "eib-investment-survey",
+   "title": {
+    "pt": "Empresas portuguesas contam investir mais do que a média europeia",
+    "en": "Portuguese firms expect to invest more than the EU average"
+   },
+   "body": {
+    "pt": "Segundo o inquérito ao investimento do Banco Europeu de Investimento, citado pelo ECO, 88% das empresas portuguesas investiram no último exercício, contra 85% na União Europeia. O saldo das que esperam aumentar o investimento é de 18%, face a 8% na média europeia. A incerteza é apontada como obstáculo por 94% das empresas, contra 83% na União, e a falta de mão-de-obra qualificada por 88%.\n\nNas contas nacionais, o investimento cresceu 4,5% em termos homólogos no terceiro trimestre, depois de 7% no segundo. A taxa de investimento está em 21,9% do PIB. As contas por sector institucional do terceiro trimestre saem a 23 de Dezembro.",
+    "en": "According to the European Investment Bank's investment survey, as reported by ECO, 88% of Portuguese firms invested in the last financial year, against 85% in the EU. The net balance of firms expecting to raise investment is 18%, against 8% for the EU average. Uncertainty is cited as an obstacle by 94% of firms, against 83% in the EU, and the shortage of skilled labour by 88%.\n\nIn the national accounts, investment grew by 4.5% on a year earlier in the third quarter, after 7% in the second. The investment rate stands at 21.9% of GDP. Third-quarter accounts by institutional sector are due on 23 December."
+   },
+   "series": [
+    "investment_yoy",
+    "investment_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Empresas nacionais esperam investir mais do que média da UE",
+     "url": "https://eco.sapo.pt/2026/12/17/empresas-portuguesas-antecipam-aumentar-investimento-acima-da-media-europeia/"
+    }
+   ]
+  }
+ ]
+}
