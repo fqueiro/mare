@@ -46,7 +46,6 @@ function fail(where: string, msg: string): never {
 // rejected here, so the error names the file rather than the feed.
 const NOT_XML = /[^\t\n\r -퟿-�\u{10000}-\u{10FFFF}]/u;
 
-// str, obj, arr and perLang also check the analyses' meta.json (lib/analyses.ts).
 export function str(v: unknown, where: string, empty = false): string {
   if (typeof v !== "string") fail(where, "must be a string");
   if (!empty && !v.trim()) fail(where, "must not be empty");

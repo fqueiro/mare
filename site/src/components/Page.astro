@@ -2,7 +2,6 @@
 import Base from "../layouts/Base.astro";
 import Accounting from "./Accounting.astro";
 import EducationAge from "./EducationAge.astro";
-import { latestAnalysis } from "../lib/analyses";
 import { latestBriefing, load, readTOML, type Lang } from "../lib/data";
 import { SECTIONS } from "../lib/i18n";
 import Agenda from "./Agenda.astro";
@@ -25,7 +24,6 @@ const { lang } = Astro.props;
 const data = load();
 const built = new Date();
 const briefing = latestBriefing(built);
-const analysis = latestAnalysis(built);
 const hasOutlook = !!readTOML("reference/forecasts.toml");
 const present = SECTIONS.filter(
   (s) => data.series.some((x) => x.section === s && !x.hide) || (s === "outlook" && hasOutlook),
@@ -36,7 +34,7 @@ const present = SECTIONS.filter(
   <Masthead lang={lang} data={data} built={built} sections={present} />
   <Ticker lang={lang} />
   <main>
-    <Lead lang={lang} data={data} built={built} briefing={briefing} analysis={analysis} />
+    <Lead lang={lang} data={data} built={built} briefing={briefing} />
     <Tiles lang={lang} data={data} built={built} />
     <ComingUp lang={lang} built={built} />
     <Calcada id="c1" />
