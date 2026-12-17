@@ -87,9 +87,9 @@
   "state": "ok"
  },
  "coinc_activity": {
+  "changed_at": "2026-12-17T18:23:48Z",
   "last_period": "2026-11",
   "due": "2027-01-26",
-  "changed_at": "2026-12-17T18:23:48Z",
   "state": "ok"
  },
  "coinc_consumption": {
