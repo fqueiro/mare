@@ -1,20 +1,108 @@
 {
  "items": [
   {
-   "date": "2026-12-17T15:27:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-17T17:02:50Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Produção automóvel à porta dos 300 mil a um mês do fim do ano",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/producao-automovel-a-porta-dos-300-mil-a-um-mes-do-fim-do-ano"
+   "title": "Lagarde deixa ao sucessor um BCE ainda em luta com a inflação",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/lagarde-deixa-sucessor-bce-luta-inflacao-2198697"
   },
   {
-   "date": "2026-12-17T15:24:00Z",
+   "date": "2026-12-17T16:56:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Wall Street em alta impulsionada pelo regresso do apetite por IA. Nvidia pula 7%",
+   "title": "Lisboa segue otimismo europeu. Galp acelera mais de 3%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-otimismo-europeu-galp-acelera-mais-de-3"
+  },
+  {
+   "date": "2026-12-17T16:37:25Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Alemanha prepara emissão de dívida recorde de 596.000 milhões em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/alemanha-prepara-emissao-de-divida-recorde-de-596-000-milhoes-em-2027"
+  },
+  {
+   "date": "2026-12-17T16:33:43Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresário Luís Rego vende fabricante de detergentes Regoldi à belga Christeyns",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/empresario-luis-rego-vende-fabricante-de-detergentes-regoldi-a-belga-christeyns"
+  },
+  {
+   "date": "2026-12-17T16:30:49Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A planear deslocações para as festas? Há greves nos comboios, metros e aviões",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/planear-deslocacoes-festas-ha-greves-comboios-metros-avioes-2198688"
+  },
+  {
+   "date": "2026-12-17T16:29:03Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Chinesa Superhisen torna-se acionista maioritária da dona dos \"Nenucos\" e das \"Barriguitas\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/chinesa-superhisen-torna-se-acionista-maioritaria-da-dona-dos-nenucos-e-das-barriguitas"
+  },
+  {
+   "date": "2026-12-17T16:24:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Passes Navegante sem aumentos em 2027 na área de Lisboa",
+   "url": "https://observador.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/"
+  },
+  {
+   "date": "2026-12-17T16:24:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em alta impulsionada pelo apetite por IA. Petróleo sobe com incerteza no Médio Oriente",
    "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
+  },
+  {
+   "date": "2026-12-17T16:23:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Enfermeiros anunciam quinzena de greves no início de 2027",
+   "url": "https://observador.pt/2026/12/17/enfermeiros-preparam-quinzena-de-greves-para-janeiro-e-fevereiro-ministerio-empurrou-nos-para-uma-luta-longa/"
+  },
+  {
+   "date": "2026-12-17T16:18:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estudo. Portugueses são quem mais confia na União Europeia",
+   "url": "https://observador.pt/2026/12/17/portugueses-sao-quem-mais-confia-na-uniao-europeia-e-a-ve-como-um-lugar-de-estabilidade-diz-estudo/"
+  },
+  {
+   "date": "2026-12-17T16:00:44Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lagarde lamenta um BCE cada vez mais \"masculino\" e recomenda ao sucessor que \"durma o mais possível\" durante o Natal",
+   "url": "https://expresso.pt/economia/2026-12-17-lagarde-lamenta-um-bce-cada-vez-mais-masculino-e-recomenda-ao-sucessor-que-durma-o-mais-possivel-durante-o-natal-1001fedd"
+  },
+  {
+   "date": "2026-12-17T15:59:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Produção automóvel em Portugal recua 8,2% até novembro",
+   "url": "https://eco.sapo.pt/2026/12/17/producao-automovel-em-portugal-recua-82-ate-novembro/"
+  },
+  {
+   "date": "2026-12-17T15:58:54Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Secretário do Comércio dos EUA espera que Alice Huang seja acusada \"muito em breve\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/secretario-do-comercio-dos-eua-espera-que-alice-huang-seja-acusada-muito-em-breve"
   },
   {
    "date": "2026-12-17T15:11:32Z",
@@ -23,14 +111,6 @@
    "lang": "pt",
    "title": "Juros e Inflação: os grandes desafios das seguradoras",
    "url": "https://observador.pt/opiniao/juros-e-inflacao-os-grandes-desafios-das-seguradoras/"
-  },
-  {
-   "date": "2026-12-17T15:07:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Não posso insistir o suficiente na incerteza\". Lagarde deixa futuro dos juros em aberto",
-   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/nao-posso-insistir-o-suficiente-na-incerteza-lagarde-deixa-futuro-dos-juros-em-aberto"
   },
   {
    "date": "2026-12-17T15:01:44Z",
@@ -49,36 +129,12 @@
    "url": "https://eco.sapo.pt/2026/12/17/estamos-sob-uma-nuvem-de-incerteza-diz-lagarde-reiterando-postura-ponderada-do-bce/"
   },
   {
-   "date": "2026-12-17T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tempestade Kristin expôs dependência entre redes essenciais",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/tempestade-kristin-expos-dependencia-entre-redes-essenciais"
-  },
-  {
-   "date": "2026-12-17T14:50:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Morreu Judite Sousa, escritora e antiga jornalista",
-   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/morreu-judite-sousa-escritora-e-antiga-jornalista"
-  },
-  {
    "date": "2026-12-17T14:39:46Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Avaria marca regresso da alta velocidade em Espanha",
    "url": "https://observador.pt/2026/12/17/regresso-da-alta-velocidade-entre-madrid-e-andaluzia-marcado-por-avaria-tecnica-no-primeiro-dia/"
-  },
-  {
-   "date": "2026-12-17T14:25:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Suíços mandam construir navio-hotel de luxo Saudade para norte-americanos no Douro",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/suicos-mandam-construir-navio-hotel-de-luxo-saudade-para-norte-americanos-no-douro"
   },
   {
    "date": "2026-12-17T13:53:52Z",
@@ -105,14 +161,6 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/bce-volta-subir-juros-novos-aumentos-aberto-2027-2198656"
   },
   {
-   "date": "2026-12-17T13:35:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CP recorre da decisão sobre serviços mínimos da greve",
-   "url": "https://observador.pt/2026/12/17/cp-vai-recorrer-de-servicos-minimos-por-defender-prolongamento-a-mais-dias-de-greve/"
-  },
-  {
    "date": "2026-12-17T13:26:35Z",
    "source": "ECO",
    "kind": "press",
@@ -121,28 +169,12 @@
    "url": "https://eco.sapo.pt/2026/12/17/dower-lanca-ferramenta-de-ia-para-ajudar-empresas-a-preparar-transparencia-salarial/"
   },
   {
-   "date": "2026-12-17T13:24:49Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação da zona euro e da UE abranda para 3,7% em novembro",
-   "url": "https://observador.pt/2026/12/17/inflacao-da-zona-euro-e-da-ue-abranda-para-37-em-novembro/"
-  },
-  {
    "date": "2026-12-17T13:15:08Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "BCE volta a subir juros para travar inflação",
    "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/"
-  },
-  {
-   "date": "2026-12-17T13:14:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. Um dos dois assaltantes a Novo Banco em Lisboa em fuga",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2537/"
   },
   {
    "date": "2026-12-17T12:58:52Z",
@@ -161,14 +193,6 @@
    "url": "https://eco.sapo.pt/2026/12/17/banco-de-inglaterra-surpreende-e-deixa-juros-inalterados/"
   },
   {
-   "date": "2026-12-17T11:52:45Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Faturação das construtoras subiu 13,5% para 43 mil milhões",
-   "url": "https://eco.sapo.pt/2026/12/17/volume-de-negocios-das-empresas-de-construcao-aumentou-135-para-43-mil-milhoes-em-2025/"
-  },
-  {
    "date": "2026-12-17T11:32:25Z",
    "source": "Público",
    "kind": "press",
@@ -181,16 +205,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2025, o PIB cresceu em todas as regiões e a disparidade regional do PIB per capita diminuiu ligeiramente",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295438&DESTAQUESmodo=2&xlang=pt"
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-17T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2025, o PIB cresceu em todas as regiões e a disparidade regional do PIB per capita diminuiu ligeiramente",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295438&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-17T11:00:00Z",
@@ -215,14 +239,6 @@
    "lang": "pt",
    "title": "Greve dos maquinistas cancela 82 comboios até às 12h com maior impacto no longo curso",
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-maquinistas-suprimiu-28-comboios-ate-8h-cp-2198626"
-  },
-  {
-   "date": "2026-12-17T10:02:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2026: checklist de Natal",
-   "url": "https://www.publico.pt/2026/12/17/p3/cronica/2026-checklist-natal-2198560"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -257,14 +273,6 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
   },
   {
-   "date": "2026-12-17T09:52:42Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Senado dos EUA aprova proibição de importação e venda de veículos chineses até 2042",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/senado-eua-aprova-proibicao-importacao-venda-veiculos-chineses-ate-2042-2198620"
-  },
-  {
    "date": "2026-12-17T07:00:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -287,14 +295,6 @@
    "lang": "pt",
    "title": "Carros elétricos na estrada são apenas 2,9% do total a nível europeu. Portugal está à frente",
    "url": "https://expresso.pt/economia/2026-12-16-carros-eletricos-na-estrada-sao-apenas-29-do-total-a-nivel-europeu.-portugal-esta-a-frente-9d047762"
-  },
-  {
-   "date": "2026-12-16T16:18:53Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Se esta quinta-feira vir estatísticas a dizer que o nível de vida em Portugal melhorou, desconfie: os dados estão \"errados\"",
-   "url": "https://expresso.pt/economia/2026-12-16-se-esta-quinta-feira-vir-estatisticas-a-dizer-que-o-nivel-de-vida-em-portugal-melhorou-desconfie-os-dados-estao-errados-c3d786cb"
   },
   {
    "date": "2026-12-16T11:00:00Z",
