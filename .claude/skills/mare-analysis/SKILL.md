@@ -1,9 +1,11 @@
 ---
 name: mare-analysis
-description: Run, resume, revise or redesign Maré's weekly in-depth analysis of an issue in public debate (Portuguese and English, approved by the owner by email). Use whenever a session will choose an issue for an analysis, research or model one, referee or write a piece, apply the owner's comments to a draft, translate an approved piece, publish one, or change the weekly routine that runs these steps, even if the request only says "the analysis", "this week's piece" or names a topic to analyse.
+description: Run, resume, revise or redesign Maré's weekly in-depth analysis of an issue in public debate (Portuguese and English, approved by the owner by email), now dormant, or restart it. Use whenever a session will choose an issue for an analysis, research or model one, referee or write a piece, apply the owner's comments to a draft, translate an approved piece, publish one, or change the weekly routine that runs these steps, even if the request only says "the analysis", "this week's piece" or names a topic to analyse.
 ---
 
 # Maré's weekly analysis
+
+The weekly analysis is dormant: the Windows tasks "Mare Analysis" and "Mare Analysis Replies" are disabled, the sealed WSL environment `mare-sandbox` is unregistered, the sign-in token variable `MARE_CLAUDE_OAUTH_TOKEN` is deleted, and the site has no Análises section (commit 511dcbf removed its pages; the data branch's commit aac67dd removed the published pieces). Before running any stage, ask the owner whether to restart it. A restart reverts both commits, rebuilds the sealed runner from [analysis/runner/README.md](../../../analysis/runner/README.md) (then `scripts/build_chart_harness.py` and the seal test), has the owner run `claude setup-token` into `MARE_CLAUDE_OAUTH_TOKEN`, and re-enables the two tasks.
 
 The method lives in the repository, so that the unattended routine and attended sessions follow the same text:
 
