@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-17T03:17:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "3h. Quase três em cada dez alunos são vítimas de bullying",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2527/"
+  },
+  {
+   "date": "2026-12-17T00:53:12Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dependência da China leva UE a preparar arsenal",
+   "url": "https://eco.sapo.pt/especiais/dependencia-comercial-da-china-leva-bruxelas-a-preparar-arsenal-para-retaliar/"
+  },
+  {
+   "date": "2026-12-17T00:50:18Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quanto rende e quanto custa a Portugal o jogo online",
+   "url": "https://eco.sapo.pt/especiais/quanto-rende-e-quanto-custa-a-portugal-a-industria-do-jogo-online/"
+  },
+  {
+   "date": "2026-12-17T00:47:20Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lagarde ruma ao fim da \"viagem\" com 3.ª subida nos juros",
+   "url": "https://eco.sapo.pt/especiais/lagarde-ruma-ao-fim-da-viagem-no-bce-com-terceira-subida-nos-juros-e-passa-volante-a-de-cos-para-fechar-ciclo/"
+  },
+  {
    "date": "2026-12-17T00:18:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -169,30 +201,6 @@
    "url": "https://expresso.pt/economia/2026-12-16-se-esta-quinta-feira-vir-estatisticas-a-dizer-que-o-nivel-de-vida-em-portugal-melhorou-desconfie-os-dados-estao-errados-c3d786cb"
   },
   {
-   "date": "2026-12-16T13:40:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE avisa Portugal sobre limite à discriminação salarial",
-   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-da-dois-meses-a-portugal-para-acabar-com-discriminacao-salarial-no-setor-publico/"
-  },
-  {
-   "date": "2026-12-16T12:52:40Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas exorta Portugal a transpor regras orçamentais",
-   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-exorta-portugal-a-transpor-regras-orcamentais-e-instrumento-de-resposta-a-crises/"
-  },
-  {
-   "date": "2026-12-16T12:51:58Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal tem de corrigir regras de isenção de IVA para PME",
-   "url": "https://eco.sapo.pt/2026/12/16/bruxelas-pede-que-portugal-corrija-regras-de-isencao-de-iva-para-pme-exportadoras/"
-  },
-  {
    "date": "2026-12-16T11:01:00Z",
    "source": "Público",
    "kind": "press",
@@ -301,16 +309,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Movimento de passageiros nos aeroportos aumentou 1,2%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-14T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produção na Construção cresceu 0,9%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285548&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
@@ -319,6 +319,14 @@
    "lang": "pt",
    "title": "Mais consultas médicas e cirurgias nos hospitais portugueses em 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772069951&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-14T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC diminuiu para 3,4%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-14T11:00:00Z",
