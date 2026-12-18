@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T12:09:10+00:00",
+ "lead": {
+  "pt": {
+   "head": "BCE sobe a taxa de depósito para 2,75% perante a inflação energética",
+   "dek": "O BCE subiu as taxas directoras em 25 pontos base, com efeito a 23 de Dezembro, e não se compromete com uma trajectória. A Euribor a 12 meses já tinha subido para 3,31% em Novembro."
+  },
+  "en": {
+   "head": "ECB raises its deposit rate to 2.75% as energy inflation persists",
+   "dek": "The ECB raised its key rates by 25 basis points, effective 23 December, and will not commit to a path. The 12-month Euribor had already risen to 3.31% in November."
+  },
+  "series": [
+   "ecb_dfr",
+   "euribor_12m",
+   "mortgage_rate"
+  ]
+ },
+ "topics": [
+  {
+   "id": "ecb-rate-rise",
+   "title": {
+    "pt": "BCE sobe juros e admite que a inflação energética dure mais",
+    "en": "ECB raises rates and warns energy inflation is lasting longer"
+   },
+   "body": {
+    "pt": "O Conselho do BCE subiu ontem as três taxas directoras em 25 pontos base, com efeito a 23 de Dezembro. A taxa de depósito passa de 2,5% para 2,75%. Segundo o comunicado, o choque energético iniciado em Março revelou-se mais persistente. As projecções do Eurosistema apontam para uma inflação de 3,1% em 2026 e em 2027 na área do euro. O BCE não se compromete com uma trajectória de taxas.\n\nOs mercados já antecipavam a decisão. A Euribor a 12 meses teve uma média de 3,31% em Novembro e a taxa dos novos créditos à habitação subiu para 3,14% em Outubro. Segundo o Público, as prestações vão continuar a subir em 2027 e o acesso a novo crédito fica mais limitado.",
+    "en": "The ECB's Governing Council yesterday raised its three key rates by 25 basis points, effective 23 December. The deposit rate rises from 2.5% to 2.75%. According to the press release, the energy shock that began in March has proved more persistent. Eurosystem staff project euro area inflation of 3.1% in both 2026 and 2027. The ECB is not committing to a rate path.\n\nMarkets had already priced in the move. The 12-month Euribor averaged 3.31% in November, and the rate on new mortgage loans rose to 3.14% in October. According to Público, mortgage payments will keep rising in 2027 and new credit will be harder to obtain."
+   },
+   "series": [
+    "ecb_dfr",
+    "euribor_12m",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "Banco Central Europeu",
+     "title": "Decisões de política monetária",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html"
+    },
+    {
+     "publisher": "European Central Bank",
+     "title": "Monetary policy decisions",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "publisher": "Público",
+     "title": "Prestação da casa vai continuar a subir e acesso a novo crédito fica mais limitado",
+     "url": "https://www.publico.pt/2026/12/17/economia/noticia/prestacao-casa-vai-continuar-subir-acesso-novo-credito-fica-limitado-2198680"
+    }
+   ]
+  },
+  {
+   "id": "external-surplus-october",
+   "title": {
+    "pt": "Excedente externo encolhe até Outubro com o défice de bens",
+    "en": "External surplus shrinks to October as the goods deficit widens"
+   },
+   "body": {
+    "pt": "Segundo dados do Banco de Portugal divulgados hoje e citados pelo ECO, a economia registou um excedente externo de 6,1 mil milhões de euros até Outubro, menos 2,1 mil milhões do que um ano antes. Só em Outubro, o excedente foi de 687 milhões de euros, contra 1,7 mil milhões no mesmo mês de 2025. O défice da balança de bens aumentou 3,5 mil milhões de euros.\n\nOs dados do INE no painel mostram a mesma tendência: em Outubro, as importações de bens cresceram 19,3% face a um ano antes e as exportações 17,2%. No terceiro trimestre, o excedente das balanças corrente e de capital era de 2,2% do PIB. A próxima leitura será a de Novembro.",
+    "en": "According to Banco de Portugal data released today and reported by ECO, the economy ran an external surplus of €6.1 billion in the year to October, 2.1 billion less than a year earlier. In October alone the surplus was 687 million euros, against 1.7 billion in the same month of 2025. The goods deficit widened by 3.5 billion euros.\n\nThe INE figures on the dashboard point the same way. In October, goods imports rose 19.3% on a year earlier and exports 17.2%. In the third quarter, the current and capital account surplus stood at 2.2% of GDP. The November figures come next."
+   },
+   "series": [
+    "goods_exports",
+    "goods_imports",
+    "ca_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Excedente externo da economia encolhe 2,1 mil milhões até outubro",
+     "url": "https://eco.sapo.pt/2026/12/18/excedente-externo-da-economia-encolhe-21-mil-milhoes-ate-outubro/"
+    }
+   ]
+  },
+  {
+   "id": "construction-simplification",
+   "title": {
+    "pt": "Governo prepara pacote para simplificar a construção de casas",
+    "en": "Government prepares a package to simplify housebuilding"
+   },
+   "body": {
+    "pt": "Segundo o ECO, que cita o Expresso, o Governo prepara um pacote para simplificar a construção de habitação. Estão em causa casas com áreas menores, prédios sem estacionamento subterrâneo, pés-direitos mais baixos e regras de acessibilidade menos exigentes. O ministro das Infra-estruturas e Habitação, Miguel Pinto Luz, disse no Parlamento que a primeira fase do novo Código da Construção será aprovada em Janeiro.\n\nOs dados do painel mostram uma oferta que não acelera. Os fogos licenciados caíram 5,1% em Outubro face a um ano antes, e os preços da habitação subiram 16,5% no segundo trimestre. Falta conhecer o texto do diploma e o seu calendário.",
+    "en": "According to ECO, citing Expresso, the Government is preparing a package to simplify housebuilding. It includes smaller dwellings, buildings without underground parking, lower ceiling heights and less demanding accessibility rules. Infrastructure and Housing Minister Miguel Pinto Luz told Parliament that the first phase of a new Construction Code will be approved in January.\n\nThe dashboard shows supply that is not picking up. Dwelling permits fell 5.1% in October on a year earlier, while house prices rose 16.5% in the second quarter. The draft law and its timetable have yet to be published."
+   },
+   "series": [
+    "dwelling_permits",
+    "house_prices"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Governo vai flexibilizar construção com prédios sem garagem",
+     "url": "https://eco.sapo.pt/2026/12/18/governo-prepara-pacote-para-simplificar-construcao-com-casas-mais-pequenas-ou-predios-sem-garagem/"
+    }
+   ]
+  }
+ ]
+}
