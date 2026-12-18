@@ -76,6 +76,8 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} por mil habitantes` : `${n} per 1,000 residents`;
     case "per_100k":
       return lang === "pt" ? `${n} por 100 mil habitantes` : `${n} per 100,000 residents`;
+    case "mbps":
+      return `${n} Mbit/s`;
     case "per_k_wa":
       return lang === "pt" ? `${n} por mil pessoas dos 15 aos 64 anos` : `${n} per 1,000 people aged 15–64`;
     case "per_100k_wa":
@@ -122,6 +124,7 @@ const AXIS: Record<string, Record<Lang, string>> = {
   per_woman: { pt: "filhos por mulher", en: "children per woman" },
   per_k: { pt: "por mil habitantes", en: "per 1,000 residents" },
   per_100k: { pt: "por 100 mil habitantes", en: "per 100,000 residents" },
+  mbps: { pt: "Mbit/s", en: "Mbit/s" },
   per_k_wa: { pt: "por mil pessoas dos 15 aos 64 anos", en: "per 1,000 people aged 15–64" },
   per_100k_wa: { pt: "por 100 mil pessoas dos 15 aos 64 anos", en: "per 100,000 people aged 15–64" },
   per_mn_wa: { pt: "por milhão de pessoas dos 15 aos 64 anos", en: "per million people aged 15–64" },

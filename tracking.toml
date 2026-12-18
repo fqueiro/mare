@@ -26,7 +26,7 @@
 #             (a ratio, "4,9 vezes"), years, per_woman (children per woman),
 #             per_k (per 1,000 residents), per_100k (per 100,000 residents),
 #             eur_kwh (€/kWh); per_k_wa, per_100k_wa and per_mn_wa count per
-#             1,000, 100,000 or million residents aged 15–64
+#             1,000, 100,000 or million residents aged 15–64; mbps (Mbit/s)
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
@@ -2440,6 +2440,25 @@ explain = { pt = "A pontuação média dos alunos de 15 anos nos testes de matem
 fetch = { source = "owid", chart = "pisa-test-score-mean-performance-on-the-mathematics-scale", column = "pisa_math_all_average", ref = "EA" }
 
 [[series]]
+id = "imo_score"
+section = "education"
+name = { pt = "Olimpíadas Internacionais de Matemática", en = "International Mathematical Olympiad" }
+note = { pt = "Pontos da equipa nas três últimas Olimpíadas Internacionais de Matemática, % do máximo possível", en = "The team's points at the last three International Mathematical Olympiads, % of the maximum possible" }
+measure = { pt = "% do máximo, três olimpíadas", en = "% of the maximum, three olympiads" }
+unit = "pct"
+show = "level"
+freq = "A"
+# Results are final in July: a year's value is due by mid-August.
+lag = -140
+compare = true
+topics = ["olimpíadas de matemática", "matemática", "olimpíadas", "mathematical olympiad", "mathematics", "IMO"]
+say = { pt = "a pontuação nas Olimpíadas Internacionais de Matemática", en = "the score at the International Mathematical Olympiad" }
+explain = { pt = "A parte dos pontos possíveis (42 por estudante) que a equipa de cada país conseguiu nas três últimas Olimpíadas Internacionais de Matemática, segundo os resultados oficiais; 2026 junta 2024, 2025 e 2026. Cada equipa tem até seis alunos do secundário, escolhidos e treinados pelas olimpíadas nacionais: mede os melhores alunos e o programa que os prepara, não o aluno médio, que é o que o PISA mede. A dificuldade das provas muda de ano para ano, por isso conta a distância à linha da área do euro, a equipa média dos países membros (cada um conta uma vez), mais do que a subida ou descida de Portugal. São poucos alunos e muitos repetem, por isso países a poucos pontos uns dos outros trocam de lugar com facilidade.", en = "The share of the possible points (42 per student) that each country's team scored at the last three International Mathematical Olympiads, from the official results; 2026 pools 2024, 2025 and 2026. Each team has up to six secondary-school students, picked and trained through national olympiads: it measures the best students and the programme that prepares them, not the average pupil, whom PISA measures. The papers' difficulty changes from year to year, so what counts is the distance to the euro-area line, the average team of the member countries (each counting once), more than Portugal's own rises and falls. The students are few and many compete twice, so countries a few points apart easily swap places." }
+# A comparator that missed an IMO pools the ones it took part in. Absences are listed in
+# mare/sources/imo.py (ABSENT); any other absence stops the fetch until it is listed.
+fetch = { source = "imo", runner = "local" }
+
+[[series]]
 id = "neet"
 section = "education"
 name = { pt = "Jovens que não estudam nem trabalham", en = "Young people not in work or education" }
@@ -2730,6 +2749,26 @@ explain = { pt = "A percentagem das pessoas dos 16 aos 74 anos que usaram, para 
 fetch = { source = "eurostat", dataset = "isoc_ai_iaiu", filters = { indic_is = "I_IUAI", ind_type = "IND_TOTAL", unit = "PC_IND" } }
 
 [[series]]
+id = "claude_use"
+section = "technology"
+group = "skills"
+name = { pt = "Uso do Claude", en = "Claude use" }
+note = { pt = "Uso do Claude, o assistente de inteligência artificial da Anthropic, por pessoa dos 15 aos 64 anos, face à média da UE (UE = 100), por mês", en = "Use of Claude, Anthropic's artificial-intelligence assistant, per person aged 15–64, relative to the EU average (EU = 100), monthly" }
+measure = { pt = "UE = 100", en = "EU = 100" }
+unit = "pct_eu"
+show = "level"
+freq = "M"
+lag = 60
+compare = true
+topics = ["Claude", "Anthropic", "inteligência artificial", "IA", "artificial intelligence", "AI"]
+say = { pt = "o uso do Claude por pessoa", en = "Claude use per person" }
+refs = [{ value = 100, label = { pt = "UE = 100", en = "EU = 100" } }]
+explain = { pt = "Quanto se usa o Claude, o assistente de inteligência artificial da Anthropic, em cada país, por pessoa dos 15 aos 64 anos, face à média da UE (UE = 100), segundo o Economic Index da Anthropic. Conta conversas no Claude.ai nos planos individuais (Free, Pro e Max), sem as empresas nem o uso através de programas, e coloca-as no país pelo endereço de internet. Mede a quota de mercado de uma empresa tanto como o uso de inteligência artificial, e a Anthropic mudou a amostragem em Abril e em Outubro de 2026. A população é a do Eurostat a 1 de Janeiro (os meses depois do último ano publicado usam esse ano); o índice da própria Anthropic usa a do Banco Mundial e dá valores diferentes.", en = "How much Claude, Anthropic's artificial-intelligence assistant, is used in each country, per person aged 15–64, relative to the EU average (EU = 100), from Anthropic's Economic Index. It counts conversations on Claude.ai on individual plans (Free, Pro and Max), not firms' plans or use through software, placed in a country by internet address. It measures one company's market share as much as the use of AI, and Anthropic changed its sampling in April and October 2026. Population is Eurostat's on 1 January (months after the latest year published use that year); Anthropic's own index uses the World Bank's and gives different values." }
+# The data version is pinned: a new version (Anthropic revises past months) stops the fetch
+# until the owner checks the changelog and moves the pin.
+fetch = { source = "anthropic", version = "v1.0", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
 id = "ict_specialists"
 section = "technology"
 group = "skills"
@@ -2787,6 +2826,27 @@ explain = { pt = "A percentagem das empresas com 10 ou mais pessoas que pagam se
 fetch = { source = "eurostat", dataset = "isoc_e_ccps", filters = { tech_use = "CC", sizeclas = "GE10", nace_r2_1 = "C10-T951_X_L", unit = "PC_ENT" } }
 
 [[series]]
+id = "broadband_speed"
+section = "technology"
+group = "adoption"
+name = { pt = "Velocidade da internet fixa", en = "Fixed broadband speed" }
+note = { pt = "Velocidade média de download nos testes Speedtest em redes fixas, Mbit/s, por trimestre", en = "Mean download speed in Speedtest tests on fixed networks, Mbit/s, quarterly" }
+measure = { pt = "Mbit/s, média dos testes", en = "Mbit/s, mean of tests" }
+unit = "mbps"
+digits = 0
+show = "level"
+freq = "Q"
+lag = 60
+compare = true
+topics = ["internet", "banda larga", "fibra", "velocidade da internet", "broadband", "internet speed"]
+say = { pt = "a velocidade da internet fixa", en = "fixed broadband speed" }
+explain = { pt = "A velocidade média de download medida nos testes da aplicação Speedtest feitos em redes fixas (por Wi-Fi ou cabo, em telemóveis e tablets com localização), em megabits por segundo, por trimestre, segundo os dados abertos da Ookla; a área do euro junta os testes dos países membros. O Wi-Fi de casa e o próprio aparelho ficam abaixo da velocidade contratada, e quem decide fazer o teste muda com o tempo. Os países da frente estão a poucos por cento uns dos outros, por isso o lugar muda de trimestre para trimestre; contam mais o nível e a distância à área do euro. Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps; marcas da Ookla usadas sob licença.", en = "The mean download speed measured in tests of the Speedtest app on fixed networks (over Wi-Fi or cable, on phones and tablets with location), in megabits per second, each quarter, from Ookla's open data; the euro area pools its members' tests. Home Wi-Fi and the device itself keep results below the subscribed speed, and who chooses to test changes over time. The leading countries are within a few per cent of each other, so the rank moves from quarter to quarter; the level and the gap to the euro area count for more. Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps; Ookla trademarks used under license and reprinted with permission." }
+# Ookla's open data (CC BY-NC-SA 4.0): tiles assigned to countries with GISCO boundaries,
+# about 115 MB read per quarter, so it runs on the owner's machine with a cache of computed
+# quarters; a quarter Ookla replaces is recomputed (see mare/sources/ookla.py).
+fetch = { source = "ookla", type = "fixed", ea = "members", runner = "local" }
+
+[[series]]
 id = "github_developers"
 section = "technology"
 group = "software"
@@ -2838,6 +2898,27 @@ topics = ["empresas tecnológicas", "startups", "novas empresas", "software", "t
 say = { pt = "o nascimento de empresas de software e serviços informáticos", en = "the birth of software and IT service firms" }
 explain = { pt = "O número de empresas que nasceram em cada ano na programação informática, na consultoria em tecnologias de informação e nos serviços de informação (processamento de dados, alojamento de sítios), por 100 mil residentes dos 15 aos 64 anos, segundo as estatísticas de demografia das empresas do Eurostat. Conta empresas novas, não reactivações nem fusões; muitas são de uma só pessoa. Os dados chegam com cerca de dois anos de atraso.", en = "The number of firms born each year in computer programming, IT consultancy and information services (data processing, web hosting), per 100,000 residents aged 15–64, from Eurostat's business demography statistics. It counts new firms, not reactivations or mergers; many are one-person firms. The data arrive about two years late." }
 fetch = { source = "eurostat", dataset = "bd_size", filters = { indic_sbs = "ENT_BRTH_NR", sizeclas = "TOTAL", age = "TOTAL" }, share = { dim = "nace_r2", num = { J62 = 1, J63 = 1 } }, per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 100000 }, ea = "members" }
+
+[[series]]
+id = "trademarks"
+section = "technology"
+group = "ideas"
+name = { pt = "Marcas da União Europeia", en = "EU trade marks" }
+note = { pt = "Pedidos de registo de marcas da UE no EUIPO, pelo país do requerente, por 100 mil residentes dos 15 aos 64 anos", en = "EU trade mark applications filed at EUIPO, by the applicant's country, per 100,000 residents aged 15–64" }
+measure = { pt = "por 100 mil pessoas dos 15 aos 64 anos", en = "per 100,000 people aged 15–64" }
+unit = "per_100k_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 45
+compare = true
+topics = ["marcas", "propriedade industrial", "EUIPO", "trade marks", "intellectual property", "brands"]
+say = { pt = "os pedidos de marcas da UE", en = "EU trade mark applications" }
+explain = { pt = "Os pedidos de registo de marcas da União Europeia feitos ao instituto da propriedade intelectual da UE (EUIPO), pelo país do requerente, por 100 mil residentes dos 15 aos 64 anos. Uma marca europeia protege um nome ou um produto em todo o mercado da UE: mede o lançamento de marcas e produtos, não a inovação tecnológica. As economias pequenas e abertas podem usar mais a marca europeia e menos as nacionais. A população é a do Eurostat a 1 de Janeiro; o último ano pode usar a do ano anterior, até o Eurostat a publicar.", en = "EU trade mark applications filed at the EU's intellectual property office (EUIPO), by the applicant's country, per 100,000 residents aged 15–64. An EU trade mark protects a name or a product across the EU market: it measures the launch of brands and products, not technological innovation. Small open economies may rely more on the EU mark and less on national ones. Population is Eurostat's on 1 January; the latest year may use the previous year's until Eurostat publishes it." }
+# EUIPO's monthly statistics PDF, the only current source (Eurostat no longer publishes trade
+# marks); each edition must reconcile with its printed totals. Earlier years are kept in the
+# series file, and rebuilt from archived editions when it is missing (see mare/sources/euipo.py).
+fetch = { source = "euipo", since = "2016", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 100000, carry = true }, ea = "members" }
 
 # ---------------------------------------------------------------- demography
 
