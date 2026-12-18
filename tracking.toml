@@ -8,8 +8,9 @@
 #   section   where it appears on the page, in three families shown as the two
 #             rows of the section bar: the economy now (activity, labour,
 #             prices, energy, housing, markets, external, outlook), the state
-#             (public, health, justice) and the long run (productivity,
-#             education, firms, demography, migration, inequality)
+#             (public, health, justice, education) and the long run
+#             (productivity, firms, technology, demography, migration,
+#             inequality)
 #   group     a sub-heading inside a long section (firms): size, owners,
 #             investment, dynamics; cards follow the file's order, a heading
 #             opening each new group
@@ -24,7 +25,8 @@
 #             score (test points), per_mn (per million inhabitants), times
 #             (a ratio, "4,9 vezes"), years, per_woman (children per woman),
 #             per_k (per 1,000 residents), per_100k (per 100,000 residents),
-#             eur_kwh (€/kWh)
+#             eur_kwh (€/kWh); per_k_wa, per_100k_wa and per_mn_wa count per
+#             1,000, 100,000 or million residents aged 15–64
 #   digits    decimals shown, where the unit's default does not suit (venture
 #             capital is a few hundredths of a % of GDP)
 #   show      the figure the page leads with: level, yoy (change on a year
@@ -2703,6 +2705,139 @@ refs = [{ value = 100, label = { pt = "Média de 2019", en = "2019 average" } }]
 explain = { pt = "O número de empresas declaradas insolventes pelos tribunais em cada trimestre, como índice corrigido de sazonalidade, segundo o Eurostat: 100 é a média de 2019, o último ano antes da pandemia. Abrange a indústria, a construção e os serviços, sem a administração pública. As moratórias e os apoios de 2020 e 2021 adiaram muitas insolvências, por isso a base de 2021 do Eurostat exagera as subidas seguintes; Maré muda a base para 2019. O índice compara a evolução de cada país, não o número de insolvências entre países.", en = "The number of firms declared insolvent by the courts each quarter, as a seasonally adjusted index, from Eurostat: 100 is the 2019 average, the last year before the pandemic. It covers industry, construction and services, leaving out public administration. Moratoria and support in 2020 and 2021 delayed many insolvencies, so Eurostat's 2021 base exaggerates the rises that followed; Maré moves the base to 2019. The index compares each country's trend, not the number of insolvencies across countries." }
 # Eurostat's series for CZ, EL, FI, HU and SE start in 2020-21, after the 2019 base.
 fetch = { source = "eurostat", dataset = "sts_rb_q", filters = { indic_bt = "BKRT", nace_r2 = "B-S_X_O_S94", s_adj = "SCA", unit = "I21" }, ea = "EA21", rebase = "2019", missing = ["CZ", "EL", "FI", "HU", "SE"] }
+
+# ---------------------------------------------------------------- technology
+# Per-person cards here count per resident aged 15–64 (the owner's choice): these
+# are activities of working-age people. Where Eurostat has not yet published a
+# year's population by age, the latest published year stands in (per carry =
+# true, the owner's choice), and the card says so.
+
+[[series]]
+id = "genai_use"
+section = "technology"
+group = "skills"
+name = { pt = "Uso de inteligência artificial generativa", en = "Use of generative AI" }
+note = { pt = "Pessoas dos 16 aos 74 anos que usaram ferramentas de inteligência artificial generativa nos três meses anteriores ao inquérito, %", en = "People aged 16–74 who used generative artificial-intelligence tools in the three months before the survey, %" }
+measure = { pt = "% das pessoas dos 16 aos 74 anos", en = "% of people aged 16–74" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 45
+compare = true
+topics = ["inteligência artificial", "IA generativa", "ChatGPT", "artificial intelligence", "generative AI"]
+say = { pt = "o uso de inteligência artificial generativa", en = "the use of generative AI" }
+explain = { pt = "A percentagem das pessoas dos 16 aos 74 anos que usaram, para qualquer fim, ferramentas de inteligência artificial generativa (que escrevem texto, criam imagens ou respondem a perguntas, como o ChatGPT) nos três meses anteriores ao inquérito do Eurostat às famílias, que o INE faz em Portugal. A pergunta só existe desde 2025. Os países fazem o inquérito em meses diferentes e o uso cresce depressa, por isso diferenças de um ou dois pontos entre países podem dever-se só à data.", en = "The share of people aged 16–74 who used generative artificial-intelligence tools (which write text, create images or answer questions, such as ChatGPT) for any purpose in the three months before Eurostat's household survey, which INE runs in Portugal. The question exists only since 2025. Countries run the survey in different months and use is growing fast, so gaps of a point or two between countries may come from the timing alone." }
+fetch = { source = "eurostat", dataset = "isoc_ai_iaiu", filters = { indic_is = "I_IUAI", ind_type = "IND_TOTAL", unit = "PC_IND" } }
+
+[[series]]
+id = "ict_specialists"
+section = "technology"
+group = "skills"
+name = { pt = "Especialistas em tecnologias de informação", en = "ICT specialists" }
+note = { pt = "Pessoas empregadas em profissões de tecnologias de informação e comunicação, % do emprego total", en = "People employed in information and communication technology occupations, % of total employment" }
+measure = { pt = "% do emprego", en = "% of employment" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 120
+compare = true
+topics = ["especialistas em TIC", "informáticos", "programadores", "tecnologias de informação", "ICT specialists", "tech workers"]
+say = { pt = "o peso dos especialistas em tecnologias de informação no emprego", en = "the share of ICT specialists in employment" }
+explain = { pt = "As pessoas que trabalham em profissões de tecnologias de informação e comunicação (programadores, analistas e engenheiros de sistemas, técnicos de redes e de apoio informático, gestores de tecnologia), em % de todo o emprego, segundo o inquérito ao emprego do Eurostat. Conta a profissão, seja qual for o sector: um programador num banco conta. A série começa em 2021, quando o inquérito mudou.", en = "People working in information and communication technology occupations (programmers, systems analysts and engineers, network and IT support technicians, technology managers), as % of all employment, from Eurostat's labour force survey. It counts the occupation, whatever the sector: a programmer at a bank counts. The series starts in 2021, when the survey changed." }
+# Breaks in 2011 and 2021 for nearly every country. Eurostat publishes no euro area, so the
+# shares are rebuilt from thousands of specialists over LFS employment aged 15–74, the
+# denominator of Eurostat's own share, and the euro area adds up its members.
+fetch = { source = "eurostat", dataset = "isoc_sks_itspt", filters = { unit = "THS_PER" }, per = { dataset = "lfsa_egan", filters = { sex = "T", age = "Y15-74", citizen = "TOTAL", unit = "THS_PER" }, k = 100 }, ea = "members", since = "2021" }
+
+[[series]]
+id = "ict_graduates"
+section = "technology"
+group = "skills"
+name = { pt = "Diplomados em tecnologias de informação", en = "ICT graduates" }
+note = { pt = "Diplomados do ensino superior na área das tecnologias de informação e comunicação, % de todos os diplomados do ensino superior", en = "Tertiary graduates in information and communication technologies, % of all tertiary graduates" }
+measure = { pt = "% dos diplomados", en = "% of graduates" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 680
+compare = true
+topics = ["diplomados", "ensino superior", "informática", "engenharia informática", "ICT graduates", "graduates"]
+say = { pt = "o peso dos diplomados em tecnologias de informação", en = "the share of graduates in ICT" }
+explain = { pt = "Os diplomados do ensino superior (cursos técnicos superiores, licenciaturas, mestrados e doutoramentos) em cursos da área das tecnologias de informação e comunicação, em % de todos os diplomados do ano, segundo o Eurostat. Mostra quantos especialistas o ensino superior forma. A classificação é pela área do curso: um curso de engenharia informática classificado como engenharia não conta aqui, e os países não classificam todos da mesma maneira.", en = "Tertiary graduates (short-cycle, bachelor's, master's and doctoral) in information and communication technology programmes, as % of all graduates in the year, from Eurostat. It shows how many specialists higher education trains. Programmes are classified by field: a computer engineering degree classified as engineering does not count here, and countries do not all classify alike." }
+# Counts, so that the euro area can add up its members (Eurostat publishes none). The
+# current fields of education (ISCED-F 2013) start in 2013; earlier years step down.
+fetch = { source = "eurostat", dataset = "educ_uoe_grad02", filters = { isced11 = "ED5-8", sex = "T", unit = "NR" }, share = { dim = "iscedf13", num = { F06 = 1 }, den = { TOTAL = 1 } }, ea = "members", since = "2013" }
+
+[[series]]
+id = "cloud_firms"
+section = "technology"
+group = "adoption"
+name = { pt = "Empresas que compram serviços na nuvem", en = "Firms buying cloud services" }
+note = { pt = "Empresas com 10 ou mais pessoas que compram serviços de computação na nuvem usados através da internet, % das empresas, sem o sector financeiro", en = "Firms with 10 or more persons employed buying cloud computing services used over the internet, % of firms, excluding finance" }
+measure = { pt = "% das empresas", en = "% of firms" }
+unit = "pct"
+show = "level"
+freq = "A"
+lag = 410
+compare = true
+topics = ["nuvem", "computação na nuvem", "digitalização das empresas", "cloud", "cloud computing", "digital adoption"]
+say = { pt = "a parte das empresas que compram serviços na nuvem", en = "the share of firms buying cloud services" }
+explain = { pt = "A percentagem das empresas com 10 ou mais pessoas que pagam serviços de computação na nuvem usados através da internet (correio electrónico, armazenamento de ficheiros, programas de contabilidade, de gestão ou de clientes, capacidade de computação), segundo o inquérito do Eurostat à utilização de tecnologias digitais pelas empresas, que o INE faz em Portugal. É uma das medidas mais amplas da digitalização das empresas. Em Portugal, as pequenas empresas, de 10 a 49 pessoas, são as que mais ficam atrás da média europeia.", en = "The share of firms with 10 or more persons employed that pay for cloud computing services used over the internet (email, file storage, accounting, management or customer software, computing capacity), from Eurostat's survey of digital technology use in enterprises, which INE runs in Portugal. It is one of the broadest measures of firms' digitalisation. In Portugal, small firms, with 10 to 49 people, lag furthest behind the European average." }
+# Asked in 2014, 2016, 2018, 2020, 2021, 2023, 2025 and 2026; the lag allows a year without it.
+fetch = { source = "eurostat", dataset = "isoc_e_ccps", filters = { tech_use = "CC", sizeclas = "GE10", nace_r2_1 = "C10-T951_X_L", unit = "PC_ENT" } }
+
+[[series]]
+id = "github_developers"
+section = "technology"
+group = "software"
+name = { pt = "Programadores no GitHub", en = "Developers on GitHub" }
+note = { pt = "Contas de programadores no GitHub localizadas no país no fim do trimestre, por mil residentes dos 15 aos 64 anos", en = "GitHub developer accounts located in the country at the end of the quarter, per 1,000 residents aged 15–64" }
+measure = { pt = "por mil pessoas dos 15 aos 64 anos", en = "per 1,000 people aged 15–64" }
+unit = "per_k_wa"
+digits = 0
+show = "level"
+freq = "Q"
+lag = 125
+compare = true
+topics = ["GitHub", "programadores", "software", "código aberto", "developers", "open source"]
+say = { pt = "o número de programadores no GitHub", en = "the number of GitHub developers" }
+explain = { pt = "As contas de programadores no GitHub, o maior site onde se guarda e partilha código, localizadas em cada país no fim do trimestre, por mil residentes dos 15 aos 64 anos, segundo o Innovation Graph do GitHub. O GitHub atribui cada conta ao país de onde mais se ligou no trimestre; contam as contas inactivas e só a actividade pública. A população é a do Eurostat a 1 de Janeiro; nos trimestres depois do último ano já publicado, usa-se esse ano.", en = "GitHub developer accounts, on the largest site where code is stored and shared, located in each country at the end of the quarter, per 1,000 residents aged 15–64, from GitHub's Innovation Graph. GitHub places each account in the country it connected from most in the quarter; inactive accounts count, and only public activity. Population is Eurostat's on 1 January; for quarters after the latest year published, that year's is used." }
+fetch = { source = "innovationgraph", file = "developers", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, freq = "A", k = 1000, carry = true }, ea = "members" }
+
+[[series]]
+id = "it_exports"
+section = "technology"
+group = "software"
+name = { pt = "Exportações de serviços informáticos", en = "Computer services exports" }
+note = { pt = "Exportações de serviços informáticos (programação, consultoria, processamento de dados e outros), % do PIB", en = "Exports of computer services (programming, consultancy, data processing and others), % of GDP" }
+measure = { pt = "% do PIB", en = "% of GDP" }
+unit = "pct_gdp"
+show = "level"
+freq = "A"
+lag = 130
+compare = true
+topics = ["exportações de serviços", "serviços informáticos", "software", "services exports", "IT services"]
+say = { pt = "as exportações de serviços informáticos", en = "computer services exports" }
+explain = { pt = "O valor dos serviços informáticos vendidos ao estrangeiro (desenvolvimento de software, consultoria, processamento de dados, manutenção de sistemas), em % do PIB, segundo a balança de pagamentos publicada pelo Eurostat. Conta onde o trabalho é feito, seja a empresa portuguesa ou estrangeira: inclui os centros de serviços de multinacionais. Não há linha da área do euro, porque a Irlanda, onde estão as sedes europeias de grandes empresas tecnológicas, faz mais de metade destas exportações na UE e daria uma média enganadora.", en = "The value of computer services sold abroad (software development, consultancy, data processing, systems maintenance), as % of GDP, from the balance of payments published by Eurostat. It counts where the work is done, whether the firm is Portuguese or foreign: multinationals' service centres are included. There is no euro-area line, because Ireland, home to large technology firms' European headquarters, makes more than half of these exports in the EU and would give a misleading average." }
+fetch = { source = "eurostat", dataset = "bop_its6_det", filters = { bop_item = "SI2", stk_flow = "CRE", partner = "WRL_REST", currency = "MIO_EUR" }, per = { dataset = "nama_10_gdp", filters = { unit = "CP_MEUR", na_item = "B1GQ" }, k = 100 }, ref = "none" }
+
+[[series]]
+id = "it_births"
+section = "technology"
+group = "software"
+name = { pt = "Novas empresas de software e serviços informáticos", en = "New software and IT service firms" }
+note = { pt = "Empresas que nasceram no ano na programação, consultoria informática e serviços de informação, por 100 mil residentes dos 15 aos 64 anos", en = "Firms born in the year in computer programming, IT consultancy and information services, per 100,000 residents aged 15–64" }
+measure = { pt = "por 100 mil pessoas dos 15 aos 64 anos", en = "per 100,000 people aged 15–64" }
+unit = "per_100k_wa"
+digits = 0
+show = "level"
+freq = "A"
+lag = 700
+compare = true
+topics = ["empresas tecnológicas", "startups", "novas empresas", "software", "tech startups", "new firms"]
+say = { pt = "o nascimento de empresas de software e serviços informáticos", en = "the birth of software and IT service firms" }
+explain = { pt = "O número de empresas que nasceram em cada ano na programação informática, na consultoria em tecnologias de informação e nos serviços de informação (processamento de dados, alojamento de sítios), por 100 mil residentes dos 15 aos 64 anos, segundo as estatísticas de demografia das empresas do Eurostat. Conta empresas novas, não reactivações nem fusões; muitas são de uma só pessoa. Os dados chegam com cerca de dois anos de atraso.", en = "The number of firms born each year in computer programming, IT consultancy and information services (data processing, web hosting), per 100,000 residents aged 15–64, from Eurostat's business demography statistics. It counts new firms, not reactivations or mergers; many are one-person firms. The data arrive about two years late." }
+fetch = { source = "eurostat", dataset = "bd_size", filters = { indic_sbs = "ENT_BRTH_NR", sizeclas = "TOTAL", age = "TOTAL" }, share = { dim = "nace_r2", num = { J62 = 1, J63 = 1 } }, per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 100000 }, ea = "members" }
 
 # ---------------------------------------------------------------- demography
 

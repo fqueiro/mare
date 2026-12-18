@@ -6,7 +6,7 @@ import type { Lang } from "./data";
 export const SECTIONS = [
   "activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook",
   "public", "health", "justice", "education",
-  "productivity", "firms", "demography", "migration", "inequality",
+  "productivity", "firms", "technology", "demography", "migration", "inequality",
 ] as const;
 type Section = (typeof SECTIONS)[number];
 
@@ -15,7 +15,7 @@ type Section = (typeof SECTIONS)[number];
 export const FAMILIES: { id: "now" | "state" | "long"; row: 1 | 2; sections: Section[] }[] = [
   { id: "now", row: 1, sections: ["activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook"] },
   { id: "state", row: 2, sections: ["public", "health", "justice", "education"] },
-  { id: "long", row: 2, sections: ["productivity", "firms", "demography", "migration", "inequality"] },
+  { id: "long", row: 2, sections: ["productivity", "firms", "technology", "demography", "migration", "inequality"] },
 ];
 
 export const T = {
@@ -41,6 +41,7 @@ export const T = {
       productivity: "Produtividade",
       education: "Educação",
       firms: "Empresas",
+      technology: "Tecnologia",
       demography: "Demografia",
       migration: "Migrações",
       inequality: "Desigualdade",
@@ -61,6 +62,7 @@ export const T = {
       productivity: "Produtividade",
       education: "Educação",
       firms: "Empresas",
+      technology: "Tecnologia",
       demography: "Demografia",
       migration: "Migrações",
       inequality: "Desigualdade",
@@ -80,11 +82,12 @@ export const T = {
       productivity: "De onde vem a distância à média europeia: produtividade, horas trabalhadas e emprego.",
       education: "A escolaridade dos adultos e dos jovens, e o que os alunos aprendem.",
       firms: "A dimensão e os donos das empresas, o investimento e a inovação, e as empresas que nascem e fecham.",
+      technology: "Quem usa inteligência artificial, os especialistas e as redes, o software que se faz e exporta, e a investigação.",
       demography: "O envelhecimento da população e a natalidade.",
       migration: "Quem chega, quem parte e com que escolaridade.",
       inequality: "O rendimento das famílias, como se reparte, e quem fica para trás.",
     },
-    // Sub-headings of the firms and justice sections (tracking.toml `group`).
+    // Sub-headings of the firms, justice and technology sections (tracking.toml `group`).
     groups: {
       size: "Dimensão",
       owners: "Empresários",
@@ -93,6 +96,10 @@ export const T = {
       courts: "Tribunais",
       safety: "Crime e segurança",
       integrity: "Corrupção e evasão fiscal",
+      skills: "Pessoas e competências",
+      adoption: "Empresas e redes",
+      software: "Software",
+      ideas: "Ideias",
     },
     basis: { prev: "face ao período anterior", year: "num ano", ytd: "desde o início do ano" },
     basisShort: { prev: "no período", year: "num ano", ytd: "no ano" },
@@ -157,6 +164,7 @@ export const T = {
       productivity: "Productivity",
       education: "Education",
       firms: "Firms",
+      technology: "Technology",
       demography: "Demography",
       migration: "Migration",
       inequality: "Inequality",
@@ -176,6 +184,7 @@ export const T = {
       productivity: "Productivity",
       education: "Education",
       firms: "Firms",
+      technology: "Technology",
       demography: "Demography",
       migration: "Migration",
       inequality: "Inequality",
@@ -195,11 +204,12 @@ export const T = {
       productivity: "Where the gap to the European average comes from: productivity, hours worked and employment.",
       education: "The schooling of adults and of the young, and what pupils learn.",
       firms: "How big firms are and who runs them, investment and innovation, and the firms that open and close.",
+      technology: "Who uses artificial intelligence, technology specialists and networks, the software made and exported, and research.",
       demography: "An ageing population and births.",
       migration: "Who arrives, who leaves, and with what schooling.",
       inequality: "Household income, how it is shared, and who is left behind.",
     },
-    // Sub-headings of the firms and justice sections (tracking.toml `group`).
+    // Sub-headings of the firms, justice and technology sections (tracking.toml `group`).
     groups: {
       size: "Size",
       owners: "Owners",
@@ -208,6 +218,10 @@ export const T = {
       courts: "Courts",
       safety: "Crime and safety",
       integrity: "Corruption and tax evasion",
+      skills: "People and skills",
+      adoption: "Firms and networks",
+      software: "Software",
+      ideas: "Ideas",
     },
     basis: { prev: "on the previous period", year: "on a year earlier", ytd: "since the start of the year" },
     basisShort: { prev: "on the period", year: "in a year", ytd: "this year" },

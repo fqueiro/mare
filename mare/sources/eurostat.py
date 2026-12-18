@@ -32,7 +32,9 @@ Optional keys:
               { dim = "isced11", num = { "ED5-8" = 1 }, den = { TOTAL = 1 } }
               is 100 x (sum of weight x value over num) / (same over den); a
               weight of -1 subtracts a category, so jobs in firms of 50 or more
-              are TOTAL minus the classes below 50. A period lacking any weighted
+              are TOTAL minus the classes below 50. Without den it is the
+              weighted sum itself, a count: { dim = "nace_r2", num = { J62 = 1,
+              J63 = 1 } } adds two activities. A period lacking any weighted
               category is left out
     relative  an aggregate ("EU27_2020") that every country's value is divided
               by, period by period, times 100: median income as a % of the EU's
@@ -117,7 +119,7 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
         return float(v)
 
     if share:
-        cats = set(share["num"]) | set(share["den"])
+        cats = set(share["num"]) | set(share.get("den", {}))
         unknown = cats - set(pos[share["dim"]])
         if unknown:
             raise ValueError(f"Eurostat {dataset}: {share['dim']} has no {sorted(unknown)}")
@@ -133,12 +135,15 @@ def table(dataset: str, filters: dict, wanted: list[str], freq: str, share: dict
                 if any(x is None for x in got.values()):
                     continue
                 num = sum(w * got[c] for c, w in share["num"].items())
-                den = sum(w * got[c] for c, w in share["den"].items())
+                den = sum(w * got[c] for c, w in share.get("den", {}).items())
                 partial = complete and prev_den and den < complete * prev_den
                 prev_den = den
-                if not den or partial:
+                if "den" not in share:
+                    v = num
+                elif not den or partial:
                     continue
-                v = (num, den) if parts else 100 * num / den
+                else:
+                    v = (num, den) if parts else 100 * num / den
             if v is not None:
                 obs[periods.check(t, freq)] = v
         out[g] = obs
@@ -159,6 +164,8 @@ def fetch(series, geos, url: str = URL, time: str = "time", country_dim: str = "
     members = ref == "EA" and spec.get("ea") == "members" and "EA" in geos
     if members and not (per or all("share" in p for p in parts)):
         raise ValueError(f"{series.id}: ea = \"members\" builds the euro area for shares and per ratios only")
+    if members and not per and any("den" not in p["share"] for p in parts if "share" in p):
+        raise ValueError(f"{series.id}: a summed share is a count; building the euro area needs per")
     # The codes requested, and the key each is stored under.
     stored = {}
     for g in ["PT", *(g for g in geos if g not in skip)]:

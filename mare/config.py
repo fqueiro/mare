@@ -13,13 +13,15 @@ TRACKING = ROOT / "tracking.toml"
 # In page order, by family: the economy now, the state, the long run (site/src/lib/i18n.ts FAMILIES).
 SECTIONS = ("activity", "labour", "prices", "energy", "housing", "markets", "external", "outlook",
             "public", "health", "justice", "education",
-            "productivity", "firms", "demography", "migration", "inequality")
+            "productivity", "firms", "technology", "demography", "migration", "inequality")
 UNITS = ("pct", "pp", "eur_m2", "eur", "index", "eur_m", "eur_bn", "count", "thousand", "bp", "pct_gdp",
-         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k", "per_100k", "eur_kwh")
+         "pct_eu", "gwh", "eur_l", "eur_mwh", "days", "score", "per_mn", "times", "years", "per_woman", "per_k", "per_100k", "eur_kwh",
+         "per_k_wa", "per_100k_wa", "per_mn_wa")
 SHOWS = ("level", "yoy", "change", "ytd")
 FREQS = ("D", "W", "M", "Q", "S", "A")
 # The sub-headings of a long section, in page order; their labels are in the site's i18n.
-GROUPS = ("size", "owners", "investment", "dynamics", "courts", "safety", "integrity")
+GROUPS = ("size", "owners", "investment", "dynamics", "courts", "safety", "integrity",
+          "skills", "adoption", "software", "ideas")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
             "group", "aside", "crossings", "breaks", "min_obs")
