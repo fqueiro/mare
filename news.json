@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "date": "2026-12-18T17:45:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lista de paraísos fiscais cai de 77 para 8 no Parlamento",
+   "url": "https://observador.pt/2026/12/18/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-de-77-para-8-alinhando-portugal-com-a-uniao-europeia/"
+  },
+  {
+   "date": "2026-12-18T17:33:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mota-Engil assina acordo com IFC para explorar oportunidades de investimento em África",
+   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/mota-engil-assina-acordo-com-ifc-para-explorar-oportunidades-de-investimento-em-africa"
+  },
+  {
+   "date": "2026-12-18T17:18:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Guardas prisionais terminam greve após acordo",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2364/"
+  },
+  {
+   "date": "2026-12-18T17:17:16Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Imigração abrandou mais de 30%, mas população aumentou",
+   "url": "https://eco.sapo.pt/2026/12/18/imigracao-abrandou-mais-de-30-o-ano-passado-mas-populacao-aumentou/"
+  },
+  {
+   "date": "2026-12-18T17:11:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve na CP vai suprimir muitos comboios até quarta-feira",
+   "url": "https://observador.pt/2026/12/18/greve-parcial-vai-provocar-enormes-supressoes-nos-comboios-suburbanos-ate-quarta-feira-porque-cp-nao-ajustou-escalas/"
+  },
+  {
+   "date": "2026-12-18T17:05:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Acordo entre o Governo e guardas prisionais põe fim à greve",
+   "url": "https://observador.pt/2026/12/18/governo-e-guardas-prisionais-chegam-a-acordo-que-poe-fim-a-greve/"
+  },
+  {
+   "date": "2026-12-18T17:02:28Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa aprova requalificação do Palacete Iglésias em hotel",
+   "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
+  },
+  {
+   "date": "2026-12-18T16:54:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa segue ganhos europeus com impulso da Galp e BCP",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-ganhos-europeus-com-impulso-da-galp-e-bcp"
+  },
+  {
+   "date": "2026-12-18T16:48:13Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nova lista de paraísos fiscais com ‘luz verde’ final na AR",
+   "url": "https://eco.sapo.pt/2026/12/18/deputados-aprovam-em-votacao-final-nova-lista-de-paraisos-fiscais-igual-a-da-ue/"
+  },
+  {
+   "date": "2026-12-18T16:39:30Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sem serviços mínimos, comboios urbanos de Lisboa arriscam-se a parar entre sábado e quarta-feira",
+   "url": "https://www.publico.pt/2026/12/18/economia/noticia/servicos-minimos-comboios-urbanos-lisboa-arriscamse-parar-sabado-quartafeira-2198828"
+  },
+  {
+   "date": "2026-12-18T16:34:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aprovado uso de aguardente do Douro no vinho do Porto",
+   "url": "https://eco.sapo.pt/2026/12/18/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel/"
+  },
+  {
+   "date": "2026-12-18T16:27:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15 pratos para encomendar para a consoada",
+   "url": "https://observador.pt/2026/12/18/bacalhau-wellington-ou-croquetes-de-perdiz-15-pratos-para-encomendar-para-a-consoada-dos-novos-sabores-aos-classicos-bem-feitos/"
+  },
+  {
+   "date": "2026-12-18T16:15:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "16h. Carris arguida no caso do elevador da Glória",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2448/"
+  },
+  {
+   "date": "2026-12-18T16:14:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+  },
+  {
    "date": "2026-12-18T16:12:06Z",
    "source": "ECO",
    "kind": "press",
@@ -13,7 +125,7 @@
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Mau tempo: 24 municípios recebe 8,5 milhões para recuperar",
+   "title": "Mau tempo: 24 municípios recebem 8,5 milhões para recuperar",
    "url": "https://eco.sapo.pt/2026/12/18/mau-tempo-acordos-de-85-milhoes-com-24-municipios-para-recuperacao-apos-as-tempestades/"
   },
   {
@@ -25,20 +137,12 @@
    "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/mais-de-uma-centena-de-trabalhadores-e-reformados-da-cgd-manifestaram-se-em-frente-a-sede"
   },
   {
-   "date": "2026-12-18T15:35:32Z",
+   "date": "2026-12-18T15:35:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "Elevador da Glória: Carris constituída arguida no processo do acidente",
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/elevador-da-gloria-carris-constituida-arguida-no-processo-do-acidente"
-  },
-  {
-   "date": "2026-12-18T15:35:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mercadona vai aumentar trabalhadores em 6,5%",
-   "url": "https://observador.pt/2026/12/18/mercadona-vai-aumentar-trabalhadores-em-65/"
   },
   {
    "date": "2026-12-18T15:24:00Z",
@@ -47,86 +151,6 @@
    "lang": "pt",
    "title": "Hotel do falido dono da revista Maria em leilão online por 21 milhões",
    "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/hotel-do-falido-dono-da-revista-maria-em-leilao-online-por-21-milhoes"
-  },
-  {
-   "date": "2026-12-18T15:13:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Elevador da Glória. Carris constituída arguida",
-   "url": "https://observador.pt/2026/12/18/carris-foi-formalmente-constituida-arguida-no-caso-do-acidente-do-elevador-da-gloria/"
-  },
-  {
-   "date": "2026-12-18T14:56:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
-  },
-  {
-   "date": "2026-12-18T14:47:02Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicato convoca greve no Hospital de Santarém",
-   "url": "https://observador.pt/2026/12/18/sindicato-convoca-greve-no-hospital-de-santarem-pela-contratacao-de-profissionais/"
-  },
-  {
-   "date": "2026-12-18T14:27:29Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Título de residência para imigrantes já está na app Gov.pt",
-   "url": "https://eco.sapo.pt/2026/12/18/titulo-de-residencia-para-imigrantes-ja-esta-disponivel-na-app-gov-pt/"
-  },
-  {
-   "date": "2026-12-18T14:09:16Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consórcio da Mota-Engil falha concessão rodoviária de 2,3 mil milhões de euros posta a leilão no Brasil",
-   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/consorcio-da-mota-engil-falha-concessao-rodoviaria-de-2-3-mil-milhoes-de-euros-posta-a-leilao-no-brasil"
-  },
-  {
-   "date": "2026-12-18T14:05:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quatro clubes da II Liga falham cumprimento salarial",
-   "url": "https://observador.pt/2026/12/18/quatro-clubes-da-ii-liga-falharam-demonstracao-de-cumprimento-salarial/"
-  },
-  {
-   "date": "2026-12-18T14:04:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "YouTubers excluídos do regime de transparência fiscal",
-   "url": "https://observador.pt/2026/12/18/produtor-de-conteudos-no-youtube-nao-pode-entrar-no-regime-da-transparencia-fiscal/"
-  },
-  {
-   "date": "2026-12-18T14:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O jogo das terras raras",
-   "url": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-jogo-das-terras-raras"
-  },
-  {
-   "date": "2026-12-18T13:53:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trabalhadores de recolha de lixo em Bragança em greve",
-   "url": "https://observador.pt/2026/12/18/trabalhadores-de-recolha-de-lixo-no-distrito-de-braganca-em-greve-24-e-26-de-dezembro/"
-  },
-  {
-   "date": "2026-12-18T12:59:32Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE atualiza quotas de importação de aço",
-   "url": "https://eco.sapo.pt/2026/12/18/ue-atualiza-quotas-de-importacao-de-aco-e-melhora-acesso-para-mais-parceiros-comerciais/"
   },
   {
    "date": "2026-12-18T12:57:03Z",
@@ -143,22 +167,6 @@
    "lang": "pt",
    "title": "Herdeiros podem começar a forçar venda de imóveis indivisos a partir de 1 de Janeiro",
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/herdeiros-podem-comecar-forcar-venda-imoveis-indivisos-partir-1-janeiro-2198784"
-  },
-  {
-   "date": "2026-12-18T12:15:39Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Responsáveis do BCE divididos sobre projeções de inflação",
-   "url": "https://eco.sapo.pt/2026/12/18/responsaveis-do-bce-divididos-sobre-projecoes-de-inflacao-mais-elevadas/"
-  },
-  {
-   "date": "2026-12-18T11:53:21Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo lança plano de integração dos imigrantes. Leia aqui",
-   "url": "https://eco.sapo.pt/2026/12/18/governo-lanca-plano-de-integracao-financiado-pelos-proprios-imigrantes-e-fundos-europeus/"
   },
   {
    "date": "2026-12-18T11:01:54Z",
@@ -319,14 +327,6 @@
    "lang": "pt",
    "title": "Na Madeira o turismo vale 30% do PIB e aquece toda a economia",
    "url": "https://expresso.pt/economia/2026-12-17-na-madeira-o-turismo-vale-30-do-pib-e-aquece-toda-a-economia-599643a4"
-  },
-  {
-   "date": "2026-12-17T18:58:51Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CGD enfrenta “uma greve em exclusividade”, sindicato quer aumentos de 3,96%",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/cgd-enfrenta-greve-exclusividade-sindicato-quer-aumentos-396-2198714"
   },
   {
    "date": "2026-12-17T11:00:00Z",
