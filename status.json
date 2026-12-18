@@ -108,7 +108,9 @@
   "changed_at": "2026-12-18T12:11:34Z",
   "last_period": "2026-10",
   "due": "2027-01-24",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_m?format=JSON&lang=EN&sinceTimePeriod=2000-01&indic_bt=PRD&nace_r2=F&s_adj=SCA&unit=I21&geo=PT&geo=CZ&geo=DE&geo=DK&geo=ES&geo=FI&geo=HU&geo=IT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T18:59:14Z"
  },
  "consults_on_time": {
   "changed_at": "2026-12-17T17:13:06Z",
@@ -125,7 +127,9 @@
   "changed_at": "2026-12-17T10:09:29Z",
   "last_period": "2026-11",
   "due": "2027-01-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&sinceTimePeriod=2000-01&unit=RCH_A&coicop18=TOT_X_NRG_FOOD&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA",
+  "since": "2026-12-18T19:01:10Z"
  },
  "corruption_cpi": {
   "changed_at": "2026-11-30T19:39:44Z",
@@ -361,7 +365,9 @@
   "changed_at": "2026-11-30T00:09:24Z",
   "last_period": "2026-11",
   "due": "2027-01-10",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bsee_m_r2?format=JSON&lang=EN&sinceTimePeriod=2000-01&indic=BS-EEI-I&s_adj=SA&unit=INX&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T19:00:12Z"
  },
  "euribor_12m": {
   "changed_at": "2026-12-03T22:12:23Z",
@@ -427,7 +433,9 @@
   "changed_at": "2026-12-18T12:09:54Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA",
+  "since": "2026-12-18T18:57:38Z"
  },
  "gdp_level": {
   "changed_at": "2026-11-30T14:07:16Z",
@@ -475,7 +483,9 @@
   "changed_at": "2026-12-18T12:09:48Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA",
+  "since": "2026-12-18T18:57:37Z"
  },
  "gdp_yoy": {
   "last_period": "2026-Q3",
@@ -551,7 +561,9 @@
   "changed_at": "2026-12-17T10:09:27Z",
   "last_period": "2026-11",
   "due": "2027-01-20",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&sinceTimePeriod=2000-01&unit=RCH_A&coicop18=TOTAL&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA",
+  "since": "2026-12-18T19:01:09Z"
  },
  "homicide_rate": {
   "changed_at": "2026-11-30T11:50:01Z",
@@ -626,13 +638,17 @@
   "changed_at": "2026-12-18T12:09:53Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&unit=CP_MEUR&s_adj=SCA&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T18:57:38Z"
  },
  "investment_yoy": {
   "changed_at": "2026-12-18T12:09:49Z",
   "last_period": "2026-Q3",
   "due": "2027-03-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&unit=CLV_PCH_SM&s_adj=SCA&na_item=P51G&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T18:57:37Z"
  },
  "ipi": {
   "changed_at": "2026-12-02T11:19:12Z",
@@ -650,7 +666,9 @@
   "changed_at": "2026-12-11T00:08:13Z",
   "last_period": "2026-Q3",
   "due": "2027-05-30",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_sla_q?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&s_adj=SA&wstatus=SLACK&sex=T&age=Y15-74&unit=PC_ELF&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T19:00:13Z"
  },
  "leaving_home": {
   "changed_at": "2026-11-30T00:14:53Z",
@@ -695,7 +713,9 @@
  "min_wage_median": {
   "last_period": "2026",
   "due": "2028-02-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_avgr2?format=JSON&lang=EN&sinceTimePeriod=2000&unit=PC&nace_r2=B-S&indic_se=MMW_MED_ME_PP&geo=PT",
+  "since": "2026-12-18T19:00:12Z"
  },
  "mortgage_new": {
   "changed_at": "2026-12-02T12:17:55Z",
@@ -1047,7 +1067,9 @@
   "changed_at": "2026-12-18T00:07:39Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&sinceTimePeriod=2000-01&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T18:59:34Z"
  },
  "unemployment_youth": {
   "changed_at": "2026-11-30T11:44:07Z",
@@ -1065,7 +1087,9 @@
   "changed_at": "2026-12-16T10:12:54Z",
   "last_period": "2026-Q1",
   "due": "2026-12-27",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: HTTP 404 from https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_r21?format=JSON&lang=EN&sinceTimePeriod=2000-Q1&indic_em=JVR&nace_r2_1=B-T&sizeclas=TOTAL&s_adj=NSA&geo=PT&geo=CZ&geo=DE&geo=DK&geo=EE&geo=EL&geo=ES&geo=FI&geo=HU&geo=IT&geo=LT&geo=NL&geo=PL&geo=RO&geo=SE&geo=SI&geo=SK&geo=EA21",
+  "since": "2026-12-18T19:00:11Z"
  },
  "vat_gap": {
   "changed_at": "2026-11-30T19:39:42Z",

@@ -1,20 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-18T19:07:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Multas por falta de inspeção sobem 21% e são mais de 22 mil",
+   "url": "https://observador.pt/2026/12/18/psp-multou-mais-de-22-mil-condutores-por-falta-de-inspecao-automovel-em-2026-um-aumento-de-21-face-a-2025/"
+  },
+  {
+   "date": "2026-12-18T18:10:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fim da TDT. Sindicato exige que trabalhadores sejam ouvidos",
+   "url": "https://observador.pt/2026/12/18/sindicato-das-telecomunicacoes-repudia-proposta-de-rtp-sic-e-tvi-para-acabar-com-a-tdt-e-exige-audicao-dos-trabalhadores/"
+  },
+  {
    "date": "2026-12-18T17:45:30Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Lista de paraísos fiscais cai de 77 para 8 no Parlamento",
    "url": "https://observador.pt/2026/12/18/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-de-77-para-8-alinhando-portugal-com-a-uniao-europeia/"
-  },
-  {
-   "date": "2026-12-18T17:33:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mota-Engil assina acordo com IFC para explorar oportunidades de investimento em África",
-   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/mota-engil-assina-acordo-com-ifc-para-explorar-oportunidades-de-investimento-em-africa"
   },
   {
    "date": "2026-12-18T17:18:55Z",
@@ -57,14 +65,6 @@
    "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
   },
   {
-   "date": "2026-12-18T16:54:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa segue ganhos europeus com impulso da Galp e BCP",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-ganhos-europeus-com-impulso-da-galp-e-bcp"
-  },
-  {
    "date": "2026-12-18T16:48:13Z",
    "source": "ECO",
    "kind": "press",
@@ -89,30 +89,6 @@
    "url": "https://eco.sapo.pt/2026/12/18/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel/"
   },
   {
-   "date": "2026-12-18T16:27:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15 pratos para encomendar para a consoada",
-   "url": "https://observador.pt/2026/12/18/bacalhau-wellington-ou-croquetes-de-perdiz-15-pratos-para-encomendar-para-a-consoada-dos-novos-sabores-aos-classicos-bem-feitos/"
-  },
-  {
-   "date": "2026-12-18T16:15:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "16h. Carris arguida no caso do elevador da Glória",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2448/"
-  },
-  {
-   "date": "2026-12-18T16:14:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
-  },
-  {
    "date": "2026-12-18T16:12:06Z",
    "source": "ECO",
    "kind": "press",
@@ -127,30 +103,6 @@
    "lang": "pt",
    "title": "Mau tempo: 24 municípios recebem 8,5 milhões para recuperar",
    "url": "https://eco.sapo.pt/2026/12/18/mau-tempo-acordos-de-85-milhoes-com-24-municipios-para-recuperacao-apos-as-tempestades/"
-  },
-  {
-   "date": "2026-12-18T15:54:24Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mais de uma centena de trabalhadores e reformados da CGD manifestaram-se em frente à sede",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/mais-de-uma-centena-de-trabalhadores-e-reformados-da-cgd-manifestaram-se-em-frente-a-sede"
-  },
-  {
-   "date": "2026-12-18T15:35:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Elevador da Glória: Carris constituída arguida no processo do acidente",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/elevador-da-gloria-carris-constituida-arguida-no-processo-do-acidente"
-  },
-  {
-   "date": "2026-12-18T15:24:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hotel do falido dono da revista Maria em leilão online por 21 milhões",
-   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/hotel-do-falido-dono-da-revista-maria-em-leilao-online-por-21-milhoes"
   },
   {
    "date": "2026-12-18T12:57:03Z",
@@ -321,14 +273,6 @@
    "url": "https://expresso.pt/economia/2026-12-17-bananas-bordados-ou-rum-produtos-tradicionais-da-madeira-com-valor-enfrentam-futuro-incerto-b7723a5d"
   },
   {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Na Madeira o turismo vale 30% do PIB e aquece toda a economia",
-   "url": "https://expresso.pt/economia/2026-12-17-na-madeira-o-turismo-vale-30-do-pib-e-aquece-toda-a-economia-599643a4"
-  },
-  {
    "date": "2026-12-17T11:00:00Z",
    "source": "INE",
    "kind": "official",
@@ -465,5 +409,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
