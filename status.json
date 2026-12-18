@@ -47,6 +47,11 @@
   "due": "2027-01-20",
   "state": "ok"
  },
+ "broadband_speed": {
+  "state": "error",
+  "message": "fetched on the owner's machine (runner = local); no data file yet",
+  "since": "2026-12-18T20:03:43Z"
+ },
  "business_investment": {
   "changed_at": "2026-11-29T16:39:16Z",
   "last_period": "2025",
@@ -75,6 +80,11 @@
   "due": "2026-12-31",
   "state": "ok"
  },
+ "claude_use": {
+  "state": "error",
+  "message": "fetched on the owner's machine (runner = local); no data file yet",
+  "since": "2026-12-18T20:03:41Z"
+ },
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
@@ -90,9 +100,7 @@
   "changed_at": "2026-12-18T09:17:06Z",
   "last_period": "2026",
   "due": "2028-01-30",
-  "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://cohesiondata.ec.europa.eu/resource/pbbz-hmfu.json?%24select=ms%2C+year%2C+sum%28total_net_payments%29+as+paid%2C+sum%28actual_plan_eu_amt_latest_adop%29+as+plan&%24where=fund+in+%28%27ERDF%27%2C+%27CF%27%2C+%27ESF%2B%27%2C+%27JTF%27%29+and+ms+in+%28%27AT%27%2C+%27BE%27%2C+%27BG%27%2C+%27CY%27%2C+%27CZ%27%2C+%27DE%27%2C+%27DK%27%2C+%27EE%27%2C+%27EL%27%2C+%27ES%27%2C+%27FI%27%2C+%27FR%27%2C+%27HR%27%2C+%27HU%27%2C+%27IE%27%2C+%27IT%27%2C+%27LT%27%2C+%27LU%27%2C+%27LV%27%2C+%27MT%27%2C+%27NL%27%2C+%27PL%27%2C+%27PT%27%2C+%27RO%27%2C+%27SE%27%2C+%27SI%27%2C+%27SK%27%29&%24group=ms%2C+year&%24limit=5000",
-  "since": "2026-12-18T19:32:03Z"
+  "state": "ok"
  },
  "coinc_activity": {
   "changed_at": "2026-12-17T18:23:48Z",
@@ -654,6 +662,11 @@
   "due": "2027-12-01",
   "state": "ok"
  },
+ "imo_score": {
+  "state": "error",
+  "message": "fetched on the owner's machine (runner = local); no data file yet",
+  "since": "2026-12-18T20:01:28Z"
+ },
  "investment_rate": {
   "changed_at": "2026-12-18T12:09:53Z",
   "last_period": "2026-Q3",
@@ -1079,6 +1092,12 @@
   "changed_at": "2026-11-30T11:43:13Z",
   "last_period": "2026-10",
   "due": "2027-01-07",
+  "state": "ok"
+ },
+ "trademarks": {
+  "changed_at": "2026-12-18T20:04:41Z",
+  "last_period": "2025",
+  "due": "2027-02-14",
   "state": "ok"
  },
  "unemployment": {

@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-18T20:02:05Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Elevador da Glória. BE apresenta moção de censura a Moedas",
+   "url": "https://observador.pt/2026/12/18/be-apresenta-mocao-de-censura-a-carlos-moedas-pela-gestao-politica-do-acidente-do-elevador-da-gloria/"
+  },
+  {
+   "date": "2026-12-18T19:49:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "André Ventura vai ser submetido a cirurgia esta sexta-feira",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/andre-ventura-vai-ser-submetido-a-cirurgia-esta-sexta-feira"
+  },
+  {
+   "date": "2026-12-18T19:39:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Concorrente ao Metro do Porto em lista da ONU sobre ocupação",
+   "url": "https://observador.pt/2026/12/18/be-denuncia-que-concorrente-a-subconcessao-do-metro-do-porto-esta-em-lista-da-onu-sobre-colonatos-israelitas/"
+  },
+  {
    "date": "2026-12-18T19:33:41Z",
    "source": "Observador",
    "kind": "press",
@@ -9,12 +33,28 @@
    "url": "https://observador.pt/2026/12/18/governo-e-area-metropolitana-de-lisboa-avaliam-nova-prestacao-social-unica-no-fim-do-primeiro-trimestre-de-2027/"
   },
   {
+   "date": "2026-12-18T19:29:46Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BE apresenta moção de censura a Moedas. Pede responsabilidades por acidente do elevador da Glória",
+   "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/be-apresenta-mocao-de-censura-a-moedas-pede-responsabilidades-por-acidente-do-elevador-da-gloria"
+  },
+  {
    "date": "2026-12-18T19:23:33Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Microsoft antecipa transição para criptografia pós-quântica",
    "url": "https://observador.pt/2026/12/18/microsoft-antecipa-prazo-de-transicao-para-criptografia-pos-quantica-devido-as-ameacas-da-ia/"
+  },
+  {
+   "date": "2026-12-18T19:17:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "19h. Glória. Advogado espera acusação em breve",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2252/"
   },
   {
    "date": "2026-12-18T19:07:26Z",
@@ -41,14 +81,6 @@
    "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/taxas-de-juro-voltaram-a-subir-qual-o-impacto-na-carteira-dos-portugueses"
   },
   {
-   "date": "2026-12-18T18:10:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fim da TDT. Sindicato exige que trabalhadores sejam ouvidos",
-   "url": "https://observador.pt/2026/12/18/sindicato-das-telecomunicacoes-repudia-proposta-de-rtp-sic-e-tvi-para-acabar-com-a-tdt-e-exige-audicao-dos-trabalhadores/"
-  },
-  {
    "date": "2026-12-18T18:02:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -65,30 +97,6 @@
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/reporter-de-imagem-da-cmtv-algemado-e-detido-pela-pj-durante-reportagem-na-via-publica"
   },
   {
-   "date": "2026-12-18T17:45:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lista de paraísos fiscais cai de 77 para 8 no Parlamento",
-   "url": "https://observador.pt/2026/12/18/parlamento-aprova-reducao-da-lista-de-paraisos-fiscais-de-77-para-8-alinhando-portugal-com-a-uniao-europeia/"
-  },
-  {
-   "date": "2026-12-18T17:33:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mota-Engil assina acordo com IFC para explorar oportunidades de investimento em África",
-   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/mota-engil-assina-acordo-com-ifc-para-explorar-oportunidades-de-investimento-em-africa"
-  },
-  {
-   "date": "2026-12-18T17:18:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Guardas prisionais terminam greve após acordo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2364/"
-  },
-  {
    "date": "2026-12-18T17:17:16Z",
    "source": "ECO",
    "kind": "press",
@@ -103,14 +111,6 @@
    "lang": "pt",
    "title": "Lisboa aprova requalificação do Palacete Iglésias em hotel",
    "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
-  },
-  {
-   "date": "2026-12-18T16:54:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa segue ganhos europeus com impulso da Galp e BCP",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-ganhos-europeus-com-impulso-da-galp-e-bcp"
   },
   {
    "date": "2026-12-18T16:48:13Z",
@@ -319,14 +319,6 @@
    "lang": "pt",
    "title": "Bananas, bordados ou rum: produtos tradicionais da Madeira com valor enfrentam futuro incerto",
    "url": "https://expresso.pt/economia/2026-12-17-bananas-bordados-ou-rum-produtos-tradicionais-da-madeira-com-valor-enfrentam-futuro-incerto-b7723a5d"
-  },
-  {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Na Madeira o turismo vale 30% do PIB e aquece toda a economia",
-   "url": "https://expresso.pt/economia/2026-12-17-na-madeira-o-turismo-vale-30-do-pib-e-aquece-toda-a-economia-599643a4"
   },
   {
    "date": "2026-12-17T11:00:00Z",
