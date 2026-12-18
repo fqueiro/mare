@@ -2865,6 +2865,29 @@ explain = { pt = "As contas de programadores no GitHub, o maior site onde se gua
 fetch = { source = "innovationgraph", file = "developers", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, freq = "A", k = 1000, carry = true }, ea = "members" }
 
 [[series]]
+id = "superstar_repos"
+section = "technology"
+group = "software"
+name = { pt = "Projectos estrela no GitHub", en = "Star projects on GitHub" }
+note = { pt = "Repositórios públicos no GitHub com pelo menos mil estrelas, pelo país que o dono indica no perfil, por milhão de residentes dos 15 aos 64 anos", en = "Public GitHub repositories with at least 1,000 stars, by the country the owner gives in their profile, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "M"
+lag = 10
+compare = true
+# A value a month, from a crawl that completes over about a week of daily runs; the
+# card waits for a second month.
+min_obs = 2
+topics = ["GitHub", "código aberto", "software", "programadores", "open source", "developers"]
+say = { pt = "os projectos estrela no GitHub", en = "star projects on GitHub" }
+explain = { pt = "Os repositórios públicos no GitHub, sem as cópias de outros, com pelo menos mil estrelas (as marcas que qualquer utilizador pode dar a um projecto de que gosta), por milhão de residentes dos 15 aos 64 anos. Cada repositório conta no país que o dono escreve no perfil, tal como está hoje; quase metade não indica nenhum e não conta em lado nenhum, e as organizações deixam-no em branco mais vezes do que as pessoas. Muitos são ferramentas, tutoriais e cursos, e há estrelas compradas. Em Portugal são cerca de 150 repositórios de uma centena de donos, por isso poucos donos mudam o valor. A população é a do Eurostat a 1 de Janeiro (os meses depois do último ano publicado usam esse ano); os lugares vêm do GeoNames.", en = "Public GitHub repositories, not counting copies of others, with at least 1,000 stars (the marks any user can give a project they like), per million residents aged 15–64. Each repository counts in the country its owner writes in their profile, as it reads today; almost half give none and count nowhere, and organisations leave it blank more often than people. Many are tools, tutorials and courses, and some stars are bought. In Portugal they are about 150 repositories from about a hundred owners, so a few owners move the value. Population is Eurostat's on 1 January (months after the latest year published use that year); places come from GeoNames." }
+# GitHub's GraphQL search with the owner's GitHub CLI sign-in (read-only queries), on the
+# owner's machine; the crawl's checks and tolerances are named constants in the module.
+fetch = { source = "githubstars", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
 id = "it_exports"
 section = "technology"
 group = "software"

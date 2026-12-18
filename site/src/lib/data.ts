@@ -65,6 +65,10 @@ export interface Series {
   /** Changes of definition (tracking.toml `breaks`): the chart draws a segment on
    *  each side, and no change is computed across one (lib/calc.ts comparable). */
   breaks?: { at: string; label: Record<Lang, string> }[];
+  /** Series shown in turn in this card's place (tracking.toml `variants`), each
+   *  labelled on its button by its own `tab`. */
+  variants?: string[];
+  tab?: Record<Lang, string>;
   source?: { name: string; url: string };
   values: Record<string, Obs[]>;
   status: Status;

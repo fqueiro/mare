@@ -12,7 +12,15 @@ interface Props {
 }
 const { id, index, lang, data, built } = Astro.props;
 const tr = T[lang];
-const list = data.series.filter((s) => s.section === id && !s.hide);
+// A card's variants (tracking.toml `variants`) are shown in turn in its place,
+// not as cards of their own.
+const inSection = data.series.filter((s) => s.section === id && !s.hide);
+const variantIds = new Set(inSection.flatMap((s) => s.variants ?? []));
+const list = inSection.filter((s) => !variantIds.has(s.id));
+const byId = new Map(inSection.map((s) => [s.id, s]));
+const group = (s: (typeof list)[number]) =>
+  s.variants ? [s, ...s.variants.map((v) => byId.get(v)!)].filter(Boolean) : [s];
+const tabsOf = (g: typeof list) => (g.length > 1 ? g.map((x) => ({ id: x.id, label: x.tab! })) : undefined);
 const key = id as keyof typeof tr.sections;
 // A sub-heading opens each new group (tracking.toml `group`), in the file's order.
 const items = list.map((s, i) => ({
@@ -42,7 +50,9 @@ for (const { head } of items) {
         <>
           {head && <h3 class="group-head">{tr.groups[head]}</h3>}
           {head && features[head] && <Fragment set:html={features[head]} />}
-          <ChartCard s={s} data={data} lang={lang} built={built} />
+          {group(s).map((x, i, g) => (
+            <ChartCard s={x} data={data} lang={lang} built={built} tabs={tabsOf(g)} hidden={i > 0} />
+          ))}
         </>
       ))
     }

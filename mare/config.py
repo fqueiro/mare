@@ -24,7 +24,7 @@ GROUPS = ("size", "owners", "investment", "dynamics", "courts", "safety", "integ
           "skills", "adoption", "software", "ideas")
 REQUIRED = ("id", "section", "name", "note", "unit", "show", "freq", "lag", "fetch")
 OPTIONAL = ("headline", "compare", "topics", "say", "hide", "peers", "refs", "explain", "measure", "digits",
-            "group", "aside", "crossings", "breaks", "min_obs")
+            "group", "aside", "crossings", "breaks", "min_obs", "variants", "tab")
 # {id} in an aside is that series' latest value, {id.period} its latest period,
 # {id@2000} its value in that period.
 ASIDE_FIELD = re.compile(r"\{([a-z0-9_]+)(\.period|@[0-9]{4}(?:-[0-9Q]{1,2})?)?\}")
@@ -60,6 +60,10 @@ class Series:
     # The card stays hidden until Portugal's series has this many observations
     # (a series Maré builds day by day from today); the site applies it.
     min_obs: int = 0
+    # Series shown in turn in this card's place (research by field), each with a
+    # button labelled by its `tab`; they keep their own files and table rows.
+    variants: list = field(default_factory=list)
+    tab: dict = field(default_factory=dict)
 
 
 def comparable(s: Series, obs: list) -> list:
@@ -133,6 +137,10 @@ def _series(raw: dict) -> Series:
         raise ValueError(f"series {sid}: min_obs must be a whole number of at least 2")
     if "group" in raw and raw["group"] not in GROUPS:
         raise ValueError(f"series {sid}: group = {raw['group']!r}, expected one of {GROUPS}")
+    if "tab" in raw and set(raw["tab"]) != {"pt", "en"}:
+        raise ValueError(f"series {sid}: tab needs exactly pt and en")
+    if "variants" in raw and (not raw["variants"] or not all(isinstance(v, str) for v in raw["variants"]) or "tab" not in raw):
+        raise ValueError(f"series {sid}: variants must list series ids, and the card needs a tab label")
     # What a number shown away from its chart is ("variação homóloga", "% do PIB"):
     # every series with a card has one.
     if not raw.get("hide") and ("measure" not in raw or set(raw["measure"]) != {"pt", "en"}):
@@ -161,6 +169,17 @@ def load(path: Path = TRACKING) -> Tracking:
     if dupes:
         raise ValueError(f"{path.name}: duplicate series ids {sorted(dupes)}")
     by_id = {s.id: s for s in series}
+    # A card's variants share its section, unit and frequency, carry a tab label,
+    # and belong to that one card.
+    variant_of: dict[str, str] = {}
+    for s in series:
+        for v in s.variants:
+            o = by_id.get(v)
+            if o is None or o is s or o.variants or o.hide or v in variant_of:
+                raise ValueError(f"series {s.id}: variant {v!r} must be another shown series, in no other group")
+            if (o.section, o.unit, o.freq) != (s.section, s.unit, s.freq) or not o.tab:
+                raise ValueError(f"series {s.id}: variant {v} needs the card's section, unit and freq, and a tab label")
+            variant_of[v] = s.id
     refs = raw["countries"].get("reference", [])
     for s in series:
         ref = s.fetch.get("ref", "EA")

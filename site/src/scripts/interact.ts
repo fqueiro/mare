@@ -358,3 +358,31 @@ document.querySelectorAll<HTMLElement>(".card .actions").forEach((bar) => {
     copy(`“${card.dataset.name}”, Maré${src}, ${said.dataset.accessed} ${today}, ${url}`);
   });
 });
+
+// Cards shown in turn (tracking.toml `variants`, such as research by field):
+// each card of a group carries the same buttons; a button shows its card in the
+// group's place and hides the others, and a link to a hidden card opens it.
+{
+  const show = (id: string) => {
+    const target = document.getElementById(`s-${id}`);
+    const buttons = target?.querySelectorAll<HTMLButtonElement>(".tabs [data-tab]");
+    if (!target || !buttons?.length) return;
+    buttons.forEach((b) => {
+      const card = document.getElementById(`s-${b.dataset.tab}`);
+      if (card) card.hidden = card !== target;
+    });
+  };
+  document.addEventListener("click", (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>(".tabs [data-tab]");
+    if (!b || b.getAttribute("aria-pressed") === "true") return;
+    const id = b.dataset.tab!;
+    show(id);
+    document.getElementById(`s-${id}`)?.querySelector<HTMLButtonElement>(`.tabs [data-tab="${id}"]`)?.focus();
+  });
+  const fromHash = () => {
+    const id = location.hash.match(/^#s-(.+)$/)?.[1];
+    if (id && document.getElementById(`s-${id}`)?.hidden) show(id);
+  };
+  fromHash();
+  addEventListener("hashchange", fromHash);
+}
