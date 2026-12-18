@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-18T09:35:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Casas mais pequenas e sem garagens. Governo prepara pacote para simplificar construção",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/casas-mais-pequenas-e-sem-garagens-governo-prepara-pacote-para-simplificar-construcao"
+  },
+  {
+   "date": "2026-12-18T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas vigia um quinto das importações europeias devido a riscos concorrenciais",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/bruxelas-vigia-um-quinto-das-importacoes-europeias-devido-a-riscos-concorrenciais"
+  },
+  {
+   "date": "2026-12-18T09:21:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ouro caminha para segunda semana de quedas. Dólar com melhor série desde 2023",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+  },
+  {
+   "date": "2026-12-18T09:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Para além da globalização",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/cristina-casalinho/detalhe/para-alem-da-globalizacao"
+  },
+  {
    "date": "2026-12-18T09:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -15,14 +47,6 @@
    "lang": "pt",
    "title": "Luís Neves: apertem os cintos, aqui vamos nós outra vez",
    "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/luis-neves-apertem-os-cintos-aqui-vamos-nos-outra-vez/"
-  },
-  {
-   "date": "2026-12-18T08:33:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolsas do Japão em alta em dia de subida dos juros. Petróleo negoceia nos 89 dólares por barril",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
   },
   {
    "date": "2026-12-18T08:32:27Z",
@@ -73,22 +97,6 @@
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/distribuidores-alimentares-sindicato-chegam-acordo-aumentos-salariais-52-euros-2198756"
   },
   {
-   "date": "2026-12-18T08:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Crescimento de Lisboa, a única região que converge com a UE, perdeu gás em 2025",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/crescimento-de-lisboa-a-unica-regiao-que-converge-com-a-ue-perdeu-gas-em-2025"
-  },
-  {
-   "date": "2026-12-18T08:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cartoon SA 18-12-2026",
-   "url": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-18-12-2026"
-  },
-  {
    "date": "2026-12-18T07:56:45Z",
    "source": "Observador",
    "kind": "press",
@@ -103,14 +111,6 @@
    "lang": "pt",
    "title": "Cuba admite dificuldades na implementação de 176 reformas",
    "url": "https://observador.pt/2026/12/18/cuba-reconhece-dificuldades-na-aplicacao-de-176-reformas-economicas-e-sociais/"
-  },
-  {
-   "date": "2026-12-18T07:42:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Líder da claque No Name Boys detido pela PSP. É suspeito de homicídio de adepto do Sporting",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/lider-da-claque-no-name-boys-detido-pela-psp-e-suspeito-de-homicidio-de-adepto-do-sporting"
   },
   {
    "date": "2026-12-18T07:03:54Z",
@@ -241,54 +241,6 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/planear-deslocacoes-festas-ha-greves-comboios-metros-avioes-2198688"
   },
   {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, o PIB cresceu em todas as regiões e a disparidade regional do PIB per capita diminuiu ligeiramente",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295438&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-17T10:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O Produto Interno Bruto per capita, expresso em paridades de poder de compra, foi 82,2% da média da União Europeia em 2025, inferior em 0,7 pontos percentuais a 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297958&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T10:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The per capita Gross Domestic Product (GDP-pc) volume index, expressed in purchasing power parities, represented 82.2% of the EU average in 2025, 0.7 percentage points lower than in 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770628946&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-17T10:00:00Z",
    "source": "Eurostat",
    "kind": "official",
@@ -303,38 +255,6 @@
    "lang": "en",
    "title": "Annual inflation down to 3.7% in the euro area",
    "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas de produtos e prestação de serviços industriais diminuíram 2,1%, em termos nominais",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços na Produção Industrial aumentaram 10,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283980&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-16T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Industrial Production Prices increased by 10.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-16T10:00:00Z",
@@ -367,22 +287,6 @@
    "lang": "en",
    "title": "Inflation in Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
-  },
-  {
-   "date": "2026-12-15T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025 o Índice de Bem-estar alcançou o valor mais elevado",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296999&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-15T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, the Well-being Index achieved its highest value",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-15T10:00:00Z",
@@ -481,5 +385,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  }
+ ]
 }
