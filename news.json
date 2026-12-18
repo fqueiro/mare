@@ -1,100 +1,156 @@
 {
  "items": [
   {
-   "date": "2026-12-17T19:38:39Z",
+   "date": "2026-12-18T00:02:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "G20: A Grande Vitória de Donald Trump",
+   "url": "https://observador.pt/opiniao/g20-a-grande-vitoria-de-donald-trump/"
+  },
+  {
+   "date": "2026-12-17T23:37:51Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Marquês. O dia 3 de Bava e os caminhos que levaram a PT à Oi",
+   "url": "https://observador.pt/especiais/o-terceiro-take-de-zeinal-bava-na-operacao-marques-o-dia-em-que-todos-os-caminhos-foram-dar-ao-beco-da-oi/"
+  },
+  {
+   "date": "2026-12-17T23:30:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo apresenta na próxima semana restrições à publicidade do jogo online",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-apresenta-na-proxima-semana-restricoes-a-publicidade-do-jogo-online"
+   "title": "Alta velocidade Porto-Vigo exige 5,7 mil milhões de investimento",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/alta-velocidade-porto-vigo-exige-5-7-mil-milhoes-de-investimento"
   },
   {
-   "date": "2026-12-17T19:13:41Z",
+   "date": "2026-12-17T23:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "BCE vê inflação mais alta durante mais tempo e sinais de contágio aos salários",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-ve-inflacao-mais-alta-durante-mais-tempo-e-sinais-de-contagio-aos-salarios"
+   "title": "Más notícias de Frankfurt",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/mas-noticias-de-frankfurt"
   },
   {
-   "date": "2026-12-17T19:06:19Z",
+   "date": "2026-12-17T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Anacom à espera que Governo fixe taxa para avançar para a renovação das licenças",
-   "url": "https://expresso.pt/economia/2026-12-17-anacom-a-espera-que-governo-fixe-taxa-para-avancar-para-a-renovacao-das-licencas-aef91baa"
+   "title": "“A autoridade pode vir de uma posição, mas a confiança conquista-se”",
+   "url": "https://expresso.pt/semanario/economia/2026-12-17-a-autoridade-pode-vir-de-uma-posicao-mas-a-confianca-conquista-se-ba2190d3"
   },
   {
-   "date": "2026-12-17T19:04:00Z",
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cinco mulheres, cinco percursos, uma ambição em comum: liderar sem medos",
+   "url": "https://expresso.pt/semanario/economia/2026-12-17-cinco-mulheres-cinco-percursos-uma-ambicao-em-comum-liderar-sem-medos-746182f7"
+  },
+  {
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bananas, bordados ou rum: produtos da Madeira com valor enfrentam futuro incerto",
+   "url": "https://expresso.pt/economia/2026-12-17-bananas-bordados-ou-rum-produtos-da-madeira-com-valor-enfrentam-futuro-incerto-b7723a5d"
+  },
+  {
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Hotéis da Madeira têm perspetivas de aumentar os preços",
+   "url": "https://expresso.pt/economia/2026-12-17-hoteis-da-madeira-tem-perspetivas-de-aumentar-os-precos-959dbe9a"
+  },
+  {
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Na Madeira o turismo vale 30% do PIB e aquece toda a economia",
+   "url": "https://expresso.pt/economia/2026-12-17-na-madeira-o-turismo-vale-30-do-pib-e-aquece-toda-a-economia-599643a4"
+  },
+  {
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Empresa da Madeira produz os primeiros robôs humanoides portugueses",
+   "url": "https://expresso.pt/economia/2026-12-17-empresa-da-madeira-produz-os-primeiros-robos-humanoides-portugueses-64207570"
+  },
+  {
+   "date": "2026-12-17T22:45:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Greenvolt acorda venda de parque eólico na Roménia por 402 milhões",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/greenvolt-acorda-venda-de-parque-eolico-na-romenia-por-402-milhoes"
+   "title": "Distribuição de produtos alimentares acorda aumentos salariais médios acima do referencial de 4,5%",
+   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/distribuicao-de-produtos-alimentares-acorda-aumentos-salariais-medios-acima-do-referencial-de-4-5"
+  },
+  {
+   "date": "2026-12-17T22:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Avião \"retro\" da TAP já aterrou em Lisboa",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/aviao-retro-da-tap-ja-aterrou-em-lisboa"
+  },
+  {
+   "date": "2026-12-17T22:11:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promulga suplemento extra de abono de família",
+   "url": "https://observador.pt/2026/12/17/presidente-da-republica-promulga-suplemento-extraordinario-para-beneficiarios-de-abono-de-familia/"
+  },
+  {
+   "date": "2026-12-17T22:09:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Contratos precários no Estado sobem 7% até junho",
+   "url": "https://observador.pt/2026/12/17/contratos-precarios-no-estado-sobem-7-ate-junho-face-ao-final-de-2025/"
+  },
+  {
+   "date": "2026-12-17T22:00:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carneiro deixa recado interno sobre TAP e \"tacadas\" para PM",
+   "url": "https://observador.pt/2026/12/17/carneiro-deixa-recado-interno-sobre-a-tap-e-tacadas-para-montenegro/"
+  },
+  {
+   "date": "2026-12-17T21:45:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lista de paraísos fiscais encolhe para oito: saem 70 territórios que receberam 1.400 milhões em 2025",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/lista-de-paraisos-fiscais-encolhe-para-oito-saem-70-territorios-que-receberam-1-400-milhoes-em-2025"
+  },
+  {
+   "date": "2026-12-17T21:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Se não funciona, para quê insistir?",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/se-nao-funciona-para-que-insistir"
+  },
+  {
+   "date": "2026-12-17T21:16:07Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Referendo sobre trotinetes aprovado na AML",
+   "url": "https://observador.pt/2026/12/17/assembleia-municipal-de-lisboa-aprova-referendo-sobre-trotinetes-partilhadas/"
   },
   {
    "date": "2026-12-17T18:58:51Z",
-   "source": "Expresso",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Sindicato acusa CGD de pedir aos trabalhadores para antecipar tarefas para mitigar efeitos da greve",
-   "url": "https://expresso.pt/economia/2026-12-17-sindicato-acusa-cgd-de-pedir-aos-trabalhadores-para-antecipar-tarefas-para-mitigar-efeitos-da-greve-ad044173"
-  },
-  {
-   "date": "2026-12-17T18:58:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sinais de desaceleração no mercado da habitação",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/sinais-de-desaceleracao-no-mercado-da-habitacao/"
-  },
-  {
-   "date": "2026-12-17T18:57:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Electricidade do mercado regulado aumenta em Janeiro",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/electricidade-do-mercado-regulado-aumenta-em-janeiro/"
-  },
-  {
-   "date": "2026-12-17T18:52:03Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Renovação do espectro aguarda que Governo publique base para cálculo das taxas",
-   "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/renovacao-do-espectro-aguarda-que-governo-publique-base-para-calculo-das-taxas"
-  },
-  {
-   "date": "2026-12-17T18:44:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Combustíveis voltam a baixar na próxima semana",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/combustiveis-voltam-a-baixar-na-proxima-semana"
-  },
-  {
-   "date": "2026-12-17T18:42:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lagarde faz alerta contra inflação e facilita vida de De Cos",
-   "url": "https://observador.pt/especiais/bce-lagarde-dispara-tiro-de-alerta-contra-a-inflacao-e-facilita-a-vida-do-seu-sucessor-o-espanhol-de-cos/"
-  },
-  {
-   "date": "2026-12-17T18:17:30Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tejo Energia recupera 35 milhões que pagou de tarifa social",
-   "url": "https://observador.pt/2026/12/17/dona-da-antiga-central-a-carvao-do-pego-sera-compensada-por-custo-da-tarifa-social-consumidores-de-eletricidade-vao-devolver-346-milhoes/"
-  },
-  {
-   "date": "2026-12-17T18:02:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Europa pintada de verde pela primeira vez em seis sessões. Tecnológicas disparam 4%",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
+   "title": "CGD enfrenta “uma greve em exclusividade”, sindicato quer aumentos de 3,96%",
+   "url": "https://www.publico.pt/2026/12/17/economia/noticia/cgd-enfrenta-greve-exclusividade-sindicato-quer-aumentos-396-2198714"
   },
   {
    "date": "2026-12-17T17:31:10Z",
@@ -127,30 +183,6 @@
    "lang": "pt",
    "title": "A planear deslocações para as festas? Há greves nos comboios, metros e aviões",
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/planear-deslocacoes-festas-ha-greves-comboios-metros-avioes-2198688"
-  },
-  {
-   "date": "2026-12-17T16:24:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Passes Navegante sem aumentos em 2027 na área de Lisboa",
-   "url": "https://observador.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/"
-  },
-  {
-   "date": "2026-12-17T16:23:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Enfermeiros anunciam quinzena de greves no início de 2027",
-   "url": "https://observador.pt/2026/12/17/enfermeiros-preparam-quinzena-de-greves-para-janeiro-e-fevereiro-ministerio-empurrou-nos-para-uma-luta-longa/"
-  },
-  {
-   "date": "2026-12-17T16:00:44Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lagarde lamenta um BCE cada vez mais \"masculino\" e recomenda ao sucessor que \"durma o mais possível\" durante o Natal",
-   "url": "https://expresso.pt/economia/2026-12-17-lagarde-lamenta-um-bce-cada-vez-mais-masculino-e-recomenda-ao-sucessor-que-durma-o-mais-possivel-durante-o-natal-1001fedd"
   },
   {
    "date": "2026-12-17T15:59:08Z",
@@ -209,20 +241,52 @@
    "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/"
   },
   {
-   "date": "2026-12-17T12:58:52Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Nível de vida baixou para 82% da média europeia em 2025, e a realidade \"provavelmente é pior\"",
-   "url": "https://expresso.pt/economia/2026-12-17-nivel-de-vida-baixou-para-82-da-media-europeia-em-2025-e-a-realidade-provavelmente-e-pior-50361f01"
+   "title": "Em 2025, o PIB cresceu em todas as regiões e a disparidade regional do PIB per capita diminuiu ligeiramente",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770295438&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-17T11:32:25Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Ryanair perde novo recurso contra as ajudas de Estado à TAP",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/ryanair-perde-novo-recurso-ajudas-estado-tap-2198639"
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O Produto Interno Bruto per capita, expresso em paridades de poder de compra, foi 82,2% da média da União Europeia em 2025, inferior em 0,7 pontos percentuais a 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297958&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T10:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The per capita Gross Domestic Product (GDP-pc) volume index, expressed in purchasing power parities, represented 82.2% of the EU average in 2025, 0.7 percentage points lower than in 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770628946&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -241,20 +305,36 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
   },
   {
-   "date": "2026-12-17T07:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Preço da cortiça cai quase 39% em três anos e preocupa produtores",
-   "url": "https://expresso.pt/economia/2026-12-17-preco-da-cortica-cai-quase-39-em-tres-anos-e-preocupa-produtores-36178ad9"
+   "title": "Vendas de produtos e prestação de serviços industriais diminuíram 2,1%, em termos nominais",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283567&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-16T21:53:59Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Empresas chamadas a agir para evitar catástrofe de segurança",
-   "url": "https://expresso.pt/economia/2026-12-16-empresas-chamadas-a-agir-para-evitar-catastrofe-de-seguranca-5eb2e0db"
+   "title": "Preços na Produção Industrial aumentaram 10,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770283980&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Sales of Products and Industrial services decreased by 2.1%, in nominal terms",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770612138&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-16T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Industrial Production Prices increased by 10.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770611162&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-16T10:00:00Z",
@@ -287,6 +367,22 @@
    "lang": "en",
    "title": "Inflation in Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1299"
+  },
+  {
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025 o Índice de Bem-estar alcançou o valor mais elevado",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296999&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-15T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, the Well-being Index achieved its highest value",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957090&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-15T10:00:00Z",
@@ -385,18 +481,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
