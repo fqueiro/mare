@@ -11,3 +11,6 @@ __pycache__/
 
 # Claude Code's runtime locks
 .claude/*.lock
+
+# Explorations of possible sources: notes, scripts and data kept in Dropbox, not published
+/explore/
