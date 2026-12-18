@@ -1,6 +1,150 @@
 {
  "items": [
   {
+   "date": "2026-12-18T16:12:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sines altera Plano de Urbanização para ter mais habitação",
+   "url": "https://eco.sapo.pt/2026/12/18/sines-avanca-com-alteracao-ao-plano-de-urbanizacao-para-promover-habitacao-c-audio/"
+  },
+  {
+   "date": "2026-12-18T16:01:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mau tempo: 24 municípios recebe 8,5 milhões para recuperar",
+   "url": "https://eco.sapo.pt/2026/12/18/mau-tempo-acordos-de-85-milhoes-com-24-municipios-para-recuperacao-apos-as-tempestades/"
+  },
+  {
+   "date": "2026-12-18T15:54:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mais de uma centena de trabalhadores e reformados da CGD manifestaram-se em frente à sede",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/mais-de-uma-centena-de-trabalhadores-e-reformados-da-cgd-manifestaram-se-em-frente-a-sede"
+  },
+  {
+   "date": "2026-12-18T15:35:32Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Elevador da Glória: Carris constituída arguida no processo do acidente",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/elevador-da-gloria-carris-constituida-arguida-no-processo-do-acidente"
+  },
+  {
+   "date": "2026-12-18T15:35:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mercadona vai aumentar trabalhadores em 6,5%",
+   "url": "https://observador.pt/2026/12/18/mercadona-vai-aumentar-trabalhadores-em-65/"
+  },
+  {
+   "date": "2026-12-18T15:24:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Hotel do falido dono da revista Maria em leilão online por 21 milhões",
+   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/hotel-do-falido-dono-da-revista-maria-em-leilao-online-por-21-milhoes"
+  },
+  {
+   "date": "2026-12-18T15:13:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Elevador da Glória. Carris constituída arguida",
+   "url": "https://observador.pt/2026/12/18/carris-foi-formalmente-constituida-arguida-no-caso-do-acidente-do-elevador-da-gloria/"
+  },
+  {
+   "date": "2026-12-18T14:56:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+  },
+  {
+   "date": "2026-12-18T14:47:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicato convoca greve no Hospital de Santarém",
+   "url": "https://observador.pt/2026/12/18/sindicato-convoca-greve-no-hospital-de-santarem-pela-contratacao-de-profissionais/"
+  },
+  {
+   "date": "2026-12-18T14:27:29Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Título de residência para imigrantes já está na app Gov.pt",
+   "url": "https://eco.sapo.pt/2026/12/18/titulo-de-residencia-para-imigrantes-ja-esta-disponivel-na-app-gov-pt/"
+  },
+  {
+   "date": "2026-12-18T14:09:16Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consórcio da Mota-Engil falha concessão rodoviária de 2,3 mil milhões de euros posta a leilão no Brasil",
+   "url": "https://www.jornaldenegocios.pt/empresas/construcao/detalhe/consorcio-da-mota-engil-falha-concessao-rodoviaria-de-2-3-mil-milhoes-de-euros-posta-a-leilao-no-brasil"
+  },
+  {
+   "date": "2026-12-18T14:05:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quatro clubes da II Liga falham cumprimento salarial",
+   "url": "https://observador.pt/2026/12/18/quatro-clubes-da-ii-liga-falharam-demonstracao-de-cumprimento-salarial/"
+  },
+  {
+   "date": "2026-12-18T14:04:42Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "YouTubers excluídos do regime de transparência fiscal",
+   "url": "https://observador.pt/2026/12/18/produtor-de-conteudos-no-youtube-nao-pode-entrar-no-regime-da-transparencia-fiscal/"
+  },
+  {
+   "date": "2026-12-18T14:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O jogo das terras raras",
+   "url": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-jogo-das-terras-raras"
+  },
+  {
+   "date": "2026-12-18T13:53:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trabalhadores de recolha de lixo em Bragança em greve",
+   "url": "https://observador.pt/2026/12/18/trabalhadores-de-recolha-de-lixo-no-distrito-de-braganca-em-greve-24-e-26-de-dezembro/"
+  },
+  {
+   "date": "2026-12-18T12:59:32Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE atualiza quotas de importação de aço",
+   "url": "https://eco.sapo.pt/2026/12/18/ue-atualiza-quotas-de-importacao-de-aco-e-melhora-acesso-para-mais-parceiros-comerciais/"
+  },
+  {
+   "date": "2026-12-18T12:57:03Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inteligência artificial: Deco alerta para riscos de usar o Muse nos pagamentos e na gestão de emails",
+   "url": "https://www.publico.pt/2026/12/18/economia/noticia/inteligencia-artificial-deco-alerta-riscos-usar-muse-pagamentos-gestao-emails-2198790"
+  },
+  {
+   "date": "2026-12-18T12:26:43Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Herdeiros podem começar a forçar venda de imóveis indivisos a partir de 1 de Janeiro",
+   "url": "https://www.publico.pt/2026/12/18/economia/noticia/herdeiros-podem-comecar-forcar-venda-imoveis-indivisos-partir-1-janeiro-2198784"
+  },
+  {
    "date": "2026-12-18T12:15:39Z",
    "source": "ECO",
    "kind": "press",
@@ -9,52 +153,12 @@
    "url": "https://eco.sapo.pt/2026/12/18/responsaveis-do-bce-divididos-sobre-projecoes-de-inflacao-mais-elevadas/"
   },
   {
-   "date": "2026-12-18T12:13:35Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Assaltantes do Novo Banco serão membros do PCC",
-   "url": "https://observador.pt/2026/12/18/homens-que-assaltaram-novo-banco-em-lisboa-serao-membros-do-pcc/"
-  },
-  {
-   "date": "2026-12-18T12:10:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal tem 570 empresas centenárias. A mais antiga mora em Gaia. Conheça o top 10",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugal-tem-570-empresas-centenarias-a-mais-antiga-mora-em-gaia-conheca-o-top-10"
-  },
-  {
    "date": "2026-12-18T11:53:21Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Governo lança plano de integração dos imigrantes. Leia aqui",
    "url": "https://eco.sapo.pt/2026/12/18/governo-lanca-plano-de-integracao-financiado-pelos-proprios-imigrantes-e-fundos-europeus/"
-  },
-  {
-   "date": "2026-12-18T11:46:26Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE. Luta de 'pombas' e 'falcões' vai tirar sono a De Cos",
-   "url": "https://eco.sapo.pt/2026/12/18/pombas-e-falcoes-do-bce-vao-perturbar-terapia-de-sono-natalicio-sugerida-por-lagarde-a-hernandez-de-cos/"
-  },
-  {
-   "date": "2026-12-18T11:43:58Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Moeda dos 40 anos da adesão à CEE apresentada terça-feira",
-   "url": "https://observador.pt/2026/12/18/moeda-comemorativa-dos-40-anos-de-adesao-de-portugal-a-cee-apresentada-terca-feira/"
-  },
-  {
-   "date": "2026-12-18T11:28:11Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Excedente externo encolhe 2,1 mil milhões até outubro",
-   "url": "https://eco.sapo.pt/2026/12/18/excedente-externo-da-economia-encolhe-21-mil-milhoes-ate-outubro/"
   },
   {
    "date": "2026-12-18T11:01:54Z",
@@ -125,14 +229,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
    "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
   },
@@ -145,6 +241,14 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
   },
   {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-18T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -153,44 +257,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3236"
   },
   {
-   "date": "2026-12-18T10:46:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mais de 20 caças dos EUA aterraram nas Lajes esta semana. Aviões terão estado na guerra do Irão",
-   "url": "https://www.jornaldenegocios.pt/economia/defesa/detalhe/mais-de-20-cacas-dos-eua-aterraram-nas-lajes-esta-semana-avioes-terao-estado-na-guerra-do-irao"
-  },
-  {
-   "date": "2026-12-18T10:27:28Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Imagens mostram destruição causada por deslizamento de terras no Peru",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/imagens-mostram-destruicao-causada-por-deslizamento-de-terras-no-peru"
-  },
-  {
-   "date": "2026-12-18T10:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "As novas notas do euro: o dinheiro que não tem passado",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/bruno-faria-lopes/detalhe/as-novas-notas-do-euro-o-dinheiro-que-nao-tem-passado"
-  },
-  {
-   "date": "2026-12-18T10:14:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "10h. Assaltantes do Novo Banco em Lisboa pertencem ao PCC",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2559/"
-  },
-  {
-   "date": "2026-12-18T10:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mercadona aumenta ordenados e paga até três salários extra aos funcionários",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/mercadona-reserva-1-3-mil-milhoes-de-euros-para-aumentos-salarios-extra-e-premios-aos-trabalhadores"
+   "date": "2026-12-18T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Balance of payments: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3236"
   },
   {
    "date": "2026-12-18T10:00:00Z",
@@ -199,54 +271,6 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
-  },
-  {
-   "date": "2026-12-18T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Janeiro portou-se bem, maio e setembro nem tanto. Adágios da bolsa esperam pelo Pai Natal",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/janeiro-portou-se-bem-maio-e-setembro-nem-tanto-adagios-da-bolsa-esperam-pelo-pai-natal"
-  },
-  {
-   "date": "2026-12-18T09:59:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quase 75% dos comboios até às 10h suprimidos",
-   "url": "https://observador.pt/2026/12/18/mais-de-dois-tercos-dos-comboios-previstos-entre-a-meia-noite-e-as-8h-foram-suprimidos/"
-  },
-  {
-   "date": "2026-12-18T09:56:12Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fundão, Oleiros e Vila Real de Santo António vencem prémio",
-   "url": "https://observador.pt/2026/12/18/fundao-oleiros-e-vila-real-de-santo-antonio-vencem-premio-medida-inovadora/"
-  },
-  {
-   "date": "2026-12-18T09:55:38Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE vê salários a subir 2,7% sem força para bater a inflação",
-   "url": "https://eco.sapo.pt/2026/12/18/bce-antecipa-subida-de-27-dos-salarios-na-zona-euro-em-2027-sem-forca-para-bater-a-inflacao/"
-  },
-  {
-   "date": "2026-12-18T08:41:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Luís Neves: apertem os cintos, aqui vamos nós outra vez",
-   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/luis-neves-apertem-os-cintos-aqui-vamos-nos-outra-vez/"
-  },
-  {
-   "date": "2026-12-18T08:25:19Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo vai flexibilizar construção com prédios sem garagem",
-   "url": "https://eco.sapo.pt/2026/12/18/governo-prepara-pacote-para-simplificar-construcao-com-casas-mais-pequenas-ou-predios-sem-garagem/"
   },
   {
    "date": "2026-12-18T08:08:03Z",
@@ -297,44 +321,12 @@
    "url": "https://expresso.pt/economia/2026-12-17-na-madeira-o-turismo-vale-30-do-pib-e-aquece-toda-a-economia-599643a4"
   },
   {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hotéis da Madeira têm perspetivas de aumentar os preços",
-   "url": "https://expresso.pt/economia/2026-12-17-hoteis-da-madeira-tem-perspetivas-de-aumentar-os-precos-959dbe9a"
-  },
-  {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Empresa da Madeira produz os primeiros robôs humanoides portugueses já treinados para limpar quartos nos hotéis",
-   "url": "https://expresso.pt/economia/2026-12-17-empresa-da-madeira-produz-os-primeiros-robos-humanoides-portugueses-ja-treinados-para-limpar-quartos-nos-hoteis-64207570"
-  },
-  {
    "date": "2026-12-17T18:58:51Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "CGD enfrenta “uma greve em exclusividade”, sindicato quer aumentos de 3,96%",
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/cgd-enfrenta-greve-exclusividade-sindicato-quer-aumentos-396-2198714"
-  },
-  {
-   "date": "2026-12-17T17:18:50Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Agricultores pedem veto a mudança na Lei dos Baldios feita “nas costas dos compartes”",
-   "url": "https://www.publico.pt/2026/12/17/azul/noticia/agricultores-pedem-veto-mudanca-lei-baldios-costas-compartes-2198654"
-  },
-  {
-   "date": "2026-12-17T17:02:50Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lagarde deixa ao sucessor um BCE ainda em luta com a inflação",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/lagarde-deixa-sucessor-bce-luta-inflacao-2198697"
   },
   {
    "date": "2026-12-17T11:00:00Z",
@@ -349,8 +341,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -453,14 +445,6 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
    "title": "Do you want to know more about consumer credit? The Banco de Portugal publishes this data",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
   },
@@ -473,12 +457,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
   },
   {
-   "date": "2026-11-30T10:55:00Z",
+   "date": "2026-12-02T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Direct investment: statistical press release – September 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3226"
+   "title": "Interest rates and amounts of new loans and deposits: statistical press release – October 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
  "errors": []
