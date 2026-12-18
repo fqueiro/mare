@@ -1,60 +1,156 @@
 {
  "items": [
   {
-   "date": "2026-12-18T03:15:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "3h. Quase metade dos imigrantes avaliam negativamente a AIMA",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2528/"
-  },
-  {
-   "date": "2026-12-18T02:18:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2h. Maquinistas da CP em greve total esta sexta-feira",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2501/"
-  },
-  {
-   "date": "2026-12-18T00:20:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A última janela para a Índia",
-   "url": "https://observador.pt/opiniao/a-ultima-janela-para-a-india/"
-  },
-  {
-   "date": "2026-12-18T00:02:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "G20: A Grande Vitória de Donald Trump",
-   "url": "https://observador.pt/opiniao/g20-a-grande-vitoria-de-donald-trump/"
-  },
-  {
-   "date": "2026-12-17T23:37:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Marquês. O dia 3 de Bava e os caminhos que levaram a PT à Oi",
-   "url": "https://observador.pt/especiais/o-terceiro-take-de-zeinal-bava-na-operacao-marques-o-dia-em-que-todos-os-caminhos-foram-dar-ao-beco-da-oi/"
-  },
-  {
-   "date": "2026-12-17T23:30:00Z",
+   "date": "2026-12-18T09:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Alta velocidade Porto-Vigo exige 5,7 mil milhões de investimento",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/alta-velocidade-porto-vigo-exige-5-7-mil-milhoes-de-investimento"
+   "title": "Bruxelas notifica Portugal sobre incumprimento na transparência salarial",
+   "url": "https://www.jornaldenegocios.pt/economia/emprego/lei-laboral/detalhe/bruxelas-notifica-portugal-sobre-incumprimento-na-transparencia-salarial"
   },
   {
-   "date": "2026-12-17T23:00:00Z",
+   "date": "2026-12-18T08:41:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Luís Neves: apertem os cintos, aqui vamos nós outra vez",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/luis-neves-apertem-os-cintos-aqui-vamos-nos-outra-vez/"
+  },
+  {
+   "date": "2026-12-18T08:33:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Más notícias de Frankfurt",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/mas-noticias-de-frankfurt"
+   "title": "Bolsas do Japão em alta em dia de subida dos juros. Petróleo negoceia nos 89 dólares por barril",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+  },
+  {
+   "date": "2026-12-18T08:32:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A crise também chegou à BBC. E à taxa da BBC. Chegará à RTP?",
+   "url": "https://observador.pt/programas/contra-corrente/a-crise-tambem-chegou-a-bbc-e-a-taxa-da-bbc-chegara-a-rtp/"
+  },
+  {
+   "date": "2026-12-18T08:27:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolsa de Lisboa junto à linha de água. EDP Renováveis puxa pelo índice, ex-dividendo da REN pesa",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-de-lisboa-junto-a-linha-de-agua-edp-renovaveis-puxa-pelo-indice-ex-dividendo-da-ren-pesa"
+  },
+  {
+   "date": "2026-12-18T08:25:19Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo vai flexibilizar construção com prédios sem garagem",
+   "url": "https://eco.sapo.pt/2026/12/18/governo-prepara-pacote-para-simplificar-construcao-com-casas-mais-pequenas-ou-predios-sem-garagem/"
+  },
+  {
+   "date": "2026-12-18T08:13:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "8h. Greve dos maquinistas da CP suprime 70% dos comboios",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2611/"
+  },
+  {
+   "date": "2026-12-18T08:12:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brasil saúda investigação às tarifas impostas pelos EUA",
+   "url": "https://observador.pt/2026/12/18/brasil-sauda-decisao-da-omc-de-investigar-tarifas-adicionais-impostas-pelos-eua/"
+  },
+  {
+   "date": "2026-12-18T08:08:03Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Distribuidores alimentares e sindicato chegam a acordo para aumentos salariais de 52 euros",
+   "url": "https://www.publico.pt/2026/12/18/economia/noticia/distribuidores-alimentares-sindicato-chegam-acordo-aumentos-salariais-52-euros-2198756"
+  },
+  {
+   "date": "2026-12-18T08:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Crescimento de Lisboa, a única região que converge com a UE, perdeu gás em 2025",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/crescimento-de-lisboa-a-unica-regiao-que-converge-com-a-ue-perdeu-gas-em-2025"
+  },
+  {
+   "date": "2026-12-18T08:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cartoon SA 18-12-2026",
+   "url": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-18-12-2026"
+  },
+  {
+   "date": "2026-12-18T07:56:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruno Nunes acordou tarde para a seita de André Ventura?",
+   "url": "https://observador.pt/programas/ainda-bem-que-faz-essa-pergunta/bruno-nunes-acordou-tarde-para-a-seita-de-andre-ventura/"
+  },
+  {
+   "date": "2026-12-18T07:45:43Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cuba admite dificuldades na implementação de 176 reformas",
+   "url": "https://observador.pt/2026/12/18/cuba-reconhece-dificuldades-na-aplicacao-de-176-reformas-economicas-e-sociais/"
+  },
+  {
+   "date": "2026-12-18T07:42:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Líder da claque No Name Boys detido pela PSP. É suspeito de homicídio de adepto do Sporting",
+   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/lider-da-claque-no-name-boys-detido-pela-psp-e-suspeito-de-homicidio-de-adepto-do-sporting"
+  },
+  {
+   "date": "2026-12-18T07:03:54Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 18 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/18/o-dia-em-direto-nos-mercados-e-na-economia-18-de-dezembro-4/"
+  },
+  {
+   "date": "2026-12-18T06:48:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bastonário duvida que nova lei desbloqueie heranças indivisas",
+   "url": "https://eco.sapo.pt/entrevista/bastonario-dos-notarios-duvida-que-nova-lei-desbloqueie-herancas-indivisas-nao-acredito-em-solucoes-milagrosas/"
+  },
+  {
+   "date": "2026-12-18T06:47:44Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bastonário alerta que atrasos nos registos ameaçam travar economia",
+   "url": "https://eco.sapo.pt/entrevista/a-economia-do-pais-comeca-a-ficar-parada-por-causa-dos-atrasos-no-registo-em-todos-os-setores-alerta-bastonario/"
+  },
+  {
+   "date": "2026-12-18T06:45:32Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Custos da energia ameaçam desviar investimentos da indústria",
+   "url": "https://eco.sapo.pt/especiais/custos-da-energia-ameacam-desviar-investimentos-da-industria-para-estrangeiro/"
+  },
+  {
+   "date": "2026-12-18T05:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Prestação da casa vai continuar a subir e acesso a novo crédito fica mais limitado",
+   "url": "https://www.publico.pt/2026/12/18/economia/noticia/prestacao-casa-vai-continuar-subir-acesso-novo-credito-fica-limitado-2198680"
   },
   {
    "date": "2026-12-17T22:57:00Z",
@@ -69,14 +165,6 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Cinco mulheres, cinco percursos, uma ambição em comum: liderar sem medos",
-   "url": "https://expresso.pt/semanario/economia/2026-12-17-cinco-mulheres-cinco-percursos-uma-ambicao-em-comum-liderar-sem-medos-746182f7"
-  },
-  {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
    "title": "Bananas, bordados ou rum: produtos da Madeira com valor enfrentam futuro incerto",
    "url": "https://expresso.pt/economia/2026-12-17-bananas-bordados-ou-rum-produtos-da-madeira-com-valor-enfrentam-futuro-incerto-b7723a5d"
   },
@@ -85,8 +173,8 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Hotéis da Madeira têm perspetivas de aumentar os preços",
-   "url": "https://expresso.pt/economia/2026-12-17-hoteis-da-madeira-tem-perspetivas-de-aumentar-os-precos-959dbe9a"
+   "title": "Cinco mulheres, cinco percursos, uma ambição em comum: liderar sem medos",
+   "url": "https://expresso.pt/semanario/economia/2026-12-17-cinco-mulheres-cinco-percursos-uma-ambicao-em-comum-liderar-sem-medos-746182f7"
   },
   {
    "date": "2026-12-17T22:57:00Z",
@@ -101,48 +189,16 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Empresa da Madeira produz os primeiros robôs humanoides portugueses",
-   "url": "https://expresso.pt/economia/2026-12-17-empresa-da-madeira-produz-os-primeiros-robos-humanoides-portugueses-64207570"
+   "title": "Hotéis da Madeira têm perspetivas de aumentar os preços",
+   "url": "https://expresso.pt/economia/2026-12-17-hoteis-da-madeira-tem-perspetivas-de-aumentar-os-precos-959dbe9a"
   },
   {
-   "date": "2026-12-17T22:45:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-17T22:57:00Z",
+   "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Distribuição de produtos alimentares acorda aumentos salariais médios acima do referencial de 4,5%",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/distribuicao-de-produtos-alimentares-acorda-aumentos-salariais-medios-acima-do-referencial-de-4-5"
-  },
-  {
-   "date": "2026-12-17T22:20:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avião \"retro\" da TAP já aterrou em Lisboa",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/aviao-retro-da-tap-ja-aterrou-em-lisboa"
-  },
-  {
-   "date": "2026-12-17T22:11:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro promulga suplemento extra de abono de família",
-   "url": "https://observador.pt/2026/12/17/presidente-da-republica-promulga-suplemento-extraordinario-para-beneficiarios-de-abono-de-familia/"
-  },
-  {
-   "date": "2026-12-17T21:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lista de paraísos fiscais encolhe para oito: saem 70 territórios que receberam 1.400 milhões em 2025",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/lista-de-paraisos-fiscais-encolhe-para-oito-saem-70-territorios-que-receberam-1-400-milhoes-em-2025"
-  },
-  {
-   "date": "2026-12-17T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Se não funciona, para quê insistir?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/se-nao-funciona-para-que-insistir"
+   "title": "Empresa da Madeira produz os primeiros robôs humanoides portugueses já treinados para limpar quartos nos hotéis",
+   "url": "https://expresso.pt/economia/2026-12-17-empresa-da-madeira-produz-os-primeiros-robos-humanoides-portugueses-ja-treinados-para-limpar-quartos-nos-hoteis-64207570"
   },
   {
    "date": "2026-12-17T18:58:51Z",
@@ -185,62 +241,6 @@
    "url": "https://www.publico.pt/2026/12/17/economia/noticia/planear-deslocacoes-festas-ha-greves-comboios-metros-avioes-2198688"
   },
   {
-   "date": "2026-12-17T15:59:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Produção automóvel em Portugal recua 8,2% até novembro",
-   "url": "https://eco.sapo.pt/2026/12/17/producao-automovel-em-portugal-recua-82-ate-novembro/"
-  },
-  {
-   "date": "2026-12-17T15:00:02Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Estamos sob uma nuvem de incerteza\", diz Lagarde",
-   "url": "https://eco.sapo.pt/2026/12/17/estamos-sob-uma-nuvem-de-incerteza-diz-lagarde-reiterando-postura-ponderada-do-bce/"
-  },
-  {
-   "date": "2026-12-17T13:53:52Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve da CP: serviços mínimos garantidos só para sexta-feira, empresa vai recorrer",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/greve-cp-servicos-minimos-garantidos-so-sextafeira-empresa-vai-recorrer-2198661"
-  },
-  {
-   "date": "2026-12-17T13:45:05Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lagarde explica aumento dos juros do BCE. Veja em direto",
-   "url": "https://eco.sapo.pt/2026/12/17/christine-lagarde-explica-aumento-dos-juros-do-bce-veja-em-direto/"
-  },
-  {
-   "date": "2026-12-17T13:35:53Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE volta a subir juros. Novos aumentos em aberto para 2027",
-   "url": "https://www.publico.pt/2026/12/17/economia/noticia/bce-volta-subir-juros-novos-aumentos-aberto-2027-2198656"
-  },
-  {
-   "date": "2026-12-17T13:26:35Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nova ferramenta apoia empresas na transparência salarial",
-   "url": "https://eco.sapo.pt/2026/12/17/dower-lanca-ferramenta-de-ia-para-ajudar-empresas-a-preparar-transparencia-salarial/"
-  },
-  {
-   "date": "2026-12-17T13:15:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BCE volta a subir juros para travar inflação",
-   "url": "https://eco.sapo.pt/2026/12/17/bce-aumenta-juros-pela-terceira-vez-em-seis-meses-taxa-de-deposito-sobe-para-275/"
-  },
-  {
    "date": "2026-12-17T11:00:00Z",
    "source": "INE",
    "kind": "official",
@@ -261,16 +261,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
+   "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "In 2025, GDP grew in all regions and regional disparities in GDP per capita narrowed slightly",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771935258&DESTAQUESmodo=2&xlang=en"
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",

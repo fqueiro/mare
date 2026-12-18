@@ -81,7 +81,7 @@
   "state": "ok"
  },
  "cohesion_paid": {
-  "changed_at": "2026-12-17T10:12:04Z",
+  "changed_at": "2026-12-18T09:17:06Z",
   "last_period": "2026",
   "due": "2028-01-30",
   "state": "ok"
@@ -310,15 +310,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-17T06:12:47Z",
-  "last_period": "2026-12-16",
-  "due": "2026-12-25",
+  "changed_at": "2026-12-18T09:10:33Z",
+  "last_period": "2026-12-17",
+  "due": "2026-12-26",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-17T06:17:21Z",
-  "last_period": "2026-12-16",
-  "due": "2026-12-25",
+  "changed_at": "2026-12-18T09:14:39Z",
+  "last_period": "2026-12-17",
+  "due": "2026-12-26",
   "state": "ok"
  },
  "emigration": {
@@ -418,9 +418,9 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-12-17T10:10:29Z",
-  "last_period": "2026-12-16",
-  "due": "2026-12-25",
+  "changed_at": "2026-12-18T09:15:32Z",
+  "last_period": "2026-12-17",
+  "due": "2026-12-26",
   "state": "ok"
  },
  "gdp_growth": {

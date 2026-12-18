@@ -76,6 +76,6 @@
   }
  ],
  "errors": [
-  "INE: ValueError: INE calendar (pt, page 2): header ['Destaques', 'Período de referência', 'Data de divulgação'] not found"
+  "INE: ValueError: INE calendar (pt, page 1): header ['Destaques', 'Período de referência', 'Data de divulgação'] not found"
  ]
 }
