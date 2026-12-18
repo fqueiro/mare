@@ -2943,6 +2943,185 @@ explain = { pt = "Os pedidos de registo de marcas da União Europeia feitos ao i
 # series file, and rebuilt from archived editions when it is missing (see mare/sources/euipo.py).
 fetch = { source = "euipo", since = "2016", per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 100000, carry = true }, ea = "members" }
 
+# Highly cited research, one card with a button per group of OpenAlex fields (the owner's
+# nine groups; no all-fields view). Each group is a series of its own (variants). OpenAlex
+# assigns each work one field, by its primary topic, so the groups do not overlap; the
+# source caches each field's counts and sums them into groups. Environmental and earth
+# sciences are in no group. A year is shown once its four-year citation window has closed:
+# the next one is due on 1 January three years after the year that follows it (lag).
+
+[[series]]
+id = "research_health"
+section = "technology"
+group = "ideas"
+variants = ["research_life", "research_engineering", "research_computing", "research_chemistry", "research_physics", "research_maths", "research_economics", "research_social"]
+tab = { pt = "Saúde", en = "Health" }
+name = { pt = "Investigação muito citada: saúde", en = "Highly cited research: health" }
+note = { pt = "Trabalhos de medicina e saúde entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in medicine and health among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "universidades", "medicina", "research", "science"]
+say = { pt = "a investigação muito citada em saúde", en = "highly cited research in health" }
+explain = { pt = "Os trabalhos científicos (artigos, revisões, comunicações e capítulos) com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Junta as áreas de medicina, enfermagem, medicina dentária, profissões de saúde e veterinária. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos, o tempo de as citações chegarem. Os botões mudam de área; as áreas não se comparam entre si, porque o número de trabalhos varia muito de umas para outras: conta a distância à área do euro e o lugar de Portugal em cada uma. A população é a do Eurostat a 1 de Janeiro.", en = "Scientific works (articles, reviews, conference papers and chapters) with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It groups the fields of medicine, nursing, dentistry, health professions and veterinary science. Each work is shared equally among its authors' countries, and the latest year shown is four years old, the time citations take to arrive. The buttons switch field; fields cannot be compared with each other, because the number of works differs greatly between them: what counts is the distance to the euro area and Portugal's place in each. Population is Eurostat's on 1 January." }
+fetch = { source = "openalex", fields = [27, 29, 35, 36, 34], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_life"
+section = "technology"
+group = "ideas"
+tab = { pt = "Ciências da vida", en = "Life sciences" }
+name = { pt = "Investigação muito citada: ciências da vida", en = "Highly cited research: life sciences" }
+note = { pt = "Trabalhos de ciências da vida entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in the life sciences among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "biologia", "biotecnologia", "research", "life sciences"]
+say = { pt = "a investigação muito citada em ciências da vida", en = "highly cited research in the life sciences" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Junta as áreas de bioquímica, genética e biologia molecular, ciências agrárias e biológicas, imunologia e microbiologia, neurociências e farmacologia. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It groups the fields of biochemistry, genetics and molecular biology, agricultural and biological sciences, immunology and microbiology, neuroscience and pharmacology. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [13, 11, 24, 28, 30], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_engineering"
+section = "technology"
+group = "ideas"
+tab = { pt = "Engenharia", en = "Engineering" }
+name = { pt = "Investigação muito citada: engenharia", en = "Highly cited research: engineering" }
+note = { pt = "Trabalhos de engenharia e energia entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in engineering and energy among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "engenharia", "energia", "research", "engineering"]
+say = { pt = "a investigação muito citada em engenharia", en = "highly cited research in engineering" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Junta as áreas de engenharia (electrotécnica, mecânica, civil, de controlo, aeroespacial, industrial e outras) e energia. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It groups the fields of engineering (electrical, mechanical, civil, control, aerospace, industrial and others) and energy. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [22, 21], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_computing"
+section = "technology"
+group = "ideas"
+tab = { pt = "Informática", en = "Computer science" }
+name = { pt = "Investigação muito citada: informática", en = "Highly cited research: computer science" }
+note = { pt = "Trabalhos de informática entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in computer science among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "informática", "inteligência artificial", "research", "computer science"]
+say = { pt = "a investigação muito citada em informática", en = "highly cited research in computer science" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Conta a área de informática, que inclui a inteligência artificial. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It counts the field of computer science, which includes artificial intelligence. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [17], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_chemistry"
+section = "technology"
+group = "ideas"
+tab = { pt = "Química e materiais", en = "Chemistry and materials" }
+name = { pt = "Investigação muito citada: química e materiais", en = "Highly cited research: chemistry and materials" }
+note = { pt = "Trabalhos de química e materiais entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in chemistry and materials among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "química", "materiais", "research", "chemistry"]
+say = { pt = "a investigação muito citada em química e materiais", en = "highly cited research in chemistry and materials" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Junta as áreas de química, ciência dos materiais e engenharia química. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It groups the fields of chemistry, materials science and chemical engineering. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [16, 25, 15], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_physics"
+section = "technology"
+group = "ideas"
+tab = { pt = "Física", en = "Physics" }
+name = { pt = "Investigação muito citada: física", en = "Highly cited research: physics" }
+note = { pt = "Trabalhos de física e astronomia entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in physics and astronomy among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "física", "astronomia", "research", "physics"]
+say = { pt = "a investigação muito citada em física", en = "highly cited research in physics" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Conta a área de física e astronomia. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It counts the field of physics and astronomy. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [31], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_maths"
+section = "technology"
+group = "ideas"
+tab = { pt = "Matemática", en = "Mathematics" }
+name = { pt = "Investigação muito citada: matemática", en = "Highly cited research: mathematics" }
+note = { pt = "Trabalhos de matemática entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in mathematics among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "matemática", "research", "mathematics"]
+say = { pt = "a investigação muito citada em matemática", en = "highly cited research in mathematics" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Conta a área de matemática. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. Os números de Portugal são pequenos (algumas dezenas de trabalhos por ano), por isso o lugar muda com facilidade; as áreas não se comparam entre si.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It counts the field of mathematics. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Portugal's numbers are small (a few dozen works a year), so its place moves easily; fields cannot be compared with each other." }
+fetch = { source = "openalex", fields = [26], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_economics"
+section = "technology"
+group = "ideas"
+tab = { pt = "Economia", en = "Economics" }
+name = { pt = "Investigação muito citada: economia", en = "Highly cited research: economics" }
+note = { pt = "Trabalhos de economia, econometria e finanças entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in economics, econometrics and finance among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "economia", "finanças", "research", "economics"]
+say = { pt = "a investigação muito citada em economia", en = "highly cited research in economics" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Conta a área de economia, econometria e finanças; a gestão está em ciências sociais e humanidades. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It counts the field of economics, econometrics and finance; business and management is under social sciences and humanities. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [20], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
+[[series]]
+id = "research_social"
+section = "technology"
+group = "ideas"
+tab = { pt = "Ciências sociais e humanidades", en = "Social sciences and humanities" }
+name = { pt = "Investigação muito citada: ciências sociais e humanidades", en = "Highly cited research: social sciences and humanities" }
+note = { pt = "Trabalhos de ciências sociais, gestão, psicologia e humanidades entre os 10% mais citados do mundo, com o crédito repartido pelos países dos autores, por milhão de residentes dos 15 aos 64 anos", en = "Works in the social sciences, business, psychology and humanities among the world's 10% most cited, credit shared among the authors' countries, per million residents aged 15–64" }
+measure = { pt = "por milhão de pessoas dos 15 aos 64 anos", en = "per million people aged 15–64" }
+unit = "per_mn_wa"
+digits = 1
+show = "level"
+freq = "A"
+lag = 1127
+compare = true
+topics = ["investigação", "ciência", "ciências sociais", "gestão", "research", "social sciences"]
+say = { pt = "a investigação muito citada em ciências sociais e humanidades", en = "highly cited research in the social sciences and humanities" }
+explain = { pt = "Os trabalhos científicos com autores no país que ficaram entre os 10% mais citados do mundo no seu tema e ano, contando as citações dos quatro anos seguintes, segundo o OpenAlex, por milhão de residentes dos 15 aos 64 anos. Junta as áreas de ciências sociais, gestão e contabilidade, psicologia, artes e humanidades e ciências da decisão. Cada trabalho é repartido em partes iguais pelos países dos autores, e o último ano mostrado tem quatro anos. As áreas não se comparam entre si: conta a distância à área do euro e o lugar de Portugal em cada uma.", en = "Scientific works with authors in the country that were among the world's 10% most cited in their topic and year, counting citations over the following four years, from OpenAlex, per million residents aged 15–64. It groups the fields of social sciences, business, management and accounting, psychology, arts and humanities, and decision sciences. Each work is shared equally among its authors' countries, and the latest year shown is four years old. Fields cannot be compared with each other: what counts is the distance to the euro area and Portugal's place in each." }
+fetch = { source = "openalex", fields = [33, 14, 32, 12, 18], per = { dataset = "demo_pjanbroad", filters = { sex = "T", age = "Y15-64", unit = "NR" }, k = 1000000, carry = true }, ea = "members", runner = "local" }
+
 # ---------------------------------------------------------------- demography
 
 [[series]]

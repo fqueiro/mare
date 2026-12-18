@@ -78,12 +78,14 @@ export function withUnit(x: number, unit: string, lang: Lang, digits: number, si
       return lang === "pt" ? `${n} por 100 mil habitantes` : `${n} per 100,000 residents`;
     case "mbps":
       return `${n} Mbit/s`;
+    // Short after a number, as per_mn is: the card's measure line and the axis say
+    // who is counted (people aged 15–64).
     case "per_k_wa":
-      return lang === "pt" ? `${n} por mil pessoas dos 15 aos 64 anos` : `${n} per 1,000 people aged 15–64`;
+      return lang === "pt" ? `${n} por mil` : `${n} per 1,000`;
     case "per_100k_wa":
-      return lang === "pt" ? `${n} por 100 mil pessoas dos 15 aos 64 anos` : `${n} per 100,000 people aged 15–64`;
+      return lang === "pt" ? `${n} por 100 mil` : `${n} per 100,000`;
     case "per_mn_wa":
-      return lang === "pt" ? `${n} por milhão de pessoas dos 15 aos 64 anos` : `${n} per million people aged 15–64`;
+      return lang === "pt" ? `${n} por milhão` : `${n} per million`;
     default:
       return n;
   }
