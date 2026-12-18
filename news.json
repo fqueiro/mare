@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-18T22:07:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bloco questiona Governo sobre trabalhadores da Accenture",
+   "url": "https://observador.pt/2026/12/18/bloco-de-esquerda-questiona-governo-sobre-denuncias-de-trabalhadores-da-empresa-accenture/"
+  },
+  {
    "date": "2026-12-18T21:32:48Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -97,14 +105,6 @@
    "url": "https://observador.pt/2026/12/18/be-denuncia-que-concorrente-a-subconcessao-do-metro-do-porto-esta-em-lista-da-onu-sobre-colonatos-israelitas/"
   },
   {
-   "date": "2026-12-18T19:33:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo e AML esperam um trimestre para avaliar a nova PSU",
-   "url": "https://observador.pt/2026/12/18/governo-e-area-metropolitana-de-lisboa-avaliam-nova-prestacao-social-unica-no-fim-do-primeiro-trimestre-de-2027/"
-  },
-  {
    "date": "2026-12-18T17:17:16Z",
    "source": "ECO",
    "kind": "press",
@@ -181,16 +181,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -205,16 +205,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
