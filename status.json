@@ -1035,6 +1035,12 @@
   "due": "2027-01-14",
   "state": "ok"
  },
+ "superstar_repos": {
+  "changed_at": "2026-12-18T21:53:24Z",
+  "last_period": "2026-12",
+  "due": "2027-02-10",
+  "state": "ok"
+ },
  "surgery_list": {
   "changed_at": "2026-12-17T17:13:05Z",
   "last_period": "2026-09",
