@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-18T03:15:25Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "3h. Quase metade dos imigrantes avaliam negativamente a AIMA",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2528/"
+  },
+  {
+   "date": "2026-12-18T02:18:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2h. Maquinistas da CP em greve total esta sexta-feira",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2501/"
+  },
+  {
    "date": "2026-12-18T00:20:50Z",
    "source": "Observador",
    "kind": "press",
@@ -111,22 +127,6 @@
    "lang": "pt",
    "title": "Seguro promulga suplemento extra de abono de família",
    "url": "https://observador.pt/2026/12/17/presidente-da-republica-promulga-suplemento-extraordinario-para-beneficiarios-de-abono-de-familia/"
-  },
-  {
-   "date": "2026-12-17T22:09:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Contratos precários no Estado sobem 7% até junho",
-   "url": "https://observador.pt/2026/12/17/contratos-precarios-no-estado-sobem-7-ate-junho-face-ao-final-de-2025/"
-  },
-  {
-   "date": "2026-12-17T22:00:28Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Carneiro deixa recado interno sobre TAP e \"tacadas\" para PM",
-   "url": "https://observador.pt/2026/12/17/carneiro-deixa-recado-interno-sobre-a-tap-e-tacadas-para-montenegro/"
   },
   {
    "date": "2026-12-17T21:45:00Z",
