@@ -48,9 +48,10 @@
   "state": "ok"
  },
  "broadband_speed": {
-  "state": "error",
-  "message": "fetched on the owner's machine (runner = local); no data file yet",
-  "since": "2026-12-18T20:03:43Z"
+  "changed_at": "2026-12-18T20:16:43Z",
+  "last_period": "2026-Q3",
+  "due": "2027-03-01",
+  "state": "ok"
  },
  "business_investment": {
   "changed_at": "2026-11-29T16:39:16Z",
@@ -81,9 +82,10 @@
   "state": "ok"
  },
  "claude_use": {
-  "state": "error",
-  "message": "fetched on the owner's machine (runner = local); no data file yet",
-  "since": "2026-12-18T20:03:41Z"
+  "changed_at": "2026-12-18T20:16:41Z",
+  "last_period": "2026-10",
+  "due": "2027-01-29",
+  "state": "ok"
  },
  "climate": {
   "last_period": "2026-11",
@@ -663,9 +665,10 @@
   "state": "ok"
  },
  "imo_score": {
-  "state": "error",
-  "message": "fetched on the owner's machine (runner = local); no data file yet",
-  "since": "2026-12-18T20:01:28Z"
+  "changed_at": "2026-12-18T20:15:25Z",
+  "last_period": "2026",
+  "due": "2027-08-13",
+  "state": "ok"
  },
  "investment_rate": {
   "changed_at": "2026-12-18T12:09:53Z",

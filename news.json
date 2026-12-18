@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-18T20:12:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Costa apresenta proposta orçamental da UE a 15 de janeiro",
+   "url": "https://eco.sapo.pt/2026/12/18/antonio-costa-apresenta-nova-proposta-para-orcamento-da-ue-a-15-de-janeiro/"
+  },
+  {
    "date": "2026-12-18T20:02:05Z",
    "source": "Observador",
    "kind": "press",
@@ -15,6 +23,14 @@
    "lang": "pt",
    "title": "André Ventura vai ser submetido a cirurgia esta sexta-feira",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/andre-ventura-vai-ser-submetido-a-cirurgia-esta-sexta-feira"
+  },
+  {
+   "date": "2026-12-18T19:47:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "90% querem consenso ao centro: e os partidos querem?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/90-querem-consenso-ao-centro-e-os-partidos-querem/"
   },
   {
    "date": "2026-12-18T19:39:25Z",
@@ -55,14 +71,6 @@
    "lang": "pt",
    "title": "19h. Glória. Advogado espera acusação em breve",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2252/"
-  },
-  {
-   "date": "2026-12-18T19:07:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Multas por falta de inspeção sobem 21% e são mais de 22 mil",
-   "url": "https://observador.pt/2026/12/18/psp-multou-mais-de-22-mil-condutores-por-falta-de-inspecao-automovel-em-2026-um-aumento-de-21-face-a-2025/"
   },
   {
    "date": "2026-12-18T19:03:58Z",
@@ -143,14 +151,6 @@
    "lang": "pt",
    "title": "Sines altera Plano de Urbanização para ter mais habitação",
    "url": "https://eco.sapo.pt/2026/12/18/sines-avanca-com-alteracao-ao-plano-de-urbanizacao-para-promover-habitacao-c-audio/"
-  },
-  {
-   "date": "2026-12-18T16:01:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mau tempo: 24 municípios recebem 8,5 milhões para recuperar",
-   "url": "https://eco.sapo.pt/2026/12/18/mau-tempo-acordos-de-85-milhoes-com-24-municipios-para-recuperacao-apos-as-tempestades/"
   },
   {
    "date": "2026-12-18T12:57:03Z",
