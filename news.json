@@ -1,6 +1,46 @@
 {
  "items": [
   {
+   "date": "2026-12-19T22:54:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas cancela 72% dos urbanos de Lisboa",
+   "url": "https://observador.pt/2026/12/19/greve-dos-maquinistas-da-cp-cancelou-mais-de-dois-tercos-dos-comboios-urbanos-em-lisboa/"
+  },
+  {
+   "date": "2026-12-19T22:13:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Visabeira: \"Somos completamente agnósticos à cor política”",
+   "url": "https://observador.pt/programas/sob-escuta/fernando-daniel-nunes-vice-da-visabeira-somos-completamente-agnosticos-a-cor-politica/"
+  },
+  {
+   "date": "2026-12-19T22:11:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Temos em Viseu o maior supercomputador privado em Portugal\"",
+   "url": "https://observador.pt/especiais/visabeira-tem-em-viseu-o-supercomputador-com-maior-capacidade-de-computacao-do-setor-privado-em-portugal/"
+  },
+  {
+   "date": "2026-12-19T22:01:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brasil propõe adiar por dois meses reforma fiscal",
+   "url": "https://observador.pt/2026/12/19/governo-brasileiro-propoe-adiar-por-dois-meses-entrada-em-vigor-da-reforma-fiscal/"
+  },
+  {
+   "date": "2026-12-19T21:48:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo transferiu 115 imóveis para as câmaras",
+   "url": "https://observador.pt/2026/12/19/governo-transferiu-gestao-de-115-imoveis-do-estado-para-municipios-desde-2024/"
+  },
+  {
    "date": "2026-12-19T17:46:45Z",
    "source": "Observador",
    "kind": "press",
@@ -9,51 +49,11 @@
    "url": "https://observador.pt/2026/12/19/ministro-pede-fim-ao-discurso-de-desvalorizacao-da-carreira-nas-policias/"
   },
   {
-   "date": "2026-12-19T15:24:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Marquês. Como Bava tentou descartar culpas",
-   "url": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/"
-  },
-  {
-   "date": "2026-12-19T15:14:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/"
-  },
-  {
-   "date": "2026-12-19T14:52:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prazo para propostas na privatização da SATA estendido",
-   "url": "https://observador.pt/2026/12/19/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro/"
-  },
-  {
-   "date": "2026-12-19T14:37:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CP. Sindicato responsabiliza CP e tutela de impacto da greve",
-   "url": "https://observador.pt/2026/12/19/sindicato-responsabiliza-cp-e-governo-nao-organizaram-servicos-para-greve-para-virarem-a-opiniao-publica-contra-trabalhadores-diz-smaq/"
-  },
-  {
-   "date": "2026-12-19T13:58:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Raimundo aponta a greves e manifestações para 2027",
-   "url": "https://observador.pt/2026/12/19/paulo-raimundo-aponta-2027-como-ano-de-protesto-se-calhar-vai-haver-greves-se-calhar-vai-haver-manifestacoes-estavam-a-espera-do-que/"
-  },
-  {
    "date": "2026-12-19T12:52:02Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos maquinistas da CP suprime 257 comboios até às 16h",
+   "title": "Greve dos maquinistas da CP suprime 333 comboios até às 19h",
    "url": "https://www.publico.pt/2026/12/19/economia/noticia/greve-maquinistas-cp-suprime-147-comboios-ate-10h-2198916"
   },
   {
@@ -294,13 +294,13 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
   },
   {
    "source": "Jornal de Negócios",

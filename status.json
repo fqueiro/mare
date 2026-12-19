@@ -10,7 +10,7 @@
   "last_period": "2026-10",
   "due": "2027-01-14",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "bankruptcies": {
@@ -30,7 +30,7 @@
   "last_period": "2026-10",
   "due": "2027-02-03",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:17:35Z"
  },
  "births_12m": {
@@ -95,7 +95,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:13Z"
  },
  "cloud_firms": {
@@ -144,7 +144,7 @@
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:13Z"
  },
  "core_hicp": {
@@ -196,7 +196,7 @@
   "last_period": "2026-11",
   "due": "2027-01-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:21Z"
  },
  "cpi_core": {
@@ -204,7 +204,7 @@
   "last_period": "2026-11",
   "due": "2027-01-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:21Z"
  },
  "cpi_energy": {
@@ -212,7 +212,7 @@
   "last_period": "2026-11",
   "due": "2027-01-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:22Z"
  },
  "cpi_food_unprocessed": {
@@ -220,7 +220,7 @@
   "last_period": "2026-11",
   "due": "2027-01-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:22Z"
  },
  "cpi_services": {
@@ -228,7 +228,7 @@
   "last_period": "2026-11",
   "due": "2027-01-21",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:22Z"
  },
  "crimes_registered": {
@@ -274,14 +274,14 @@
   "last_period": "2026-10",
   "due": "2027-03-18",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "dwellings_sold": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "early_leavers": {
@@ -294,7 +294,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:18Z"
  },
  "ecb_dfr": {
@@ -398,7 +398,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:17Z"
  },
  "employment_expectations": {
@@ -478,7 +478,7 @@
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "error",
-  "message": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run",
   "since": "2026-12-19T19:09:04Z"
  },
  "gdp_nominal_q": {
@@ -527,7 +527,7 @@
   "last_period": "2026-Q3",
   "due": "2027-02-06",
   "state": "error",
-  "message": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
   "since": "2026-12-19T19:09:04Z"
  },
  "genai_use": {
@@ -540,7 +540,7 @@
   "last_period": "2026-Q2",
   "due": "2026-12-31",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:56Z"
  },
  "gg_budget_balance": {
@@ -572,7 +572,7 @@
   "last_period": "2026-09",
   "due": "2027-02-26",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:10:01Z"
  },
  "gini": {
@@ -663,21 +663,21 @@
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:24Z"
  },
  "hpi_existing": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "hpi_new": {
   "last_period": "2026-Q2",
   "due": "2026-12-30",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "hpi_vs_earnings": {
@@ -727,7 +727,7 @@
   "last_period": "2026-10",
   "due": "2027-01-09",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:13Z"
  },
  "it_births": {
@@ -935,14 +935,14 @@
   "last_period": "2026-11",
   "due": "2027-01-25",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:22Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:22Z"
  },
  "productivity_ea": {
@@ -1021,7 +1021,7 @@
   "last_period": "2026-Q2",
   "due": "2027-01-15",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:25Z"
  },
  "research_chemistry": {
@@ -1082,7 +1082,7 @@
   "last_period": "2026-10",
   "due": "2027-01-04",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:13Z"
  },
  "road_deaths": {
@@ -1194,7 +1194,7 @@
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:15Z"
  },
  "tourism_nonres_share": {
@@ -1208,7 +1208,7 @@
   "last_period": "2026-10",
   "due": "2027-01-07",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:15Z"
  },
  "trademarks": {
@@ -1222,7 +1222,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:16Z"
  },
  "unemployment_eu": {
@@ -1236,7 +1236,7 @@
   "last_period": "2026-10",
   "due": "2027-01-13",
   "state": "error",
-  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (HTTP 403 from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT)",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
   "since": "2026-12-19T19:09:17Z"
  },
  "unmet_medical": {
