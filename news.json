@@ -1,12 +1,12 @@
 {
  "items": [
   {
-   "date": "2026-12-19T17:00:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-19T17:46:45Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Banco da Coreia ameaça greve histórica contra mudança de sede para fora de Seul",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-da-coreia-ameaca-greve-historica-contra-mudanca-de-sede-para-fora-de-seul"
+   "title": "Policias. Ministro contraria desvalorização da carreira",
+   "url": "https://observador.pt/2026/12/19/ministro-pede-fim-ao-discurso-de-desvalorizacao-da-carreira-nas-policias/"
   },
   {
    "date": "2026-12-19T15:24:23Z",
@@ -25,22 +25,6 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/"
   },
   {
-   "date": "2026-12-19T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Crescer, valorizar, promover. Conheça as ambições do turismo nacional para a próxima década",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/crescer-valorizar-promover-conheca-as-ambicoes-do-turismo-nacional-para-a-proxima-decada"
-  },
-  {
-   "date": "2026-12-19T14:58:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prazo para propostas na privatização da SATA Handling estendido até 29 janeiro",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro"
-  },
-  {
    "date": "2026-12-19T14:52:10Z",
    "source": "Observador",
    "kind": "press",
@@ -57,14 +41,6 @@
    "url": "https://observador.pt/2026/12/19/sindicato-responsabiliza-cp-e-governo-nao-organizaram-servicos-para-greve-para-virarem-a-opiniao-publica-contra-trabalhadores-diz-smaq/"
   },
   {
-   "date": "2026-12-19T14:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O G20 mudou de agenda. E as empresas?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-g20-mudou-de-agenda-e-as-empresas"
-  },
-  {
    "date": "2026-12-19T13:58:24Z",
    "source": "Observador",
    "kind": "press",
@@ -73,36 +49,12 @@
    "url": "https://observador.pt/2026/12/19/paulo-raimundo-aponta-2027-como-ano-de-protesto-se-calhar-vai-haver-greves-se-calhar-vai-haver-manifestacoes-estavam-a-espera-do-que/"
   },
   {
-   "date": "2026-12-19T13:11:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. Greve da CP cancela quase 150 comboios durante a manhã",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2539/"
-  },
-  {
-   "date": "2026-12-19T12:54:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas da CP suprime 147 comboios até às 10:00",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-maquinistas-da-cp-suprime-147-comboios-ate-as-10-00"
-  },
-  {
    "date": "2026-12-19T12:52:02Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos maquinistas da CP suprime 147 comboios até às 10h",
+   "title": "Greve dos maquinistas da CP suprime 257 comboios até às 16h",
    "url": "https://www.publico.pt/2026/12/19/economia/noticia/greve-maquinistas-cp-suprime-147-comboios-ate-10h-2198916"
-  },
-  {
-   "date": "2026-12-19T11:54:46Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Investigador deixa Google e adverte para risco de \"Chernobil da IA\"",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/investigador-deixa-google-e-adverte-para-risco-de-chernobil-da-ia"
   },
   {
    "date": "2026-12-19T10:31:53Z",
@@ -193,86 +145,6 @@
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/inteligencia-artificial-deco-alerta-riscos-usar-muse-pagamentos-gestao-emails-2198790"
   },
   {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Gross Value Added of Business Services grew by 9.4%, outpacing the growth of total non-financial enterprises",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-18T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -295,22 +167,6 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -433,5 +289,24 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
