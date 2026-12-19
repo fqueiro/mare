@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-19T11:54:46Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Investigador deixa Google e adverte para risco de \"Chernobil da IA\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/investigador-deixa-google-e-adverte-para-risco-de-chernobil-da-ia"
+  },
+  {
+   "date": "2026-12-19T11:37:30Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aeronáutica do Texas investe 16,5 milhões em Viseu para construir aeronaves",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/aeronautica-do-texas-investe-16-5-milhoes-em-viseu-para-construir-aeronaves"
+  },
+  {
+   "date": "2026-12-19T11:31:05Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Chega em sobressalto: segundo lugar preso por um fio",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/chega-em-sobressalto-segundo-lugar-preso-por-um-fio/"
+  },
+  {
+   "date": "2026-12-19T11:18:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inpaer instala unidade de produção de aeronaves em Viseu",
+   "url": "https://observador.pt/2026/12/19/unidade-de-producao-de-aeronaves-da-inpaer-vai-instalar-se-em-viseu-num-investimento-de-165-milhoes/"
+  },
+  {
+   "date": "2026-12-19T11:06:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Altman, o CEO jogador de poker que conquistou o poder da IA",
+   "url": "https://observador.pt/especiais/sam-altman-o-jogador-de-poker-desligado-da-realidade-que-e-extremamente-bom-a-tornar-se-poderoso/"
+  },
+  {
+   "date": "2026-12-19T10:47:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Eurodeputados portugueses rejeitam proposta de orçamento da UE até 2034",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eurodeputados-portugueses-rejeitam-proposta-de-orcamento-da-ue-ate-2034"
+  },
+  {
+   "date": "2026-12-19T10:31:53Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
+   "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/"
+  },
+  {
+   "date": "2026-12-19T10:28:09Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preço do pão poderá ter aumentos pontuais em 2027, avisa setor",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/preco-do-pao-podera-ter-aumentos-pontuais-em-2027-avisa-setor"
+  },
+  {
    "date": "2026-12-19T10:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -57,30 +121,6 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2492/"
   },
   {
-   "date": "2026-12-19T02:14:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2h. Carneiro aponta contradições nas declarações de PM",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2502/"
-  },
-  {
-   "date": "2026-12-19T00:26:43Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Investigador demite-se da Google e teme \"Chernobyl da IA\"",
-   "url": "https://observador.pt/2026/12/19/investigador-de-ia-demite-se-da-google-deepmind-industria-devia-estar-mais-preocupada-com-poderem-provocar-a-chernobyl-da-ia/"
-  },
-  {
-   "date": "2026-12-19T00:24:49Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dinheiro voa, a Europa não",
-   "url": "https://observador.pt/opiniao/o-dinheiro-voa-a-europa-nao/"
-  },
-  {
    "date": "2026-12-19T00:01:22Z",
    "source": "ECO",
    "kind": "press",
@@ -95,38 +135,6 @@
    "lang": "pt",
    "title": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
-  },
-  {
-   "date": "2026-12-18T22:55:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CCPJ e Sindicato dos Jornalistas condenam detenção de repórter da CMTV e exigem explicações à polícia",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ccpj-e-sindicato-dos-jornalistas-condenam-detencao-de-reporter-da-cmtv-e-exigem-explicacoes-a-policia"
-  },
-  {
-   "date": "2026-12-18T22:22:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo de França sobrevive a moções de censura e garante Orçamento para 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/governo-de-franca-sobrevive-a-mocoes-de-censura-e-garante-orcamento-para-2027"
-  },
-  {
-   "date": "2026-12-18T21:32:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Luigi Mangione condenado a mais de 35 anos de prisão pelo assassinato do CEO da UnitedHealthcare",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/luigi-mangione-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo-da-unitedhealthcare"
-  },
-  {
-   "date": "2026-12-18T21:09:13Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Otimismo na IA resiste e volta a dar ganhos a Wall Street. Micron contraria e perde 6%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/otimismo-na-ia-resiste-e-volta-a-dar-ganhos-a-wall-street-micron-contraria-e-perde-6"
   },
   {
    "date": "2026-12-18T20:12:30Z",
@@ -169,14 +177,6 @@
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/servicos-minimos-comboios-urbanos-lisboa-arriscamse-parar-sabado-quartafeira-2198828"
   },
   {
-   "date": "2026-12-18T16:34:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aprovado uso de aguardente do Douro no vinho do Porto",
-   "url": "https://eco.sapo.pt/2026/12/18/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel/"
-  },
-  {
    "date": "2026-12-18T12:57:03Z",
    "source": "Público",
    "kind": "press",
@@ -191,6 +191,86 @@
    "lang": "pt",
    "title": "Herdeiros podem começar a forçar venda de imóveis indivisos a partir de 1 de Janeiro",
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/herdeiros-podem-comecar-forcar-venda-imoveis-indivisos-partir-1-janeiro-2198784"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Gross Value Added of Business Services grew by 9.4%, outpacing the growth of total non-financial enterprises",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -215,6 +295,22 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -337,18 +433,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }
