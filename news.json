@@ -1,12 +1,100 @@
 {
  "items": [
   {
-   "date": "2026-12-19T12:29:02Z",
+   "date": "2026-12-19T17:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banco da Coreia ameaça greve histórica contra mudança de sede para fora de Seul",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-da-coreia-ameaca-greve-historica-contra-mudanca-de-sede-para-fora-de-seul"
+  },
+  {
+   "date": "2026-12-19T15:24:23Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Anthropic paga a cientistas para provarem descobertas da IA",
-   "url": "https://observador.pt/2026/12/19/anthropic-oferece-100-milhoes-de-dolares-a-cientistas-para-comprovarem-descobertas-da-ia/"
+   "title": "Marquês. Como Bava tentou descartar culpas",
+   "url": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/"
+  },
+  {
+   "date": "2026-12-19T15:14:18Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/"
+  },
+  {
+   "date": "2026-12-19T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Crescer, valorizar, promover. Conheça as ambições do turismo nacional para a próxima década",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/crescer-valorizar-promover-conheca-as-ambicoes-do-turismo-nacional-para-a-proxima-decada"
+  },
+  {
+   "date": "2026-12-19T14:58:15Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Prazo para propostas na privatização da SATA Handling estendido até 29 janeiro",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro"
+  },
+  {
+   "date": "2026-12-19T14:52:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Prazo para propostas na privatização da SATA estendido",
+   "url": "https://observador.pt/2026/12/19/prazo-para-propostas-na-privatizacao-da-sata-handling-estendido-ate-29-janeiro/"
+  },
+  {
+   "date": "2026-12-19T14:37:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CP. Sindicato responsabiliza CP e tutela de impacto da greve",
+   "url": "https://observador.pt/2026/12/19/sindicato-responsabiliza-cp-e-governo-nao-organizaram-servicos-para-greve-para-virarem-a-opiniao-publica-contra-trabalhadores-diz-smaq/"
+  },
+  {
+   "date": "2026-12-19T14:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O G20 mudou de agenda. E as empresas?",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-g20-mudou-de-agenda-e-as-empresas"
+  },
+  {
+   "date": "2026-12-19T13:58:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Raimundo aponta a greves e manifestações para 2027",
+   "url": "https://observador.pt/2026/12/19/paulo-raimundo-aponta-2027-como-ano-de-protesto-se-calhar-vai-haver-greves-se-calhar-vai-haver-manifestacoes-estavam-a-espera-do-que/"
+  },
+  {
+   "date": "2026-12-19T13:11:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. Greve da CP cancela quase 150 comboios durante a manhã",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2539/"
+  },
+  {
+   "date": "2026-12-19T12:54:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas da CP suprime 147 comboios até às 10:00",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-maquinistas-da-cp-suprime-147-comboios-ate-as-10-00"
+  },
+  {
+   "date": "2026-12-19T12:52:02Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas da CP suprime 147 comboios até às 10h",
+   "url": "https://www.publico.pt/2026/12/19/economia/noticia/greve-maquinistas-cp-suprime-147-comboios-ate-10h-2198916"
   },
   {
    "date": "2026-12-19T11:54:46Z",
@@ -17,46 +105,6 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/investigador-deixa-google-e-adverte-para-risco-de-chernobil-da-ia"
   },
   {
-   "date": "2026-12-19T11:37:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Aeronáutica do Texas investe 16,5 milhões em Viseu para construir aeronaves",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/aeronautica-do-texas-investe-16-5-milhoes-em-viseu-para-construir-aeronaves"
-  },
-  {
-   "date": "2026-12-19T11:31:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chega em sobressalto: segundo lugar preso por um fio",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/chega-em-sobressalto-segundo-lugar-preso-por-um-fio/"
-  },
-  {
-   "date": "2026-12-19T11:18:22Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inpaer instala unidade de produção de aeronaves em Viseu",
-   "url": "https://observador.pt/2026/12/19/unidade-de-producao-de-aeronaves-da-inpaer-vai-instalar-se-em-viseu-num-investimento-de-165-milhoes/"
-  },
-  {
-   "date": "2026-12-19T11:06:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Altman, o CEO jogador de poker que conquistou o poder da IA",
-   "url": "https://observador.pt/especiais/sam-altman-o-jogador-de-poker-desligado-da-realidade-que-e-extremamente-bom-a-tornar-se-poderoso/"
-  },
-  {
-   "date": "2026-12-19T10:47:14Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Eurodeputados portugueses rejeitam proposta de orçamento da UE até 2034",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eurodeputados-portugueses-rejeitam-proposta-de-orcamento-da-ue-ate-2034"
-  },
-  {
    "date": "2026-12-19T10:31:53Z",
    "source": "ECO",
    "kind": "press",
@@ -65,44 +113,12 @@
    "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/"
   },
   {
-   "date": "2026-12-19T10:28:09Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preço do pão poderá ter aumentos pontuais em 2027, avisa setor",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/preco-do-pao-podera-ter-aumentos-pontuais-em-2027-avisa-setor"
-  },
-  {
-   "date": "2026-12-19T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Liderança de Feijóo em Espanha ensombrada até 2030 por escolhas de Pedro Sánchez",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/lideranca-de-feijoo-em-espanha-ensombrada-ate-2030-por-escolhas-de-pedro-sanchez"
-  },
-  {
-   "date": "2026-12-19T09:14:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "9h Google DeepMind. Investigador demite-se: Chernobyl da IA",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2566/"
-  },
-  {
    "date": "2026-12-19T07:45:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Brasil cria delegação consular na Covilhã para falar com quem empreende",
    "url": "https://www.publico.pt/2026/12/19/publico-brasil/noticia/brasil-cria-delegacao-consular-covilha-falar-empreende-2198781"
-  },
-  {
-   "date": "2026-12-19T06:16:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "6h. Arranca hoje greve parcial dos maquinistas da CP",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2586/"
   },
   {
    "date": "2026-12-19T06:00:00Z",
@@ -127,14 +143,6 @@
    "lang": "pt",
    "title": "Que indústria, que políticas, que consistência",
    "url": "https://eco.sapo.pt/especiais/que-industria-que-politicas-que-consistencia/"
-  },
-  {
-   "date": "2026-12-18T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
   },
   {
    "date": "2026-12-18T20:12:30Z",
@@ -183,14 +191,6 @@
    "lang": "pt",
    "title": "Inteligência artificial: Deco alerta para riscos de usar o Muse nos pagamentos e na gestão de emails",
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/inteligencia-artificial-deco-alerta-riscos-usar-muse-pagamentos-gestao-emails-2198790"
-  },
-  {
-   "date": "2026-12-18T12:26:43Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Herdeiros podem começar a forçar venda de imóveis indivisos a partir de 1 de Janeiro",
-   "url": "https://www.publico.pt/2026/12/18/economia/noticia/herdeiros-podem-comecar-forcar-venda-imoveis-indivisos-partir-1-janeiro-2198784"
   },
   {
    "date": "2026-12-18T11:00:00Z",
