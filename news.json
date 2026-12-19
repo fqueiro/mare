@@ -1,15 +1,87 @@
 {
  "items": [
   {
-   "date": "2026-12-18T22:07:37Z",
+   "date": "2026-12-19T00:26:43Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Bloco questiona Governo sobre trabalhadores da Accenture",
-   "url": "https://observador.pt/2026/12/18/bloco-de-esquerda-questiona-governo-sobre-denuncias-de-trabalhadores-da-empresa-accenture/"
+   "title": "Investigador demite-se da Google e teme \"Chernobyl da IA\"",
+   "url": "https://observador.pt/2026/12/19/investigador-de-ia-demite-se-da-google-deepmind-industria-devia-estar-mais-preocupada-com-poderem-provocar-a-chernobyl-da-ia/"
   },
   {
-   "date": "2026-12-18T21:32:48Z",
+   "date": "2026-12-19T00:24:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dinheiro voa, a Europa não",
+   "url": "https://observador.pt/opiniao/o-dinheiro-voa-a-europa-nao/"
+  },
+  {
+   "date": "2026-12-19T00:19:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Galp vai recorrer de condenação de 150 milhões",
+   "url": "https://observador.pt/2026/12/19/galp-vai-recorrer-da-condenacao-a-pagar-150-milhoes-em-impostos-sobre-venda-de-ativos-de-gas-em-mocambique/"
+  },
+  {
+   "date": "2026-12-19T00:06:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Porque os ricos ficam mais ricos e os pobres mais pobres?",
+   "url": "https://observador.pt/opiniao/porque-e-que-os-ricos-ficam-mais-ricos-e-os-pobres-mais-pobres-a-economia-tambem-se-explica-com-uma-galinha/"
+  },
+  {
+   "date": "2026-12-19T00:05:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A precariedade científica ao quadrado",
+   "url": "https://observador.pt/opiniao/a-precariedade-cientifica-ao-quadrado/"
+  },
+  {
+   "date": "2026-12-19T00:01:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Que indústria, que políticas, que consistência",
+   "url": "https://eco.sapo.pt/especiais/que-industria-que-politicas-que-consistencia/"
+  },
+  {
+   "date": "2026-12-18T23:13:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "23h. Choque em cadeia na A1 provoca 2 mortos e 12 feridos",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2227/"
+  },
+  {
+   "date": "2026-12-18T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
+  },
+  {
+   "date": "2026-12-18T22:55:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CCPJ e Sindicato dos Jornalistas condenam detenção de repórter da CMTV e exigem explicações à polícia",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ccpj-e-sindicato-dos-jornalistas-condenam-detencao-de-reporter-da-cmtv-e-exigem-explicacoes-a-policia"
+  },
+  {
+   "date": "2026-12-18T22:22:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo de França sobrevive a moções de censura e garante Orçamento para 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/governo-de-franca-sobrevive-a-mocoes-de-censura-e-garante-orcamento-para-2027"
+  },
+  {
+   "date": "2026-12-18T21:32:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
@@ -33,76 +105,12 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ciberseguranca-nacional-registou-mais-50-de-incidentes-do-que-em-2025"
   },
   {
-   "date": "2026-12-18T20:50:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "UE exige que Irão pare com ataques no Estreito de Ormuz",
-   "url": "https://observador.pt/2026/12/18/uniao-europeia-exige-ao-irao-a-cessacao-imediata-de-ataques-a-navios-no-estreito-de-ormuz/"
-  },
-  {
-   "date": "2026-12-18T20:34:16Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Técnicos de Migração apontam falta de recursos humanos",
-   "url": "https://observador.pt/2026/12/18/tecnicos-de-migracao-dizem-que-faltam-recursos-humanos-e-formacao-no-novo-plano-do-governo/"
-  },
-  {
-   "date": "2026-12-18T20:22:40Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Galp vai recorrer de condenação do Tribunal de Maputo ao pagamento de 150 milhões de euros",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes-de-euros"
-  },
-  {
-   "date": "2026-12-18T20:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo volta a reduzir desconto do ISP devido a provável queda nos preços do petróleo",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/governo-volta-a-reduzir-desconto-do-isp-devido-a-provavel-queda-nos-precos-do-petroleo"
-  },
-  {
    "date": "2026-12-18T20:12:30Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Costa apresenta proposta orçamental da UE a 15 de janeiro",
    "url": "https://eco.sapo.pt/2026/12/18/antonio-costa-apresenta-nova-proposta-para-orcamento-da-ue-a-15-de-janeiro/"
-  },
-  {
-   "date": "2026-12-18T20:02:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Elevador da Glória. BE apresenta moção de censura a Moedas",
-   "url": "https://observador.pt/2026/12/18/be-apresenta-mocao-de-censura-a-carlos-moedas-pela-gestao-politica-do-acidente-do-elevador-da-gloria/"
-  },
-  {
-   "date": "2026-12-18T19:49:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "André Ventura vai ser submetido a cirurgia esta sexta-feira",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/andre-ventura-vai-ser-submetido-a-cirurgia-esta-sexta-feira"
-  },
-  {
-   "date": "2026-12-18T19:47:49Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "90% querem consenso ao centro: e os partidos querem?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/90-querem-consenso-ao-centro-e-os-partidos-querem/"
-  },
-  {
-   "date": "2026-12-18T19:39:25Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Concorrente ao Metro do Porto em lista da ONU sobre ocupação",
-   "url": "https://observador.pt/2026/12/18/be-denuncia-que-concorrente-a-subconcessao-do-metro-do-porto-esta-em-lista-da-onu-sobre-colonatos-israelitas/"
   },
   {
    "date": "2026-12-18T17:17:16Z",
@@ -143,14 +151,6 @@
    "lang": "pt",
    "title": "Aprovado uso de aguardente do Douro no vinho do Porto",
    "url": "https://eco.sapo.pt/2026/12/18/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel/"
-  },
-  {
-   "date": "2026-12-18T16:12:06Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sines altera Plano de Urbanização para ter mais habitação",
-   "url": "https://eco.sapo.pt/2026/12/18/sines-avanca-com-alteracao-ao-plano-de-urbanizacao-para-promover-habitacao-c-audio/"
   },
   {
    "date": "2026-12-18T12:57:03Z",

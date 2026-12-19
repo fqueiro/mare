@@ -704,7 +704,9 @@
   "changed_at": "2026-12-18T12:25:00Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-19T02:26:23Z"
  },
  "labour_slack": {
   "changed_at": "2026-12-11T00:08:13Z",
@@ -924,9 +926,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-18T00:10:45Z",
-  "last_period": "2026-12-17",
-  "due": "2026-12-26",
+  "changed_at": "2026-12-19T02:12:08Z",
+  "last_period": "2026-12-18",
+  "due": "2026-12-27",
   "state": "ok"
  },
  "pt10y": {

@@ -1,21 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-18",
-   "time": "10:00",
-   "source": "Eurostat",
-   "title_pt": "Production in construction (October 2026)",
-   "title_en": "Production in construction (October 2026)",
-   "lang_missing": "pt"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Balança de pagamentos - mensal",
-   "title_en": "Balance of payments - monthly"
-  },
-  {
    "date": "2026-12-21",
    "time": null,
    "source": "INE",
@@ -328,6 +313,54 @@
    "source": "Eurostat",
    "title_pt": "Unemployment (November 2026)",
    "title_en": "Unemployment (November 2026)",
+   "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-08",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Estatísticas de Rendas da Habitação ao nível local (3.º Trimestre de 2026)",
+   "title_en": "Estatísticas de Rendas da Habitação ao nível local (3.º Trimestre de 2026)"
+  },
+  {
+   "date": "2027-01-08",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Estatísticas do Comércio Internacional (Novembro de 2026)",
+   "title_en": "Estatísticas do Comércio Internacional (Novembro de 2026)"
+  },
+  {
+   "date": "2027-01-08",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "House rental statistics at local level (3rd Quarter 2026)",
+   "title_en": "House rental statistics at local level (3rd Quarter 2026)"
+  },
+  {
+   "date": "2027-01-08",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "International trade statistics (November 2026)",
+   "title_en": "International trade statistics (November 2026)"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "Economic Sentiment Indicator & Business Climate Indicator (December 2026)",
+   "title_en": "Economic Sentiment Indicator & Business Climate Indicator (December 2026)",
+   "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "Retail trade (November 2026)",
+   "title_en": "Retail trade (November 2026)",
    "lang_missing": "pt"
   }
  ],
