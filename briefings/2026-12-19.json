@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:06:54+00:00",
+ "lead": {
+  "pt": {
+   "head": "Imigração cai 35,6% em 2025, mas a população continua a crescer",
+   "dek": "Segundo o INE, Portugal ganhou 36.809 residentes em 2025 e chegou a 11.424.031. O crescimento abrandou para 0,32%, contra 1,62% em 2024."
+  },
+  "en": {
+   "head": "Immigration falls 35.6% in 2025, but the population still grows",
+   "dek": "Statistics Portugal says the country gained 36,809 residents in 2025, reaching 11,424,031. Growth slowed to 0.32%, from 1.62% in 2024."
+  },
+  "series": [
+   "pop_growth",
+   "pop_migration",
+   "pop_natural",
+   "immigration"
+  ]
+ },
+ "topics": [
+  {
+   "id": "population-2025",
+   "title": {
+    "pt": "Imigração abranda, mas a população cresce pelo saldo migratório",
+    "en": "Immigration slows, but net migration still lifts the population"
+   },
+   "body": {
+    "pt": "Segundo estimativas provisórias do INE divulgadas a 18 de Dezembro, a população residente chegou a 11.424.031 pessoas no fim de 2025, mais 36.809 do que um ano antes. A taxa de crescimento efectivo foi de 0,32%, contra 1,62% em 2024. A entrada de imigrantes permanentes caiu 35,6%, para 254.253 pessoas, e a saída de emigrantes recuou 4,7%, para 179.948.\n\nNos números do painel, a população cresceu 3,2 por mil em 2025. O saldo migratório acrescentou 6,2 por mil e o saldo natural retirou 3 por mil. Segundo o INE, 20,7% dos residentes nasceram no estrangeiro.",
+    "en": "According to provisional estimates released by Statistics Portugal (INE) on 18 December, the resident population reached 11,424,031 at the end of 2025, 36,809 more than a year earlier. The growth rate was 0.32%, against 1.62% in 2024. Permanent immigration fell by 35.6% to 254,253 people, and emigration fell by 4.7% to 179,948.\n\nOn the dashboard's figures, the population grew by 3.2 per thousand in 2025. Net migration added 6.2 per thousand and natural change subtracted 3 per thousand. INE says 20.7% of residents were born abroad."
+   },
+   "series": [
+    "pop_growth",
+    "pop_migration",
+    "pop_natural",
+    "immigration"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Portugal",
+     "title": "Portugal continua a ganhar habitantes, apesar de a imigração ter caído 35,6%",
+     "url": "https://cnnportugal.iol.pt/populacao-portugal-2025/ine-estatisticas-demograficas-2025/portugal-continua-a-ganhar-habitantes-apesar-de-a-imigracao-ter-caido-35-6/20261218/6b2531ed0cf2c0fc744ba387"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Imigração abrandou mais de 30% o ano passado, mas população aumentou",
+     "url": "https://eco.sapo.pt/2026/12/18/imigracao-abrandou-mais-de-30-o-ano-passado-mas-populacao-aumentou/"
+    }
+   ]
+  },
+  {
+   "id": "cp-strike",
+   "title": {
+    "pt": "Greve dos maquinistas da CP sem serviços mínimos até quarta-feira",
+    "en": "CP train drivers strike until Wednesday with no minimum services"
+   },
+   "body": {
+    "pt": "Os maquinistas da CP começam hoje uma greve parcial, até quarta-feira, 23 de Dezembro, aos serviços com mais de sete horas. O tribunal arbitral não fixou serviços mínimos, e o sindicato Smaq prevê fortes supressões nas linhas de Sintra, Cascais, Azambuja e Sado. Segundo o Público, na greve de sexta-feira 78,9% dos comboios programados foram suprimidos até ao meio-dia. Em causa estão os horários de trabalho, que o sindicato diz a CP não ter ajustado.\n\nO sindicato marcou outra greve, sem serviços mínimos, entre a noite de 31 de Dezembro e a manhã de 1 de Janeiro. Nos dados do painel, houve 918 pré-avisos de greve em Outubro, contra 805 em Setembro.",
+    "en": "CP train drivers begin a partial strike today, running until Wednesday 23 December, on shifts longer than seven hours. The arbitration tribunal set no minimum services, and the Smaq union expects heavy cancellations on the Sintra, Cascais, Azambuja and Sado lines. According to Público, 78.9% of scheduled trains were cancelled by midday during Friday's strike. The dispute is over work schedules, which the union says CP failed to adjust.\n\nThe union has called another strike, with no minimum services, from the evening of 31 December to the morning of 1 January. On the dashboard's figures, there were 918 strike notices in October, against 805 in September."
+   },
+   "series": [
+    "strike_notices"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Sem serviços mínimos, comboios urbanos de Lisboa arriscam-se a parar entre sábado e quarta-feira",
+     "url": "https://www.publico.pt/2026/12/18/economia/noticia/servicos-minimos-comboios-urbanos-lisboa-arriscamse-parar-sabado-quartafeira-2198828"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Arranca hoje greve parcial dos maquinistas da CP",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2586/"
+    }
+   ]
+  },
+  {
+   "id": "construction-october",
+   "title": {
+    "pt": "Construção sobe em Outubro, ao contrário da área do euro",
+    "en": "Construction output rises in October, unlike the euro area"
+   },
+   "body": {
+    "pt": "Segundo o Eurostat, a produção na construção em Portugal subiu 0,8% em Outubro face a Setembro, em termos ajustados de sazonalidade, e caiu 1,1% face a Outubro de 2025. Na área do euro e na UE recuou 0,4% no mês. Em termos homólogos, as quedas foram de 2,9% e 2,7%, respectivamente.\n\nNo painel, o índice da produção na construção em Portugal está em 117,2, acima dos 116,3 de Setembro. Os dados de Novembro deverão sair em meados de Janeiro.",
+    "en": "According to Eurostat, construction output in Portugal rose by 0.8% in October from September, seasonally adjusted, and fell by 1.1% on October 2025. In the euro area and the EU it fell by 0.4% over the month. On a year earlier, the falls were 2.9% and 2.7% respectively.\n\nOn the dashboard, Portugal's construction output index stands at 117.2, up from 116.3 in September. November's figures are due in mid-January."
+   },
+   "series": [
+    "construction"
+   ],
+   "sources": [
+    {
+     "publisher": "Eurostat",
+     "title": "Production in construction down by 0.4% in both the euro area and the EU",
+     "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
+    }
+   ]
+  }
+ ]
+}
