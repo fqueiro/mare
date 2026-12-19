@@ -704,9 +704,7 @@
   "changed_at": "2026-12-18T12:25:00Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "error",
-  "message": "not fetched: the run's 20-minute fetch budget was spent",
-  "since": "2026-12-19T02:26:23Z"
+  "state": "ok"
  },
  "labour_slack": {
   "changed_at": "2026-12-11T00:08:13Z",

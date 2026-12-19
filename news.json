@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-19T04:17:20Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "4h. BE diz que Moedas não pode continuar à frente da CML",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2492/"
+  },
+  {
+   "date": "2026-12-19T02:14:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2h. Carneiro aponta contradições nas declarações de PM",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2502/"
+  },
+  {
    "date": "2026-12-19T00:26:43Z",
    "source": "Observador",
    "kind": "press",
@@ -33,28 +49,12 @@
    "url": "https://observador.pt/opiniao/porque-e-que-os-ricos-ficam-mais-ricos-e-os-pobres-mais-pobres-a-economia-tambem-se-explica-com-uma-galinha/"
   },
   {
-   "date": "2026-12-19T00:05:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A precariedade científica ao quadrado",
-   "url": "https://observador.pt/opiniao/a-precariedade-cientifica-ao-quadrado/"
-  },
-  {
    "date": "2026-12-19T00:01:22Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Que indústria, que políticas, que consistência",
    "url": "https://eco.sapo.pt/especiais/que-industria-que-politicas-que-consistencia/"
-  },
-  {
-   "date": "2026-12-18T23:13:58Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "23h. Choque em cadeia na A1 provoca 2 mortos e 12 feridos",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2227/"
   },
   {
    "date": "2026-12-18T23:00:00Z",
@@ -181,16 +181,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -205,16 +205,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -295,14 +295,6 @@
    "lang": "pt",
    "title": "Prestação da casa vai continuar a subir e acesso a novo crédito fica mais limitado",
    "url": "https://www.publico.pt/2026/12/18/economia/noticia/prestacao-casa-vai-continuar-subir-acesso-novo-credito-fica-limitado-2198680"
-  },
-  {
-   "date": "2026-12-17T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“A autoridade pode vir de uma posição, mas a confiança conquista-se”",
-   "url": "https://expresso.pt/semanario/economia/2026-12-17-a-autoridade-pode-vir-de-uma-posicao-mas-a-confianca-conquista-se-ba2190d3"
   },
   {
    "date": "2026-12-17T11:00:00Z",
