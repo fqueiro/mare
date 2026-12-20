@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T12:10:35+00:00",
+ "lead": {
+  "pt": {
+   "head": "Seguro tem até quarta-feira para levar o Orçamento ao Constitucional",
+   "dek": "O Orçamento de 2027 está em Belém. Se o Presidente pedir fiscalização preventiva, pode não entrar em vigor a 1 de Janeiro e o Estado passaria a gastar em duodécimos."
+  },
+  "en": {
+   "head": "Seguro has until Wednesday to seek a court review of the budget",
+   "dek": "The 2027 budget is with the President. If he asks for a preventive review, it may miss its 1 January start and the State would spend in monthly twelfths."
+  },
+  "series": [
+   "gg_balance",
+   "gg_debt_gdp"
+  ]
+ },
+ "topics": [
+  {
+   "id": "oe2027-belem",
+   "title": {
+    "pt": "Orçamento de 2027 à espera da decisão do Presidente",
+    "en": "The 2027 budget awaits the President's decision"
+   },
+   "body": {
+    "pt": "O Orçamento do Estado para 2027 chegou a Belém a 15 de Dezembro. Segundo o ECO, o Presidente, António José Seguro, tem até 23 de Dezembro para pedir a fiscalização preventiva ao Tribunal Constitucional e até 4 de Janeiro para promulgar ou vetar. Em causa estão três medidas aprovadas pela oposição que o Primeiro-Ministro diz não aplicar, entre elas o IVA zero num cabaz de alimentos.\n\nSe o Tribunal for chamado, o Orçamento pode não entrar em vigor a 1 de Janeiro e o Estado passaria a gastar em duodécimos. O antigo ministro das Finanças João Leão defendeu ao Negócios a promulgação. Nos dados do painel, o saldo orçamental dos últimos quatro trimestres era de 0,5% do PIB no segundo trimestre e a dívida pública de 88,2% do PIB no terceiro.",
+    "en": "The 2027 State Budget reached the President's office on 15 December. According to ECO, President António José Seguro has until 23 December to ask the Constitutional Court for a preventive review, and until 4 January to sign or veto it. At issue are three measures passed by the opposition that the Prime Minister says he will not apply, among them zero VAT on a basket of food.\n\nIf the Court is called in, the budget may miss its 1 January start and the State would spend in monthly twelfths. Former finance minister João Leão told Negócios the President should sign it. On the dashboard's figures, the budget balance over the last four quarters was 0.5% of GDP in the second quarter, and public debt was 88.2% of GDP in the third."
+   },
+   "series": [
+    "gg_balance",
+    "gg_debt_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Seguro deve promulgar o Orçamento de Estado ou chamar o Constitucional",
+     "url": "https://eco.sapo.pt/2026/12/15/seguro-deve-promulgar-o-orcamento-de-estado-ou-chamar-o-constitucional/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "João Leão defende promulgação do OE 2027: Preferia garantia de estabilidade",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade"
+    },
+    {
+     "publisher": "Diário de Notícias",
+     "title": "OE2027: Decreto saiu para Belém, PR tem 20 dias para promulgar e oito para eventual pedido ao TC",
+     "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-j-seguiu-para-belm-e-presidente-da-repblica-tem-20-dias-para-promulgar"
+    }
+   ]
+  },
+  {
+   "id": "ine-alojamento-local",
+   "title": {
+    "pt": "INE vai medir o pequeno alojamento local a partir de 2028",
+    "en": "INE to measure small short-term rentals from 2028"
+   },
+   "body": {
+    "pt": "Segundo o Público, o INE está a preparar um inquérito ao pequeno alojamento local, dirigido aos estabelecimentos com menos de 10 camas. Estas unidades, a esmagadora maioria do sector, ficam hoje fora das estatísticas oficiais do turismo. A entrada em produção corrente está prevista para 2028.\n\nO painel acompanha o registo nacional, com 120 407 alojamentos locais a 20 de Dezembro. As dormidas medidas pelo INE, que não incluem estas unidades, cresceram 3,3% em Outubro face a um ano antes. O Público conta 1542 novos registos no Porto desde Dezembro de 2024 e 131 em Lisboa desde Dezembro de 2025. O INE publica a estimativa rápida da actividade turística de Novembro a 30 de Dezembro.",
+    "en": "According to Público, INE is preparing a survey of small short-term rentals, aimed at establishments with fewer than 10 beds. These units, the great majority of the sector, are now left out of official tourism statistics. The survey is due to enter regular production in 2028.\n\nThe dashboard follows the national register, which listed 120 407 short-term rentals on 20 December. Overnight stays measured by INE, which exclude these units, rose 3.3% in October on a year earlier. Público counts 1542 new registrations in Porto since December 2024 and 131 in Lisbon since December 2025. INE publishes its flash estimate of tourism activity for November on 30 December."
+   },
+   "series": [
+    "short_term_rentals",
+    "tourism_stays"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "INE vai contabilizar todo o universo de AL nas estatísticas em 2028",
+     "url": "https://www.publico.pt/2026/12/20/economia/noticia/ine-vai-contabilizar-universo-al-estatisticas-2028-2198873"
+    },
+    {
+     "publisher": "Público",
+     "title": "Cedofeita e Penha de França dominam novos AL no Porto e em Lisboa",
+     "url": "https://www.publico.pt/2026/12/20/economia/noticia/cedofeita-penha-franca-dominam-novos-al-porto-lisboa-2198864"
+    }
+   ]
+  },
+  {
+   "id": "orcamento-ue-2028-2034",
+   "title": {
+    "pt": "Orçamento da UE para 2028-2034 adiado para Janeiro",
+    "en": "EU budget for 2028-2034 pushed back to January"
+   },
+   "body": {
+    "pt": "A decisão sobre o orçamento da União para 2028-2034 passou para Janeiro. Segundo o ECO, o Presidente do Conselho Europeu, António Costa, apresenta a 15 de Janeiro um novo quadro de negociação, antes de uma cimeira extraordinária a 21 de Janeiro. A aprovação exige unanimidade dos 27 e o consentimento do Parlamento Europeu.\n\nTodos os eurodeputados portugueses criticam a proposta, a maioria pelos cortes nos fundos. Catarina Martins, do Bloco, afirma que as políticas agora cortadas representavam 65% do orçamento e passarão, na melhor das hipóteses, a 45%. Nos dados do painel, Portugal tinha recebido em 2026 uma parte de 29,0% das verbas de coesão do quadro actual, abaixo da média da área do euro.",
+    "en": "The decision on the EU budget for 2028-2034 has moved to January. According to ECO, European Council President António Costa will present a new negotiating framework on 15 January, ahead of an extraordinary summit on 21 January. Approval needs the unanimity of the 27 and the consent of the European Parliament.\n\nAll Portuguese MEPs criticise the proposal, most over cuts to funds. Catarina Martins, of the Left Bloc, says the policies now being cut made up 65% of the budget and will, at best, make up 45%. On the dashboard's figures, Portugal had received by 2026 a share of 29.0% of its cohesion funds under the current framework, below the euro area average."
+   },
+   "series": [
+    "cohesion_paid"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
+     "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Costa apresenta proposta orçamental da UE a 15 de janeiro",
+     "url": "https://eco.sapo.pt/2026/12/18/antonio-costa-apresenta-nova-proposta-para-orcamento-da-ue-a-15-de-janeiro/"
+    }
+   ]
+  }
+ ]
+}
