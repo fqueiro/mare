@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-20T09:06:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto na Economia – 20 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/20/o-dia-em-direto-na-economia-20-de-dezembro/"
+  },
+  {
+   "date": "2026-12-20T07:45:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Prato-feito por 9,90 euros com tempero mineiro é disputado no coração de Lisboa",
+   "url": "https://www.publico.pt/2026/12/20/publico-brasil/noticia/pratofeito-990-euros-tempero-mineiro-disputado-arroios-2198876"
+  },
+  {
+   "date": "2026-12-20T06:10:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "INE vai contabilizar todo o universo de AL nas estatísticas em 2028",
+   "url": "https://www.publico.pt/2026/12/20/economia/noticia/ine-vai-contabilizar-universo-al-estatisticas-2028-2198873"
+  },
+  {
+   "date": "2026-12-20T06:08:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cedofeita e Penha de França dominam novos AL no Porto e em Lisboa",
+   "url": "https://www.publico.pt/2026/12/20/economia/noticia/cedofeita-penha-franca-dominam-novos-al-porto-lisboa-2198864"
+  },
+  {
    "date": "2026-12-20T02:15:51Z",
    "source": "Observador",
    "kind": "press",
@@ -129,14 +161,6 @@
    "url": "https://www.publico.pt/2026/12/19/economia/noticia/dono-frances-poe-novo-banco-apostar-franca-bcp-desvaloriza-concorrencia-2198637"
   },
   {
-   "date": "2026-12-19T06:00:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Demora na nova liderança deixa Novo Banco a violar a sua própria “lei”",
-   "url": "https://www.publico.pt/2026/12/19/economia/noticia/demora-nova-lideranca-deixa-novo-banco-violar-propria-lei-2198852"
-  },
-  {
    "date": "2026-12-19T00:01:22Z",
    "source": "ECO",
    "kind": "press",
@@ -169,28 +193,84 @@
    "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
   },
   {
-   "date": "2026-12-18T16:48:13Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Nova lista de paraísos fiscais com ‘luz verde’ final na AR",
-   "url": "https://eco.sapo.pt/2026/12/18/deputados-aprovam-em-votacao-final-nova-lista-de-paraisos-fiscais-igual-a-da-ue/"
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-18T16:39:30Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Sem serviços mínimos, comboios urbanos de Lisboa arriscam-se a parar entre sábado e quarta-feira",
-   "url": "https://www.publico.pt/2026/12/18/economia/noticia/servicos-minimos-comboios-urbanos-lisboa-arriscamse-parar-sabado-quartafeira-2198828"
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-18T12:57:03Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Inteligência artificial: Deco alerta para riscos de usar o Muse nos pagamentos e na gestão de emails",
-   "url": "https://www.publico.pt/2026/12/18/economia/noticia/inteligencia-artificial-deco-alerta-riscos-usar-muse-pagamentos-gestao-emails-2198790"
+   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Gross Value Added of Business Services grew by 9.4%, outpacing the growth of total non-financial enterprises",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -215,6 +295,22 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -337,18 +433,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
