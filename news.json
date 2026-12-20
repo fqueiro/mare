@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "date": "2026-12-20T12:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tecnologia, IA e jornalismo",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/manuel-falcao/detalhe/tecnologia-ia-e-jornalismo"
+  },
+  {
+   "date": "2026-12-20T12:20:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas cancela 54 comboios",
+   "url": "https://observador.pt/2026/12/20/greve-dos-maquinistas-cancela-403-comboios-no-sabado-e-54-ate-as-1000-deste-domingo/"
+  },
+  {
+   "date": "2026-12-20T11:48:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas cancela mais de 450 comboios entre ontem e as 10:00 deste domingo",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/greve-dos-maquinistas-cancela-mais-de-450-comboios-entre-ontem-e-as-10-00-deste-domingo"
+  },
+  {
+   "date": "2026-12-20T11:39:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo oferece viagens enquanto a TAP está em saldo",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/governo-oferece-viagens-enquanto-a-tap-esta-em-saldo/"
+  },
+  {
+   "date": "2026-12-20T11:35:23Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Serviços secretos dos EUA suspeitam de envolvimento russo em explosão na Sérvia",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/servicos-secretos-dos-eua-suspeitam-de-envolvimento-russo-em-explosao-na-servia"
+  },
+  {
+   "date": "2026-12-20T11:13:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "11h. Natal. Grande afluência a centros comerciais",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1363/"
+  },
+  {
+   "date": "2026-12-20T11:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Há margem para o IVA Zero sem prejudicar as contas”",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ha-margem-para-o-iva-zero-sem-prejudicar-as-contas"
+  },
+  {
+   "date": "2026-12-20T10:42:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ucrânia ataca ponte da Crimeia pela segunda vez em poucos dias",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/ucrania-ataca-ponte-da-crimeia-pela-segunda-vez-em-poucos-dias"
+  },
+  {
+   "date": "2026-12-20T10:36:08Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Agenda virtual reúne mais de 1.000 atividades para crianças",
+   "url": "https://observador.pt/2026/12/20/menos-tempo-a-procura-e-mais-tempo-a-aproveitar-com-a-familia-startup-portuguesa-quer-facilitar-a-marcacao-de-atividades-com-as-criancas/"
+  },
+  {
+   "date": "2026-12-20T10:16:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Site\" do Serviço de Proteção Civil dos Açores restabelecido após ataque informático",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/site-do-servico-de-protecao-civil-dos-acores-restabelecido-apos-ataque-informatico"
+  },
+  {
    "date": "2026-12-20T09:06:30Z",
    "source": "ECO",
    "kind": "press",
@@ -33,100 +113,20 @@
    "url": "https://www.publico.pt/2026/12/20/economia/noticia/cedofeita-penha-franca-dominam-novos-al-porto-lisboa-2198864"
   },
   {
+   "date": "2026-12-20T06:01:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Depois da TAP, o que esperar do Governo? — Ouvintes",
+   "url": "https://observador.pt/programas/fora-do-baralho/depois-da-tap-o-que-esperar-do-governo-ouvintes/"
+  },
+  {
    "date": "2026-12-20T02:15:51Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "2h. Sindicato dos Maquinistas culpa CP por constrangimentos",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2503/"
-  },
-  {
-   "date": "2026-12-20T00:12:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tordesilhas em Órbita",
-   "url": "https://observador.pt/opiniao/tordesilhas-em-orbita/"
-  },
-  {
-   "date": "2026-12-20T00:05:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quanto vale uma hora perdida à espera do comboio?",
-   "url": "https://observador.pt/opiniao/quanto-vale-uma-hora-perdida-a-espera-do-comboio/"
-  },
-  {
-   "date": "2026-12-19T22:54:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas cancela 72% dos urbanos de Lisboa",
-   "url": "https://observador.pt/2026/12/19/greve-dos-maquinistas-da-cp-cancelou-mais-de-dois-tercos-dos-comboios-urbanos-em-lisboa/"
-  },
-  {
-   "date": "2026-12-19T22:13:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Visabeira: \"Somos completamente agnósticos à cor política”",
-   "url": "https://observador.pt/programas/sob-escuta/fernando-daniel-nunes-vice-da-visabeira-somos-completamente-agnosticos-a-cor-politica/"
-  },
-  {
-   "date": "2026-12-19T22:11:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Temos em Viseu o maior supercomputador privado em Portugal\"",
-   "url": "https://observador.pt/especiais/visabeira-tem-em-viseu-o-supercomputador-com-maior-capacidade-de-computacao-do-setor-privado-em-portugal/"
-  },
-  {
-   "date": "2026-12-19T21:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "João Leão defende promulgação do OE 2027: \"Preferia garantia de estabilidade\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade"
-  },
-  {
-   "date": "2026-12-19T19:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Xiaomi intensifica concorrência à Apple com Pro e Pro Max e antecipa “recorde de vendas”",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/xiaomi-intensifica-concorrencia-a-apple-com-pro-e-pro-max-e-antecipa-recorde-de-vendas"
-  },
-  {
-   "date": "2026-12-19T18:33:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ERC vai averiguar detenção de repórter de imagem da CMTV na via pública",
-   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/erc-vai-averiguar-detencao-de-reporter-de-imagem-da-cmtv-na-via-publica"
-  },
-  {
-   "date": "2026-12-19T18:23:22Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo transfere 21 imóveis para dez municípios com investimento de 10 milhões",
-   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/governo-transfere-21-imoveis-para-dez-municipios-com-investimento-de-10-milhoes"
-  },
-  {
-   "date": "2026-12-19T18:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Explicador: A estratégia para o turismo",
-   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-a-estrategia-para-o-turismo"
-  },
-  {
-   "date": "2026-12-19T17:41:01Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas da CP cancela 257 comboios até às 16:00",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-maquinistas-da-cp-cancela-257-comboios-ate-as-16-00"
   },
   {
    "date": "2026-12-19T12:52:02Z",
@@ -197,16 +197,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -221,16 +221,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
