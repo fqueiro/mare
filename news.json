@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-20T00:05:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quanto vale uma hora perdida à espera do comboio?",
+   "url": "https://observador.pt/opiniao/quanto-vale-uma-hora-perdida-a-espera-do-comboio/"
+  },
+  {
    "date": "2026-12-19T22:54:24Z",
    "source": "Observador",
    "kind": "press",
@@ -41,12 +49,52 @@
    "url": "https://observador.pt/2026/12/19/governo-transferiu-gestao-de-115-imoveis-do-estado-para-municipios-desde-2024/"
   },
   {
-   "date": "2026-12-19T17:46:45Z",
-   "source": "Observador",
+   "date": "2026-12-19T21:00:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Policias. Ministro contraria desvalorização da carreira",
-   "url": "https://observador.pt/2026/12/19/ministro-pede-fim-ao-discurso-de-desvalorizacao-da-carreira-nas-policias/"
+   "title": "João Leão defende promulgação do OE 2027: \"Preferia garantia de estabilidade\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-leao-defende-promulgacao-do-oe-2027-preferia-garantia-de-estabilidade"
+  },
+  {
+   "date": "2026-12-19T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Xiaomi intensifica concorrência à Apple com Pro e Pro Max e antecipa “recorde de vendas”",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/xiaomi-intensifica-concorrencia-a-apple-com-pro-e-pro-max-e-antecipa-recorde-de-vendas"
+  },
+  {
+   "date": "2026-12-19T18:33:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ERC vai averiguar detenção de repórter de imagem da CMTV na via pública",
+   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/erc-vai-averiguar-detencao-de-reporter-de-imagem-da-cmtv-na-via-publica"
+  },
+  {
+   "date": "2026-12-19T18:23:22Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo transfere 21 imóveis para dez municípios com investimento de 10 milhões",
+   "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/governo-transfere-21-imoveis-para-dez-municipios-com-investimento-de-10-milhoes"
+  },
+  {
+   "date": "2026-12-19T18:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Explicador: A estratégia para o turismo",
+   "url": "https://www.jornaldenegocios.pt/multimedia/explicadores/detalhe/explicador-a-estrategia-para-o-turismo"
+  },
+  {
+   "date": "2026-12-19T17:41:01Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas da CP cancela 257 comboios até às 16:00",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-maquinistas-da-cp-cancela-257-comboios-ate-as-16-00"
   },
   {
    "date": "2026-12-19T12:52:02Z",
@@ -301,12 +349,6 @@
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
    "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
   }
  ]
 }
