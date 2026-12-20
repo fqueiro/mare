@@ -1,6 +1,70 @@
 {
  "items": [
   {
+   "date": "2026-12-20T19:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“E-car” português BEN vai custar 10 mil euros. Os primeiros 500 chegam em 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/e-car-portugues-ben-vai-custar-10-mil-euros-os-primeiros-500-chegam-em-2027"
+  },
+  {
+   "date": "2026-12-20T19:17:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Reconquista diz ter reunido assinaturas suficientes para criar partido político",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/reconquista-diz-ter-reunido-assinaturas-suficientes-para-criar-partido-politico"
+  },
+  {
+   "date": "2026-12-20T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IATI Seguros estima crescer 15% em 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/iati-seguros-estima-crescer-15-em-2027"
+  },
+  {
+   "date": "2026-12-20T18:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Faria sentido um sistema de acesso à reforma menos rígido”, defende João Leão",
+   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/faria-sentido-um-sistema-de-acesso-a-reforma-menos-rigido-defende-joao-leao"
+  },
+  {
+   "date": "2026-12-20T18:26:10Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Cortar no investimento público é fácil, as consequências não se sentem hoje”",
+   "url": "https://www.publico.pt/2026/12/20/economia/entrevista/cortar-investimento-publico-facil-consequencias-nao-sentem-hoje-2198870"
+  },
+  {
+   "date": "2026-12-20T18:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Presidente ou “cliente mistério”",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/antonio-moita/detalhe/presidente-ou-cliente-misterio"
+  },
+  {
+   "date": "2026-12-20T18:14:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "André Ventura já teve alta hospital após operação urgente",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/andre-ventura-ja-teve-alta-hospital-apos-operacao-urgente"
+  },
+  {
+   "date": "2026-12-20T17:14:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Bombeiros voluntários voltam a ter comando próprio",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2366/"
+  },
+  {
    "date": "2026-12-20T15:15:56Z",
    "source": "Observador",
    "kind": "press",
@@ -49,14 +113,6 @@
    "url": "https://observador.pt/programas/e-o-vencedor-e/governo-oferece-viagens-enquanto-a-tap-esta-em-saldo/"
   },
   {
-   "date": "2026-12-20T11:13:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "11h. Natal. Grande afluência a centros comerciais",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1363/"
-  },
-  {
    "date": "2026-12-20T09:06:30Z",
    "source": "ECO",
    "kind": "press",
@@ -103,14 +159,6 @@
    "lang": "pt",
    "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
    "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/"
-  },
-  {
-   "date": "2026-12-19T07:45:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasil cria delegação consular na Covilhã para falar com quem empreende",
-   "url": "https://www.publico.pt/2026/12/19/publico-brasil/noticia/brasil-cria-delegacao-consular-covilha-falar-empreende-2198781"
   },
   {
    "date": "2026-12-19T00:01:22Z",
@@ -301,12 +349,6 @@
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
    "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
   }
  ]
 }
