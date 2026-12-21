@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-12-21T12:15:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "12h. Banco de Portugal revê em alta excedente para 0,1%",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2532/"
+  },
+  {
+   "date": "2026-12-21T12:05:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Serra da Estrela. Estradas reabriram esta segunda-feira",
+   "url": "https://observador.pt/2026/12/21/serra-da-estrela-estradas-reabriram-as-08h00-desta-segunda-feira/"
+  },
+  {
+   "date": "2026-12-21T12:03:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governador admite ataques informáticos \"sem precedentes\"",
+   "url": "https://eco.sapo.pt/2026/12/21/governador-do-banco-de-portugal-admite-ataques-informaticos-sem-precedentes-mas-nao-aperta-regras-dos-bancos/"
+  },
+  {
+   "date": "2026-12-21T11:48:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Habitação. Taxa de juro em máximo desde agosto de 2025",
+   "url": "https://observador.pt/2026/12/21/taxa-de-juro-no-credito-a-habitacao-sobe-em-novembro-para-maximo-desde-agosto-de-2025/"
+  },
+  {
+   "date": "2026-12-21T11:40:53Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Juros do crédito da casa aceleram para 3,278% em novembro",
+   "url": "https://eco.sapo.pt/2026/12/21/taxa-de-juro-na-habitacao-sobe-pelo-6-o-mes-consecutivo-para-3278-em-novembro/"
+  },
+  {
+   "date": "2026-12-21T11:31:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Anacom estende por um ano licenças da MEO, NOS e Vodafone que caducam em março",
+   "url": "https://expresso.pt/economia/2026-12-21-anacom-estende-por-um-ano-licencas-da-meo-nos-e-vodafone-que-caducam-em-marco-6688b1e9"
+  },
+  {
+   "date": "2026-12-21T11:26:34Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Banco de Portugal mantém PIB a crescer abaixo de 2% em 2027",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/banco-portugal-mantem-pib-crescer-abaixo-2-2027-2199023"
+  },
+  {
+   "date": "2026-12-21T11:10:21Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BdP vê despesa líquida a subir ao dobro do ritmo do Governo",
+   "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-preve-que-despesa-liquida-cresca-em-2027-o-dobro-do-estimado-pelo-governo/"
+  },
+  {
+   "date": "2026-12-21T11:06:51Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Espanhóis donos do BPI compram Cetelem e passam a liderar crédito ao consumo em Portugal",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/espanhois-donos-bpi-compram-cetelem-passam-liderar-credito-consumo-portugal-2199016"
+  },
+  {
    "date": "2026-12-21T11:00:36Z",
    "source": "ECO",
    "kind": "press",
@@ -25,60 +97,20 @@
    "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
   },
   {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
+   "date": "2026-12-21T10:55:00Z",
+   "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+   "title": "Estatísticas de títulos: nota de informação estatística de novembro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3237"
   },
   {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
+   "date": "2026-12-21T10:55:00Z",
+   "source": "Banco de Portugal",
    "kind": "official",
    "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Interest rate in housing increased to 3.278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770405941&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP melhora previsões orçamentais, mas com alerta para pressão na despesa",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/bdp-melhora-previsoes-orcamentais-mas-com-alerta-para-pressao-na-despesa"
+   "title": "Securities: statistical press release – November 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3237"
   },
   {
    "date": "2026-12-21T10:49:14Z",
@@ -86,7 +118,7 @@
    "kind": "press",
    "lang": "pt",
    "title": "CGD foi alvo de ciberataque e mantém \"acesso ao seu site e app suspensos\" por precaução",
-   "url": "https://expresso.pt/economia/2026-12-21-cgd-foi-alvo-de-ciberataque-e-mantem-acesso-ao-seu-site-e-app-suspensos-por-precaucao-a6ce438b-1"
+   "url": "https://expresso.pt/economia/2026-12-21-cgd-foi-alvo-de-ciberataque-e-mantem-acesso-ao-seu-site-e-app-suspensos-por-precaucao-a6ce438b"
   },
   {
    "date": "2026-12-21T10:47:56Z",
@@ -105,12 +137,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/2176"
   },
   {
-   "date": "2026-12-21T10:44:43Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Filipe Osório e Castro constrói hotel de luxo em frente à Sé de Lisboa",
-   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/filipe-osorio-e-castro-constroi-hotel-de-luxo-em-frente-a-se-de-lisboa"
+   "date": "2026-12-21T10:45:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Looking for data on green debt securities? Discover the statistics from Banco de Portugal",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2176"
   },
   {
    "date": "2026-12-21T10:43:28Z",
@@ -119,62 +151,6 @@
    "lang": "pt",
    "title": "Caixa Geral de Depósitos sofre ciberataque e suspende site",
    "url": "https://observador.pt/2026/12/21/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-site-e-aplicacao/"
-  },
-  {
-   "date": "2026-12-21T10:41:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prémio Capacitar 2026: promover a inclusão e autonomia",
-   "url": "https://observador.pt/especiais/premio-capacitar-2026-promover-a-inclusao-e-autonomia/"
-  },
-  {
-   "date": "2026-12-21T10:34:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Setores tecnológico e automóvel puxam pelas bolsas europeias. Imperial Brands cai 2%",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/entusiasmo-com-a-ia-pinta-asia-de-verde-europa-e-wall-street-apontam-para-ganhos"
-  },
-  {
-   "date": "2026-12-21T10:16:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Caixa Geral de Depósitos alvo de ciberataque. Banco suspende acesso ao site e à aplicação",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-acesso-ao-site-e-a-aplicacao"
-  },
-  {
-   "date": "2026-12-21T10:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bull & Bear: O regresso do valor",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/bull-bear-o-regresso-do-valor"
-  },
-  {
-   "date": "2026-12-21T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mais do que onde é escolhido, \"importa compreender o mandato estratégico\" dos novos CEO",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/mais-do-que-onde-e-escolhido-importa-compreender-o-mandato-estrategico-dos-novos-ceo"
-  },
-  {
-   "date": "2026-12-21T09:51:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Natal. Cinco mortos nas estradas em três dias",
-   "url": "https://observador.pt/2026/12/21/cinco-mortos-nas-estradas-em-tres-dias-de-campanha-de-natal-e-ano-novo/"
-  },
-  {
-   "date": "2026-12-21T09:50:29Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taiwan quer cooperar com UE na \"reindustrialização\"",
-   "url": "https://observador.pt/2026/12/21/taiwan-quer-cooperar-com-ue-na-reindustrializacao-e-protecao-de-cabos-submarinos/"
   },
   {
    "date": "2026-12-21T08:46:50Z",
@@ -209,14 +185,6 @@
    "url": "https://eco.sapo.pt/2026/12/21/governo-preve-que-portugal-se-aproxime-dos-35-milhoes-de-turistas-internacionais-em-2026/"
   },
   {
-   "date": "2026-12-21T07:22:05Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 21 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/21/o-dia-em-direto-nos-mercados-e-na-economia-21-de-dezembro-2/"
-  },
-  {
    "date": "2026-12-21T07:12:30Z",
    "source": "Expresso",
    "kind": "press",
@@ -241,92 +209,12 @@
    "url": "https://www.publico.pt/2026/12/21/economia/noticia/portugueses-preparam-consoada-cara-desde-comecou-guerra-ucrania-2198894"
   },
   {
-   "date": "2026-12-21T01:01:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Presidentes e Okupas",
-   "url": "https://eco.sapo.pt/opiniao/presidentes-e-okupas/"
-  },
-  {
-   "date": "2026-12-21T00:30:19Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal é a terceira melhor economia de 2026",
-   "url": "https://eco.sapo.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-de-2026/"
-  },
-  {
    "date": "2026-12-20T18:26:10Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "“Cortar no investimento público é fácil, as consequências não se sentem hoje”",
    "url": "https://www.publico.pt/2026/12/20/economia/entrevista/cortar-investimento-publico-facil-consequencias-nao-sentem-hoje-2198870"
-  },
-  {
-   "date": "2026-12-20T12:16:06Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas cancela 403 comboios no sábado e 85 esta manhã",
-   "url": "https://www.publico.pt/2026/12/20/economia/noticia/greve-maquinistas-cancela-403-comboios-sabado-54-manha-domingo-2198956"
-  },
-  {
-   "date": "2026-12-20T07:45:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prato-feito por 9,90 euros com tempero mineiro é disputado no coração de Lisboa",
-   "url": "https://www.publico.pt/2026/12/20/publico-brasil/noticia/pratofeito-990-euros-tempero-mineiro-disputado-arroios-2198876"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -429,32 +317,8 @@
    "source": "Banco de Portugal",
    "kind": "official",
    "lang": "pt",
-   "title": "Dívida pública: nota de informação estatística de outubro de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Quer saber mais sobre crédito aos consumidores? O Banco de Portugal publica esta informação",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Do you want to know more about consumer credit? The Banco de Portugal publishes this data",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/2755"
-  },
-  {
-   "date": "2026-12-02T10:55:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "Public debt: statistical press release – October 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3228"
+   "title": "Taxas de juro e montantes de novos empréstimos e depósitos: nota de informação estatística de outubro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   },
   {
    "date": "2026-12-02T10:55:00Z",
@@ -465,5 +329,24 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
