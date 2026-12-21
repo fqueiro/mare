@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T12:06:41+00:00",
+ "lead": {
+  "pt": {
+   "head": "Banco de Portugal sobe previsão de crescimento para 2,4% em 2026",
+   "dek": "O banco central espera um abrandamento em 2027, inflação ainda acima da meta no próximo ano e contas públicas perto do equilíbrio, mas alerta para a subida da despesa."
+  },
+  "en": {
+   "head": "Banco de Portugal raises its 2026 growth forecast to 2.4%",
+   "dek": "The central bank expects slower growth in 2027, inflation still above target next year and public accounts close to balance, but warns about rising spending."
+  },
+  "series": [
+   "gdp_growth"
+  ]
+ },
+ "topics": [
+  {
+   "id": "bdp-projections",
+   "title": {
+    "pt": "Banco de Portugal revê em alta crescimento e inflação",
+    "en": "Banco de Portugal raises its growth and inflation forecasts"
+   },
+   "body": {
+    "pt": "O Banco de Portugal reviu em alta as projecções no Boletim Económico de Dezembro, publicado hoje. Segundo o banco, o PIB cresce 2,4% em 2026, 1,9% em 2027 e 1,8% em 2029, e a economia mostrou-se mais resistente do que o esperado aos efeitos do conflito no Médio Oriente. A inflação deverá ficar em 3,1% em 2026 e 2,6% em 2027, descendo para 2% em 2028.\n\nNo painel, o PIB estava 2,4% acima de um ano antes no terceiro trimestre e a inflação harmonizada foi de 3,4% em Novembro. O INE publica a estimativa rápida da inflação de Dezembro a 30 de Dezembro.",
+    "en": "Banco de Portugal raised its projections in the December Economic Bulletin, published today. The bank expects GDP to grow by 2.4% in 2026, 1.9% in 2027 and 1.8% in 2029, and says the economy proved more resilient than expected to the effects of the conflict in the Middle East. It sees inflation at 3.1% in 2026 and 2.6% in 2027, falling to 2% in 2028.\n\nOn the dashboard, GDP was 2.4% higher than a year earlier in the third quarter, and harmonised inflation was 3.4% in November. INE publishes its flash estimate of December inflation on 30 December."
+   },
+   "series": [
+    "gdp_growth",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Banco de Portugal vê economia a crescer 2,4% este ano",
+     "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "BdP melhora previsões mas alerta para aumento da despesa",
+     "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
+    }
+   ]
+  },
+  {
+   "id": "bdp-public-finances",
+   "title": {
+    "pt": "Banco de Portugal vê excedente este ano e dívida a descer",
+    "en": "Banco de Portugal sees a surplus this year and falling debt"
+   },
+   "body": {
+    "pt": "O Banco de Portugal prevê agora um excedente orçamental de 0,1% do PIB em 2026 e um défice de 0,1% em 2027, contra défices de 0,2% e 0,5% nas projecções de Junho, segundo o ECO. A dívida pública deverá descer para 83,8% do PIB em 2026 e 79,8% em 2027. O ECO nota que, com os ajustamentos previstos no Orçamento, o rácio ficaria perto de 84% em 2027.\n\nO banco aponta como risco o elevado crescimento da despesa líquida. No painel, o saldo dos últimos quatro trimestres era de 0,5% do PIB no segundo trimestre. O Banco de Portugal divulga novos dados da dívida a 23 de Dezembro.",
+    "en": "Banco de Portugal now expects a budget surplus of 0.1% of GDP in 2026 and a deficit of 0.1% in 2027, against deficits of 0.2% and 0.5% in its June projections, according to ECO. It sees public debt falling to 83.8% of GDP in 2026 and 79.8% in 2027. ECO notes that, with the adjustments in the Budget, the ratio would be close to 84% in 2027.\n\nThe bank names the high growth of net expenditure as a risk. On the dashboard, the balance over the last four quarters was 0.5% of GDP in the second quarter. Banco de Portugal releases new debt data on 23 December."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "BdP coloca rácio da dívida abaixo dos 80% do PIB já em 2027",
+     "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-coloca-racio-da-divida-abaixo-dos-80-do-pib-ja-em-2027/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "BdP melhora previsões mas alerta para aumento da despesa",
+     "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
+    }
+   ]
+  },
+  {
+   "id": "mortgage-rates-november",
+   "title": {
+    "pt": "Juro do crédito à habitação sobe para 3,278%",
+    "en": "Mortgage interest rate rises to 3.278%"
+   },
+   "body": {
+    "pt": "Segundo o INE, a taxa de juro implícita no conjunto dos contratos de crédito à habitação subiu para 3,278% em Novembro, mais 4,7 pontos base do que em Outubro. Nos contratos celebrados nos últimos três meses, passou de 2,994% para 3,082%. A prestação média subiu para 432 euros, mais 38 euros do que um ano antes.\n\nNo painel, a Euribor a 12 meses teve uma média de 3,31% em Novembro, e a taxa de juro dos novos empréstimos à habitação era de 3,14% em Outubro. O INE publica o inquérito à avaliação bancária de Novembro a 29 de Dezembro.",
+    "en": "According to INE, the implicit interest rate on all housing loan contracts rose to 3.278% in November, 4.7 basis points more than in October. For contracts signed in the last three months, it rose from 2.994% to 3.082%. The average instalment rose to 432 euros, 38 euros more than a year earlier.\n\nOn the dashboard, the 12-month Euribor averaged 3.31% in November, and the interest rate on new mortgage loans was 3.14% in October. INE publishes its survey of bank appraisals for November on 29 December."
+   },
+   "series": [
+    "euribor_12m",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+    }
+   ]
+  },
+  {
+   "id": "cgd-cyberattack",
+   "title": {
+    "pt": "Caixa Geral de Depósitos suspende site e aplicação após ciberataque",
+    "en": "Caixa Geral de Depósitos suspends its website and app after a cyberattack"
+   },
+   "body": {
+    "pt": "A Caixa Geral de Depósitos confirmou ter sido alvo de um ciberataque, detectado no domingo pelos seus sistemas de segurança, e suspendeu por precaução o site e a aplicação. Segundo o banco, não há indícios de comprometimento dos dados ou das contas dos clientes. Os cartões de débito e crédito continuam a funcionar em pagamentos, levantamentos e transferências no Multibanco. O Público refere que mais de 2,5 milhões de clientes usam os canais digitais.\n\nOs pagamentos com cartão, que o painel acompanha, somaram 7623 milhões de euros em Outubro. O banco não indicou uma data para repor os canais.",
+    "en": "Caixa Geral de Depósitos confirmed it was the target of a cyberattack, detected on Sunday by its security systems, and suspended its website and app as a precaution. The bank says there is no sign that customers' data or accounts were compromised. Debit and credit cards still work for payments, withdrawals and transfers at Multibanco machines. Público reports that more than 2.5 million customers use the digital channels.\n\nCard payments, which the dashboard tracks, came to 7623 million euros in October. The bank has not given a date for restoring the channels."
+   },
+   "series": [
+    "card_purchases"
+   ],
+   "sources": [
+    {
+     "publisher": "TSF",
+     "title": "CGD alvo de ciberataque: suspenso acesso ao site e aplicação",
+     "url": "https://www.tsf.pt/economia/artigo/cgd-alvo-de-ciberataque-suspenso-acesso-ao-site-e-aplicacao/18161256"
+    },
+    {
+     "publisher": "Público",
+     "title": "Caixa Geral de Depósitos é alvo de ciberataque e deixa clientes sem canais digitais",
+     "url": "https://www.publico.pt/2026/12/21/economia/noticia/site-aplicacao-caixa-geral-depositos-estao-indisponiveis-terceiro-dia-2198997"
+    }
+   ]
+  }
+ ]
+}
