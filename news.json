@@ -1,36 +1,100 @@
 {
  "items": [
   {
-   "date": "2026-12-20T19:30:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-21T00:15:35Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "“E-car” português BEN vai custar 10 mil euros. Os primeiros 500 chegam em 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/e-car-portugues-ben-vai-custar-10-mil-euros-os-primeiros-500-chegam-em-2027"
+   "title": "O momento em que liderar é saber sair da frente",
+   "url": "https://observador.pt/opiniao/o-momento-em-que-liderar-e-saber-sair-da-frente/"
   },
   {
-   "date": "2026-12-20T19:17:21Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-21T00:13:48Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Reconquista diz ter reunido assinaturas suficientes para criar partido político",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/reconquista-diz-ter-reunido-assinaturas-suficientes-para-criar-partido-politico"
+   "title": "Com que bancos trabalha o meu intermediário de crédito?",
+   "url": "https://observador.pt/opiniao/com-que-bancos-trabalha-o-meu-intermediario-de-credito/"
   },
   {
-   "date": "2026-12-20T19:00:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-21T00:11:46Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "IATI Seguros estima crescer 15% em 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/iati-seguros-estima-crescer-15-em-2027"
+   "title": "O G20 e a liberalização do comércio internacional",
+   "url": "https://observador.pt/opiniao/o-g20-e-a-liberalizacao-do-comercio-internacional/"
   },
   {
-   "date": "2026-12-20T18:30:00Z",
+   "date": "2026-12-21T00:06:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O bacalhau na vida portuguesa",
+   "url": "https://observador.pt/opiniao/o-bacalhau-na-vida-portuguesa/"
+  },
+  {
+   "date": "2026-12-20T23:30:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "“Faria sentido um sistema de acesso à reforma menos rígido”, defende João Leão",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/faria-sentido-um-sistema-de-acesso-a-reforma-menos-rigido-defende-joao-leao"
+   "title": "Venda de imóvel em herança indivisa tem mesmo de pagar IRS",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/venda-de-imovel-em-heranca-indivisa-tem-mesmo-de-pagar-irs"
+  },
+  {
+   "date": "2026-12-20T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Entre a estabilidade e a dúvida",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/entre-a-estabilidade-e-a-duvida"
+  },
+  {
+   "date": "2026-12-20T22:13:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Despesa pública. \"Os Estados também deviam tomar Ozempic\"",
+   "url": "https://observador.pt/especiais/portugal-e-outros-paises-estao-a-aumentar-despesa-publica-e-um-erro-os-estados-tambem-deviam-tomar-mounjaro-ou-ozempic/"
+  },
+  {
+   "date": "2026-12-20T21:33:32Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal próximo dos 35 milhões de turistas internacionais em 2026",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/portugal-proximo-dos-35-milhoes-de-turistas-internacionais-em-2026"
+  },
+  {
+   "date": "2026-12-20T21:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Como ajudar o inimigo",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/como-ajudar-o-inimigo"
+  },
+  {
+   "date": "2026-12-20T21:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venda total da TAP antes do tempo “tem de ser bem justificada”",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/venda-total-da-tap-antes-do-tempo-tem-de-ser-bem-justificada"
+  },
+  {
+   "date": "2026-12-20T21:14:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "21h. Site e aplicação da Caixa Geral de Depósitos em baixo",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1851/"
+  },
+  {
+   "date": "2026-12-20T21:03:12Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Site e aplicação da Caixa Geral de Depósitos com falhas de acesso",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/site-e-aplicacao-da-caixa-geral-de-depositos-com-falhas-de-acesso"
   },
   {
    "date": "2026-12-20T18:26:10Z",
@@ -41,76 +105,12 @@
    "url": "https://www.publico.pt/2026/12/20/economia/entrevista/cortar-investimento-publico-facil-consequencias-nao-sentem-hoje-2198870"
   },
   {
-   "date": "2026-12-20T18:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Presidente ou “cliente mistério”",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/antonio-moita/detalhe/presidente-ou-cliente-misterio"
-  },
-  {
-   "date": "2026-12-20T18:14:08Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "André Ventura já teve alta hospital após operação urgente",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/andre-ventura-ja-teve-alta-hospital-apos-operacao-urgente"
-  },
-  {
-   "date": "2026-12-20T17:14:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Bombeiros voluntários voltam a ter comando próprio",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2366/"
-  },
-  {
-   "date": "2026-12-20T15:15:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. Ex-Presidente Marcelo lamenta trabalhadores sem-abrigo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2551/"
-  },
-  {
-   "date": "2026-12-20T14:03:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IGF quer que gestores da Oeiras Viva reponham 48 mil euros",
-   "url": "https://observador.pt/2026/12/20/igf-exige-devolucao-de-48-mil-euros-de-despesas-de-representacao-pagas-ilegalmente-a-gestores-de-empresa-municipal-de-oeiras/"
-  },
-  {
-   "date": "2026-12-20T13:15:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. Greve da CP cancelou ontem mais de 400 comboios",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2540/"
-  },
-  {
-   "date": "2026-12-20T12:20:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve dos maquinistas cancela 54 comboios",
-   "url": "https://observador.pt/2026/12/20/greve-dos-maquinistas-cancela-403-comboios-no-sabado-e-54-ate-as-1000-deste-domingo/"
-  },
-  {
    "date": "2026-12-20T12:16:06Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Greve dos maquinistas cancela 403 comboios no sábado e 85 esta manhã",
    "url": "https://www.publico.pt/2026/12/20/economia/noticia/greve-maquinistas-cancela-403-comboios-sabado-54-manha-domingo-2198956"
-  },
-  {
-   "date": "2026-12-20T11:39:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo oferece viagens enquanto a TAP está em saldo",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/governo-oferece-viagens-enquanto-a-tap-esta-em-saldo/"
   },
   {
    "date": "2026-12-20T09:06:30Z",
@@ -193,6 +193,86 @@
    "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
   },
   {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Gross Value Added of Business Services grew by 9.4%, outpacing the growth of total non-financial enterprises",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-18T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -215,6 +295,22 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-17T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -337,18 +433,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
