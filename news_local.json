@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-20T12:08:39+00:00",
+ "checked_at": "2026-12-21T12:05:10+00:00",
  "items": [
+  {
+   "date": "2026-12-21T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Comunicado do Banco de Portugal sobre o Boletim Económico de dezembro de 2026",
+   "url": "https://www.bportugal.pt/comunicado/comunicado-do-banco-de-portugal-sobre-o-boletim-economico-de-dezembro-de-2026"
+  },
   {
    "date": "2026-12-17T12:00:00Z",
    "source": "Banco de Portugal",
@@ -56,14 +64,6 @@
    "lang": "pt",
    "title": "Transportes e armazenagem em Portugal: o que mudou desde a pandemia?",
    "url": "https://www.bportugal.pt/comunicado/transportes-e-armazenagem-em-portugal-o-que-mudou-desde-pandemia"
-  },
-  {
-   "date": "2026-12-11T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal promove primeira reunião da Plataforma de Acompanhamento da Fraude Digital",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-promove-primeira-reuniao-da-plataforma-de-acompanhamento-da-fraude"
   },
   {
    "date": "2026-12-14T12:00:00Z",
