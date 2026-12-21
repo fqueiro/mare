@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-21T05:13:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "5h. Continua a greve parcial dos maquinistas da CP",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1592/"
+  },
+  {
+   "date": "2026-12-21T01:01:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Presidentes e Okupas",
+   "url": "https://eco.sapo.pt/opiniao/presidentes-e-okupas/"
+  },
+  {
+   "date": "2026-12-21T00:30:19Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal é a terceira melhor economia de 2026",
+   "url": "https://eco.sapo.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-de-2026/"
+  },
+  {
    "date": "2026-12-21T00:25:09Z",
    "source": "Observador",
    "kind": "press",
@@ -41,60 +65,12 @@
    "url": "https://observador.pt/opiniao/o-bacalhau-na-vida-portuguesa/"
   },
   {
-   "date": "2026-12-20T23:30:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-21T00:01:58Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Venda de imóvel em herança indivisa tem mesmo de pagar IRS",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/venda-de-imovel-em-heranca-indivisa-tem-mesmo-de-pagar-irs"
-  },
-  {
-   "date": "2026-12-20T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Entre a estabilidade e a dúvida",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/entre-a-estabilidade-e-a-duvida"
-  },
-  {
-   "date": "2026-12-20T22:13:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Despesa pública. \"Os Estados também deviam tomar Ozempic\"",
-   "url": "https://observador.pt/especiais/portugal-e-outros-paises-estao-a-aumentar-despesa-publica-e-um-erro-os-estados-tambem-deviam-tomar-mounjaro-ou-ozempic/"
-  },
-  {
-   "date": "2026-12-20T21:33:32Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal próximo dos 35 milhões de turistas internacionais em 2026",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/portugal-proximo-dos-35-milhoes-de-turistas-internacionais-em-2026"
-  },
-  {
-   "date": "2026-12-20T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como ajudar o inimigo",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/como-ajudar-o-inimigo"
-  },
-  {
-   "date": "2026-12-20T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Venda total da TAP antes do tempo “tem de ser bem justificada”",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/venda-total-da-tap-antes-do-tempo-tem-de-ser-bem-justificada"
-  },
-  {
-   "date": "2026-12-20T21:03:12Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Site e aplicação da Caixa Geral de Depósitos com falhas de acesso",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/site-e-aplicacao-da-caixa-geral-de-depositos-com-falhas-de-acesso"
+   "title": "Novas regras da construção à prova dos salários das famílias",
+   "url": "https://eco.sapo.pt/especiais/casas-a-medida-dos-salarios-das-familias-sao-o-teste-as-novas-regras-da-construcao/"
   },
   {
    "date": "2026-12-20T18:26:10Z",
@@ -169,110 +145,6 @@
    "url": "https://eco.sapo.pt/especiais/que-industria-que-politicas-que-consistencia/"
   },
   {
-   "date": "2026-12-18T20:12:30Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Costa apresenta proposta orçamental da UE a 15 de janeiro",
-   "url": "https://eco.sapo.pt/2026/12/18/antonio-costa-apresenta-nova-proposta-para-orcamento-da-ue-a-15-de-janeiro/"
-  },
-  {
-   "date": "2026-12-18T17:17:16Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Imigração abrandou mais de 30%, mas população aumentou",
-   "url": "https://eco.sapo.pt/2026/12/18/imigracao-abrandou-mais-de-30-o-ano-passado-mas-populacao-aumentou/"
-  },
-  {
-   "date": "2026-12-18T17:02:28Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa aprova requalificação do Palacete Iglésias em hotel",
-   "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Mortality increased by 1.4% in November 2026, compared with the same period of 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771723149&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Gross Value Added of Business Services grew by 9.4%, outpacing the growth of total non-financial enterprises",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770593775&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-18T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -295,22 +167,6 @@
    "lang": "en",
    "title": "Production in construction down by 0.4% in both the euro area and the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-18122026-ap"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Valor dos trabalhos realizados pelas empresas de Construção aumentou 11,0% em 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770604605&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-17T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Value of works carried out by construction enterprises increased by 11.0% in 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770606095&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-17T10:00:00Z",
@@ -433,5 +289,24 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
