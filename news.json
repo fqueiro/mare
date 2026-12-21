@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "date": "2026-12-21T21:18:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Plataforma AforroNet operacional após problema técnico",
+   "url": "https://observador.pt/2026/12/21/plataforma-aforronet-do-igcp-operacional-apos-problema-tecnico/"
+  },
+  {
+   "date": "2026-12-21T21:17:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street protagoniza quarta subida diária seguida, apesar do tombo da Anthropic",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-protagoniza-quarta-subida-diaria-seguida-apesar-do-tombo-da-anthropic"
+  },
+  {
+   "date": "2026-12-21T21:15:12Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ataque à CGD deixa clientes sem acesso a serviços vários dias",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/ataque-a-cgd-deixa-clientes-sem-acesso-a-servicos-varios-dias"
+  },
+  {
+   "date": "2026-12-21T21:05:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Chega pede audições urgentes ao presidente da CGD e SIRP",
+   "url": "https://observador.pt/2026/12/21/chega-requer-audicao-urgente-do-presidente-da-cgd-e-lider-do-sirp-sobre-ciberataque/"
+  },
+  {
+   "date": "2026-12-21T20:58:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ajuste nos tarefeiros para não perder \"centenas de médicos\"",
+   "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-ajuste-ao-regime-dos-tarefeiros-para-nao-perder-centenas-de-medicos/"
+  },
+  {
+   "date": "2026-12-21T20:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dona da Efacec entre quatro candidatos à privatização da Azores Airlines",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/dona-da-efacec-entre-quatro-candidatos-a-privatizacao-da-azores-airlines"
+  },
+  {
+   "date": "2026-12-21T20:18:12Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Órgão de topo da cibersegurança em Portugal vai reunir-se esta terça-feira",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/orgao-topo-ciberseguranca-portugal-vai-reunirse-tercafeira-2199113"
+  },
+  {
    "date": "2026-12-21T20:15:14Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -33,20 +89,20 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/leitao-amaro-situacao-no-ciberespaco-ficou-muito-perigosa-no-ultimo-mes-e-meio-desconfiem"
   },
   {
+   "date": "2026-12-21T19:38:30Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "As viagens de comboio de Seguro e os bastidores da história mal contada pela CP",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/viagens-comboio-seguro-bastidores-historia-mal-contada-cp-2199107"
+  },
+  {
    "date": "2026-12-21T19:36:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "Nvidia, Musk e Hugging Face criticam limites da Anthropic ao Claude. \"Decisão muito má\"",
    "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/nvidia-musk-e-hugging-face-criticam-limites-da-anthropic-ao-claude-decisao-muito-ma"
-  },
-  {
-   "date": "2026-12-21T19:33:14Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Santander volta a cobrir Sonae. Recomenda \"manter\" ações, mas vê potencial de valorização de 10%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/santander-volta-a-cobrir-sonae-recomenda-manter-acoes-mas-ve-potencial-de-valorizacao-de-10"
   },
   {
    "date": "2026-12-21T19:23:54Z",
@@ -73,44 +129,12 @@
    "url": "https://observador.pt/2026/12/21/espanha-prolonga-descontos-nos-combustiveis-ate-final-de-janeiro-de-2027/"
   },
   {
-   "date": "2026-12-21T19:20:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal em 3.º lugar no ranking anual da The Economist",
-   "url": "https://observador.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-entre-38-para-a-revista-the-economist/"
-  },
-  {
    "date": "2026-12-21T19:12:09Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Aprovado financiamento à ciência: 3.320 milhões para 5 anos",
    "url": "https://eco.sapo.pt/2026/12/21/aprovado-novo-modelo-de-financiamento-a-ciencia-com-3-320-milhoes-para-cinco-anos/"
-  },
-  {
-   "date": "2026-12-21T19:01:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Centros de dados. Governo trava reforço da rede e faz leilão",
-   "url": "https://observador.pt/2026/12/21/governo-trava-investimento-no-reforco-da-rede-eletrica-para-mais-centros-de-dados-e-atribui-1-500-megatwatts-por-leilao/"
-  },
-  {
-   "date": "2026-12-21T19:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O fim do reinado das Sete Magníficas",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-fim-do-reinado-das-sete-magnificas"
-  },
-  {
-   "date": "2026-12-21T18:57:20Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro espera que 2027 seja \"muito melhor\" e defende \"estabilidade dinâmica\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-espera-que-2027-seja-muito-melhor-e-defende-estabilidade-dinamica"
   },
   {
    "date": "2026-12-21T18:38:08Z",
@@ -169,14 +193,6 @@
    "url": "https://www.publico.pt/2026/12/21/economia/noticia/cuidados-clientes-caixa-ciberataque-2199047"
   },
   {
-   "date": "2026-12-21T13:53:33Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que se passa com a Caixa Geral de Depósitos?",
-   "url": "https://www.publico.pt/2026/12/21/economia/perguntaserespostas/passa-caixa-geral-depositos-2199038"
-  },
-  {
    "date": "2026-12-21T13:44:15Z",
    "source": "ECO",
    "kind": "press",
@@ -185,76 +201,12 @@
    "url": "https://eco.sapo.pt/2026/12/21/desemprego-registado-recua-51-em-novembro/"
   },
   {
-   "date": "2026-12-21T12:50:20Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP vai estudar sustentabilidade da Segurança Social em 2027",
-   "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-vai-estudar-sustentabilidade-da-seguranca-social-ate-ao-final-de-2027/"
-  },
-  {
    "date": "2026-12-21T11:31:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Anacom estende por um ano licenças da MEO, NOS e Vodafone que caducam em março",
    "url": "https://expresso.pt/economia/2026-12-21-anacom-estende-por-um-ano-licencas-da-meo-nos-e-vodafone-que-caducam-em-marco-6688b1e9"
-  },
-  {
-   "date": "2026-12-21T11:26:34Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco de Portugal mantém PIB a crescer abaixo de 2% em 2027",
-   "url": "https://www.publico.pt/2026/12/21/economia/noticia/banco-portugal-mantem-pib-crescer-abaixo-2-2027-2199023"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Interest rate in housing increased to 3.278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770405941&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -319,54 +271,6 @@
    "lang": "pt",
    "title": "Não há guerras grátis: o preço económico dos conflitos prolonga-se por gerações",
    "url": "https://expresso.pt/economia/2026-12-21-nao-ha-guerras-gratis-o-preco-economico-dos-conflitos-prolonga-se-por-geracoes-db9da53a"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -481,5 +385,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  }
+ ]
 }
