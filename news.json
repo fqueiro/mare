@@ -1,20 +1,156 @@
 {
  "items": [
   {
-   "date": "2026-12-21T16:15:47Z",
+   "date": "2026-12-21T20:15:14Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "40% dos alojamentos locais sem seguro válido",
-   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/40-dos-alojamentos-locais-sem-seguro-valido"
+   "title": "Caixa anuncia \"reposição gradual dos seus serviços\" e lamenta \"constrangimentos\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/caixa-anuncia-reposicao-gradual-dos-seus-servicos-e-lamenta-constrangimentos"
   },
   {
-   "date": "2026-12-21T15:55:56Z",
+   "date": "2026-12-21T19:52:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Web Summit. Quase metade dos hoteleiros teve cancelamentos",
+   "url": "https://observador.pt/2026/12/21/web-summit-quase-metade-dos-hoteleiros-de-lisboa-teve-reservas-canceladas/"
+  },
+  {
+   "date": "2026-12-21T19:50:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Estamos num momento muito perigoso no ciberespaço\"",
+   "url": "https://observador.pt/2026/12/21/estamos-num-momento-muito-perigoso-no-ciberespaco/"
+  },
+  {
+   "date": "2026-12-21T19:50:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo admite prolongar tarifas reguladas se preços da energia continuarem elevados",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/governo-admite-prolongar-tarifas-reguladas-se-precos-da-energia-continuarem-elevados"
+   "title": "Leitão Amaro: Situação no ciberespaço \"ficou muito perigosa no último mês e meio\". \"Desconfiem\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/leitao-amaro-situacao-no-ciberespaco-ficou-muito-perigosa-no-ultimo-mes-e-meio-desconfiem"
+  },
+  {
+   "date": "2026-12-21T19:36:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nvidia, Musk e Hugging Face criticam limites da Anthropic ao Claude. \"Decisão muito má\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/nvidia-musk-e-hugging-face-criticam-limites-da-anthropic-ao-claude-decisao-muito-ma"
+  },
+  {
+   "date": "2026-12-21T19:33:14Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Santander volta a cobrir Sonae. Recomenda \"manter\" ações, mas vê potencial de valorização de 10%",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/santander-volta-a-cobrir-sonae-recomenda-manter-acoes-mas-ve-potencial-de-valorizacao-de-10"
+  },
+  {
+   "date": "2026-12-21T19:23:54Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "AIMA abre 159 vagas em curso e convoca imigrantes para reconstruir Leiria e região",
+   "url": "https://www.publico.pt/2026/12/21/publico-brasil/noticia/aima-abre-159-vagas-curso-convoca-imigrantes-reconstruir-leiria-regiao-2199105"
+  },
+  {
+   "date": "2026-12-21T19:22:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Atraso médio nos Transportes Urbanos cai para metade",
+   "url": "https://observador.pt/2026/12/21/atraso-medio-nos-transportes-urbanos-de-coimbra-cai-para-metade/"
+  },
+  {
+   "date": "2026-12-21T19:22:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Espanha prolonga descontos nos combustíveis até janeiro",
+   "url": "https://observador.pt/2026/12/21/espanha-prolonga-descontos-nos-combustiveis-ate-final-de-janeiro-de-2027/"
+  },
+  {
+   "date": "2026-12-21T19:20:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal em 3.º lugar no ranking anual da The Economist",
+   "url": "https://observador.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-entre-38-para-a-revista-the-economist/"
+  },
+  {
+   "date": "2026-12-21T19:12:09Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aprovado financiamento à ciência: 3.320 milhões para 5 anos",
+   "url": "https://eco.sapo.pt/2026/12/21/aprovado-novo-modelo-de-financiamento-a-ciencia-com-3-320-milhoes-para-cinco-anos/"
+  },
+  {
+   "date": "2026-12-21T19:01:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Centros de dados. Governo trava reforço da rede e faz leilão",
+   "url": "https://observador.pt/2026/12/21/governo-trava-investimento-no-reforco-da-rede-eletrica-para-mais-centros-de-dados-e-atribui-1-500-megatwatts-por-leilao/"
+  },
+  {
+   "date": "2026-12-21T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O fim do reinado das Sete Magníficas",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-fim-do-reinado-das-sete-magnificas"
+  },
+  {
+   "date": "2026-12-21T18:57:20Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro espera que 2027 seja \"muito melhor\" e defende \"estabilidade dinâmica\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-espera-que-2027-seja-muito-melhor-e-defende-estabilidade-dinamica"
+  },
+  {
+   "date": "2026-12-21T18:38:08Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promete estabilidade ao Governo, mas exige resultados",
+   "url": "https://eco.sapo.pt/2026/12/21/seguro-promete-estabilidade-ao-governo-mas-exige-resultados-na-vida-dos-portugueses/"
+  },
+  {
+   "date": "2026-12-21T17:39:10Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação está a ser maior nas marcas próprias e quem perde são os mais pobres",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/inflacao-maior-marcas-proprias-perde-sao-pobres-2199084"
+  },
+  {
+   "date": "2026-12-21T16:59:28Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aplicação e site da Caixa Geral de Depósitos voltam ao normal até quarta-feira",
+   "url": "https://www.publico.pt/2026/12/21/economia/noticia/aplicacao-site-caixa-geral-depositos-voltam-normal-ate-quartafeira-2199075"
+  },
+  {
+   "date": "2026-12-21T16:47:01Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataques: BCE sugere pequena reserva de dinheiro em casa",
+   "url": "https://eco.sapo.pt/2026/12/21/bce-aconselha-pequena-reserva-de-dinheiro-em-casa-face-a-aumento-de-ciberataques/"
+  },
+  {
+   "date": "2026-12-21T16:32:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Montenegro em “sintonia absoluta” com Seguro contra pobreza",
+   "url": "https://eco.sapo.pt/2026/12/21/montenegro-em-sintonia-absoluta-com-seguro-sobre-combate-a-pobreza/"
   },
   {
    "date": "2026-12-21T15:33:05Z",
@@ -25,22 +161,6 @@
    "url": "https://expresso.pt/economia/2026-12-21-eurofighter-esta-oficialmente-na-corrida-a-substituicao-dos-f16-airbus-entregou-proposta-ao-governo-9072a223"
   },
   {
-   "date": "2026-12-21T15:18:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. Site e app da CGD só voltam ao normal na quarta-feira",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2552/"
-  },
-  {
-   "date": "2026-12-21T15:06:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portuguesa Carlom une-se a chineses e assina acordo estratégico com a Volkswagen",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/portuguesa-carlom-une-se-a-chineses-e-assina-acordo-estrategico-com-a-volkswagen"
-  },
-  {
    "date": "2026-12-21T15:02:38Z",
    "source": "Público",
    "kind": "press",
@@ -49,76 +169,12 @@
    "url": "https://www.publico.pt/2026/12/21/economia/noticia/cuidados-clientes-caixa-ciberataque-2199047"
   },
   {
-   "date": "2026-12-21T14:49:32Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ciberataque CGD. \"Dados dos clientes estão salvaguardados\"",
-   "url": "https://observador.pt/programas/resposta-pronta/ciberataque-cgd-dados-dos-clientes-estao-salvaguardados/"
-  },
-  {
-   "date": "2026-12-21T14:46:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street em alta com investidores otimistas. Ações da dona da Google saltam 5%",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/entusiasmo-com-a-ia-pinta-asia-de-verde-europa-e-wall-street-apontam-para-ganhos"
-  },
-  {
-   "date": "2026-12-21T14:39:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Miranda Sarmento está a ser informado. Governo acompanha ataque à Caixa Geral de Depósitos",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/miranda-sarmento-esta-a-ser-informado-governo-acompanha-ataque-a-caixa-geral-de-depositos"
-  },
-  {
-   "date": "2026-12-21T14:25:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Anafre quer mais financiamento e participação em impostos",
-   "url": "https://observador.pt/2026/12/21/associacao-nacional-de-freguesias-quer-mais-financiamento-e-maior-participacao-das-freguesias-nos-impostos/"
-  },
-  {
-   "date": "2026-12-21T14:22:16Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desemprego cai 5,1% em relação a novembro de 2025",
-   "url": "https://observador.pt/2026/12/21/desemprego-registado-com-queda-homologa-de-51-em-novembro-segundo-instituto-do-emprego-e-formacao-profissional/"
-  },
-  {
-   "date": "2026-12-21T14:22:08Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Polícias da esquadra do Rato condenados a 16 e 8 anos de prisão por tortura",
-   "url": "https://www.jornaldenegocios.pt/economia/justica/detalhe/policias-da-esquadra-do-rato-condenados-a-16-e-8-anos-de-prisao-por-tortura"
-  },
-  {
-   "date": "2026-12-21T14:20:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Millennium BCP descarta possibilidade de ciberataque",
-   "url": "https://observador.pt/2026/12/21/millennium-bcp-descarta-possibilidade-de-ciberataque-apos-restricoes-de-servicos-esta-manha/"
-  },
-  {
    "date": "2026-12-21T13:53:33Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "O que se passa com a Caixa Geral de Depósitos?",
    "url": "https://www.publico.pt/2026/12/21/economia/perguntaserespostas/passa-caixa-geral-depositos-2199038"
-  },
-  {
-   "date": "2026-12-21T13:46:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Volume de negócios no comércio aumenta 5,0%",
-   "url": "https://observador.pt/2026/12/21/volume-de-negocios-no-comercio-aumenta-50-e-valor-acrescentado-bruto-cresce-63-em-2025/"
   },
   {
    "date": "2026-12-21T13:44:15Z",
@@ -137,30 +193,6 @@
    "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-vai-estudar-sustentabilidade-da-seguranca-social-ate-ao-final-de-2027/"
   },
   {
-   "date": "2026-12-21T12:41:23Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Subida de juros do BCE \"é mais do que justificada\"",
-   "url": "https://eco.sapo.pt/2026/12/21/decisao-de-subida-de-juros-do-bce-e-mais-do-que-justificada-faz-todo-o-sentido/"
-  },
-  {
-   "date": "2026-12-21T12:03:06Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governador admite ataques informáticos \"sem precedentes\"",
-   "url": "https://eco.sapo.pt/2026/12/21/governador-do-banco-de-portugal-admite-ataques-informaticos-sem-precedentes-mas-nao-aperta-regras-dos-bancos/"
-  },
-  {
-   "date": "2026-12-21T11:40:53Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Juros do crédito da casa aceleram para 3,278% em novembro",
-   "url": "https://eco.sapo.pt/2026/12/21/taxa-de-juro-na-habitacao-sobe-pelo-6-o-mes-consecutivo-para-3278-em-novembro/"
-  },
-  {
    "date": "2026-12-21T11:31:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -175,22 +207,6 @@
    "lang": "pt",
    "title": "Banco de Portugal mantém PIB a crescer abaixo de 2% em 2027",
    "url": "https://www.publico.pt/2026/12/21/economia/noticia/banco-portugal-mantem-pib-crescer-abaixo-2-2027-2199023"
-  },
-  {
-   "date": "2026-12-21T11:10:21Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BdP vê despesa líquida a subir ao dobro do ritmo do Governo",
-   "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-preve-que-despesa-liquida-cresca-em-2027-o-dobro-do-estimado-pelo-governo/"
-  },
-  {
-   "date": "2026-12-21T11:06:51Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Espanhóis donos do BPI compram Cetelem e passam a liderar crédito ao consumo em Portugal",
-   "url": "https://www.publico.pt/2026/12/21/economia/noticia/espanhois-donos-bpi-compram-cetelem-passam-liderar-credito-consumo-portugal-2199016"
   },
   {
    "date": "2026-12-21T11:00:00Z",
@@ -261,8 +277,8 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "CGD foi alvo de ciberataque e mantém \"acesso ao seu site e app suspensos\" por precaução",
-   "url": "https://expresso.pt/economia/2026-12-21-cgd-foi-alvo-de-ciberataque-e-mantem-acesso-ao-seu-site-e-app-suspensos-por-precaucao-a6ce438b"
+   "title": "Alvo de ciberataque, CGD deverá restabelecer acessos ao site e à app nos próximos dois dias",
+   "url": "https://expresso.pt/economia/2026-12-21-alvo-de-ciberataque-cgd-devera-restabelecer-acessos-ao-site-e-a-app-nos-proximos-dois-dias-a6ce438b"
   },
   {
    "date": "2026-12-21T10:45:00Z",
@@ -279,22 +295,6 @@
    "lang": "en",
    "title": "Looking for data on green debt securities? Discover the statistics from Banco de Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/2176"
-  },
-  {
-   "date": "2026-12-21T08:46:50Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Caixa Geral de Depósitos é alvo de ciberataque e deixa 2,6 milhões de clientes sem canais digitais",
-   "url": "https://www.publico.pt/2026/12/21/economia/noticia/site-aplicacao-caixa-geral-depositos-estao-indisponiveis-terceiro-dia-2198997"
-  },
-  {
-   "date": "2026-12-21T08:01:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasileiros terão de fazer exames de saúde para vistos de trabalho em Portugal",
-   "url": "https://www.publico.pt/2026/12/21/publico-brasil/noticia/brasileiros-terao-exames-saude-vistos-trabalho-portugal-2198971"
   },
   {
    "date": "2026-12-21T07:56:45Z",
