@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T12:10:20+00:00",
+ "lead": {
+  "pt": {
+   "head": "Alimentos mais baratos sobem mais do dobro dos mais caros",
+   "dek": "O cabaz de produtos mais baratos encareceu 15,4% em dois anos, contra 7,2% no dos mais caros, segundo o Banco de Portugal. Em Novembro, os alimentos não transformados subiram 4,4%."
+  },
+  "en": {
+   "head": "Cheapest food rises more than twice as fast as the dearest",
+   "dek": "The basket of the cheapest products rose 15.4% in two years, against 7.2% for the dearest, says Banco de Portugal. Unprocessed food prices were up 4.4% in the year to November."
+  },
+  "series": [
+   "cpi_food_unprocessed",
+   "cpi"
+  ]
+ },
+ "topics": [
+  {
+   "id": "cheapest-food-prices",
+   "title": {
+    "pt": "Os alimentos mais baratos são os que mais encarecem",
+    "en": "The cheapest food is rising fastest"
+   },
+   "body": {
+    "pt": "O cabaz de 25 tipos de alimentos essenciais, composto pelos produtos mais baratos, encareceu 15,4% entre Outubro de 2024 e Outubro de 2026. O dos mais caros subiu 7,2%. A análise consta do Boletim Económico de Dezembro do Banco de Portugal, que recolheu preços nas plataformas dos retalhistas. Em Outubro, o cabaz mais barato custava 154 euros por mês a um adulto e o mais caro 506 euros.\n\nNo índice de preços no consumidor, os alimentos não transformados subiram 4,4% em Novembro, em termos homólogos, acima dos 3,7% de Outubro. A inflação total desceu para 3,4%. O INE publica a estimativa rápida de Dezembro no dia 30.",
+    "en": "A basket of 25 types of essential food, made up of the cheapest products, rose 15.4% in price between October 2024 and October 2026. The basket of the dearest products rose 7.2%. The analysis is in Banco de Portugal's December Economic Bulletin and uses prices from retailers' online platforms. In October the cheapest basket cost an adult 154 euros a month and the dearest 506 euros.\n\nIn the consumer price index, unprocessed food was up 4.4% on a year earlier in November, after 3.7% in October. Overall inflation fell to 3.4%. INE publishes its flash estimate for December on the 30th."
+   },
+   "series": [
+    "cpi_food_unprocessed",
+    "cpi"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Preço dos produtos mais baratos do supermercado sobem o dobro dos mais caros e apertam orçamento das famílias mais desfavorecidas",
+     "url": "https://eco.sapo.pt/2026/12/22/preco-dos-produtos-mais-baratos-do-supermercado-sobem-o-dobro-dos-mais-caros-e-apertam-orcamento-das-familias-mais-desfavorecidas/"
+    },
+    {
+     "publisher": "Executive Digest",
+     "title": "'Cheapflation' no cabaz alimentar: Produtos mais baratos encarecem mais do dobro dos mais caros em dois anos",
+     "url": "https://executivedigest.sapo.pt/cheapflation-no-cabaz-alimentar-produtos-mais-baratos-encarecem-mais-do-dobro-dos-mais-caros-em-dois-anos/"
+    }
+   ]
+  },
+  {
+   "id": "household-saving-decline",
+   "title": {
+    "pt": "Poupança das famílias a caminho de três anos de descida",
+    "en": "Household saving heads for a third year of decline"
+   },
+   "body": {
+    "pt": "A taxa de poupança das famílias deverá cair em 2025, 2026 e 2027, segundo as projecções do Banco de Portugal citadas pela imprensa. Passa de cerca de 12,3% do rendimento disponível em 2025 para 11,3% este ano e 11,2% no próximo. O Diário de Notícias descreve a descida como a mais longa desde a crise financeira.\n\nOs dados do painel mostram uma taxa de 11,6% no segundo trimestre, abaixo dos 12,1% do primeiro. Na área do euro era de 14,2%. O INE divulga amanhã as contas por sector institucional do terceiro trimestre, que actualizam este indicador.",
+    "en": "The household saving rate is set to fall in 2025, 2026 and 2027, according to Banco de Portugal projections reported in the press. It goes from about 12.3% of disposable income in 2025 to 11.3% this year and 11.2% next year. The newspaper Diário de Notícias describes the decline as the longest since the financial crisis.\n\nThe dashboard's data show a rate of 11.6% in the second quarter, down from 12.1% in the first. In the euro area it was 14.2%. Tomorrow INE releases the third-quarter accounts by institutional sector, which update this indicator."
+   },
+   "series": [
+    "household_saving"
+   ],
+   "sources": [
+    {
+     "publisher": "Diário de Notícias",
+     "title": "Atual quebra na poupança das famílias vai ser a mais longa desde a grande crise financeira",
+     "url": "https://www.dn.pt/economia/atual-quebra-na-poupana-das-famlias-vai-ser-a-mais-longa-desde-a-grande-crise-financeira"
+    },
+    {
+     "publisher": "Executive Digest",
+     "title": "Quebra da poupança das famílias deverá prolongar-se até 2028 e será a mais longa desde a crise financeira de 2007",
+     "url": "https://executivedigest.sapo.pt/quebra-da-poupanca-das-familias-devera-prolongar-se-ate-2028-e-sera-a-mais-longa-desde-a-crise-financeira-de-2007/"
+    },
+    {
+     "publisher": "SAPO",
+     "title": "Atual quebra na poupança das famílias vai ser a mais longa desde a grande crise financeira",
+     "url": "https://sapo.pt/artigo/atual-quebra-na-poupanca-das-familias-vai-ser-a-mais-longa-desde-a-grande-crise-financeira-6b29a1f954412a97a3e5891b"
+    }
+   ]
+  },
+  {
+   "id": "pensions-versus-wages",
+   "title": {
+    "pt": "Pensões resistem à inflação, mas perdem terreno face aos salários",
+    "en": "Pensions keep up with inflation but lose ground to wages"
+   },
+   "body": {
+    "pt": "A pensão média de quem se reformou em 2018 equivalia nesse ano a 77% do salário médio líquido de contribuições. Em 2025 eram 71% e em 2038 poderão ser 60%, segundo um estudo do Banco de Portugal. A regra de actualização segue sobretudo os preços e só em parte o crescimento da economia.\n\nOs salários têm crescido mais do que os preços: em Setembro, a remuneração média aumentou 4,9% em termos homólogos, ou 1,5% em termos reais. O Banco de Portugal prevê publicar até ao final de 2027 um relatório sobre a sustentabilidade da Segurança Social.",
+    "en": "The average pension of people who retired in 2018 was worth 77% of the average wage net of contributions that year. By 2025 it was 71%, and it could be 60% in 2038, according to a Banco de Portugal study. The updating rule follows mainly prices and only partly economic growth.\n\nWages have been growing faster than prices: in September average earnings were up 4.9% on a year earlier, or 1.5% in real terms. Banco de Portugal plans to publish a report on the sustainability of Social Security by the end of 2027."
+   },
+   "series": [
+    "earnings",
+    "real_earnings"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Pensões actuais arriscam-se a continuar a perder terreno face aos salários",
+     "url": "https://www.publico.pt/2026/12/21/economia/noticia/pensoes-actuais-arriscamse-continuar-perder-terreno-face-salarios-2199118"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Banco de Portugal vai estudar sustentabilidade da Segurança Social até ao final de 2027",
+     "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-vai-estudar-sustentabilidade-da-seguranca-social-ate-ao-final-de-2027/"
+    },
+    {
+     "publisher": "24 Notícias",
+     "title": "Trabalhadores reformaram-se em média com 74% do último salário",
+     "url": "https://24noticias.sapo.pt/economia/artigos/pensao-inicial-media-ronda-74-do-ultimo-salario-perda-face-aos-salarios-pode-agravar-se-ate-2038"
+    }
+   ]
+  },
+  {
+   "id": "imi-construction-value-2027",
+   "title": {
+    "pt": "Valor de construção usado no IMI sobe para 600 euros",
+    "en": "Construction value used for property tax rises to 600 euros"
+   },
+   "body": {
+    "pt": "O valor médio de construção por metro quadrado usado no cálculo do IMI, o imposto municipal sobre imóveis, passa de 570 para 600 euros em 2027, uma subida de 5,3%. A portaria foi publicada hoje. Com os 25% relativos ao terreno, o valor base fica em 750 euros. Aplica-se a casas novas, a imóveis modificados ou reconstruídos e a novas avaliações, pelo que a subida não é automática para os restantes proprietários.\n\nOs preços de mercado crescem mais depressa. A avaliação bancária foi de 2.282 euros por metro quadrado em Outubro, mais 12,7% do que um ano antes. Os preços da habitação subiram 16,5% no segundo trimestre. O INE publica amanhã o índice do terceiro.",
+    "en": "The average construction value per square metre used to calculate IMI, the municipal property tax, goes from 570 to 600 euros in 2027, a rise of 5.3%. The ministerial order was published today. With the 25% added for land, the base value is 750 euros. It applies to new homes, to altered or rebuilt properties and to new assessments, so the rise is not automatic for other owners.\n\nMarket prices are growing faster. Bank appraisals stood at 2,282 euros per square metre in October, 12.7% more than a year earlier. House prices rose 16.5% in the second quarter. INE publishes the third-quarter index tomorrow."
+   },
+   "series": [
+    "appraisal",
+    "house_prices"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Valor de referência para cálculo do IMI das casas novas sobe 5,3% em 2027",
+     "url": "https://www.jornaldenegocios.pt/economia/impostos/imi/detalhe/valor-de-referencia-para-calculo-do-imi-das-casas-novas-sobe-5-3-em-2027"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Preço por metro quadrado para efeitos de IMI sobe para 750 euros em 2027",
+     "url": "https://eco.sapo.pt/2026/12/22/preco-por-metro-quadrado-para-efeitos-de-imi-sobe-para-750-euros-em-2027/"
+    }
+   ]
+  }
+ ]
+}
