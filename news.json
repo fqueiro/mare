@@ -1,84 +1,100 @@
 {
  "items": [
   {
-   "date": "2026-12-22T00:23:07Z",
+   "date": "2026-12-22T09:47:23Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aperto à venda de chips à China volta a pressionar acções das tecnológicas",
+   "url": "https://www.publico.pt/2026/12/22/economia/noticia/aperto-venda-chips-china-volta-pressionar-accoes-tecnologicas-2199142"
+  },
+  {
+   "date": "2026-12-22T09:28:12Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Até a Popota deu no Ozempic",
+   "url": "https://eco.sapo.pt/opiniao/ate-a-popota-deu-no-ozempic/"
+  },
+  {
+   "date": "2026-12-22T09:15:48Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Programa do AIMA abre vagas para formação de imigrantes",
-   "url": "https://observador.pt/2026/12/22/programa-integrar-para-a-construcao-abre-vagas-para-formacao-de-imigrantes/"
+   "title": "9h. Primeira reunião entre Trump e Eisenkot acontece hoje",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2569/"
   },
   {
-   "date": "2026-12-22T00:12:13Z",
+   "date": "2026-12-22T08:57:15Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "O marxismo e o mercado",
-   "url": "https://observador.pt/opiniao/o-marxismo-e-o-mercado/"
+   "title": "Viver num hotel de luxo resolve a crise da habitação?",
+   "url": "https://observador.pt/programas/momentos-de-glria/viver-num-hotel-de-luxo-resolve-a-crise-da-habitacao/"
   },
   {
-   "date": "2026-12-22T00:07:07Z",
+   "date": "2026-12-22T08:52:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Avenida do Brasil: Bel Augusta revela como é empreender com bebidas sem álcool",
+   "url": "https://www.publico.pt/2026/12/22/publico-brasil/podcast/avenida-brasil-bel-augusta-revela-empreender-bebidas-alcool-2198801"
+  },
+  {
+   "date": "2026-12-22T08:41:33Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "O imediatismo não basta para responder à crise da habitação",
-   "url": "https://observador.pt/opiniao/o-imediatismo-nao-e-suficiente-para-responder-a-crise-da-habitacao/"
+   "title": "Parabéns a Vizela por perder o presidente da Câmara",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/parabens-a-vizela-por-perder-o-presidente-da-camara/"
   },
   {
-   "date": "2026-12-22T00:05:57Z",
+   "date": "2026-12-22T08:31:11Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Como o Governo se prepara para os \"perigosos\" ciberataques",
-   "url": "https://observador.pt/especiais/reunioes-e-plano-para-catastrofe-como-o-governo-se-esta-a-preparar-para-perigosos-ciberataques/"
+   "title": "Cancro do pâncreas: fármaco é avanço, mas preço uma barreira",
+   "url": "https://observador.pt/2026/12/22/novo-medicamento-para-o-cancro-do-pancreas-e-um-avanco-mas-custo-pode-ser-uma-barreira/"
   },
   {
-   "date": "2026-12-21T23:43:54Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-22T08:23:57Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Jensen Huang pede desculpa à equipa da Nvidia após escândalo e diz ter \"falhado\"",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/jensen-huang-pede-desculpa-a-equipa-da-nvidia-apos-escandalo-e-diz-ter-falhado"
+   "title": "Anúncios de Natal: sinos, luzes e muitos milhões",
+   "url": "https://observador.pt/programas/contra-corrente/anuncios-de-natal-sinos-luzes-e-muitos-milhoes/"
   },
   {
-   "date": "2026-12-21T23:00:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-22T08:21:59Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Um mundo pior",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/um-mundo-pior"
+   "title": "A lesão no joelho ditou o adeus precoce de Nuno Santos?",
+   "url": "https://observador.pt/programas/tres-toques/a-lesao-no-joelho-ditou-o-adeus-precoce-de-nuno-santos/"
   },
   {
-   "date": "2026-12-21T22:17:38Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-22T07:18:02Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo aprova regime de emergência para lamas das ETAR para vigorar até junho de 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-aprova-regime-de-emergencia-para-lamas-das-etar-para-vigorar-ate-junho-de-2027"
+   "title": "O dia em direto nos mercados e na economia – 22 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/22/o-dia-em-direto-nos-mercados-e-na-economia-22-de-dezembro-3/"
   },
   {
-   "date": "2026-12-21T22:11:22Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-22T06:54:12Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo aprova relatório final de consórcio vencedor do 2.º troço da alta velocidade",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-aprova-relatorio-final-de-consorcio-vencedor-do-2-troco-da-alta-velocidade"
+   "title": "Preço dos produtos mais baratos sobem o dobro dos mais caros",
+   "url": "https://eco.sapo.pt/2026/12/22/preco-dos-produtos-mais-baratos-do-supermercado-sobem-o-dobro-dos-mais-caros-e-apertam-orcamento-das-familias-mais-desfavorecidas/"
   },
   {
-   "date": "2026-12-21T22:08:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-22T05:28:00Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Governo aprova investimento de 20 milhões na base aérea de Beja para projeto da Embraer",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/governo-aprova-investimento-de-20-milhoes-na-base-aerea-de-beja-para-projeto-da-embraer"
-  },
-  {
-   "date": "2026-12-21T22:05:17Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Oposição pede demissão de primeiro-ministro grego após revelações sobre caso de espionagem",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oposicao-pede-demissao-de-primeiro-ministro-grego-apos-revelacoes-sobre-caso-de-espionagem"
+   "title": "Ciberataque à CGD. Podemos confiar nos nossos bancos?",
+   "url": "https://www.publico.pt/2026/12/22/economia/podcast/ciberataque-cgd-podemos-confiar-bancos-2199108"
   },
   {
    "date": "2026-12-21T21:49:00Z",
@@ -121,22 +137,6 @@
    "url": "https://www.publico.pt/2026/12/21/economia/noticia/orgao-topo-ciberseguranca-portugal-vai-reunirse-tercafeira-2199113"
   },
   {
-   "date": "2026-12-21T19:38:30Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "As viagens de comboio de Seguro e os bastidores da história mal contada pela CP",
-   "url": "https://www.publico.pt/2026/12/21/economia/noticia/viagens-comboio-seguro-bastidores-historia-mal-contada-cp-2199107"
-  },
-  {
-   "date": "2026-12-21T19:23:54Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "AIMA abre 159 vagas em curso e convoca imigrantes para reconstruir Leiria e região",
-   "url": "https://www.publico.pt/2026/12/21/publico-brasil/noticia/aima-abre-159-vagas-curso-convoca-imigrantes-reconstruir-leiria-regiao-2199105"
-  },
-  {
    "date": "2026-12-21T19:12:09Z",
    "source": "ECO",
    "kind": "press",
@@ -153,30 +153,6 @@
    "url": "https://eco.sapo.pt/2026/12/21/seguro-promete-estabilidade-ao-governo-mas-exige-resultados-na-vida-dos-portugueses/"
   },
   {
-   "date": "2026-12-21T17:39:10Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação está a ser maior nas marcas próprias e quem perde são os mais pobres",
-   "url": "https://www.publico.pt/2026/12/21/economia/noticia/inflacao-maior-marcas-proprias-perde-sao-pobres-2199084"
-  },
-  {
-   "date": "2026-12-21T16:47:01Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ciberataques: BCE sugere pequena reserva de dinheiro em casa",
-   "url": "https://eco.sapo.pt/2026/12/21/bce-aconselha-pequena-reserva-de-dinheiro-em-casa-face-a-aumento-de-ciberataques/"
-  },
-  {
-   "date": "2026-12-21T16:32:06Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Montenegro em “sintonia absoluta” com Seguro contra pobreza",
-   "url": "https://eco.sapo.pt/2026/12/21/montenegro-em-sintonia-absoluta-com-seguro-sobre-combate-a-pobreza/"
-  },
-  {
    "date": "2026-12-21T15:33:05Z",
    "source": "Expresso",
    "kind": "press",
@@ -185,68 +161,12 @@
    "url": "https://expresso.pt/economia/2026-12-21-eurofighter-esta-oficialmente-na-corrida-a-substituicao-dos-f16-airbus-entregou-proposta-ao-governo-9072a223"
   },
   {
-   "date": "2026-12-21T13:44:15Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Desemprego registado cai 5,1% em novembro",
-   "url": "https://eco.sapo.pt/2026/12/21/desemprego-registado-recua-51-em-novembro/"
-  },
-  {
    "date": "2026-12-21T11:31:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Anacom estende por um ano licenças da MEO, NOS e Vodafone que caducam em março",
    "url": "https://expresso.pt/economia/2026-12-21-anacom-estende-por-um-ano-licencas-da-meo-nos-e-vodafone-que-caducam-em-marco-6688b1e9"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Interest rate in housing increased to 3.278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770405941&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -303,54 +223,6 @@
    "lang": "pt",
    "title": "Das guerras mundiais à Ucrânia: a fatura dos conflitos já ultrapassa €32 biliões",
    "url": "https://expresso.pt/economia/2026-12-21-das-guerras-mundiais-a-ucrania-a-fatura-dos-conflitos-ja-ultrapassa-32-bilioes-f40ab5c8"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Crescimento económico acompanhado por menor consumo de materiais, mas maior consumo de energia e geração de resíduos",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291515&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -465,5 +337,24 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
