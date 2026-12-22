@@ -1,12 +1,84 @@
 {
  "items": [
   {
+   "date": "2026-12-22T10:40:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Montenegro aguarda \"serenamente ponderação\" do PR sobre OE",
+   "url": "https://eco.sapo.pt/2026/12/22/montenegro-aguarda-serenamente-ponderacao-do-pr-e-reitera-elogios-a-seguro-sobre-oe2027/"
+  },
+  {
+   "date": "2026-12-22T10:32:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ataque à CGD. Qual a probabilidade de um roubo digital?",
+   "url": "https://observador.pt/programas/explicador/ataque-a-cgd-qual-a-probabilidade-de-um-roubo-digital/"
+  },
+  {
+   "date": "2026-12-22T10:32:06Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Papa Leão XIV deverá visitar Portugal em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/papa-leao-xiv-devera-visitar-portugal-em-2027"
+  },
+  {
+   "date": "2026-12-22T10:31:34Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Valor de referência para cálculo do IMI das casas novas sobe 5,3% em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/imi/detalhe/valor-de-referencia-para-calculo-do-imi-das-casas-novas-sobe-5-3-em-2027"
+  },
+  {
+   "date": "2026-12-22T10:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Querido Pai Natal",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/querido-pai-natal"
+  },
+  {
+   "date": "2026-12-22T10:14:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fabricantes automóveis dão gás à Europa. ASML cai 2% com aperto nas exportações tecnológicas",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-volta-a-enfrentar-turbulencia-e-atira-bolsas-da-asia-para-o-vermelho-olhos-postos-na-europa"
+  },
+  {
+   "date": "2026-12-22T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Irão: o ano “horribilis” da guerra é o acontecimento internacional do ano",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/irao-o-ano-horribilis-da-guerra-e-o-acontecimento-internacional-do-ano"
+  },
+  {
+   "date": "2026-12-22T09:47:30Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A condenação dos agentes do Rato livra a PSP da vergonha?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/a-condenacao-dos-agentes-do-rato-livra-a-psp-da-vergonha/"
+  },
+  {
    "date": "2026-12-22T09:47:23Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Aperto à venda de chips à China volta a pressionar acções das tecnológicas",
    "url": "https://www.publico.pt/2026/12/22/economia/noticia/aperto-venda-chips-china-volta-pressionar-accoes-tecnologicas-2199142"
+  },
+  {
+   "date": "2026-12-22T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cumprir regras orçamentais pode ser mais difícil após 2029, avisa BdP",
+   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/detalhe/cumprir-regras-orcamentais-pode-ser-mais-dificil-apos-2029-avisa-bdp"
   },
   {
    "date": "2026-12-22T09:28:12Z",
@@ -57,22 +129,6 @@
    "url": "https://observador.pt/2026/12/22/novo-medicamento-para-o-cancro-do-pancreas-e-um-avanco-mas-custo-pode-ser-uma-barreira/"
   },
   {
-   "date": "2026-12-22T08:23:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Anúncios de Natal: sinos, luzes e muitos milhões",
-   "url": "https://observador.pt/programas/contra-corrente/anuncios-de-natal-sinos-luzes-e-muitos-milhoes/"
-  },
-  {
-   "date": "2026-12-22T08:21:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A lesão no joelho ditou o adeus precoce de Nuno Santos?",
-   "url": "https://observador.pt/programas/tres-toques/a-lesao-no-joelho-ditou-o-adeus-precoce-de-nuno-santos/"
-  },
-  {
    "date": "2026-12-22T07:18:02Z",
    "source": "ECO",
    "kind": "press",
@@ -85,7 +141,7 @@
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Preço dos produtos mais baratos sobem o dobro dos mais caros",
+   "title": "Preço dos produtos mais baratos sobe o dobro dos mais caros",
    "url": "https://eco.sapo.pt/2026/12/22/preco-dos-produtos-mais-baratos-do-supermercado-sobem-o-dobro-dos-mais-caros-e-apertam-orcamento-das-familias-mais-desfavorecidas/"
   },
   {
@@ -145,14 +201,6 @@
    "url": "https://eco.sapo.pt/2026/12/21/aprovado-novo-modelo-de-financiamento-a-ciencia-com-3-320-milhoes-para-cinco-anos/"
   },
   {
-   "date": "2026-12-21T18:38:08Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro promete estabilidade ao Governo, mas exige resultados",
-   "url": "https://eco.sapo.pt/2026/12/21/seguro-promete-estabilidade-ao-governo-mas-exige-resultados-na-vida-dos-portugueses/"
-  },
-  {
    "date": "2026-12-21T15:33:05Z",
    "source": "Expresso",
    "kind": "press",
@@ -167,6 +215,54 @@
    "lang": "pt",
    "title": "Anacom estende por um ano licenças da MEO, NOS e Vodafone que caducam em março",
    "url": "https://expresso.pt/economia/2026-12-21-anacom-estende-por-um-ano-licencas-da-meo-nos-e-vodafone-que-caducam-em-marco-6688b1e9"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Interest rate in housing increased to 3.278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770405941&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -223,6 +319,54 @@
    "lang": "pt",
    "title": "Das guerras mundiais à Ucrânia: a fatura dos conflitos já ultrapassa €32 biliões",
    "url": "https://expresso.pt/economia/2026-12-21-das-guerras-mundiais-a-ucrania-a-fatura-dos-conflitos-ja-ultrapassa-32-bilioes-f40ab5c8"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Em 2025, 20,7% da população residente em Portugal tinha nascido no estrangeiro",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771930426&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "VAB dos Serviços Prestados às Empresas cresceu 9,4%, acima do crescimento do total das empresas não financeiras",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288582&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "In 2025, 20.7% of the resident population in Portugal was born abroad",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771931099&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Social Economy: 75,637 entities accounted for 3.0% of national GVA and 5.6% of national employees, in 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=836167382&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-18T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",
@@ -337,24 +481,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3229"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
