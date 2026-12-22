@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Anuários Estatísticos Regionais (2025)",
-   "title_en": "Anuários Estatísticos Regionais (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Conta de Fluxos de Materiais (2025)",
-   "title_en": "Conta de Fluxos de Materiais (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Material flow accounts (2025)",
-   "title_en": "Material flow accounts (2025)"
-  },
-  {
-   "date": "2026-12-22",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Regional statistical yearbooks (2025)",
-   "title_en": "Regional statistical yearbooks (2025)"
-  },
-  {
    "date": "2026-12-23",
    "time": null,
    "source": "INE",

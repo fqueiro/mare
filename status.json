@@ -228,9 +228,9 @@
   "since": "2026-12-14T14:37:28Z"
  },
  "de10y": {
-  "changed_at": "2026-12-21T12:10:20Z",
-  "last_period": "2026-12-21",
-  "due": "2026-12-30",
+  "changed_at": "2026-12-22T12:16:05Z",
+  "last_period": "2026-12-22",
+  "due": "2026-12-31",
   "state": "ok"
  },
  "dei": {
@@ -1114,9 +1114,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-21T12:10:16Z",
-  "last_period": "2026-12-21",
-  "due": "2026-12-29",
+  "changed_at": "2026-12-22T12:15:59Z",
+  "last_period": "2026-12-22",
+  "due": "2026-12-30",
   "state": "ok"
  },
  "sns_arrears": {
