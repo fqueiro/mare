@@ -81,9 +81,9 @@
   "state": "ok"
  },
  "card_purchases": {
+  "changed_at": "2026-12-22T16:07:27Z",
   "last_period": "2026-11",
   "due": "2027-01-31",
-  "changed_at": "2026-12-22T16:07:27Z",
   "state": "ok"
  },
  "claude_use": {
@@ -432,9 +432,7 @@
   "changed_at": "2026-12-02T09:27:43Z",
   "last_period": "2026-10",
   "due": "2027-01-14",
-  "state": "error",
-  "message": "RuntimeError: HTTP 503 from https://data-api.ecb.europa.eu/service/data/MIR/M.LT.B.A2A.A.R.A.2240.EUR.N?format=jsondata&startPeriod=2000-01",
-  "since": "2026-12-22T16:28:42Z"
+  "state": "ok"
  },
  "firms_50": {
   "changed_at": "2026-11-29T19:03:46Z",
