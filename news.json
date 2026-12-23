@@ -1,12 +1,140 @@
 {
  "items": [
   {
-   "date": "2026-12-23T18:55:13Z",
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consumo elétrico rumo à maior subida em duas décadas",
+   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Como a IA gere uma cidade flutuante",
+   "url": "https://expresso.pt/economia/2026-12-23-como-a-ia-gere-uma-cidade-flutuante-a4d3f1f4"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Acontecimentos de 2026",
+   "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fatura das guerras passa os €32 biliões",
+   "url": "https://expresso.pt/economia/2026-12-23-fatura-das-guerras-passa-os-32-bilioes-2d5220be"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economia global sob o risco de tempestade perfeita",
+   "url": "https://expresso.pt/economia/2026-12-23-economia-global-sob-o-risco-de-tempestade-perfeita-d6c5258a"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Degradação geopolítica condiciona cenários económicos",
+   "url": "https://expresso.pt/economia/2026-12-23-degradacao-geopolitica-condiciona-cenarios-economicos-b7ec9ad7"
+  },
+  {
+   "date": "2026-12-23T22:46:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Municípios exigem 335 milhões por venda das barragens",
+   "url": "https://observador.pt/2026/12/23/cim-das-terras-de-tras-os-montes-exige-cobranca-dos-impostos-da-venda-das-barragens/"
+  },
+  {
+   "date": "2026-12-23T21:37:59Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "OE2027: IL diz que fiscalização sucessiva \"faz sentido\", mas avisa que \"incerteza mantém-se\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-il-diz-que-fiscalizacao-sucessiva-faz-sentido-mas-avisa-que-incerteza-mantem-se"
+   "title": "EUA e China acordam prolongar por seis meses trégua na guerra comercial",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial"
+  },
+  {
+   "date": "2026-12-23T21:29:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
+  },
+  {
+   "date": "2026-12-23T21:13:37Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quem são os 13 juízes do TC que vão decidir sobre o OE?",
+   "url": "https://observador.pt/2026/12/23/quem-sao-os-13-juizes-do-tribunal-constitucional-que-vao-decidir-sobre-as-tres-normas-do-oe-que-geram-duvidas-a-seguro/"
+  },
+  {
+   "date": "2026-12-23T21:05:27Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataque na Ikea: fuga de dados pode ter afetado clientes em Portugal",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal"
+  },
+  {
+   "date": "2026-12-23T20:49:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Suprimidos 359 comboios até às 19:00 devido à greve dos maquinistas",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/suprimidos-359-comboios-ate-as-19-00-devido-a-greve-dos-maquinistas"
+  },
+  {
+   "date": "2026-12-23T20:43:25Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve no Duty Free com adesão até 65%. STHAA vai avançar com queixa na ACT",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/greve-no-duty-free-com-adesao-ate-65-sthaa-vai-avancar-com-queixa-na-act"
+  },
+  {
+   "date": "2026-12-23T20:28:35Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Endesa alvo de ciberataque. Dados pessoais não foram acedidos, diz empresa",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/endesa-alvo-de-ciberataque-dados-pessoais-nao-foram-acedidos-diz-empresa"
+  },
+  {
+   "date": "2026-12-23T19:30:06Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Site da Caixa voltou sem actualização, app e homebanking seguem em baixo",
+   "url": "https://www.publico.pt/2026/12/23/economia/noticia/site-caixa-voltou-actualizacao-app-homebanking-seguem-baixo-2199366"
+  },
+  {
+   "date": "2026-12-23T19:21:57Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ECCO. Trabalhadores já a receber cartas de despedimento",
+   "url": "https://observador.pt/2026/12/23/trabalhadores-da-ecco-ja-comecaram-a-receber-cartas-de-despedimento/"
+  },
+  {
+   "date": "2026-12-23T19:21:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa. Sindicatos contra serviços mínimos de higiene urbana",
+   "url": "https://observador.pt/2026/12/23/sindicatos-preparam-providencia-cautelar-contra-servicos-minimos-na-greve-da-higiene-urbana-em-lisboa/"
   },
   {
    "date": "2026-12-23T18:37:19Z",
@@ -17,84 +145,20 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2220/"
   },
   {
-   "date": "2026-12-23T18:35:07Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-23T18:27:33Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "OE2027: PAN elogia \"decisão sensata\" de PR promulgar com envio de norma sobre touradas para TC",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-pan-elogia-decisao-sensata-de-pr-promulgar-com-envio-de-norma-sobre-touradas-para-tc"
+   "title": "Taxa de poupança das famílias acentua tendência de descida",
+   "url": "https://www.publico.pt/2026/12/23/economia/noticia/taxa-poupanca-familias-acentua-tendencia-descida-2199357"
   },
   {
-   "date": "2026-12-23T18:33:17Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-23T18:17:22Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "OE2027: Livre saúda decisão \"prudente e sensata\" do Presidente da República",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-livre-sauda-decisao-prudente-e-sensata-do-presidente-da-republica"
-  },
-  {
-   "date": "2026-12-23T18:31:32Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE2027: PCP considera útil envio de normas ao TC e espera celeridade",
-   "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-pcp-considera-util-envio-de-normas-ao-tc-e-espera-celeridade"
-  },
-  {
-   "date": "2026-12-23T18:27:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trabalhadores da Ecco já começaram a receber cartas de despedimento",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/trabalhadores-da-eccoja-comecaram-a-receber-cartas-de-despedimento"
-  },
-  {
-   "date": "2026-12-23T18:07:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE2027: Chega diz que Seguro deveria sinalizar ao Governo que a \"lei é para cumprir\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/oe2027-chega-diz-que-seguro-deveria-sinalizar-ao-governo-que-a-lei-e-para-cumprir"
-  },
-  {
-   "date": "2026-12-23T17:51:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ataque que abalou a CGD, greves nas festas e supercomputador",
-   "url": "https://observador.pt/newsletters/economia/economia-ataques-informaticos-sao-diarios-mas-este-fez-tremer-a-caixa-greves-que-estragam-as-festas-e-o-super-computador-de-viseu/"
-  },
-  {
-   "date": "2026-12-23T17:35:23Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Brasil investiga origem do petróleo nas praias do Nordeste",
-   "url": "https://observador.pt/2026/12/23/brasil-investiga-se-residuos-de-limpeza-de-navios-estao-na-origem-de-petroleo-nas-praias/"
-  },
-  {
-   "date": "2026-12-23T17:32:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Fiscalização no OE. PS aplaude, PSD culpa oposição",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2369/"
-  },
-  {
-   "date": "2026-12-23T17:30:54Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Especial: António José Seguro promulga Orçamento do Estado",
-   "url": "https://observador.pt/programas/noticiario/especial-antonio-jose-seguro-promulga-orcamento-do-estado/"
-  },
-  {
-   "date": "2026-12-23T17:30:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sem metros e sem comboios, assim será a passagem de ano",
-   "url": "https://expresso.pt/economia/2026-12-23-sem-metros-e-sem-comboios-assim-sera-a-passagem-de-ano-10a75cf6"
+   "title": "Ataque à CGD: clientes estão a receber SMS e telefonemas fraudulentos",
+   "url": "https://www.publico.pt/2026/12/23/economia/noticia/ataque-cgd-clientes-estao-receber-sms-telefonemas-fraudulentos-2199356"
   },
   {
    "date": "2026-12-23T17:25:04Z",
@@ -113,28 +177,12 @@
    "url": "https://eco.sapo.pt/2026/12/23/camara-de-comercio-de-ponta-delgada-insiste-que-quebra-contratual-retirou-ryanair-dos-acores/"
   },
   {
-   "date": "2026-12-23T17:02:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lesados do BES manifestam-se e exigem ser recebidos por PR",
-   "url": "https://observador.pt/2026/12/23/lesados-do-bes-manifestam-se-em-espinho-e-exigem-ser-recebidos-por-seguro/"
-  },
-  {
    "date": "2026-12-23T16:25:43Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve na Easyjet para os dias de fim de ano já provocou cancelamento de 208 voos",
+   "title": "Greve na Easyjet nos dias do fim de ano já provocou cancelamento de 280 voos",
    "url": "https://www.publico.pt/2026/12/23/economia/noticia/servicos-minimos-greve-easyjet-definidos-governo-2199320"
-  },
-  {
-   "date": "2026-12-23T15:24:16Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Autoridade da Concorrência volta à carga na multa contra hospitais privados mas reduz coimas e hospitais voltam a recorrer",
-   "url": "https://expresso.pt/economia/2026-12-23-autoridade-da-concorrencia-volta-a-carga-na-multa-contra-hospitais-privados-mas-reduz-coimas-e-hospitais-voltam-a-recorrer-e70d481a"
   },
   {
    "date": "2026-12-23T13:07:02Z",
@@ -143,14 +191,6 @@
    "lang": "pt",
    "title": "Preço da habitação continua a aumentar em Portugal, mas mais devagar",
    "url": "https://www.publico.pt/2026/12/23/economia/noticia/preco-habitacao-continua-aumentar-portugal-devagar-2199291"
-  },
-  {
-   "date": "2026-12-23T13:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bancos sob pressão para se defenderem de vaga de piratas: \" é preciso detetar vulnerabilidades de forma contínua\"",
-   "url": "https://expresso.pt/economia/2026-12-23-bancos-sob-pressao-para-se-defenderem-de-vaga-de-piratas--e-preciso-detetar-vulnerabilidades-de-forma-continua-c243cfea"
   },
   {
    "date": "2026-12-23T12:59:33Z",
@@ -185,12 +225,36 @@
    "url": "https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/"
   },
   {
-   "date": "2026-12-23T09:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Ciberataques deixam supermercados australianos sem produtos: em Portugal, distribuição tem planos para operar offline",
-   "url": "https://expresso.pt/economia/2026-12-23-ciberataques-deixam-supermercados-australianos-sem-produtos-em-portugal-distribuicao-tem-planos-para-operar-offline-271abf01"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-23T08:11:30Z",
@@ -201,44 +265,36 @@
    "url": "https://eco.sapo.pt/especiais/a-incoerencia-governativa-das-estrategias-turistica-e-aeroportuarias-a-dita-goleada-economica/"
   },
   {
-   "date": "2026-12-23T06:53:00Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "China já é o terceiro maior fornecedor de bacalhau a Portugal",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/china-ja-terceiro-maior-fornecedor-bacalhau-portugal-2199087"
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-23T06:08:00Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/ciberataque-dia-bancos-portugal-dezembro-2199248"
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-23T05:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preços, rendas e crédito. O que esperar da habitação em 2027?",
-   "url": "https://www.publico.pt/2026/12/23/economia/podcast/precos-rendas-credito-esperar-habitacao-2027-2199252"
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-22T22:24:51Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Concorrência multa em 133 ME hospitais privados por concertação nas negociações com ADSE",
-   "url": "https://expresso.pt/economia/2026-12-22-concorrencia-multa-em-133-me-hospitais-privados-por-concertacao-nas-negociacoes-com-adse-5dd8f107"
-  },
-  {
-   "date": "2026-12-22T20:00:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Robôs humanoides chegam às fábricas de automóveis",
-   "url": "https://expresso.pt/economia/2026-12-22-robos-humanoides-chegam-as-fabricas-de-automoveis-5f6afeb7"
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -255,6 +311,38 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -385,18 +473,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
