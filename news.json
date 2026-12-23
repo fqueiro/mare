@@ -1,92 +1,156 @@
 {
  "items": [
   {
-   "date": "2026-12-23T10:40:53Z",
+   "date": "2026-12-23T12:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Taxa Euribor desce no prazo a seis meses. Alstom brilha na Europa e ações sobem 5%",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-nao-da-treguas-a-asia-e-atira-pracas-para-o-vermelho-europa-aponta-para-ganhos"
+  },
+  {
+   "date": "2026-12-23T12:18:01Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Câmara apreendida à CMTV pode violar sigilo, diz sindicato",
-   "url": "https://observador.pt/2026/12/23/sindicato-dos-jornalistas-diz-que-apreensao-de-camara-a-jornalista-detido-levanta-duvidas-sobre-violacao-de-sigilo/"
+   "title": "Lisboa. Decretados serviços mínimos de higiene urbana",
+   "url": "https://observador.pt/2026/12/23/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa/"
   },
   {
-   "date": "2026-12-23T10:30:00Z",
+   "date": "2026-12-23T12:14:40Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Tecnologia ainda assusta trabalhadores, mas \"IA não conduz camiões\"",
-   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/tecnologia-ainda-assusta-trabalhadores-mas-ia-nao-conduz-camioes"
+   "title": "Zelensky promulga Orçamento para 2027 com despesas militares recorde",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-promulga-orcamento-para-2027-com-despesas-militares-recorde"
   },
   {
-   "date": "2026-12-23T10:15:09Z",
+   "date": "2026-12-23T12:13:59Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "10h. Operadoras podem lucrar com centralização do futebol",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2564/"
+   "title": "Coreia do Sul muda dezenas de instituições para fora de Seul",
+   "url": "https://observador.pt/2026/12/23/coreia-do-sul-muda-banco-central-e-dezenas-de-instituicoes-para-fora-de-seul/"
   },
   {
-   "date": "2026-12-23T10:15:00Z",
+   "date": "2026-12-23T12:13:52Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Balanços e equilíbrios",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/alvaro-nascimento/detalhe/balancos-e-equilibrios"
+   "title": "Vêm aí novas regras nas transferências de futebol. Saiba o que muda em janeiro",
+   "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/vem-ai-novas-regras-nas-transferencias-de-futebol-saiba-o-que-muda-em-janeiro"
   },
   {
-   "date": "2026-12-23T10:05:04Z",
+   "date": "2026-12-23T12:11:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Vice de Moedas \"poupou\" 605 mil euros em impostos por \"assessoria\" ter sido faturada através da empresa unipessoal",
+   "url": "https://www.jornaldenegocios.pt/economia/autarquias/detalhe/vice-de-moedas-poupou-605-mil-euros-em-impostos-por-assessoria-ter-sido-faturada-atraves-da-empresa-unipessoal"
+  },
+  {
+   "date": "2026-12-23T12:11:04Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Centralização dos direitos TV. Operadoras saem a ganhar?",
-   "url": "https://observador.pt/programas/explicador/centralizacao-dos-direitos-televisivos-do-futebol-portugues-serao-as-operadoras-as-grandes-vencedoras/"
+   "title": "Idade da reforma aumenta para 67 anos em 2028",
+   "url": "https://observador.pt/2026/12/23/idade-da-reforma-aumenta-para-67-anos-em-2028/"
   },
   {
-   "date": "2026-12-23T10:00:00Z",
+   "date": "2026-12-23T12:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Concorrência entre Estados e empresas por capital intensifica-se no próximo ano",
-   "url": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/concorrencia-entre-estados-e-empresas-por-capital-intensifica-se-no-proximo-ano"
+   "title": "As histórias do ano na economia e na política portuguesa",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/bruno-faria-lopes/detalhe/as-historias-do-ano-na-economia-e-na-politica-portuguesa"
   },
   {
-   "date": "2026-12-23T09:55:36Z",
+   "date": "2026-12-23T11:54:21Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Fim do uso dos sacos de plástico ultraleves adiado para 2030 e Quercus critica decisão",
-   "url": "https://www.jornaldenegocios.pt/economia/ambiente/detalhe/fim-do-uso-dos-sacos-de-plastico-ultraleves-adiado-para-2030-e-quercus-critica-decisao"
+   "title": "Ataque russo em Zaporijia faz nove mortos. Uma criança ficou ferida",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/ataque-russo-em-zaporijia-faz-nove-mortos-uma-crianca-ficou-ferida"
   },
   {
-   "date": "2026-12-23T09:50:54Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-23T11:44:12Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Estado compra edifício-sede da CGD em Leiria por 4,3 milhões para instalar Palácio da Justiça",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/estado-compra-edificio-sede-da-cgd-em-leiria-por-4-3-milhoes-para-instalar-palacio-da-justica"
+   "title": "Venda de casas cai 2,1% e preços aumentam 15,2% num ano",
+   "url": "https://eco.sapo.pt/2026/12/23/venda-de-casas-cai-21-e-precos-aumentam-152-num-ano/"
   },
   {
-   "date": "2026-12-23T09:46:28Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-23T11:41:47Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Portugal e Suécia com as menores emissões por habitante da UE",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/portugal-e-suecia-com-as-menores-emissoes-por-habitante-da-ue"
+   "title": "O Bom, o Mau e o Vilão de Clint Eastwood das suas poupanças",
+   "url": "https://eco.sapo.pt/opiniao/o-bom-o-mau-e-o-vilao-de-clint-eastwood-das-suas-poupancas/"
   },
   {
-   "date": "2026-12-23T09:34:15Z",
+   "date": "2026-12-23T11:25:06Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estado com excedente de 2,1% nos primeiros nove meses do ano",
+   "url": "https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/"
+  },
+  {
+   "date": "2026-12-23T11:19:32Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Código da Publicidade: futebol profissional será ouvido",
-   "url": "https://observador.pt/2026/12/23/governo-comprometeu-se-a-ouvir-futebol-profissional-antes-de-alterar-codigo-da-publicidade/"
+   "title": "Portugal com excedente orçamental de 2,1% até setembro",
+   "url": "https://observador.pt/2026/12/23/portugal-com-excedente-orcamental-de-21-ate-setembro/"
   },
   {
-   "date": "2026-12-23T09:27:19Z",
+   "date": "2026-12-23T11:13:29Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "A Câmara de Braga foi longe demais ao insultar o Presidente?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/a-camara-de-braga-foi-longe-demais-ao-insultar-o-presidente/"
+   "title": "11h. Greve higiene urbana. Decretados serviços mínimos",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1366/"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T10:44:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Tratar o orçamento como moção de confiança não faz sentido\"",
+   "url": "https://observador.pt/programas/comissao-de-inquerito/frederico-francisco-tratar-o-orcamento-como-mocao-de-confianca-nao-faz-sentido/"
   },
   {
    "date": "2026-12-23T09:00:00Z",
@@ -95,14 +159,6 @@
    "lang": "pt",
    "title": "Ciberataques deixam supermercados australianos sem produtos: em Portugal, distribuição tem planos para operar offline",
    "url": "https://expresso.pt/economia/2026-12-23-ciberataques-deixam-supermercados-australianos-sem-produtos-em-portugal-distribuicao-tem-planos-para-operar-offline-271abf01"
-  },
-  {
-   "date": "2026-12-23T08:36:59Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro não percebeu que ia arrecadar votos para Isaltino?",
-   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/seguro-nao-percebeu-que-ia-arrecadar-votos-para-isaltino/"
   },
   {
    "date": "2026-12-23T08:11:30Z",
@@ -169,14 +225,6 @@
    "url": "https://www.publico.pt/2026/12/22/economia/noticia/tribunal-contas-sata-niveis-insustentaveis-divida-2024-2199234"
   },
   {
-   "date": "2026-12-22T20:10:30Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ADSE. Concorrência multa hospitais privados em 133 milhões",
-   "url": "https://eco.sapo.pt/2026/12/22/concorrencia-multa-hospitais-privados-em-133-milhoes-por-concertacao-nas-negociacoes-com-adse/"
-  },
-  {
    "date": "2026-12-22T20:00:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -199,22 +247,6 @@
    "lang": "pt",
    "title": "Portugal entra em “modo de alerta” para impedir incidente de cibersegurança “em larga escala”",
    "url": "https://www.publico.pt/2026/12/22/economia/noticia/portugal-entra-modo-alerta-impedir-incidente-ciberseguranca-larga-escala-2199236"
-  },
-  {
-   "date": "2026-12-22T17:17:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ativo do dia. Euro a caminho da maior queda anual desde 2015",
-   "url": "https://eco.sapo.pt/2026/12/22/ativo-do-dia-euro-a-caminho-da-maior-queda-anual-desde-2015/"
-  },
-  {
-   "date": "2026-12-22T17:06:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Licença parental. Pais passam a ter seis meses pagos a 100%",
-   "url": "https://eco.sapo.pt/2026/12/22/seguro-valida-alargamento-da-licenca-parental-pais-passam-a-ter-seis-meses-pagos-a-100/"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -284,22 +316,6 @@
    "date": "2026-12-21T11:00:00Z",
    "source": "INE",
    "kind": "official",
-   "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
    "lang": "en",
    "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
@@ -309,8 +325,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Interest rate in housing increased to 3.278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770405941&DESTAQUESmodo=2&xlang=en"
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -343,22 +359,6 @@
    "lang": "en",
    "title": "Looking for data on green debt securities? Discover the statistics from Banco de Portugal",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/2176"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-18T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Economic growth accompanied by lower material consumption, but higher energy consumption and waste generation",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956154&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-18T10:55:00Z",

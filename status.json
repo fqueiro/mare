@@ -223,9 +223,9 @@
   "since": "2026-12-14T14:37:28Z"
  },
  "de10y": {
-  "changed_at": "2026-12-22T12:16:05Z",
-  "last_period": "2026-12-22",
-  "due": "2026-12-31",
+  "changed_at": "2026-12-23T12:14:17Z",
+  "last_period": "2026-12-23",
+  "due": "2027-01-01",
   "state": "ok"
  },
  "dei": {
@@ -259,8 +259,9 @@
   "state": "ok"
  },
  "dwellings_sold": {
-  "last_period": "2026-Q2",
-  "due": "2026-12-30",
+  "last_period": "2026-Q3",
+  "due": "2027-04-01",
+  "changed_at": "2026-12-23T12:13:58Z",
   "state": "ok"
  },
  "early_leavers": {
@@ -449,7 +450,7 @@
   "state": "ok"
  },
  "gdp_level": {
-  "changed_at": "2026-11-30T14:07:16Z",
+  "changed_at": "2026-12-23T12:08:36Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -485,7 +486,7 @@
   "state": "ok"
  },
  "gdp_qoq": {
-  "changed_at": "2026-11-30T14:31:02Z",
+  "changed_at": "2026-12-23T12:24:51Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
   "state": "ok"
@@ -499,6 +500,7 @@
  "gdp_yoy": {
   "last_period": "2026-Q3",
   "due": "2027-02-06",
+  "changed_at": "2026-12-23T12:08:26Z",
   "state": "ok"
  },
  "genai_use": {
@@ -508,8 +510,9 @@
   "state": "ok"
  },
  "gg_balance": {
-  "last_period": "2026-Q2",
-  "due": "2026-12-31",
+  "last_period": "2026-Q3",
+  "due": "2027-04-02",
+  "changed_at": "2026-12-23T12:14:42Z",
   "state": "ok"
  },
  "gg_budget_balance": {
@@ -627,24 +630,27 @@
   "state": "ok"
  },
  "hpi": {
-  "last_period": "2026-Q2",
-  "due": "2026-12-30",
+  "last_period": "2026-Q3",
+  "due": "2027-04-01",
+  "changed_at": "2026-12-23T12:13:33Z",
   "state": "ok"
  },
  "hpi_existing": {
-  "last_period": "2026-Q2",
-  "due": "2026-12-30",
+  "last_period": "2026-Q3",
+  "due": "2027-04-01",
+  "changed_at": "2026-12-23T12:13:34Z",
   "state": "ok"
  },
  "hpi_new": {
-  "last_period": "2026-Q2",
-  "due": "2026-12-30",
+  "last_period": "2026-Q3",
+  "due": "2027-04-01",
+  "changed_at": "2026-12-23T12:13:34Z",
   "state": "ok"
  },
  "hpi_vs_earnings": {
-  "changed_at": "2026-11-28T22:06:25Z",
-  "last_period": "2026-Q2",
-  "due": "2027-01-26",
+  "changed_at": "2026-12-23T12:24:51Z",
+  "last_period": "2026-Q3",
+  "due": "2027-04-28",
   "state": "ok"
  },
  "ict_graduates": {
@@ -1055,9 +1061,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-22T12:15:59Z",
-  "last_period": "2026-12-22",
-  "due": "2026-12-30",
+  "changed_at": "2026-12-23T12:14:13Z",
+  "last_period": "2026-12-23",
+  "due": "2026-12-31",
   "state": "ok"
  },
  "sns_arrears": {
@@ -1216,9 +1222,7 @@
   "changed_at": "2026-11-30T00:44:01Z",
   "last_period": "2026-Q2",
   "due": "2027-02-27",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://data-api.ecb.europa.eu/service/data/DWA/Q.FI.S14._Z._Z.NWA.T10.PT.S.N?format=jsondata&startPeriod=2000-Q1: The read operation timed out",
-  "since": "2026-12-22T10:47:29Z"
+  "state": "ok"
  },
  "work_permits": {
   "changed_at": "2026-11-30T00:15:56Z",

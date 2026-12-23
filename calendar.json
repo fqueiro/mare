@@ -2,38 +2,6 @@
  "items": [
   {
    "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)",
-   "title_en": "Contas Nacionais Trimestrais por Setor Institucional (3.º Trimestre de 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "House Price Index (3rd Quarter 2026)",
-   "title_en": "House Price Index (3rd Quarter 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "en",
-   "title_pt": "Quarterly National Sector Accounts (3rd Quarter 2026)",
-   "title_en": "Quarterly National Sector Accounts (3rd Quarter 2026)"
-  },
-  {
-   "date": "2026-12-23",
-   "time": null,
-   "source": "INE",
-   "lang": "pt",
-   "title_pt": "Índice de Preços da Habitação (3.º Trimestre de 2026)",
-   "title_en": "Índice de Preços da Habitação (3.º Trimestre de 2026)"
-  },
-  {
-   "date": "2026-12-23",
    "time": "10:30",
    "source": "Banco de Portugal",
    "title_pt": "Dívida das administrações públicas | detalhes adicionais - mensal",
