@@ -1,6 +1,30 @@
 {
- "checked_at": "2026-12-22T12:07:42+00:00",
+ "checked_at": "2026-12-23T12:05:45+00:00",
  "items": [
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Consulta pública n.º 5/2026 − Projeto de Aviso que altera o Aviso n.º 1/2022 e revoga os Avisos n.º 3/2021 e 1/2023 e a Instrução n.º 25/2020",
+   "url": "https://www.bportugal.pt/comunicado/consulta-publica-no-52026-projeto-de-aviso-que-altera-o-aviso-no-12022-e-revoga-os"
+  },
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Banco de Portugal revoga Instruções n.º 8/2010, n.º 24/2010 e n.º 24/2023",
+   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-revoga-instrucoes-no-82010-no-242010-e-no-242023"
+  },
+  {
+   "date": "2026-12-22T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Comunicado sobre a sétima reunião do Fórum do Banco de Portugal para a Prevenção do Branqueamento de Capitais e do Financiamento do Terrorismo",
+   "url": "https://www.bportugal.pt/comunicado/comunicado-sobre-setima-reuniao-do-forum-do-banco-de-portugal-para-prevencao-do"
+  },
   {
    "date": "2026-12-21T12:00:00Z",
    "source": "Banco de Portugal",
@@ -32,30 +56,6 @@
    "lang": "pt",
    "title": "Banco de Portugal notifica instituições financeiras sobre novos requisitos de governação e monitorização de produtos bancários",
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-notifica-instituicoes-financeiras-sobre-novos-requisitos-de-governacao"
-  },
-  {
-   "date": "2026-12-15T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal revoga a Instrução n.º 4/2021, relativa ao reporte dos riscos operacionais e de segurança",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-revoga-instrucao-no-42021-relativa-ao-reporte-dos-riscos-operacionais"
-  },
-  {
-   "date": "2026-12-15T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal emite instrução que determina os parâmetros a aplicar no cálculo das contribuições anuais de 2027 para o Fundo de Garantia de Depósitos",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-emite-instrucao-que-determina-os-parametros-aplicar-no-calculo-das-1"
-  },
-  {
-   "date": "2026-12-14T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal lança funcionalidade para apoiar intermediários de crédito na prestação de informação aos consumidores",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-lanca-funcionalidade-para-apoiar-intermediarios-de-credito-na"
   },
   {
    "date": "2026-12-14T12:00:00Z",
