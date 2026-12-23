@@ -1922,7 +1922,8 @@ lag = 150
 topics = ["processos pendentes", "pendências", "tribunais", "court backlog"]
 say = { pt = "o número de processos pendentes", en = "the number of pending cases" }
 explain = { pt = "Os processos à espera de decisão nos tribunais judiciais de primeira instância (cíveis, penais, laborais e de família e menores) no fim de cada trimestre, segundo as estatísticas da justiça (DGPJ). Caíram de 1,55 milhões no fim de 2007 para pouco mais de 600 mil, sobretudo nos processos cíveis. Medem o trabalho que espera os tribunais, não quanto tempo demora cada processo, que os cartões ao lado mostram; não incluem os tribunais administrativos e fiscais.", en = "Cases awaiting a decision in the first-instance judicial courts (civil, criminal, labour, and family and juvenile) at the end of each quarter, from the justice statistics (DGPJ). They fell from 1.55 million at the end of 2007 to just over 600,000, mostly in civil cases. They measure the work waiting for the courts, not how long each case takes, which the cards beside show; they leave out the administrative and tax courts." }
-fetch = { source = "dgpj", table = "Tribunais/Judiciais1Instancia/JSON/GetMovimentoProcessos", where = { AreaProcessual = "Total" }, value = "Pendentes" }
+# The justice statistics' server answers the owner's machine but not GitHub's (since 14 Dec 2026): fetched there.
+fetch = { source = "dgpj", table = "Tribunais/Judiciais1Instancia/JSON/GetMovimentoProcessos", where = { AreaProcessual = "Total" }, value = "Pendentes", runner = "local" }
 
 [[series]]
 id = "crimes_registered"
@@ -1938,7 +1939,7 @@ lag = 150
 topics = ["criminalidade", "crimes registados", "criminalidade participada", "RASI", "recorded crime"]
 say = { pt = "o número de crimes registados", en = "recorded crime" }
 explain = { pt = "O número de crimes participados às autoridades policiais (GNR, PSP, Polícia Judiciária e outras) em cada ano, segundo as estatísticas da justiça (DGPJ). Mede o crime que chega ao conhecimento da polícia, não todo o crime: depende também da vontade das vítimas de apresentar queixa e da actividade policial, como as operações de fiscalização na estrada, que fazem subir os crimes de condução com álcool ou sem carta.", en = "The number of crimes reported to the police (GNR, PSP, Polícia Judiciária and others) each year, from the justice statistics (DGPJ). It measures the crime that comes to the police's attention, not all crime: it also depends on victims' willingness to report and on police activity, such as road checks, which raise the count of drink-driving and driving without a licence." }
-fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Total" }, value = "NumeroCrimes" }
+fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Total" }, value = "NumeroCrimes", runner = "local" }
 
 [[series]]
 id = "homicide_rate"
@@ -2006,7 +2007,7 @@ lag = 150
 topics = ["crimes fiscais", "fraude fiscal", "abuso de confiança fiscal", "evasão fiscal", "tax fraud"]
 say = { pt = "o número de crimes fiscais registados", en = "recorded tax crimes" }
 explain = { pt = "Os crimes fiscais registados pelas autoridades em cada ano, segundo as estatísticas da justiça (DGPJ). A maior parte é abuso de confiança fiscal, quando uma empresa ou uma pessoa fica com o IVA ou o imposto que cobrou ou reteve em nome do Estado; o resto é sobretudo fraude fiscal. Mede a actividade de quem investiga, não quanta evasão há: mais crimes registados podem querer dizer mais evasão ou mais fiscalização.", en = "Tax crimes recorded by the authorities each year, from the justice statistics (DGPJ). Most are tax breach of trust, when a firm or a person keeps the VAT or tax it collected or withheld on the state's behalf; most of the rest is tax fraud. It measures the activity of investigators, not how much evasion there is: more recorded crimes may mean more evasion or more enforcement." }
-fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Legislação Avulsa", TipoCrimeN2 = "Fiscais", TipoCrimeN3 = "Total" }, value = "NumeroCrimes" }
+fetch = { source = "dgpj", table = "Policias/CriminalidadeRegistada/JSON/GetCrimesRegistadosAutoridadesPoliciais", where = { TipoCrimeN1 = "Legislação Avulsa", TipoCrimeN2 = "Fiscais", TipoCrimeN3 = "Total" }, value = "NumeroCrimes", runner = "local" }
 
 [[series]]
 id = "corruption_widespread"
@@ -2062,7 +2063,7 @@ lag = 150
 topics = ["corrupção", "Polícia Judiciária", "inquéritos", "corruption"]
 say = { pt = "o número de inquéritos por corrupção", en = "corruption inquiries" }
 explain = { pt = "Os inquéritos por crime de corrupção que entraram em cada ano na Polícia Judiciária, a polícia que investiga a corrupção e a criminalidade económica, segundo as estatísticas da justiça (DGPJ). Mede a actividade de investigação, não quanta corrupção há: um inquérito pode não dar acusação, e mais inquéritos podem querer dizer mais corrupção ou mais denúncias e investigação. As condenações por corrupção são poucas e variam muito de um ano para o outro com um só processo grande, por isso não se mostram.", en = "Inquiries into the crime of corruption received each year by the Polícia Judiciária, the police force that investigates corruption and economic crime, from the justice statistics (DGPJ). It measures investigative activity, not how much corruption there is: an inquiry may end without charges, and more inquiries may mean more corruption or more complaints and investigation. Convictions for corruption are few and swing widely from year to year with a single large case, so they are not shown." }
-fetch = { source = "dgpj", table = "Policias/PoliciaJudiciaria/JSON/GetMovimentoProcessosPorcrime", where = { TipoCrimeN1 = "(CP) Contra o Estado", TipoCrimeN2 = "Comet. exercício funções públicas", TipoCrimeN3 = "Corrupção" }, value = "Entrados" }
+fetch = { source = "dgpj", table = "Policias/PoliciaJudiciaria/JSON/GetMovimentoProcessosPorcrime", where = { TipoCrimeN1 = "(CP) Contra o Estado", TipoCrimeN2 = "Comet. exercício funções públicas", TipoCrimeN3 = "Corrupção" }, value = "Entrados", runner = "local" }
 
 # Read by the aside of corruption_widespread.
 [[series]]
