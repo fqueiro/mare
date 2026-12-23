@@ -330,6 +330,38 @@
    "title_pt": "Services production (October 2026)",
    "title_en": "Services production (October 2026)",
    "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-12",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Indices of Production, Employment and Wages in Construction (November 2026)",
+   "title_en": "Indices of Production, Employment and Wages in Construction (November 2026)"
+  },
+  {
+   "date": "2027-01-12",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Índices de Produção, Emprego, Remunerações na Construção (Novembro de 2026)",
+   "title_en": "Índices de Produção, Emprego, Remunerações na Construção (Novembro de 2026)"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "Balance of payments (Q3/2026)",
+   "title_en": "Balance of payments (Q3/2026)",
+   "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "First release sector accounts (households and businesses) (Q3/2026)",
+   "title_en": "First release sector accounts (households and businesses) (Q3/2026)",
+   "lang_missing": "pt"
   }
  ],
  "errors": []
