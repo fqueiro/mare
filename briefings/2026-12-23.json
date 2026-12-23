@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:07:56+00:00",
+ "lead": {
+  "pt": {
+   "head": "Preços das casas sobem 15,2%, a menor subida desde o fim de 2024",
+   "dek": "O INE regista o terceiro trimestre seguido de desaceleração. As vendas caíram 2,1% face a um ano antes, com menos casas usadas e mais casas novas transaccionadas."
+  },
+  "en": {
+   "head": "House prices rise 15.2%, the smallest increase since late 2024",
+   "dek": "INE records a third straight quarter of slower growth. Sales fell 2.1% on a year earlier, with fewer existing homes and more new ones changing hands."
+  },
+  "series": [
+   "hpi",
+   "dwellings_sold"
+  ]
+ },
+ "topics": [
+  {
+   "id": "house-prices-q3-2026",
+   "title": {
+    "pt": "Preços das casas abrandam pelo terceiro trimestre seguido",
+    "en": "House price growth slows for a third straight quarter"
+   },
+   "body": {
+    "pt": "Os preços da habitação subiram 15,2% no terceiro trimestre face a um ano antes, segundo o INE, depois de 16,5% no segundo e 17,8% no primeiro. As casas existentes encareceram 16,5% e as novas 11,6%. Em relação ao trimestre anterior, a subida foi de 3,0%.\n\nVenderam-se 41 575 casas, menos 2,1% do que um ano antes. As vendas de casas usadas caíram 5,6% e as de casas novas aumentaram 12%. A subida dos preços continua acima da média da área do euro, que foi de 4,0% no segundo trimestre. A 29 de Dezembro, o INE publica a avaliação bancária de Novembro; em Outubro, o valor mediano era de 2282 euros por metro quadrado.",
+    "en": "House prices rose 15.2% in the third quarter on a year earlier, according to INE, after 16.5% in the second and 17.8% in the first. Existing homes became 16.5% dearer and new ones 11.6%. Compared with the previous quarter, prices rose 3.0%.\n\nSales came to 41,575 homes, 2.1% fewer than a year earlier. Sales of existing homes fell 5.6% and those of new homes rose 12%. Price growth is still above the euro area average, which was 4.0% in the second quarter. On 29 December INE publishes bank appraisals for November; in October the median value was 2,282 euros per square metre."
+   },
+   "series": [
+    "hpi",
+    "house_prices",
+    "hpi_new",
+    "hpi_existing",
+    "dwellings_sold",
+    "appraisal"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Venda de casas cai 2,1% e preços aumentam 15,2% num ano",
+     "url": "https://eco.sapo.pt/2026/12/23/venda-de-casas-cai-21-e-precos-aumentam-152-num-ano/"
+    }
+   ]
+  },
+  {
+   "id": "household-saving-q3-2026",
+   "title": {
+    "pt": "Famílias poupam menos no terceiro trimestre",
+    "en": "Households saved less in the third quarter"
+   },
+   "body": {
+    "pt": "A taxa de poupança das famílias desceu para 11,0% do rendimento disponível no terceiro trimestre, face a 11,9% no anterior, segundo o INE. O rendimento disponível aumentou 0,4% e a despesa de consumo 1,5%. Segundo a TSF, que cita o INE, as remunerações cresceram 1,5% e os impostos pagos 8,5%.\n\nNa série do Eurostat que o painel acompanha, com valores diferentes dos do INE, a taxa portuguesa era de 11,6% no segundo trimestre, contra 14,2% na área do euro. A economia no seu conjunto manteve uma capacidade de financiamento de 2,1% do PIB, menos 0,1 pontos percentuais do que no trimestre anterior. O próximo sinal sobre as famílias é o inquérito aos consumidores de Dezembro, a 4 de Janeiro.",
+    "en": "The household saving rate fell to 11.0% of disposable income in the third quarter, from 11.9% in the previous one, according to INE. Disposable income rose 0.4% and consumption spending 1.5%. TSF, citing INE, reports that wages grew 1.5% and taxes paid 8.5%.\n\nIn the Eurostat series the dashboard tracks, whose figures differ from INE's, the Portuguese rate was 11.6% in the second quarter, against 14.2% in the euro area. The economy as a whole kept a net lending position of 2.1% of GDP, 0.1 percentage points less than in the previous quarter. The next reading on households is December's consumer survey, due on 4 January."
+   },
+   "series": [
+    "household_saving"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "TSF",
+     "title": "Taxa de poupança das famílias cai para 11% no terceiro trimestre",
+     "url": "https://www.tsf.pt/economia/artigo/taxa-de-poupanca-das-familias-cai-para-11-no-terceiro-trimestre/18162061"
+    }
+   ]
+  },
+  {
+   "id": "budget-surplus-q3-2026",
+   "title": {
+    "pt": "Excedente público sobe para 0,8% do PIB em doze meses",
+    "en": "Public surplus rises to 0.8% of GDP over twelve months"
+   },
+   "body": {
+    "pt": "As administrações públicas tiveram um excedente de 0,8% do PIB no ano acabado no terceiro trimestre, segundo o INE, acima dos 0,5% registados até ao segundo. Só no terceiro trimestre, o saldo foi de 4,9% do PIB, face a 4,1% um ano antes. A receita aumentou 10,6% e a despesa 9,1%.\n\nSegundo o ECO, a receita de capital cresceu 91,1%, sobretudo com a execução do PRR, e a dos impostos sobre o rendimento e património 14,4%, em parte pelo calendário das retenções na fonte. O Banco de Portugal prevê para o conjunto de 2026 um excedente mais baixo, de 0,1% do PIB, e um défice de 0,1% em 2027. O Governo prevê um excedente de 0,1% em 2027.",
+    "en": "General government ran a surplus of 0.8% of GDP in the year ending in the third quarter, according to INE, up from 0.5% in the year to the second. In the third quarter alone the balance was 4.9% of GDP, against 4.1% a year earlier. Revenue rose 10.6% and expenditure 9.1%.\n\nECO reports that capital revenue grew 91.1%, mainly on spending under the recovery plan, and income and property taxes 14.4%, partly because of the timing of withholding tax cuts. Banco de Portugal expects a smaller surplus for 2026 as a whole, of 0.1% of GDP, and a deficit of 0.1% in 2027. The Government forecasts a surplus of 0.1% in 2027."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Saldo das administrações públicas com excedente de 4,9% do PIB no terceiro trimestre",
+     "url": "https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/"
+    },
+    {
+     "publisher": "24 Notícias",
+     "title": "BdP revê crescimento para 2,4% e antecipa excedente. Alerta para pressão na despesa",
+     "url": "https://24noticias.sapo.pt/economia/artigos/bdp-reve-crescimento-para-2-4-e-antecipa-excedente-alerta-para-pressao-na-despesa"
+    }
+   ]
+  },
+  {
+   "id": "private-hospitals-adse-fine",
+   "title": {
+    "pt": "Concorrência multa hospitais privados em 133 milhões de euros",
+    "en": "Competition authority fines private hospitals 133 million euros"
+   },
+   "body": {
+    "pt": "A Autoridade da Concorrência multou cinco grupos de hospitais privados e a sua associação em 133 milhões de euros. Segundo a autoridade, coordenaram entre 2016 e 2019 os preços e outras condições a negociar com a ADSE, o subsistema de saúde dos funcionários públicos. As maiores coimas cabem à Luz Saúde, com 54,5 milhões, e à CUF, com 41,6 milhões.\n\nÉ a segunda condenação no processo: a de 2022 voltou à autoridade depois de o tribunal excluir mensagens de correio electrónico apreendidas. Luz Saúde, CUF e Lusíadas rejeitam a decisão e vão recorrer. Em Portugal, as famílias pagaram directamente 27,8% da despesa em saúde em 2025; na área do euro, a proporção era de 15,0% em 2024.",
+    "en": "The competition authority has fined five private hospital groups and their association 133 million euros. It says that between 2016 and 2019 they coordinated the prices and other terms to be negotiated with ADSE, the health scheme for public employees. The largest fines fall on Luz Saúde, at 54.5 million, and CUF, at 41.6 million.\n\nThis is the second ruling against them in the case: the 2022 one went back to the authority after a court excluded seized emails. Luz Saúde, CUF and Lusíadas reject the decision and will appeal. In Portugal households paid 27.8% of health spending directly in 2025; in the euro area the share was 15.0% in 2024."
+   },
+   "series": [
+    "oop_health"
+   ],
+   "sources": [
+    {
+     "publisher": "RTP",
+     "title": "Hospitais privados multados em 133 milhões de euros pela Autoridade da Concorrência",
+     "url": "https://www.rtp.pt/noticias/pais/hospitais-privados-multados-em-133-milhoes-de-euros-pela-autoridade-da-concorrencia_n1787316"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Concorrência multa hospitais privados em 133 milhões por concertação nas negociações com ADSE",
+     "url": "https://eco.sapo.pt/2026/12/22/concorrencia-multa-hospitais-privados-em-133-milhoes-por-concertacao-nas-negociacoes-com-adse/"
+    }
+   ]
+  },
+  {
+   "id": "parental-leave-2027",
+   "title": {
+    "pt": "Licença parental mais longa a partir de Janeiro",
+    "en": "Longer parental leave from January"
+   },
+   "body": {
+    "pt": "O Presidente da República promulgou o alargamento da licença parental, aprovado por unanimidade no Parlamento em Outubro. As licenças iniciadas a partir de 1 de Janeiro de 2027 passam a ser pagas a 100% durante 150 dias, sem exigência de partilha, ou durante 180 dias, se os pais as partilharem. Há ainda uma opção de 210 dias, paga a 86% ou 90% consoante a partilha. As licenças já em curso ficam de fora.\n\nEntre Janeiro e Outubro nasceram 72 736 bebés em Portugal, um número próximo do registado no mesmo período de 2025. O índice de fecundidade era de 1,27 filhos por mulher em 2024. Falta a publicação do diploma em Diário da República.",
+    "en": "The President has signed into law the extension of parental leave, which Parliament approved unanimously in October. Leave starting from 1 January 2027 will be paid at 100% for 150 days with no requirement to share it, or for 180 days if the parents do share it. There is also a 210-day option, paid at 86% or 90% depending on how it is shared. Leave already under way is not covered.\n\nBetween January and October 72,736 babies were born in Portugal, close to the number in the same period of 2025. The fertility rate was 1.27 children per woman in 2024. The law has still to be published in the official gazette."
+   },
+   "series": [
+    "births_ytd",
+    "fertility"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Seguro 'valida' alargamento da licença parental. Pais passam a ter seis meses pagos a 100%",
+     "url": "https://eco.sapo.pt/2026/12/22/seguro-valida-alargamento-da-licenca-parental-pais-passam-a-ter-seis-meses-pagos-a-100/"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Presidente da República promulga alargamento da licença parental",
+     "url": "https://pt.euronews.com/2026/12/22/presidente-da-republica-promulga-alargamento-da-licenca-parental"
+    },
+    {
+     "publisher": "Executive Digest",
+     "title": "Licença parental alargada promulgada por Seguro: Tudo o que muda a partir de 1 de janeiro e quantos meses pode ficar em casa a receber 100%",
+     "url": "https://executivedigest.sapo.pt/licenca-parental-alargada-promulgada-por-seguro-tudo-o-que-muda-a-partir-de-1-de-janeiro-e-quantos-meses-pode-ficar-em-casa-a-receber-100/"
+    }
+   ]
+  }
+ ]
+}
