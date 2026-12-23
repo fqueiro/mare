@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-23T00:40:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Angola aprova aumento de 10% nos salários públicos em 2027",
+   "url": "https://observador.pt/2026/12/23/governo-angolano-aprova-aumento-salarial-de-10-para-funcao-publica-a-partir-de-2027/"
+  },
+  {
+   "date": "2026-12-23T00:35:44Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Componentes fabricados pela Nvidia encontrados em drones iranianos",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/componentes-fabricados-pela-nvidia-encontrados-em-drones-iranianos"
+  },
+  {
+   "date": "2026-12-23T00:32:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Passes mantêm preço no Porto mas títulos ocasionais sobem",
+   "url": "https://observador.pt/2026/12/23/passes-mantem-preco-na-area-metropolitana-do-porto-mas-os-titulos-ocasionais-sobem/"
+  },
+  {
    "date": "2026-12-23T00:20:09Z",
    "source": "Observador",
    "kind": "press",
@@ -73,36 +97,12 @@
    "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-nomeia-novo-diretor-de-comunicacao-da-casa-branca"
   },
   {
-   "date": "2026-12-22T21:57:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hospitais privados multados em 133 milhões por cartel",
-   "url": "https://observador.pt/2026/12/22/concorrencia-multa-em-133-milhoes-de-euros-hospitais-privados-por-concertacao-nas-negociacoes-com-adse/"
-  },
-  {
-   "date": "2026-12-22T21:46:38Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Como os bancos estão a responder à ameaça de ciberataques",
-   "url": "https://observador.pt/especiais/planos-de-acao-sem-demora-para-fintar-os-avancos-da-ia-como-os-bancos-estao-a-responder-a-ameaca-crescente-de-ciberataques/"
-  },
-  {
    "date": "2026-12-22T21:30:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "O país no ano da graça 2031",
    "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-pais-no-ano-da-graca-2031"
-  },
-  {
-   "date": "2026-12-22T21:25:54Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Elon Musk vai dar 18 mil milhões em ações aos jovens dos EUA. O que são as \"contas Trump\"?",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/elon-musk-vai-dar-18-mil-milhoes-em-acoes-aos-jovens-dos-eua-o-que-sao-as-contas-trump"
   },
   {
    "date": "2026-12-22T20:31:01Z",
