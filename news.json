@@ -1,20 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-23T06:08:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
+   "url": "https://www.publico.pt/2026/12/23/economia/noticia/ciberataque-dia-bancos-portugal-dezembro-2199248"
+  },
+  {
+   "date": "2026-12-23T05:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Preços, rendas e crédito. O que esperar da habitação em 2027?",
+   "url": "https://www.publico.pt/2026/12/23/economia/podcast/precos-rendas-credito-esperar-habitacao-2027-2199252"
+  },
+  {
    "date": "2026-12-23T00:40:10Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Angola aprova aumento de 10% nos salários públicos em 2027",
    "url": "https://observador.pt/2026/12/23/governo-angolano-aprova-aumento-salarial-de-10-para-funcao-publica-a-partir-de-2027/"
-  },
-  {
-   "date": "2026-12-23T00:35:44Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Componentes fabricados pela Nvidia encontrados em drones iranianos",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/componentes-fabricados-pela-nvidia-encontrados-em-drones-iranianos"
   },
   {
    "date": "2026-12-23T00:32:55Z",
@@ -57,52 +65,12 @@
    "url": "https://observador.pt/especiais/ultradesconfiados-ter-dinheiro-vivo-e-acompanhar-movimentos-na-conta-que-cuidados-ter-depois-de-um-ciberataque-ao-seu-banco/"
   },
   {
-   "date": "2026-12-22T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seis em cada dez trabalhadores dependentes passaram à reforma antes da idade legal",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/seis-em-cada-dez-trabalhadores-dependentes-passaram-a-reforma-antes-da-idade-legal"
-  },
-  {
-   "date": "2026-12-22T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Um Pres(id)ente no Natal?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/um-presidente-no-natal"
-  },
-  {
    "date": "2026-12-22T22:24:51Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Concorrência multa em 133 ME hospitais privados por concertação nas negociações com ADSE",
    "url": "https://expresso.pt/economia/2026-12-22-concorrencia-multa-em-133-me-hospitais-privados-por-concertacao-nas-negociacoes-com-adse-5dd8f107"
-  },
-  {
-   "date": "2026-12-22T22:21:05Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/irao-diz-que-cinco-petroleiros-sofreram-explosoes-no-estreito-de-ormuz"
-  },
-  {
-   "date": "2026-12-22T22:10:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump nomeia novo diretor de comunicação da Casa Branca",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-nomeia-novo-diretor-de-comunicacao-da-casa-branca"
-  },
-  {
-   "date": "2026-12-22T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O país no ano da graça 2031",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-pais-no-ano-da-graca-2031"
   },
   {
    "date": "2026-12-22T20:31:01Z",
@@ -169,14 +137,6 @@
    "url": "https://eco.sapo.pt/2026/12/22/seguro-valida-alargamento-da-licenca-parental-pais-passam-a-ter-seis-meses-pagos-a-100/"
   },
   {
-   "date": "2026-12-22T16:05:32Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Itália alarga tentativa de cobrar mais IVA às redes sociais",
-   "url": "https://www.publico.pt/2026/12/22/economia/noticia/italia-alarga-tentativa-cobrar-iva-redes-sociais-2199194"
-  },
-  {
    "date": "2026-12-22T16:00:12Z",
    "source": "ECO",
    "kind": "press",
@@ -199,14 +159,6 @@
    "lang": "pt",
    "title": "Seguro decide \"hoje ou amanhã\" sobre OE2027",
    "url": "https://eco.sapo.pt/2026/12/22/presidente-da-republica-decide-hoje-ou-amanha-sobre-oe2027/"
-  },
-  {
-   "date": "2026-12-22T12:38:48Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Adiado prazo de pagamentos ao fisco até 24 de Dezembro após ataque informático à CGD",
-   "url": "https://www.publico.pt/2026/12/22/economia/noticia/adiado-prazo-pagamentos-fisco-ate-24-dezembro-apos-ataque-informatico-cgd-2199179"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -269,14 +221,6 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
    "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
   },
@@ -287,6 +231,14 @@
    "lang": "pt",
    "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
@@ -349,8 +301,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
+   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -457,5 +409,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
