@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-23T10:40:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Câmara apreendida à CMTV pode violar sigilo, diz sindicato",
+   "url": "https://observador.pt/2026/12/23/sindicato-dos-jornalistas-diz-que-apreensao-de-camara-a-jornalista-detido-levanta-duvidas-sobre-violacao-de-sigilo/"
+  },
+  {
+   "date": "2026-12-23T10:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tecnologia ainda assusta trabalhadores, mas \"IA não conduz camiões\"",
+   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/tecnologia-ainda-assusta-trabalhadores-mas-ia-nao-conduz-camioes"
+  },
+  {
+   "date": "2026-12-23T10:15:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10h. Operadoras podem lucrar com centralização do futebol",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2564/"
+  },
+  {
    "date": "2026-12-23T10:15:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -57,14 +81,6 @@
    "url": "https://observador.pt/2026/12/23/governo-comprometeu-se-a-ouvir-futebol-profissional-antes-de-alterar-codigo-da-publicidade/"
   },
   {
-   "date": "2026-12-23T09:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Uso de IA nas compras triplica, mas entregar-lhe o cartão ainda é outra conversa",
-   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/uso-de-ia-nas-compras-triplica-mas-entregar-lhe-o-cartao-ainda-e-outra-conversa"
-  },
-  {
    "date": "2026-12-23T09:27:19Z",
    "source": "Observador",
    "kind": "press",
@@ -89,28 +105,12 @@
    "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/seguro-nao-percebeu-que-ia-arrecadar-votos-para-isaltino/"
   },
   {
-   "date": "2026-12-23T08:29:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bacalhau: Pode a tradição sobreviver à inflação e(às focas)?",
-   "url": "https://observador.pt/programas/contra-corrente/bacalhau-pode-a-tradicao-sobreviver-a-inflacao-e-as-focas/"
-  },
-  {
    "date": "2026-12-23T08:11:30Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "A incoerência governativa da política económica",
    "url": "https://eco.sapo.pt/especiais/a-incoerencia-governativa-das-estrategias-turistica-e-aeroportuarias-a-dita-goleada-economica/"
-  },
-  {
-   "date": "2026-12-23T07:19:27Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "7h. Concorrência multa privados da saúde em mais de 133 ME",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2602/"
   },
   {
    "date": "2026-12-23T07:13:25Z",
