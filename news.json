@@ -1,6 +1,142 @@
 {
  "items": [
   {
+   "date": "2026-12-23T10:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Balanços e equilíbrios",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/alvaro-nascimento/detalhe/balancos-e-equilibrios"
+  },
+  {
+   "date": "2026-12-23T10:05:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Centralização dos direitos TV. Operadoras saem a ganhar?",
+   "url": "https://observador.pt/programas/explicador/centralizacao-dos-direitos-televisivos-do-futebol-portugues-serao-as-operadoras-as-grandes-vencedoras/"
+  },
+  {
+   "date": "2026-12-23T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Concorrência entre Estados e empresas por capital intensifica-se no próximo ano",
+   "url": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/concorrencia-entre-estados-e-empresas-por-capital-intensifica-se-no-proximo-ano"
+  },
+  {
+   "date": "2026-12-23T09:55:36Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fim do uso dos sacos de plástico ultraleves adiado para 2030 e Quercus critica decisão",
+   "url": "https://www.jornaldenegocios.pt/economia/ambiente/detalhe/fim-do-uso-dos-sacos-de-plastico-ultraleves-adiado-para-2030-e-quercus-critica-decisao"
+  },
+  {
+   "date": "2026-12-23T09:50:54Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estado compra edifício-sede da CGD em Leiria por 4,3 milhões para instalar Palácio da Justiça",
+   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/estado-compra-edificio-sede-da-cgd-em-leiria-por-4-3-milhoes-para-instalar-palacio-da-justica"
+  },
+  {
+   "date": "2026-12-23T09:46:28Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal e Suécia com as menores emissões por habitante da UE",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/ambiental/detalhe/portugal-e-suecia-com-as-menores-emissoes-por-habitante-da-ue"
+  },
+  {
+   "date": "2026-12-23T09:34:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Código da Publicidade: futebol profissional será ouvido",
+   "url": "https://observador.pt/2026/12/23/governo-comprometeu-se-a-ouvir-futebol-profissional-antes-de-alterar-codigo-da-publicidade/"
+  },
+  {
+   "date": "2026-12-23T09:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Uso de IA nas compras triplica, mas entregar-lhe o cartão ainda é outra conversa",
+   "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/uso-de-ia-nas-compras-triplica-mas-entregar-lhe-o-cartao-ainda-e-outra-conversa"
+  },
+  {
+   "date": "2026-12-23T09:27:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A Câmara de Braga foi longe demais ao insultar o Presidente?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/a-camara-de-braga-foi-longe-demais-ao-insultar-o-presidente/"
+  },
+  {
+   "date": "2026-12-23T09:00:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataques deixam supermercados australianos sem produtos: em Portugal, distribuição tem planos para operar offline",
+   "url": "https://expresso.pt/economia/2026-12-23-ciberataques-deixam-supermercados-australianos-sem-produtos-em-portugal-distribuicao-tem-planos-para-operar-offline-271abf01"
+  },
+  {
+   "date": "2026-12-23T08:36:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro não percebeu que ia arrecadar votos para Isaltino?",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/seguro-nao-percebeu-que-ia-arrecadar-votos-para-isaltino/"
+  },
+  {
+   "date": "2026-12-23T08:29:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bacalhau: Pode a tradição sobreviver à inflação e(às focas)?",
+   "url": "https://observador.pt/programas/contra-corrente/bacalhau-pode-a-tradicao-sobreviver-a-inflacao-e-as-focas/"
+  },
+  {
+   "date": "2026-12-23T08:11:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A incoerência governativa da política económica",
+   "url": "https://eco.sapo.pt/especiais/a-incoerencia-governativa-das-estrategias-turistica-e-aeroportuarias-a-dita-goleada-economica/"
+  },
+  {
+   "date": "2026-12-23T07:19:27Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "7h. Concorrência multa privados da saúde em mais de 133 ME",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-7h-2602/"
+  },
+  {
+   "date": "2026-12-23T07:13:25Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 23 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/23/o-dia-em-direto-nos-mercados-e-na-economia-23-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-23T06:53:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China já é o terceiro maior fornecedor de bacalhau a Portugal",
+   "url": "https://www.publico.pt/2026/12/23/economia/noticia/china-ja-terceiro-maior-fornecedor-bacalhau-portugal-2199087"
+  },
+  {
+   "date": "2026-12-23T06:46:35Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Um em cada dez novos reformados junta o salário à pensão",
+   "url": "https://eco.sapo.pt/2026/12/23/um-em-cada-dez-novos-reformados-junta-o-salario-a-pensao-revela-banco-de-portugal/"
+  },
+  {
    "date": "2026-12-23T06:08:00Z",
    "source": "Público",
    "kind": "press",
@@ -15,54 +151,6 @@
    "lang": "pt",
    "title": "Preços, rendas e crédito. O que esperar da habitação em 2027?",
    "url": "https://www.publico.pt/2026/12/23/economia/podcast/precos-rendas-credito-esperar-habitacao-2027-2199252"
-  },
-  {
-   "date": "2026-12-23T00:40:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Angola aprova aumento de 10% nos salários públicos em 2027",
-   "url": "https://observador.pt/2026/12/23/governo-angolano-aprova-aumento-salarial-de-10-para-funcao-publica-a-partir-de-2027/"
-  },
-  {
-   "date": "2026-12-23T00:32:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Passes mantêm preço no Porto mas títulos ocasionais sobem",
-   "url": "https://observador.pt/2026/12/23/passes-mantem-preco-na-area-metropolitana-do-porto-mas-os-titulos-ocasionais-sobem/"
-  },
-  {
-   "date": "2026-12-23T00:20:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Coelhinho, Pai Natal e Palhaço de FlixBus ao circo",
-   "url": "https://observador.pt/opiniao/coelhinho-pai-natal-e-palhaco-de-flixbus-ao-circo/"
-  },
-  {
-   "date": "2026-12-23T00:05:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "OE 207: envelhecer continua a ser um risco de pobreza",
-   "url": "https://observador.pt/opiniao/orcamento-de-2027-envelhecer-continua-a-ser-um-risco-de-pobreza/"
-  },
-  {
-   "date": "2026-12-23T00:01:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A mentalidade atrasada de PS e Chega",
-   "url": "https://observador.pt/opiniao/a-mentalidade-atrasada-de-ps-e-chega/"
-  },
-  {
-   "date": "2026-12-22T23:45:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Que cuidados ter depois de um ciberataque ao seu banco?",
-   "url": "https://observador.pt/especiais/ultradesconfiados-ter-dinheiro-vivo-e-acompanhar-movimentos-na-conta-que-cuidados-ter-depois-de-um-ciberataque-ao-seu-banco/"
   },
   {
    "date": "2026-12-22T22:24:51Z",
@@ -113,14 +201,6 @@
    "url": "https://www.publico.pt/2026/12/22/economia/noticia/portugal-entra-modo-alerta-impedir-incidente-ciberseguranca-larga-escala-2199236"
   },
   {
-   "date": "2026-12-22T17:26:13Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal recebe 4700 milhões e fecha contas do PRR com Bruxelas",
-   "url": "https://www.publico.pt/2026/12/22/economia/noticia/portugal-recebe-4700-milhoes-fecha-contas-prr-bruxelas-2199218"
-  },
-  {
    "date": "2026-12-22T17:17:43Z",
    "source": "ECO",
    "kind": "press",
@@ -135,30 +215,6 @@
    "lang": "pt",
    "title": "Licença parental. Pais passam a ter seis meses pagos a 100%",
    "url": "https://eco.sapo.pt/2026/12/22/seguro-valida-alargamento-da-licenca-parental-pais-passam-a-ter-seis-meses-pagos-a-100/"
-  },
-  {
-   "date": "2026-12-22T16:00:12Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "‘Três grandes’ arriscam perder 46 milhões com centralização",
-   "url": "https://eco.sapo.pt/2026/12/22/tres-grandes-arriscam-perder-46-milhoes-ou-mais-por-ano-com-centralizacao-dos-direitos-televisivos/"
-  },
-  {
-   "date": "2026-12-22T15:03:55Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mistral admite investir em infraestrutura de IA em Portugal",
-   "url": "https://eco.sapo.pt/2026/12/22/mistral-admite-investir-em-infraestrutura-de-ia-em-portugal/"
-  },
-  {
-   "date": "2026-12-22T13:45:41Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro decide \"hoje ou amanhã\" sobre OE2027",
-   "url": "https://eco.sapo.pt/2026/12/22/presidente-da-republica-decide-hoje-ou-amanha-sobre-oe2027/"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -209,12 +265,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
   },
   {
-   "date": "2026-12-21T21:49:00Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Famílias vão puxar menos pela economia no próximo ano e exportações voltam a dar uma ajuda ao crescimento",
-   "url": "https://expresso.pt/economia/2026-12-21-familias-vao-puxar-menos-pela-economia-no-proximo-ano-e-exportacoes-voltam-a-dar-uma-ajuda-ao-crescimento-c7519f33"
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
@@ -231,14 +287,6 @@
    "lang": "pt",
    "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
@@ -301,8 +349,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Economia Social: 75 637 entidades geraram 3,0% do VAB e 5,6% do emprego remunerado, em 2023",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771919421&DESTAQUESmodo=2&xlang=pt"
+   "title": "Mortalidade aumentou 1,4% em novembro de 2026, relativamente ao período homólogo de 2025",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289475&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-18T11:00:00Z",
@@ -409,12 +457,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
