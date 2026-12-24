@@ -1,20 +1,116 @@
 {
  "items": [
   {
-   "date": "2026-12-24T12:21:16Z",
+   "date": "2026-12-24T15:21:38Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos trabalhadores do comércio com \"adesão significativa\", diz sindicato",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-trabalhadores-do-comercio-com-adesao-significativa-diz-sindicato"
+   "title": "Petroleiro atingido por projétil de origem desconhecida perto da costa de Omã",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/petroleiro-atingido-por-projetil-de-origem-desconhecida-perto-da-costa-de-oma"
   },
   {
-   "date": "2026-12-24T12:18:02Z",
+   "date": "2026-12-24T15:20:34Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "url": "https://www.publico.pt/2026/12/24/economia/noticia/credibom-confirma-ciberataque-prestador-externo-expos-informacao-clientes-2199408"
+  },
+  {
+   "date": "2026-12-24T15:18:22Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Grupo MCaetano compra 20% da dona do JN, TSF e O Jogo",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/grupo-mcaetano-compra-20-da-dona-do-jn-tsf-e-o-jogo"
+   "title": "Ventura pede respeito pela \"matriz cultural\" portuguesa em mensagem de Natal",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ventura-pede-respeito-pela-matriz-cultural-portuguesa-em-mensagem-de-natal"
+  },
+  {
+   "date": "2026-12-24T14:52:36Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Líder do PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/lider-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero"
+  },
+  {
+   "date": "2026-12-24T14:49:39Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
+   "url": "https://www.publico.pt/2026/12/24/economia/noticia/fidelidade-evidencias-acesso-dados-apos-alegado-ataque-informatico-2199407"
+  },
+  {
+   "date": "2026-12-24T14:48:58Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
+  },
+  {
+   "date": "2026-12-24T14:45:36Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
+  },
+  {
+   "date": "2026-12-24T14:38:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sitava critica serviços mínimos para greve da Ryanair",
+   "url": "https://observador.pt/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/"
+  },
+  {
+   "date": "2026-12-24T14:21:00Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
+   "url": "https://eco.sapo.pt/2026/12/24/lider-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero/"
+  },
+  {
+   "date": "2026-12-24T14:14:06Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/credibom-confirma-que-ciberataque-a-prestador-externo-expos-informacao-de-clientes"
+  },
+  {
+   "date": "2026-12-24T14:04:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "“Trocar um abelharuco por uma trepadeira”: a natureza está nas novas notas do euro",
+   "url": "https://www.publico.pt/2026/12/24/azul/noticia/trocar-abelharuco-trepadeira-natureza-novas-notas-euro-2199305"
+  },
+  {
+   "date": "2026-12-24T13:39:48Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "É melhor poupar no Brasil ou em Portugal? Especialistas recomendam diversificação",
+   "url": "https://www.publico.pt/2026/12/24/publico-brasil/noticia/melhor-poupar-brasil-portugal-especialistas-recomendam-diversificacao-2199377"
+  },
+  {
+   "date": "2026-12-24T13:14:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. GNR. Balanço negativo dos números da \"Operação Natal\"",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2544/"
+  },
+  {
+   "date": "2026-12-24T12:34:29Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Grupo MCaetano compra 20% da dona do “Jornal de Notícias”, “O Jogo” e TSF",
+   "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
   },
   {
    "date": "2026-12-24T12:16:53Z",
@@ -25,28 +121,12 @@
    "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/"
   },
   {
-   "date": "2026-12-24T12:12:06Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IL apresenta em 2027 proposta de reforma da Segurança Social",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/il-apresenta-em-2027-proposta-de-reforma-da-seguranca-social"
-  },
-  {
    "date": "2026-12-24T11:50:44Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Greve. Trabalhadores do comércio com \"adesão significativa\"",
    "url": "https://observador.pt/2026/12/24/greve-dos-trabalhadores-do-comercio-com-adesao-significativa/"
-  },
-  {
-   "date": "2026-12-24T11:41:07Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Após chumbo da Concorrência, líder mundial dos rebocadores volta à carga mas deixa Sines de fora",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/apos-chumbo-da-concorrencia-lider-mundial-dos-rebocadores-volta-a-carga-mas-deixa-sines-de-fora"
   },
   {
    "date": "2026-12-24T11:18:29Z",
@@ -73,22 +153,6 @@
    "url": "https://observador.pt/2026/12/24/servicos-digitais-da-caixa-geral-de-depositos-ja-estao-novamente-disponiveis-depois-do-ciberataque/"
   },
   {
-   "date": "2026-12-24T10:58:11Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico"
-  },
-  {
-   "date": "2026-12-24T10:55:16Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pontegadea de dono da Zara investiu 3,7 mil milhões este ano",
-   "url": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/pontegadea-de-dono-da-zara-investiu-3-7-mil-milhoes-este-ano"
-  },
-  {
    "date": "2026-12-24T10:15:51Z",
    "source": "Público",
    "kind": "press",
@@ -103,38 +167,6 @@
    "lang": "pt",
    "title": "A decisão de Seguro garante estabilidade ou incerteza?",
    "url": "https://observador.pt/programas/explicador/a-decisao-de-seguro-garante-estabilidade-ou-incerteza/"
-  },
-  {
-   "date": "2026-12-24T09:31:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A promulgação de Seguro no Orçamento é prenda ou pedra?",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/a-promulgacao-de-seguro-no-orcamento-e-prenda-ou-pedra/"
-  },
-  {
-   "date": "2026-12-24T09:00:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A ressaca da festa da empresa dá direito a pizza no Natal?",
-   "url": "https://observador.pt/programas/momentos-de-glria/paulo-fonseca-tem-medo-que-as-pessoas-vejam-o-seu-programa/"
-  },
-  {
-   "date": "2026-12-24T08:30:20Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Após atraso, CGD espera app e homebanking “brevemente disponíveis”",
-   "url": "https://www.publico.pt/2026/12/24/economia/noticia/apos-atraso-cgd-espera-app-homebanking-brevemente-disponiveis-2199392"
-  },
-  {
-   "date": "2026-12-24T07:27:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fumar a bordo do avião vai sair mais caro a partir de Janeiro",
-   "url": "https://www.publico.pt/2026/12/24/economia/noticia/fumar-bordo-aviao-vai-sair-caro-partir-janeiro-2199219"
   },
   {
    "date": "2026-12-24T07:11:22Z",
@@ -193,30 +225,6 @@
    "url": "https://expresso.pt/economia/2026-12-23-economia-global-sob-o-risco-de-tempestade-perfeita-d6c5258a"
   },
   {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Degradação geopolítica condiciona cenários económicos",
-   "url": "https://expresso.pt/economia/2026-12-23-degradacao-geopolitica-condiciona-cenarios-economicos-b7ec9ad7"
-  },
-  {
-   "date": "2026-12-23T19:30:06Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Site da Caixa voltou sem actualização, app e homebanking seguem em baixo",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/site-caixa-voltou-actualizacao-app-homebanking-seguem-baixo-2199366"
-  },
-  {
-   "date": "2026-12-23T18:27:33Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Taxa de poupança das famílias acentua tendência de descida",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/taxa-poupanca-familias-acentua-tendencia-descida-2199357"
-  },
-  {
    "date": "2026-12-23T17:25:04Z",
    "source": "ECO",
    "kind": "press",
@@ -233,12 +241,12 @@
    "url": "https://eco.sapo.pt/2026/12/23/camara-de-comercio-de-ponta-delgada-insiste-que-quebra-contratual-retirou-ryanair-dos-acores/"
   },
   {
-   "date": "2026-12-23T11:44:12Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Venda de casas cai 2,1% e preços aumentam 15,2% num ano",
-   "url": "https://eco.sapo.pt/2026/12/23/venda-de-casas-cai-21-e-precos-aumentam-152-num-ano/"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -247,14 +255,6 @@
    "lang": "pt",
    "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -277,16 +277,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -325,16 +325,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
