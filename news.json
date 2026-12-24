@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "date": "2026-12-24T18:20:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Câmara de Évora dá parecer desfavorável a projeto fotovoltaico de 475 milhões",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/camara-de-evora-da-parecer-desfavoravel-a-projeto-fotovoltaico-de-475-milhoes"
+  },
+  {
+   "date": "2026-12-24T18:12:17Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street celebra Natal vestida de verde",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-celebra-natal-vestida-de-verde"
+  },
+  {
+   "date": "2026-12-24T18:06:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Já há pedidos de ajuda de pessoas da chamada classe média\"",
+   "url": "https://observador.pt/programas/resposta-pronta/ipss-ja-ha-pedidos-de-ajuda-de-pessoas-da-chamada-classe-media/"
+  },
+  {
+   "date": "2026-12-24T17:26:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economia portuguesa cresceu em 2025 com menos consumo de materiais",
+   "url": "https://www.publico.pt/2026/12/24/azul/noticia/economia-portuguesa-cresceu-2025-menos-consumo-materiais-2199334"
+  },
+  {
+   "date": "2026-12-24T17:04:40Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Câmara de Évora chumba projeto de central Sol de Évora",
+   "url": "https://observador.pt/2026/12/24/camara-de-evora-da-parecer-desfavoravel-a-projeto-de-central-solar-fotovoltaica-sol-de-evora/"
+  },
+  {
+   "date": "2026-12-24T17:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor salta quase 50% em 2026. Casa pesa mais no orçamento das famílias",
+   "url": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/euribor-salta-quase-50-em-2026-casa-pesa-mais-no-orcamento-das-familias"
+  },
+  {
+   "date": "2026-12-24T16:15:01Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "16h. PAN apela à adoção responsável de animais no Natal",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2453/"
+  },
+  {
    "date": "2026-12-24T15:21:38Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -41,22 +97,6 @@
    "url": "https://www.publico.pt/2026/12/24/economia/noticia/fidelidade-evidencias-acesso-dados-apos-alegado-ataque-informatico-2199407"
   },
   {
-   "date": "2026-12-24T14:48:58Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
-  },
-  {
-   "date": "2026-12-24T14:45:36Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
-  },
-  {
    "date": "2026-12-24T14:38:53Z",
    "source": "Observador",
    "kind": "press",
@@ -71,14 +111,6 @@
    "lang": "pt",
    "title": "PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
    "url": "https://eco.sapo.pt/2026/12/24/lider-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero/"
-  },
-  {
-   "date": "2026-12-24T14:14:06Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/credibom-confirma-que-ciberataque-a-prestador-externo-expos-informacao-de-clientes"
   },
   {
    "date": "2026-12-24T14:04:00Z",
@@ -137,38 +169,6 @@
    "url": "https://www.publico.pt/2026/12/24/economia/noticia/canais-digitais-caixa-regressam-alertas-fraudes-continuam-2199401"
   },
   {
-   "date": "2026-12-24T11:14:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "11h. Aplicação e homebanking da CGD já estão a funcionar",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1367/"
-  },
-  {
-   "date": "2026-12-24T11:07:12Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Serviços digitais da CGD novamente disponíveis",
-   "url": "https://observador.pt/2026/12/24/servicos-digitais-da-caixa-geral-de-depositos-ja-estao-novamente-disponiveis-depois-do-ciberataque/"
-  },
-  {
-   "date": "2026-12-24T10:15:51Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Pré-avisos de greve sobem 40% até Outubro",
-   "url": "https://www.publico.pt/2026/12/24/economia/noticia/preavisos-greve-sobem-40-ate-outubro-2199396"
-  },
-  {
-   "date": "2026-12-24T10:11:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A decisão de Seguro garante estabilidade ou incerteza?",
-   "url": "https://observador.pt/programas/explicador/a-decisao-de-seguro-garante-estabilidade-ou-incerteza/"
-  },
-  {
    "date": "2026-12-24T07:11:22Z",
    "source": "ECO",
    "kind": "press",
@@ -189,6 +189,14 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
+   "title": "Consumo elétrico rumo à maior subida em duas décadas",
+   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
+  },
+  {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
    "title": "Como a IA gere uma cidade flutuante",
    "url": "https://expresso.pt/economia/2026-12-23-como-a-ia-gere-uma-cidade-flutuante-a4d3f1f4"
   },
@@ -199,14 +207,6 @@
    "lang": "pt",
    "title": "Acontecimentos de 2026",
    "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consumo elétrico rumo à maior subida em duas décadas",
-   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
   },
   {
    "date": "2026-12-23T22:57:00Z",
