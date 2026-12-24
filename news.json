@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-24T19:58:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolívia. Um morto e 26 resgatados após 44 horas numa mina",
+   "url": "https://observador.pt/2026/12/24/um-mineiro-morto-e-26-resgatados-apos-44-horas-presos-numa-mina-de-ouro-inundada-na-bolivia/"
+  },
+  {
    "date": "2026-12-24T18:20:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -153,14 +161,6 @@
    "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/"
   },
   {
-   "date": "2026-12-24T11:50:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve. Trabalhadores do comércio com \"adesão significativa\"",
-   "url": "https://observador.pt/2026/12/24/greve-dos-trabalhadores-do-comercio-com-adesao-significativa/"
-  },
-  {
    "date": "2026-12-24T11:18:29Z",
    "source": "Público",
    "kind": "press",
@@ -245,16 +245,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -277,16 +277,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -325,16 +325,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
