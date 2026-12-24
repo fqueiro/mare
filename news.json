@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-24T01:02:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD. App e homebanking vão estar \"brevemente disponíveis\"",
+   "url": "https://observador.pt/2026/12/24/cgd-diz-que-app-e-homebanking-vao-estar-brevemente-disponiveis/"
+  },
+  {
+   "date": "2026-12-24T00:01:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quando começámos a chamar “talento” às pessoas?",
+   "url": "https://observador.pt/opiniao/quando-comecamos-a-chamar-talento-as-pessoas/"
+  },
+  {
+   "date": "2026-12-23T23:58:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "\"Incerteza\" e \"ordem\": partidos reagem a envio do OE ao TC",
+   "url": "https://observador.pt/2026/12/23/be-antecipa-guerra-constitucional-e-chega-critica-opcao-de-seguro-as-reacoes-dos-partidos-a-promulgacao-do-oe2027-com-pedido-ao-tc/"
+  },
+  {
+   "date": "2026-12-23T23:23:48Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PCP alerta para risco de fim da Linha do Vouga",
+   "url": "https://observador.pt/2026/12/23/pcp-alerta-para-manobras-para-substituir-linha-do-vouga-por-metrobus/"
+  },
+  {
    "date": "2026-12-23T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -57,6 +89,14 @@
    "url": "https://observador.pt/2026/12/23/cim-das-terras-de-tras-os-montes-exige-cobranca-dos-impostos-da-venda-das-barragens/"
   },
   {
+   "date": "2026-12-23T22:15:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "22h. Morreram 5 pessoas desde o início da Operação Natal",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1919/"
+  },
+  {
    "date": "2026-12-23T21:37:59Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -71,14 +111,6 @@
    "lang": "pt",
    "title": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
    "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
-  },
-  {
-   "date": "2026-12-23T21:13:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quem são os 13 juízes do TC que vão decidir sobre o OE?",
-   "url": "https://observador.pt/2026/12/23/quem-sao-os-13-juizes-do-tribunal-constitucional-que-vao-decidir-sobre-as-tres-normas-do-oe-que-geram-duvidas-a-seguro/"
   },
   {
    "date": "2026-12-23T21:05:27Z",
@@ -119,30 +151,6 @@
    "lang": "pt",
    "title": "Site da Caixa voltou sem actualização, app e homebanking seguem em baixo",
    "url": "https://www.publico.pt/2026/12/23/economia/noticia/site-caixa-voltou-actualizacao-app-homebanking-seguem-baixo-2199366"
-  },
-  {
-   "date": "2026-12-23T19:21:57Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "ECCO. Trabalhadores já a receber cartas de despedimento",
-   "url": "https://observador.pt/2026/12/23/trabalhadores-da-ecco-ja-comecaram-a-receber-cartas-de-despedimento/"
-  },
-  {
-   "date": "2026-12-23T19:21:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa. Sindicatos contra serviços mínimos de higiene urbana",
-   "url": "https://observador.pt/2026/12/23/sindicatos-preparam-providencia-cautelar-contra-servicos-minimos-na-greve-da-higiene-urbana-em-lisboa/"
-  },
-  {
-   "date": "2026-12-23T18:37:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "18h. OE2027. Proprietários criticam decisão de Seguro",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2220/"
   },
   {
    "date": "2026-12-23T18:27:33Z",
@@ -229,16 +237,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -269,16 +277,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -317,16 +325,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",

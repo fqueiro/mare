@@ -925,9 +925,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-23T00:11:57Z",
-  "last_period": "2026-12-22",
-  "due": "2026-12-31",
+  "changed_at": "2026-12-24T01:37:12Z",
+  "last_period": "2026-12-23",
+  "due": "2027-01-01",
   "state": "ok"
  },
  "pt10y": {

@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-23",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Dívida das administrações públicas | detalhes adicionais - mensal",
-   "title_en": "General government debt | additional details - monthly"
-  },
-  {
    "date": "2026-12-28",
    "time": null,
    "source": "INE",
@@ -330,6 +323,38 @@
    "title_pt": "First release sector accounts (households and businesses) (Q3/2026)",
    "title_en": "First release sector accounts (households and businesses) (Q3/2026)",
    "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Business turnover, employment, wage and hours worked indices in services (November 2026)",
+   "title_en": "Business turnover, employment, wage and hours worked indices in services (November 2026)"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Consumer price index (December 2026)",
+   "title_en": "Consumer price index (December 2026)"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Índice de Preços no Consumidor (Dezembro de 2026)",
+   "title_en": "Índice de Preços no Consumidor (Dezembro de 2026)"
+  },
+  {
+   "date": "2027-01-13",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Índices de Volume de Negócios, Emprego, Remunerações e Horas Trabalhadas nos Serviços (Novembro de 2026)",
+   "title_en": "Índices de Volume de Negócios, Emprego, Remunerações e Horas Trabalhadas nos Serviços (Novembro de 2026)"
   }
  ],
  "errors": []
