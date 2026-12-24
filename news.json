@@ -1,52 +1,124 @@
 {
  "items": [
   {
-   "date": "2026-12-24T04:15:51Z",
+   "date": "2026-12-24T10:11:15Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "4h. Trabalhadores do comércio cumprem greve de 24 horas",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2497/"
+   "title": "A decisão de Seguro garante estabilidade ou incerteza?",
+   "url": "https://observador.pt/programas/explicador/a-decisao-de-seguro-garante-estabilidade-ou-incerteza/"
   },
   {
-   "date": "2026-12-24T03:13:27Z",
+   "date": "2026-12-24T09:31:53Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "3h. CGD: canais eletrónicos vão estar disponíveis em breve",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2534/"
+   "title": "A promulgação de Seguro no Orçamento é prenda ou pedra?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/a-promulgacao-de-seguro-no-orcamento-e-prenda-ou-pedra/"
   },
   {
-   "date": "2026-12-24T02:15:00Z",
+   "date": "2026-12-24T09:00:15Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "2h. OE promulgado. Rangel fala em sinal de estabilidade",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2507/"
+   "title": "A ressaca da festa da empresa dá direito a pizza no Natal?",
+   "url": "https://observador.pt/programas/momentos-de-glria/paulo-fonseca-tem-medo-que-as-pessoas-vejam-o-seu-programa/"
   },
   {
-   "date": "2026-12-24T01:14:16Z",
-   "source": "Observador",
+   "date": "2026-12-24T09:00:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "1h. PR reforça importância do país ter um OE no 1 de janeiro",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2483/"
+   "title": "Anthropic, SpaceX e SK Hynix: a tríade de mega-IPO que dominou os mercados em 2026",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/anthropic-spacex-e-sk-hynix-a-triade-de-mega-ipo-que-dominou-os-mercados-em-2026"
   },
   {
-   "date": "2026-12-24T01:02:35Z",
-   "source": "Observador",
+   "date": "2026-12-24T08:48:46Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "CGD. App e homebanking vão estar \"brevemente disponíveis\"",
-   "url": "https://observador.pt/2026/12/24/cgd-diz-que-app-e-homebanking-vao-estar-brevemente-disponiveis/"
+   "title": "Rio de Janeiro vai cobrar taxa de 3,31 euros por diária de turistas estrangeiros em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/rio-de-janeiro-vai-cobrar-taxa-de-3-31-euros-por-diaria-de-turistas-estrangeiros-em-2027"
   },
   {
-   "date": "2026-12-24T00:01:02Z",
+   "date": "2026-12-24T08:38:59Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Quando começámos a chamar “talento” às pessoas?",
-   "url": "https://observador.pt/opiniao/quando-comecamos-a-chamar-talento-as-pessoas/"
+   "title": "O líder do BE acha que as enxadas têm de ser da cooperativa",
+   "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/o-lider-do-be-acha-que-as-enxadas-tem-de-ser-da-cooperativa/"
+  },
+  {
+   "date": "2026-12-24T08:34:18Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD diz que app e homebanking vão estar \"brevemente disponíveis\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/cgd-diz-que-app-e-homebanking-vao-estar-brevemente-disponiveis"
+  },
+  {
+   "date": "2026-12-24T08:30:20Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Após atraso, CGD espera app e homebanking “brevemente disponíveis”",
+   "url": "https://www.publico.pt/2026/12/24/economia/noticia/apos-atraso-cgd-espera-app-homebanking-brevemente-disponiveis-2199392"
+  },
+  {
+   "date": "2026-12-24T08:28:52Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greves afetam recolha de lixo em Lisboa entre o Natal e o Ano Novo",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/greves-afetam-recolha-de-lixo-em-lisboa-entre-o-natal-e-o-ano-novo"
+  },
+  {
+   "date": "2026-12-24T08:22:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metro de Lisboa fecha hoje às 22:00 e só volta a abrir às 08:00",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/metro-de-lisboa-fecha-hoje-as-22-00-e-so-volta-a-abrir-as-08-00"
+  },
+  {
+   "date": "2026-12-24T08:13:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "8h. Rangel diz que IVA Zero só é aplicado por ordem do TC",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2617/"
+  },
+  {
+   "date": "2026-12-24T07:56:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greves. Pré-avisos sobem e há perto de 20 convocadas",
+   "url": "https://observador.pt/2026/12/24/pre-avisos-de-greve-sobem-40-ate-outubro-e-ha-perto-de-20-paralisacoes-convocadas/"
+  },
+  {
+   "date": "2026-12-24T07:27:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fumar a bordo do avião vai sair mais caro a partir de Janeiro",
+   "url": "https://www.publico.pt/2026/12/24/economia/noticia/fumar-bordo-aviao-vai-sair-caro-partir-janeiro-2199219"
+  },
+  {
+   "date": "2026-12-24T07:11:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 24 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/24/o-dia-em-direto-nos-mercados-e-na-economia-24-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-24T06:57:18Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Para onde vão os preços das casas em 2027 com vendas a cair",
+   "url": "https://eco.sapo.pt/2026/12/24/o-que-esperar-do-preco-das-casas-em-2027-apos-um-ano-de-menos-vendas/"
   },
   {
    "date": "2026-12-23T22:57:00Z",
@@ -105,46 +177,6 @@
    "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial"
   },
   {
-   "date": "2026-12-23T21:29:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
-  },
-  {
-   "date": "2026-12-23T21:05:27Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ciberataque na Ikea: fuga de dados pode ter afetado clientes em Portugal",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ciberataque-na-ikea-fuga-de-dados-pode-ter-afetado-clientes-em-portugal"
-  },
-  {
-   "date": "2026-12-23T20:49:31Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Suprimidos 359 comboios até às 19:00 devido à greve dos maquinistas",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/suprimidos-359-comboios-ate-as-19-00-devido-a-greve-dos-maquinistas"
-  },
-  {
-   "date": "2026-12-23T20:43:25Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve no Duty Free com adesão até 65%. STHAA vai avançar com queixa na ACT",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/greve-no-duty-free-com-adesao-ate-65-sthaa-vai-avancar-com-queixa-na-act"
-  },
-  {
-   "date": "2026-12-23T20:28:35Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Endesa alvo de ciberataque. Dados pessoais não foram acedidos, diz empresa",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/endesa-alvo-de-ciberataque-dados-pessoais-nao-foram-acedidos-diz-empresa"
-  },
-  {
    "date": "2026-12-23T19:30:06Z",
    "source": "Público",
    "kind": "press",
@@ -193,22 +225,6 @@
    "url": "https://www.publico.pt/2026/12/23/economia/noticia/servicos-minimos-greve-easyjet-definidos-governo-2199320"
   },
   {
-   "date": "2026-12-23T13:07:02Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Preço da habitação continua a aumentar em Portugal, mas mais devagar",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/preco-habitacao-continua-aumentar-portugal-devagar-2199291"
-  },
-  {
-   "date": "2026-12-23T12:59:33Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mais receitas que o esperado garantem excedente de 2,1% até Setembro",
-   "url": "https://www.publico.pt/2026/12/23/economia/noticia/receitas-esperado-garantem-excedente-21-ate-setembro-2199295"
-  },
-  {
    "date": "2026-12-23T11:44:12Z",
    "source": "ECO",
    "kind": "press",
@@ -225,20 +241,68 @@
    "url": "https://eco.sapo.pt/opiniao/o-bom-o-mau-e-o-vilao-de-clint-eastwood-das-suas-poupancas/"
   },
   {
-   "date": "2026-12-23T11:25:06Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Estado com excedente de 2,1% nos primeiros nove meses do ano",
-   "url": "https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-23T08:11:30Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "A incoerência governativa da política económica",
-   "url": "https://eco.sapo.pt/especiais/a-incoerencia-governativa-das-estrategias-turistica-e-aeroportuarias-a-dita-goleada-economica/"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -255,6 +319,38 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -385,18 +481,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
