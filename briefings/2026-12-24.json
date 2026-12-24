@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T12:07:21+00:00",
+ "lead": {
+  "pt": {
+   "head": "Orçamento promulgado, com três normas a caminho do Constitucional",
+   "dek": "O Orçamento de 2027 entra em vigor a 1 de Janeiro. O IVA zero nos alimentos, que o Governo recusa aplicar, fica à espera do Tribunal, numa altura em que os frescos sobem 4,4%."
+  },
+  "en": {
+   "head": "Budget signed into law, with three provisions sent for court review",
+   "dek": "The 2027 budget takes effect on 1 January. Zero VAT on food, which the Government declines to apply, awaits the Constitutional Court while unprocessed food prices rise 4.4%."
+  },
+  "series": [
+   "cpi_food_unprocessed"
+  ]
+ },
+ "topics": [
+  {
+   "id": "orcamento-2027-promulgado",
+   "title": {
+    "pt": "Presidente promulga o Orçamento e envia o IVA zero ao Constitucional",
+    "en": "President signs the budget and sends zero VAT to the Constitutional Court"
+   },
+   "body": {
+    "pt": "O Presidente da República promulgou a 23 de Dezembro o Orçamento do Estado para 2027 e vai pedir ao Tribunal Constitucional a fiscalização sucessiva de três normas: o IVA de 0% num cabaz de alimentos, as mais-valias na venda de habitação e a transmissão de touradas na RTP. O pedido não suspende as normas.\n\nO IVA zero vigoraria de 1 de Janeiro a 31 de Março, mas depende de uma lista que o Governo recusa definir, por considerar a norma uma recomendação. Os preços dos alimentos não transformados subiram 4,4% em Novembro em termos homólogos, após 3,7% em Outubro. O Tribunal não tem prazo máximo para decidir, e o acórdão pode chegar depois de Março.",
+    "en": "On 23 December the President signed the 2027 State Budget into law and said he would ask the Constitutional Court to review three provisions: 0% VAT on a basket of foods, capital gains on home sales, and the broadcasting of bullfights by the public broadcaster RTP. The request does not suspend them.\n\nZero VAT would run from 1 January to 31 March, but it depends on a list the Government declines to draw up, as it regards the provision as a recommendation. Unprocessed food prices rose 4.4% in the year to November, after 3.7% in October. The Court has no maximum deadline, and its ruling could come after March."
+   },
+   "series": [
+    "cpi_food_unprocessed"
+   ],
+   "sources": [
+    {
+     "publisher": "Presidência da República",
+     "title": "Presidente da República promulga Lei do Orçamento do Estado para 2027 e requer a fiscalização sucessiva de normas ao Tribunal Constitucional",
+     "url": "https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/"
+    },
+    {
+     "publisher": "CNN Portugal",
+     "title": "Seguro promulga Orçamento, mas vai enviar normas para o Constitucional. Decisão pode chegar depois do prazo para o IVA zero",
+     "url": "https://cnnportugal.iol.pt/oe2027/orcamento-do-estado/seguro-promulga-orcamento-mas-vai-enviar-normas-para-o-constitucional-decisao-pode-chegar-depois-do-prazo-para-o-iva-zero/20261223/6b2bd90a0cf2c0fc744bacd8"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Seguro promulga Orçamento, mas vai enviar IVA zero, mais-valias e touradas para o Constitucional",
+     "url": "https://eco.sapo.pt/2026/12/23/seguro-promulga-orcamento-para-2027-mas-leva-normas-ao-constitucional/"
+    }
+   ]
+  },
+  {
+   "id": "pre-avisos-de-greve",
+   "title": {
+    "pt": "Pré-avisos de greve sobem para 918 até Outubro",
+    "en": "Strike notices rise to 918 by October"
+   },
+   "body": {
+    "pt": "Entre Janeiro e Outubro foram entregues 918 pré-avisos de greve, contra 660 no mesmo período de 2025, segundo a DGERT, o serviço do Estado para as relações de trabalho. Em doze meses, o painel soma 1097. As negociações salariais de final de ano estão na origem da maioria, escreve o Público. O salário médio real cresceu 1,5% em Setembro, em termos homólogos, após 2,0% em Agosto.\n\nHá perto de 20 greves convocadas até ao início de 2027. A da assistência em terra à Ryanair decorre a 27 e 28 de Dezembro e a dos tripulantes da easyJet de 30 de Dezembro a 3 de Janeiro. O Governo fixou serviços mínimos de 204 voos para as duas.",
+    "en": "Between January and October 918 strike notices were filed, against 660 in the same period of 2025, according to DGERT, the state labour relations service. Over twelve months the dashboard counts 1,097. Year-end pay talks lie behind most of them, Público reports. Real average earnings grew 1.5% in the year to September, after 2.0% in August.\n\nClose to 20 strikes are called up to early 2027. Ryanair's ground handling staff stop on 27 and 28 December, and easyJet cabin crew from 30 December to 3 January. The Government has set minimum services of 204 flights for the two."
+   },
+   "series": [
+    "strike_notices",
+    "strikes_12m",
+    "real_earnings"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Pré-avisos de greve sobem 40% até Outubro",
+     "url": "https://www.publico.pt/2026/12/24/economia/noticia/preavisos-greve-sobem-40-ate-outubro-2199396"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Greves. Pré-avisos sobem e há perto de 20 convocadas",
+     "url": "https://observador.pt/2026/12/24/pre-avisos-de-greve-sobem-40-ate-outubro-e-ha-perto-de-20-paralisacoes-convocadas/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Ryanair e EasyJet obrigadas a fazer 204 voos na greve. Sindicato considera despacho “vergonhoso”",
+     "url": "https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso"
+    }
+   ]
+  },
+  {
+   "id": "electricidade-grossista",
+   "title": {
+    "pt": "Electricidade grossista cara no fim de um ano de consumo elevado",
+    "en": "Wholesale power is dear at the end of a year of high demand"
+   },
+   "body": {
+    "pt": "O preço grossista da electricidade em Portugal estava em 147,91 €/MWh a 24 de Dezembro, acima dos 140,97 €/MWh da véspera. A média de Janeiro a Novembro foi de 91,0 €/MWh, mais 40,0% do que um ano antes, segundo a APREN, a associação das renováveis. A ERSE, o regulador, liga a subida do gás natural no terceiro trimestre ao conflito no Médio Oriente.\n\nO consumo aumentou 2,8% até Novembro e 2026 poderá ser o ano mais alto de sempre, segundo a REN. As renováveis cobrem 62,6% no valor mais recente do painel. Em Janeiro, a tarifa regulada sobe 1,9% para cerca de 775 mil clientes.",
+    "en": "The wholesale price of electricity in Portugal stood at 147.91 €/MWh on 24 December, above the previous day's 140.97 €/MWh. The average from January to November was 91.0 €/MWh, up 40.0% on a year earlier, according to APREN, the renewables association. The regulator, ERSE, links the rise in natural gas prices in the third quarter to the conflict in the Middle East.\n\nConsumption grew 2.8% to November and 2026 may be the highest year on record, according to the grid operator REN. Renewables stand at 62.6% in the dashboard's latest reading. In January the regulated tariff rises 1.9% for about 775 thousand customers."
+   },
+   "series": [
+    "power_price",
+    "elec_renewables"
+   ],
+   "sources": [
+    {
+     "publisher": "Executive Digest",
+     "title": "Renováveis cobriram 76,9% da eletricidade em novembro, mas Portugal importou quase um quarto do que consumiu",
+     "url": "https://executivedigest.sapo.pt/renovaveis-cobriram-769-da-eletricidade-em-novembro-mas-portugal-importou-quase-um-quarto-do-que-consumiu/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "Preço grossista da eletricidade mais do que duplica no 3.º trimestre em Portugal, diz ERSE",
+     "url": "https://jornaleconomico.sapo.pt/noticias/preco-grossista-da-eletricidade-mais-do-que-duplica-no-3-o-trimestre-em-portugal-diz-erse/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "Consumo de eletricidade sobe 2,8% até novembro, diz REN",
+     "url": "https://jornaleconomico.sapo.pt/noticias/consumo-de-eletricidade-sobe-28-ate-novembro-diz-ren/"
+    },
+    {
+     "publisher": "TSF",
+     "title": "Eletricidade fica mais cara em janeiro",
+     "url": "https://www.tsf.pt/economia/artigo/eletricidade-fica-mais-cara-em-janeiro/18159301"
+    }
+   ]
+  },
+  {
+   "id": "investimento-acima-da-poupanca",
+   "title": {
+    "pt": "Investimento passa à frente da poupança do país",
+    "en": "Investment overtakes national saving"
+   },
+   "body": {
+    "pt": "Nos doze meses até Setembro, a economia portuguesa poupou 99,87 euros por cada 100 euros investidos, segundo cálculos do ECO com dados do INE. É a primeira vez desde Junho de 2023 que o investimento supera a poupança. A poupança nacional cresceu 6,5%, mas o investimento cresceu mais depressa.\n\nNo painel, a taxa de investimento foi de 21,9% do PIB no terceiro trimestre, acima dos 21,2% da área do euro. O crescimento homólogo do investimento abrandou, porém, de 7,0% para 4,5%. As próximas contas por sector institucional, relativas ao quarto trimestre, saem a 25 de Março.",
+    "en": "In the twelve months to September the Portuguese economy saved 99.87 euros for every 100 euros invested, according to calculations by ECO from Statistics Portugal (INE) data. It is the first time since June 2023 that investment has exceeded saving. National saving grew 6.5%, but investment grew faster.\n\nOn the dashboard, the investment rate was 21.9% of GDP in the third quarter, above the euro area's 21.2%. Annual growth in investment slowed, however, from 7.0% to 4.5%. The next accounts by institutional sector, for the fourth quarter, are due on 25 March."
+   },
+   "series": [
+    "investment_rate",
+    "investment_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Investimento ultrapassa poupança da economia",
+     "url": "https://eco.sapo.pt/2026/12/23/investimento-ultrapassa-poupanca-da-economia-pela-primeira-vez-em-mais-de-tres-anos/"
+    },
+    {
+     "publisher": "INE",
+     "title": "Portal do INE: calendário de destaques das contas nacionais",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUEStipo=pe&DESTAQUEStema=55557&selTab=tab0"
+    }
+   ]
+  }
+ ]
+}
