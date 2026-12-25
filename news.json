@@ -1,20 +1,12 @@
 {
  "items": [
   {
-   "date": "2026-12-25T15:00:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-25T17:51:37Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Revista do Ano 2026",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/revista-do-ano-2026"
-  },
-  {
-   "date": "2026-12-25T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Revista do Ano 2026. Veja as escolhas do Negócios",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/revista-do-ano-2026-veja-as-escolhas-do-negocios"
+   "title": "Suíça quer proibir importação de foie gras",
+   "url": "https://eco.sapo.pt/2026/12/25/suica-quer-proibir-importacao-de-foie-gras-franca-arrisca-perder-8-das-exportacoes-do-aperitivo-de-luxo/"
   },
   {
    "date": "2026-12-25T14:00:19Z",
@@ -31,14 +23,6 @@
    "lang": "pt",
    "title": "33 restaurantes e hotéis para a Passagem de Ano",
    "url": "https://observador.pt/2026/12/25/reveillon-33-experiencias-em-restaurantes-e-hoteis-para-receber-o-novo-ano/"
-  },
-  {
-   "date": "2026-12-25T13:18:19Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Luxo europeu regista pior ano bolsista da sua história",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/luxo-europeu-regista-pior-ano-bolsista-da-sua-historia"
   },
   {
    "date": "2026-12-25T13:15:38Z",
@@ -65,36 +49,12 @@
    "url": "https://eco.sapo.pt/2026/12/25/combustiveis-vao-subir-na-proxima-semana/"
   },
   {
-   "date": "2026-12-25T12:27:51Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Anarec: Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/anarec-gasoleo-deve-subir-2-centimos-e-gasolina-1-5-centimos-na-proxima-semana"
-  },
-  {
    "date": "2026-12-25T12:19:08Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
    "url": "https://www.publico.pt/2026/12/25/economia/noticia/gasoleo-subir-2-centimos-gasolina-15-centimos-proxima-semana-2199441"
-  },
-  {
-   "date": "2026-12-25T11:31:22Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
-   "url": "https://www.jornaldenegocios.pt/economia/defesa/detalhe/governo-do-japao-da-luz-verde-a-orcamento-com-gastos-recorde-em-defesa"
-  },
-  {
-   "date": "2026-12-25T11:21:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Papa Leão XIV reza pela \"paz no Natal\"",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/papa-leao-xiv-reza-pela-paz-no-natal"
   },
   {
    "date": "2026-12-25T11:16:25Z",
@@ -127,14 +87,6 @@
    "lang": "pt",
    "title": "8h. Greve dos trabalhadores da higiene urbana de Lisboa",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2618/"
-  },
-  {
-   "date": "2026-12-25T00:11:58Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quatro insultos, duas galinhas e nossa preguiça intelectuaL",
-   "url": "https://observador.pt/opiniao/quatro-insultos-duas-galinhas-e-a-nossa-preguica-intelectual/"
   },
   {
    "date": "2026-12-24T17:26:00Z",
@@ -193,14 +145,6 @@
    "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
   },
   {
-   "date": "2026-12-24T12:16:53Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Restaurantes e hotéis mais pessimistas com Natal e réveillon",
-   "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/"
-  },
-  {
    "date": "2026-12-23T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -223,22 +167,6 @@
    "lang": "pt",
    "title": "Acontecimentos de 2026",
    "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fatura das guerras passa os €32 biliões",
-   "url": "https://expresso.pt/economia/2026-12-23-fatura-das-guerras-passa-os-32-bilioes-2d5220be"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Economia global sob o risco de tempestade perfeita",
-   "url": "https://expresso.pt/economia/2026-12-23-economia-global-sob-o-risco-de-tempestade-perfeita-d6c5258a"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -390,13 +318,19 @@
    "source": "INE",
    "lang": "pt",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
   },
   {
    "source": "INE",
    "lang": "en",
    "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
   }
  ]
 }
