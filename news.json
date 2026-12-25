@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-12-25T23:02:19Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PAN diz que Montenegro ficou aquém em \"mostrar caminho\" para o país (C/ÁUDIO)",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho-para-o-pais-c-audio"
+  },
+  {
+   "date": "2026-12-25T22:39:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Livre critica \"mensagem muito curtinha\" do PM com pouco sobre educação e saúde",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-critica-mensagem-muito-curtinha-do-pm-com-pouco-sobre-educacao-e-saude"
+  },
+  {
+   "date": "2026-12-25T22:34:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/be-acusa-montenegro-de-fazer-discurso-pequenino-face-a-um-pais-grande"
+  },
+  {
+   "date": "2026-12-25T22:31:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses-c-audio"
+  },
+  {
+   "date": "2026-12-25T22:28:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PS acusa PM de fazer discurso de autoajuda \"deslocado da vida dos portugueses\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ps-acusa-pm-de-fazer-discurso-de-autoajuda-deslocado-da-vida-dos-portugueses"
+  },
+  {
+   "date": "2026-12-25T22:26:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CDS-PP destaca mensagem de Natal \"cautelosa, humilde e responsável\" de Montenegro",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/cds-pp-destaca-mensagem-de-natal-cautelosa-humilde-e-responsavel-de-montenegro"
+  },
+  {
+   "date": "2026-12-25T22:04:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Da conta da luz ao carrinho de compras, 2027 traz aumentos",
+   "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/"
+  },
+  {
+   "date": "2026-12-25T19:19:33Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A designer brasileira que encontrou na imigração a matéria-prima para criar joias",
+   "url": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/designer-brasileira-encontrou-imigracao-materiaprima-criar-joias-2199461"
+  },
+  {
+   "date": "2026-12-25T19:19:13Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Restrições aos chips. China alerta para caos económico",
+   "url": "https://observador.pt/2026/12/25/china-alerta-para-caos-nas-cadeias-de-abastecimento-mundiais-caso-os-eua-restrinjam-acesso-a-chips-de-ia/"
+  },
+  {
    "date": "2026-12-25T17:51:37Z",
    "source": "ECO",
    "kind": "press",
@@ -81,14 +153,6 @@
    "url": "https://eco.sapo.pt/2026/12/25/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores/"
   },
   {
-   "date": "2026-12-25T08:14:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "8h. Greve dos trabalhadores da higiene urbana de Lisboa",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-8h-2618/"
-  },
-  {
    "date": "2026-12-24T17:26:00Z",
    "source": "Público",
    "kind": "press",
@@ -129,28 +193,12 @@
    "url": "https://www.publico.pt/2026/12/24/azul/noticia/trocar-abelharuco-trepadeira-natureza-novas-notas-euro-2199305"
   },
   {
-   "date": "2026-12-24T13:39:48Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "É melhor poupar no Brasil ou em Portugal? Especialistas recomendam diversificação",
-   "url": "https://www.publico.pt/2026/12/24/publico-brasil/noticia/melhor-poupar-brasil-portugal-especialistas-recomendam-diversificacao-2199377"
-  },
-  {
    "date": "2026-12-24T12:34:29Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Grupo MCaetano compra 20% da dona do “Jornal de Notícias”, “O Jogo” e TSF",
    "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consumo elétrico rumo à maior subida em duas décadas",
-   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
   },
   {
    "date": "2026-12-23T22:57:00Z",
@@ -169,6 +217,78 @@
    "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
   },
   {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consumo elétrico rumo à maior subida em duas décadas",
+   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -183,6 +303,38 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -313,24 +465,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
