@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T12:06:25+00:00",
+ "lead": {
+  "pt": {
+   "head": "Prestação da casa chega ao fim do ano a subir com os juros",
+   "dek": "A prestação média foi de 432 euros em Novembro, mais 38 euros do que um ano antes, segundo o INE. A Euribor a 12 meses mantém-se acima de 3% e o BCE voltou a subir as taxas em Dezembro."
+  },
+  "en": {
+   "head": "Mortgage payments end the year rising with interest rates",
+   "dek": "The average payment was 432 euros in November, 38 euros more than a year earlier, according to INE. The 12-month Euribor is above 3% and the ECB raised rates again in December."
+  },
+  "series": [
+   "euribor_12m"
+  ]
+ },
+ "topics": [
+  {
+   "id": "euribor-mortgage-payments",
+   "title": {
+    "pt": "Euribor mais alta pesa na prestação da casa",
+    "en": "Higher Euribor weighs on mortgage payments"
+   },
+   "body": {
+    "pt": "A Euribor a 12 meses estava em 3,369% a 24 de Dezembro. A média de Novembro foi de 3,31%, mais 1,10 p.p. do que um ano antes. O BCE subiu as taxas directoras em 25 pontos base na reunião de 17 de Dezembro, e a taxa de depósito passou para 2,75% no dia 23.\n\nSegundo o INE, a taxa de juro implícita no conjunto dos créditos à habitação subiu para 3,278% em Novembro. A prestação média foi de 432 euros, mais 38 euros do que um ano antes, e os juros representaram 51,4% desse valor. O BCE prevê uma inflação de 3,1% em 2027 e de 2,3% em 2028. O Banco de Portugal publica a 6 de Janeiro novos dados sobre as taxas de juro e o crédito à habitação.",
+    "en": "The 12-month Euribor stood at 3.369% on 24 December. Its November average was 3.31%, up 1.10 pp on a year earlier. The ECB raised its key rates by 25 basis points at its meeting of 17 December, and the deposit rate moved to 2.75% on the 23rd.\n\nAccording to INE, the implicit interest rate on all housing loans rose to 3.278% in November. The average payment was 432 euros, 38 euros more than a year earlier, and interest made up 51.4% of it. The ECB projects inflation of 3.1% in 2027 and 2.3% in 2028. Banco de Portugal publishes new data on interest rates and housing loans on 6 January."
+   },
+   "series": [
+    "euribor_12m"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "BCE",
+     "title": "Decisões de política monetária, 17 de Dezembro de 2026",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pt.html"
+    },
+    {
+     "publisher": "euribor.com.es",
+     "title": "Euríbor 24 de diciembre de 2026",
+     "url": "https://www.euribor.com.es/dia/2026-12-24/"
+    }
+   ]
+  },
+  {
+   "id": "fuel-prices-iran",
+   "title": {
+    "pt": "Combustíveis voltam a subir na segunda-feira",
+    "en": "Fuel prices set to rise again on Monday"
+   },
+   "body": {
+    "pt": "O gasóleo deve subir 2 cêntimos por litro na segunda-feira e a gasolina 1,5 cêntimos, segundo a associação de revendedores Anarec, citada pela TSF. O gasóleo simples passaria para uma média de 1,926 euros por litro. A 21 de Dezembro custava 1,906 euros, depois de 1,923 euros na semana anterior.\n\nA Guarda Revolucionária do Irão ameaçou hoje paralisar a produção de petróleo e gás do Médio Oriente se o país voltar a ser atacado, noticia o Jornal de Negócios. A navegação no estreito de Ormuz continua sujeita a restrições. Em Portugal, os preços da energia subiram 14,3% em Novembro face a um ano antes, menos do que os 17,4% de Outubro. O INE divulga a 30 de Dezembro a estimativa rápida da inflação deste mês.",
+    "en": "Diesel is expected to rise by 2 cents a litre on Monday and petrol by 1.5 cents, according to the fuel retailers' association Anarec, quoted by TSF. Standard diesel would reach an average of 1.926 euros a litre. It cost 1.906 euros on 21 December, after 1.923 euros a week earlier.\n\nIran's Revolutionary Guard threatened today to halt oil and gas production across the Middle East if the country is attacked again, Jornal de Negócios reports. Shipping through the Strait of Hormuz remains restricted. In Portugal, energy prices rose 14.3% in November on a year earlier, less than October's 17.4%. INE releases its flash estimate of December inflation on 30 December."
+   },
+   "series": [
+    "diesel",
+    "cpi_energy"
+   ],
+   "sources": [
+    {
+     "publisher": "TSF",
+     "title": "Preço dos combustíveis volta a subir na próxima semana",
+     "url": "https://www.tsf.pt/economia/artigo/presente-envenenado-preco-dos-combustiveis-volta-a-subir/18162511"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Irão ameaça paralisar produção regional de petróleo e gás se for novamente atacado",
+     "url": "https://www.jornaldenegocios.pt/mercados/detalhe/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-se-for-novamente-atacado"
+    }
+   ]
+  },
+  {
+   "id": "restaurants-hotels-festive-season",
+   "title": {
+    "pt": "Restaurantes e hotéis esperam uma quadra mais fraca",
+    "en": "Restaurants and hotels expect a weaker festive season"
+   },
+   "body": {
+    "pt": "Entre os empresários da restauração inquiridos pela associação AHRESP, 45% esperavam menos procura no Natal, contra 29% no ano passado. Para a passagem de ano, a proporção é de 33%. No alojamento, 57% previam uma ocupação de até 50% no Natal, e 48% contam com receitas iguais às de 2025 no fim do ano.\n\nOs dados oficiais disponíveis são anteriores à quadra e mostram crescimento. As dormidas turísticas aumentaram 3,3% em Outubro face a um ano antes, e as de não residentes 1,3%. As compras com cartão subiram 7,1% em Novembro. A confiança dos consumidores estava em −25,1 pontos nesse mês, acima dos −26,9 de Outubro. O INE publica a 30 de Dezembro a estimativa rápida do turismo em Novembro.",
+    "en": "Among restaurant owners surveyed by the trade association AHRESP, 45% expected lower demand at Christmas, against 29% last year. For New Year's Eve the share is 33%. In accommodation, 57% foresaw occupancy of up to 50% at Christmas, and 48% expect the same revenue as in 2025 at New Year.\n\nThe official data available predate the season and show growth. Tourist overnight stays rose 3.3% in October on a year earlier, and those of non-residents 1.3%. Card payments were up 7.1% in November. Consumer confidence stood at −25.1 points that month, above October's −26.9. INE publishes its flash estimate of November tourism on 30 December."
+   },
+   "series": [
+    "tourism_stays",
+    "tourism_nonres",
+    "card_purchases",
+    "consumer_conf"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Restaurantes e hotéis mais pessimistas com Natal e réveillon",
+     "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/"
+    },
+    {
+     "publisher": "Pressnet",
+     "title": "Restauração e alojamento antecipam um Natal e uma passagem de ano mais fracos do que em 2025",
+     "url": "https://pressnet.pt/2026/12/24/restauracao-e-alojamento-antecipam-um-natal-e-uma-passagem-de-ano-mais-fracos-do-que-em-2025/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "Proveitos totais do turismo subiram 9,3%, para 752 milhões em outubro",
+     "url": "https://jornaleconomico.sapo.pt/noticias/proveitos-totais-do-turismo-subiram-93-para-752-milhoes-em-outubro/"
+    }
+   ]
+  }
+ ]
+}
