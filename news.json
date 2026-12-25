@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "date": "2026-12-25T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Revista do Ano 2026",
+   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/revista-do-ano-2026"
+  },
+  {
+   "date": "2026-12-25T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Revista do Ano 2026. Veja as escolhas do Negócios",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/revista-do-ano-2026-veja-as-escolhas-do-negocios"
+  },
+  {
+   "date": "2026-12-25T14:00:19Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "'Boom' da IA segura economia mundial a várias velocidades",
+   "url": "https://eco.sapo.pt/especiais/boom-da-ia-segura-economia-mundial-a-varias-velocidades-em-2027/"
+  },
+  {
+   "date": "2026-12-25T13:24:55Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "33 restaurantes e hotéis para a Passagem de Ano",
+   "url": "https://observador.pt/2026/12/25/reveillon-33-experiencias-em-restaurantes-e-hoteis-para-receber-o-novo-ano/"
+  },
+  {
+   "date": "2026-12-25T13:18:19Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Luxo europeu regista pior ano bolsista da sua história",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/luxo-europeu-regista-pior-ano-bolsista-da-sua-historia"
+  },
+  {
+   "date": "2026-12-25T13:15:38Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. Gasóleo sobe 2 cêntimos e gasolina 1,5 cêntimos",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2545/"
+  },
+  {
+   "date": "2026-12-25T12:49:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos",
+   "url": "https://observador.pt/2026/12/25/gasoleo-deve-subir-dois-centimos-e-gasolina-15-centimos-na-proxima-semana/"
+  },
+  {
+   "date": "2026-12-25T12:39:54Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "⛽Combustíveis vão subir na próxima semana",
+   "url": "https://eco.sapo.pt/2026/12/25/combustiveis-vao-subir-na-proxima-semana/"
+  },
+  {
+   "date": "2026-12-25T12:27:51Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Anarec: Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/anarec-gasoleo-deve-subir-2-centimos-e-gasolina-1-5-centimos-na-proxima-semana"
+  },
+  {
+   "date": "2026-12-25T12:19:08Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
+   "url": "https://www.publico.pt/2026/12/25/economia/noticia/gasoleo-subir-2-centimos-gasolina-15-centimos-proxima-semana-2199441"
+  },
+  {
    "date": "2026-12-25T11:31:22Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -17,20 +97,12 @@
    "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/papa-leao-xiv-reza-pela-paz-no-natal"
   },
   {
-   "date": "2026-12-25T11:01:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-25T11:16:25Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/escalada-do-preco-petroleo-e-a-venda-na-namibia-galp-energia-e-a-acao-nacional-do-ano"
-  },
-  {
-   "date": "2026-12-25T10:53:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greves afetam recolha de lixo em Lisboa a partir desta sexta-feira",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/greves-afetam-recolha-de-lixo-em-lisboa-a-partir-de-hoje"
+   "title": "11h. Operação Natal. Aumenta para 9 mortos nas estradas",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-11h-1368/"
   },
   {
    "date": "2026-12-25T10:39:43Z",
@@ -39,22 +111,6 @@
    "lang": "pt",
    "title": "Irão ameaça paralisar produção regional de petróleo e gás",
    "url": "https://eco.sapo.pt/2026/12/25/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-em-caso-de-ataque/"
-  },
-  {
-   "date": "2026-12-25T10:32:53Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Irão ameaça paralisar produção regional de petróleo e gás se for novamente atacado",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-se-for-novamente-atacado"
-  },
-  {
-   "date": "2026-12-25T10:28:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trabalhadores do handling da Ryanair começam hoje greve até final do ano",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/trabalhadores-do-handling-da-ryanair-comecam-hoje-greve-ate-final-do-ano"
   },
   {
    "date": "2026-12-25T09:53:03Z",
@@ -79,22 +135,6 @@
    "lang": "pt",
    "title": "Quatro insultos, duas galinhas e nossa preguiça intelectuaL",
    "url": "https://observador.pt/opiniao/quatro-insultos-duas-galinhas-e-a-nossa-preguica-intelectual/"
-  },
-  {
-   "date": "2026-12-25T00:03:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Reter o Talento para Salvar as Pensões.",
-   "url": "https://observador.pt/opiniao/reter-o-talento-para-salvar-as-pensoes/"
-  },
-  {
-   "date": "2026-12-24T19:58:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolívia. Um morto e 26 resgatados após 44 horas numa mina",
-   "url": "https://observador.pt/2026/12/24/um-mineiro-morto-e-26-resgatados-apos-44-horas-presos-numa-mina-de-ouro-inundada-na-bolivia/"
   },
   {
    "date": "2026-12-24T17:26:00Z",
@@ -161,28 +201,12 @@
    "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/"
   },
   {
-   "date": "2026-12-24T11:18:29Z",
-   "source": "Público",
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Canais digitais da Caixa regressam, alertas para fraudes continuam",
-   "url": "https://www.publico.pt/2026/12/24/economia/noticia/canais-digitais-caixa-regressam-alertas-fraudes-continuam-2199401"
-  },
-  {
-   "date": "2026-12-24T07:11:22Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 24 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/24/o-dia-em-direto-nos-mercados-e-na-economia-24-de-dezembro-3/"
-  },
-  {
-   "date": "2026-12-24T06:57:18Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Para onde vão os preços das casas em 2027 com vendas a cair",
-   "url": "https://eco.sapo.pt/2026/12/24/o-que-esperar-do-preco-das-casas-em-2027-apos-um-ano-de-menos-vendas/"
+   "title": "Consumo elétrico rumo à maior subida em duas décadas",
+   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
   },
   {
    "date": "2026-12-23T22:57:00Z",
@@ -205,14 +229,6 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Consumo elétrico rumo à maior subida em duas décadas",
-   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
    "title": "Fatura das guerras passa os €32 biliões",
    "url": "https://expresso.pt/economia/2026-12-23-fatura-das-guerras-passa-os-32-bilioes-2d5220be"
   },
@@ -223,70 +239,6 @@
    "lang": "pt",
    "title": "Economia global sob o risco de tempestade perfeita",
    "url": "https://expresso.pt/economia/2026-12-23-economia-global-sob-o-risco-de-tempestade-perfeita-d6c5258a"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -303,38 +255,6 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -465,5 +385,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  }
+ ]
 }
