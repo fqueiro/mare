@@ -707,7 +707,9 @@
   "changed_at": "2026-12-18T12:25:00Z",
   "last_period": "2025",
   "due": "2027-04-30",
-  "state": "ok"
+  "state": "error",
+  "message": "not fetched: the run's 20-minute fetch budget was spent",
+  "since": "2026-12-25T12:26:50Z"
  },
  "labour_slack": {
   "changed_at": "2026-12-11T00:08:13Z",
@@ -1055,9 +1057,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-24T12:13:11Z",
-  "last_period": "2026-12-24",
-  "due": "2027-01-01",
+  "changed_at": "2026-12-25T12:12:10Z",
+  "last_period": "2026-12-25",
+  "due": "2027-01-02",
   "state": "ok"
  },
  "sns_arrears": {
