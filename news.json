@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "date": "2026-12-26T15:39:35Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A IA já se sente no emprego, mudanças podem acelerar em 2027",
+   "url": "https://www.publico.pt/2026/12/26/economia/noticia/ia-ja-sente-emprego-mudancas-podem-acelerar-2027-2199298"
+  },
+  {
+   "date": "2026-12-26T15:13:11Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "15h. Kiev. Milhares de residências sem aquecimento",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2556/"
+  },
+  {
+   "date": "2026-12-26T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ascensão e queda de uma estrela. Nvidia tem pior ano desde crise das dotcom",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ascensao-e-queda-de-uma-estrela-nvidia-tem-pior-ano-desde-crise-das-dotcom"
+  },
+  {
+   "date": "2026-12-26T14:39:11Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sindicato acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/sindicato-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos"
+  },
+  {
+   "date": "2026-12-26T14:17:50Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ryanair. Sitava denuncia ilegalidades nos serviços mínimos",
+   "url": "https://observador.pt/2026/12/26/sitava-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos/"
+  },
+  {
+   "date": "2026-12-26T13:14:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "13h. GNR apela à consciencialização dos condutores",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2546/"
+  },
+  {
+   "date": "2026-12-26T12:02:09Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "12h. 2027 começa com nova subida geral dos preços",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2537/"
+  },
+  {
    "date": "2026-12-26T12:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -49,22 +105,6 @@
    "url": "https://www.jornaldenegocios.pt/empresas/detalhe/imobiliarias-atentas-a-ciberataques-mas-pedem-apoios-do-governo"
   },
   {
-   "date": "2026-12-26T10:21:44Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ventura acusa primeiro-ministro de discurso \"absolutamente vazio\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio"
-  },
-  {
-   "date": "2026-12-26T10:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
-  },
-  {
    "date": "2026-12-26T09:31:58Z",
    "source": "ECO",
    "kind": "press",
@@ -95,30 +135,6 @@
    "lang": "pt",
    "title": "Depósitos com juros de 3% e 4% só para novos clientes e subscrições online",
    "url": "https://www.publico.pt/2026/12/26/economia/noticia/depositos-juros-3-4-so-novos-clientes-subscricoes-online-2199282"
-  },
-  {
-   "date": "2026-12-26T00:09:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "As dificuldades da escolha colectiva",
-   "url": "https://observador.pt/opiniao/as-dificuldades-da-escolha-colectiva/"
-  },
-  {
-   "date": "2026-12-26T00:03:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Discute-se pensões, mas não o património dos reformados",
-   "url": "https://observador.pt/opiniao/portugal-discute-as-pensoes-mas-continua-a-ignorar-o-patrimonio-dos-reformados/"
-  },
-  {
-   "date": "2026-12-26T00:02:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Robotização Industrial: aumentar a produtividade",
-   "url": "https://observador.pt/opiniao/robotizacao-industrial-uma-oportunidade-de-aumentar-produtividade/"
   },
   {
    "date": "2026-12-25T19:19:33Z",
@@ -185,14 +201,6 @@
    "url": "https://www.publico.pt/2026/12/24/economia/noticia/credibom-confirma-ciberataque-prestador-externo-expos-informacao-clientes-2199408"
   },
   {
-   "date": "2026-12-24T14:49:39Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
-   "url": "https://www.publico.pt/2026/12/24/economia/noticia/fidelidade-evidencias-acesso-dados-apos-alegado-ataque-informatico-2199407"
-  },
-  {
    "date": "2026-12-24T12:34:29Z",
    "source": "Expresso",
    "kind": "press",
@@ -201,20 +209,12 @@
    "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
   },
   {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Como a IA gere uma cidade flutuante",
-   "url": "https://expresso.pt/economia/2026-12-23-como-a-ia-gere-uma-cidade-flutuante-a4d3f1f4"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Acontecimentos de 2026",
-   "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -223,14 +223,6 @@
    "lang": "pt",
    "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -253,16 +245,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-22T11:00:00Z",
@@ -301,16 +293,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+   "title": "Carta de Equipamentos e Serviços de Interesse Geral (CE-SIG): atualização do universo dos museus para o ano de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770289095&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-21T11:00:00Z",
