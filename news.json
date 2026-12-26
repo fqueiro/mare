@@ -1,12 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-26T16:25:22Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-26T19:55:11Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
+   "title": "Preço real das casas sobe 41,5% em Portugal em quatro anos",
+   "url": "https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/"
+  },
+  {
+   "date": "2026-12-26T18:13:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "18h. Caças polacos intercetaram avião russo no mar Báltico",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2223/"
+  },
+  {
+   "date": "2026-12-26T17:51:54Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lula vai regressar a Davos após 20 anos",
+   "url": "https://eco.sapo.pt/2026/12/26/lula-vai-regressar-a-davos-apos-20-anos-para-defender-o-multilateralismo/"
   },
   {
    "date": "2026-12-26T15:39:35Z",
@@ -25,84 +41,12 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2556/"
   },
   {
-   "date": "2026-12-26T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ascensão e queda de uma estrela. Nvidia tem pior ano desde crise das dotcom",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ascensao-e-queda-de-uma-estrela-nvidia-tem-pior-ano-desde-crise-das-dotcom"
-  },
-  {
-   "date": "2026-12-26T14:39:11Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sindicato acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/sindicato-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos"
-  },
-  {
    "date": "2026-12-26T14:17:50Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Ryanair. Sitava denuncia ilegalidades nos serviços mínimos",
    "url": "https://observador.pt/2026/12/26/sitava-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos/"
-  },
-  {
-   "date": "2026-12-26T13:14:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "13h. GNR apela à consciencialização dos condutores",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2546/"
-  },
-  {
-   "date": "2026-12-26T12:02:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "12h. 2027 começa com nova subida geral dos preços",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2537/"
-  },
-  {
-   "date": "2026-12-26T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CEO da Rheinmetall perde mais de quatro milhões de euros com ações da própria empresa",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/ceo-da-rheinmetall-perde-mais-de-quatro-milhoes-de-euros-com-acoes-da-propria-empresa"
-  },
-  {
-   "date": "2026-12-26T11:19:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mensagem de Natal PM. Da mentalidade Ronaldo à alma Pessoa",
-   "url": "https://observador.pt/programas/e-o-vencedor-e/mensagem-de-natal-pm-da-mentalidade-ronaldo-a-alma-pessoa/"
-  },
-  {
-   "date": "2026-12-26T11:09:35Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PCP acusa Montenegro de \"narrativa efabulada\" distante do \"país real\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pcp-acusa-montenegro-de-narrativa-efabulada-distante-do-pais-real"
-  },
-  {
-   "date": "2026-12-26T11:09:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Imobiliárias atentas a ciberataques pedem apoios do Governo",
-   "url": "https://observador.pt/2026/12/26/imobiliarias-atentas-a-ciberataques-mas-pedem-apoios-do-governo/"
-  },
-  {
-   "date": "2026-12-26T11:02:08Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rússia confirma retoma das hostilidades com ataque a Kiev após trégua",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-confirma-retoma-das-hostilidades-com-ataque-a-kiev-apos-tregua"
   },
   {
    "date": "2026-12-26T09:31:58Z",
@@ -161,28 +105,12 @@
    "url": "https://eco.sapo.pt/especiais/boom-da-ia-segura-economia-mundial-a-varias-velocidades-em-2027/"
   },
   {
-   "date": "2026-12-25T12:39:54Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "⛽Combustíveis vão subir na próxima semana",
-   "url": "https://eco.sapo.pt/2026/12/25/combustiveis-vao-subir-na-proxima-semana/"
-  },
-  {
    "date": "2026-12-25T12:19:08Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
    "url": "https://www.publico.pt/2026/12/25/economia/noticia/gasoleo-subir-2-centimos-gasolina-15-centimos-proxima-semana-2199441"
-  },
-  {
-   "date": "2026-12-25T10:39:43Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Irão ameaça paralisar produção regional de petróleo e gás",
-   "url": "https://eco.sapo.pt/2026/12/25/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-em-caso-de-ataque/"
   },
   {
    "date": "2026-12-24T17:26:00Z",
@@ -449,5 +377,12 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
