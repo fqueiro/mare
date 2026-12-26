@@ -1055,9 +1055,9 @@
   "state": "ok"
  },
  "short_term_rentals": {
-  "changed_at": "2026-12-25T12:12:10Z",
-  "last_period": "2026-12-25",
-  "due": "2027-01-02",
+  "changed_at": "2026-12-26T12:14:40Z",
+  "last_period": "2026-12-26",
+  "due": "2027-01-03",
   "state": "ok"
  },
  "sns_arrears": {

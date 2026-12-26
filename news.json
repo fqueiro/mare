@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-26T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Rheinmetall perde mais de quatro milhões de euros com ações da própria empresa",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/ceo-da-rheinmetall-perde-mais-de-quatro-milhoes-de-euros-com-acoes-da-propria-empresa"
+  },
+  {
+   "date": "2026-12-26T11:19:14Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mensagem de Natal PM. Da mentalidade Ronaldo à alma Pessoa",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/mensagem-de-natal-pm-da-mentalidade-ronaldo-a-alma-pessoa/"
+  },
+  {
+   "date": "2026-12-26T11:09:35Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PCP acusa Montenegro de \"narrativa efabulada\" distante do \"país real\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pcp-acusa-montenegro-de-narrativa-efabulada-distante-do-pais-real"
+  },
+  {
+   "date": "2026-12-26T11:09:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Imobiliárias atentas a ciberataques pedem apoios do Governo",
+   "url": "https://observador.pt/2026/12/26/imobiliarias-atentas-a-ciberataques-mas-pedem-apoios-do-governo/"
+  },
+  {
+   "date": "2026-12-26T11:02:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rússia confirma retoma das hostilidades com ataque a Kiev após trégua",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-confirma-retoma-das-hostilidades-com-ataque-a-kiev-apos-tregua"
+  },
+  {
+   "date": "2026-12-26T10:48:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Imobiliárias atentas a ciberataques mas pedem apoios do Governo",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/imobiliarias-atentas-a-ciberataques-mas-pedem-apoios-do-governo"
+  },
+  {
    "date": "2026-12-26T10:21:44Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -15,14 +63,6 @@
    "lang": "pt",
    "title": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
    "url": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
-  },
-  {
-   "date": "2026-12-26T09:41:08Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
   },
   {
    "date": "2026-12-26T09:31:58Z",
@@ -81,52 +121,12 @@
    "url": "https://observador.pt/opiniao/robotizacao-industrial-uma-oportunidade-de-aumentar-produtividade/"
   },
   {
-   "date": "2026-12-25T23:02:19Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PAN diz que Montenegro ficou aquém em \"mostrar caminho\" para o país (C/ÁUDIO)",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho-para-o-pais-c-audio"
-  },
-  {
-   "date": "2026-12-25T22:39:07Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Livre critica \"mensagem muito curtinha\" do PM com pouco sobre educação e saúde",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-critica-mensagem-muito-curtinha-do-pm-com-pouco-sobre-educacao-e-saude"
-  },
-  {
-   "date": "2026-12-25T22:34:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\"",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/be-acusa-montenegro-de-fazer-discurso-pequenino-face-a-um-pais-grande"
-  },
-  {
-   "date": "2026-12-25T22:04:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Da conta da luz ao carrinho de compras, 2027 traz aumentos",
-   "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/"
-  },
-  {
    "date": "2026-12-25T19:19:33Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "A designer brasileira que encontrou na imigração a matéria-prima para criar joias",
    "url": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/designer-brasileira-encontrou-imigracao-materiaprima-criar-joias-2199461"
-  },
-  {
-   "date": "2026-12-25T19:19:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Restrições aos chips. China alerta para caos económico",
-   "url": "https://observador.pt/2026/12/25/china-alerta-para-caos-nas-cadeias-de-abastecimento-mundiais-caso-os-eua-restrinjam-acesso-a-chips-de-ia/"
   },
   {
    "date": "2026-12-25T17:51:37Z",
@@ -215,14 +215,6 @@
    "lang": "pt",
    "title": "Acontecimentos de 2026",
    "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consumo elétrico rumo à maior subida em duas décadas",
-   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
   },
   {
    "date": "2026-12-23T11:00:00Z",
