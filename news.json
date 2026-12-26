@@ -1,12 +1,60 @@
 {
  "items": [
   {
+   "date": "2026-12-26T10:21:44Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ventura acusa primeiro-ministro de discurso \"absolutamente vazio\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio"
+  },
+  {
+   "date": "2026-12-26T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
+  },
+  {
+   "date": "2026-12-26T09:41:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
+  },
+  {
+   "date": "2026-12-26T09:31:58Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Remodelação do Governo e risco de eleições marcam 2027",
+   "url": "https://eco.sapo.pt/especiais/montenegro-entra-em-2027-sob-pressao-para-remodelar-o-governo-e-com-eleicoes-antecipadas-a-espreita/"
+  },
+  {
+   "date": "2026-12-26T09:30:04Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto na Economia – 26 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/26/o-dia-em-direto-na-economia-26-de-dezembro/"
+  },
+  {
    "date": "2026-12-26T08:35:32Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
    "url": "https://expresso.pt/economia/2026-12-26-china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores-6fab0fe1"
+  },
+  {
+   "date": "2026-12-26T08:30:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Depósitos com juros de 3% e 4% só para novos clientes e subscrições online",
+   "url": "https://www.publico.pt/2026/12/26/economia/noticia/depositos-juros-3-4-so-novos-clientes-subscricoes-online-2199282"
   },
   {
    "date": "2026-12-26T00:09:01Z",
@@ -31,6 +79,30 @@
    "lang": "pt",
    "title": "Robotização Industrial: aumentar a produtividade",
    "url": "https://observador.pt/opiniao/robotizacao-industrial-uma-oportunidade-de-aumentar-produtividade/"
+  },
+  {
+   "date": "2026-12-25T23:02:19Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PAN diz que Montenegro ficou aquém em \"mostrar caminho\" para o país (C/ÁUDIO)",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho-para-o-pais-c-audio"
+  },
+  {
+   "date": "2026-12-25T22:39:07Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Livre critica \"mensagem muito curtinha\" do PM com pouco sobre educação e saúde",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-critica-mensagem-muito-curtinha-do-pm-com-pouco-sobre-educacao-e-saude"
+  },
+  {
+   "date": "2026-12-25T22:34:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\"",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/be-acusa-montenegro-de-fazer-discurso-pequenino-face-a-um-pais-grande"
   },
   {
    "date": "2026-12-25T22:04:19Z",
@@ -97,14 +169,6 @@
    "url": "https://eco.sapo.pt/2026/12/25/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-em-caso-de-ataque/"
   },
   {
-   "date": "2026-12-25T09:53:03Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump não vai vetar lei que restringe exportações de chips",
-   "url": "https://eco.sapo.pt/2026/12/25/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores/"
-  },
-  {
    "date": "2026-12-24T17:26:00Z",
    "source": "Público",
    "kind": "press",
@@ -129,36 +193,12 @@
    "url": "https://www.publico.pt/2026/12/24/economia/noticia/fidelidade-evidencias-acesso-dados-apos-alegado-ataque-informatico-2199407"
   },
   {
-   "date": "2026-12-24T14:21:00Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
-   "url": "https://eco.sapo.pt/2026/12/24/lider-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero/"
-  },
-  {
-   "date": "2026-12-24T14:04:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“Trocar um abelharuco por uma trepadeira”: a natureza está nas novas notas do euro",
-   "url": "https://www.publico.pt/2026/12/24/azul/noticia/trocar-abelharuco-trepadeira-natureza-novas-notas-euro-2199305"
-  },
-  {
    "date": "2026-12-24T12:34:29Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
    "title": "Grupo MCaetano compra 20% da dona do “Jornal de Notícias”, “O Jogo” e TSF",
    "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
-  },
-  {
-   "date": "2026-12-23T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Consumo elétrico rumo à maior subida em duas décadas",
-   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
   },
   {
    "date": "2026-12-23T22:57:00Z",
@@ -177,6 +217,78 @@
    "url": "https://expresso.pt/semanario/economia/2026-12-23-acontecimentos-de-2026-caac2db3"
   },
   {
+   "date": "2026-12-23T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Consumo elétrico rumo à maior subida em duas décadas",
+   "url": "https://expresso.pt/economia/2026-12-23-consumo-eletrico-rumo-a-maior-subida-em-duas-decadas-108f3d38"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -191,6 +303,38 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -321,24 +465,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
