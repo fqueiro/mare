@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T12:08:53+00:00",
+ "lead": {
+  "pt": {
+   "head": "Electricidade regulada, rendas e portagens sobem em Janeiro",
+   "dek": "O ano começa com novas actualizações de preços. A inflação foi de 3,4% em Novembro e o INE divulga na quarta-feira a estimativa rápida de Dezembro."
+  },
+  "en": {
+   "head": "Regulated electricity, rents and tolls go up in January",
+   "dek": "The year opens with a new round of price updates. Inflation was 3.4% in November, and INE publishes its flash estimate for December on Wednesday."
+  },
+  "series": [
+   "cpi"
+  ]
+ },
+ "topics": [
+  {
+   "id": "precos-janeiro-2027",
+   "title": {
+    "pt": "O que sobe de preço em Janeiro",
+    "en": "What goes up in price in January"
+   },
+   "body": {
+    "pt": "A electricidade no mercado regulado sobe em média 1,9% a 1 de Janeiro, segundo a ERSE. As rendas em vigor podem ser actualizadas até 2,56% e as portagens das auto-estradas aumentam em média 3,83%, segundo o Observador. A maioria das pensões sobe 3,4%.\n\nA inflação foi de 3,4% em Novembro, com os preços da energia 14,3% acima de um ano antes. Nos novos contratos de arrendamento, a renda mediana era de 9,76 €/m² no segundo trimestre, mais 9,4% do que um ano antes. O INE publica a estimativa rápida da inflação de Dezembro no dia 30. As rendas do terceiro trimestre saem a 8 de Janeiro.",
+    "en": "Electricity in the regulated market rises by 1.9% on average on 1 January, according to the regulator, ERSE. Rents on existing leases can be updated by up to 2.56%, and motorway tolls go up by 3.83% on average, Observador reports. Most pensions rise by 3.4%.\n\nInflation was 3.4% in November, with energy prices 14.3% higher than a year earlier. On new leases, the median rent was €9.76 per square metre in the second quarter, up 9.4% on a year earlier. INE publishes its flash estimate of December inflation on 30 December. Rents for the third quarter follow on 8 January."
+   },
+   "series": [
+    "cpi",
+    "cpi_energy",
+    "rent"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Da conta da luz ao carrinho de compras, 2027 traz aumentos",
+     "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/"
+    },
+    {
+     "publisher": "24 Notícias",
+     "title": "Eletricidade no mercado regulado sobe 1,9% em 2027. Tarifas de acesso às redes descem 18,6%",
+     "url": "https://24noticias.sapo.pt/economia/artigos/eletricidade-no-mercado-regulado-sobe-1-9-em-2027-tarifas-de-acesso-as-redes-descem-18-6"
+    }
+   ]
+  },
+  {
+   "id": "depositos-certificados",
+   "title": {
+    "pt": "Depósitos rendem 2%, abaixo dos certificados de aforro",
+    "en": "Deposits pay 2%, less than savings certificates"
+   },
+   "body": {
+    "pt": "O Público noticia hoje que os depósitos com juros de 3% e 4% estão reservados a novos clientes e a subscrições online. A taxa média dos novos depósitos a prazo de particulares chegou a 2% em Outubro, segundo dados do Banco de Portugal citados pelo ECO. A média da área do euro era de 2,53%.\n\nOs certificados de aforro pagam 2,5% brutos nas novas subscrições, o máximo da série actual. O montante aplicado atingiu 46,3 mil milhões de euros em Novembro. A Euribor a três meses, que serve de base à taxa dos certificados, foi de 2,79% nesse mês. O BCE subiu a taxa de depósito para 2,75%, com efeitos a 23 de Dezembro. O Banco de Portugal publica as taxas de Novembro a 6 de Janeiro.",
+    "en": "Público reports today that deposits paying 3% and 4% are reserved for new customers and online subscriptions. The average rate on households' new time deposits reached 2% in October, according to Banco de Portugal data cited by ECO. The euro area average was 2.53%.\n\nSavings certificates pay 2.5% gross on new subscriptions, the ceiling for the current series. The amount invested in them reached €46.3 billion in November. The three-month Euribor, on which the certificates' rate is based, was 2.79% that month. The ECB raised its deposit facility rate to 2.75% with effect from 23 December. Banco de Portugal publishes interest rates for November on 6 January."
+   },
+   "series": [
+    "savings_certificates",
+    "euribor_3m"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Depósitos com juros de 3% e 4% só para novos clientes e subscrições online",
+     "url": "https://www.publico.pt/2026/12/26/economia/noticia/depositos-juros-3-4-so-novos-clientes-subscricoes-online-2199282"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Juros dos depósitos sobem para 2%, o valor mais alto em dois anos",
+     "url": "https://eco.sapo.pt/2026/12/02/juros-dos-depositos-sobem-para-2-o-valor-mais-alto-em-dois-anos/"
+    },
+    {
+     "publisher": "DECO PROteste",
+     "title": "Certificados de Aforro: taxa de juro atualizada",
+     "url": "https://www.deco.proteste.pt/investe/investimentos/certificados/certificados-aforro/certificados-aforro-taxa-juro"
+    },
+    {
+     "publisher": "European Central Bank",
+     "title": "Monetary policy decisions, 17 December 2026",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    }
+   ]
+  },
+  {
+   "id": "contas-publicas-2027",
+   "title": {
+    "pt": "Contas públicas no centro da mensagem de Natal",
+    "en": "Public finances at the centre of the Christmas message"
+   },
+   "body": {
+    "pt": "Na mensagem de Natal, o primeiro-ministro destacou as contas do Estado equilibradas, a dívida pública a baixar e a economia a crescer. Os partidos da oposição criticaram o discurso.\n\nNos quatro trimestres até ao terceiro de 2026, o excedente foi de 0,8% do PIB. A dívida desceu para 88,4% do PIB, face a 92,4% no trimestre anterior, e o PIB cresceu 2,5% em termos homólogos. Para 2027, o Banco de Portugal projecta um défice de 0,1% do PIB e um crescimento de 1,9%. O Governo estimou em Novembro que o IVA zero nos alimentos levaria o saldo a um défice de 0,2%. Essa norma do Orçamento segue para o Tribunal Constitucional, a pedido do Presidente da República.",
+    "en": "In the Christmas message, the prime minister pointed to balanced state accounts, falling public debt and a growing economy. Opposition parties criticised the speech.\n\nOver the four quarters to the third quarter of 2026, the surplus was 0.8% of GDP. Debt fell to 88.4% of GDP, from 92.4% a quarter earlier, and GDP grew by 2.5% on a year earlier. For 2027, Banco de Portugal projects a deficit of 0.1% of GDP and growth of 1.9%. The Government estimated in November that zero VAT on food would turn the balance into a deficit of 0.2%. That budget provision is going to the Constitutional Court at the President's request."
+   },
+   "series": [
+    "gg_balance",
+    "gg_debt_gdp",
+    "gdp_yoy"
+   ],
+   "sources": [
+    {
+     "publisher": "CNN Portugal",
+     "title": "Montenegro deseja feliz Natal à população e promete \"seguir em frente com confiança e com a alma portuguesa\"",
+     "url": "https://cnnportugal.iol.pt/politica/governo/montenegro-deseja-feliz-natal-a-populacao-e-promete-seguir-em-frente-com-confianca-e-com-a-alma-portuguesa/20261225/6b2d5f620cf294b9345ef1d5"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Banco de Portugal melhora previsões para o crescimento e contas do Estado",
+     "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "IVA zero nos alimentos leva excedente a défice de 0,2%",
+     "url": "https://jornaleconomico.sapo.pt/noticias/governo-avalia-impacto-do-iva-zero-em-800-milhoes-de-euros/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Do IVA zero às touradas na RTP. Quais são as normas do Orçamento que Seguro vai enviar para o Constitucional?",
+     "url": "https://eco.sapo.pt/2026/12/23/do-iva-zero-as-touradas-na-rtp-quais-sao-as-normas-do-orcamento-que-seguro-vai-enviar-para-o-constitucional/"
+    }
+   ]
+  }
+ ]
+}
