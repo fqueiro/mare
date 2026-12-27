@@ -1,12 +1,52 @@
 {
  "items": [
   {
+   "date": "2026-12-27T00:12:29Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Rendas, luz, portagens e pão. Os preços que aumentam em 2027",
+   "url": "https://eco.sapo.pt/especiais/das-rendas-a-luz-das-portagens-ao-pao-os-precos-que-vao-aumentar-em-2027/"
+  },
+  {
+   "date": "2026-12-27T00:10:43Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O preço da abundância",
+   "url": "https://eco.sapo.pt/opiniao/o-preco-da-abundancia/"
+  },
+  {
+   "date": "2026-12-27T00:10:10Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Economista que matou o Natal",
+   "url": "https://eco.sapo.pt/opiniao/o-economista-que-matou-o-natal/"
+  },
+  {
+   "date": "2026-12-26T23:15:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "23h. SITAVA prevê maior adesão de sempre na greve da Ryanair",
+   "url": "https://observador.pt/programas/noticiario/23h-sitava-preve-maior-adesao-de-sempre-na-greve-da-ryanair/"
+  },
+  {
    "date": "2026-12-26T19:55:11Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Preço real das casas sobe 41,5% em Portugal em quatro anos",
    "url": "https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/"
+  },
+  {
+   "date": "2026-12-26T19:07:40Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BMW vai ter de chamar até dois milhões de veículos à oficina devido a problema técnico",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-vai-ter-de-chamar-ate-dois-milhoes-de-veiculos-a-oficina-devido-a-problema-tecnico"
   },
   {
    "date": "2026-12-26T18:13:28Z",
@@ -17,12 +57,28 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2223/"
   },
   {
+   "date": "2026-12-26T18:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venda da TAP à Lufthansa, Estado na REN e Lego em Estarreja. Os negócios que marcaram o ano em Portugal",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/venda-da-tap-a-lufthansa-estado-na-ren-e-lego-em-estarreja-os-negocios-que-marcaram-o-ano-em-portugal"
+  },
+  {
    "date": "2026-12-26T17:51:54Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Lula vai regressar a Davos após 20 anos",
    "url": "https://eco.sapo.pt/2026/12/26/lula-vai-regressar-a-davos-apos-20-anos-para-defender-o-multilateralismo/"
+  },
+  {
+   "date": "2026-12-26T16:25:22Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
   },
   {
    "date": "2026-12-26T15:39:35Z",
@@ -33,20 +89,28 @@
    "url": "https://www.publico.pt/2026/12/26/economia/noticia/ia-ja-sente-emprego-mudancas-podem-acelerar-2027-2199298"
   },
   {
-   "date": "2026-12-26T15:13:11Z",
-   "source": "Observador",
+   "date": "2026-12-26T15:00:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "15h. Kiev. Milhares de residências sem aquecimento",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2556/"
+   "title": "Ascensão e queda de uma estrela. Nvidia tem pior ano desde crise das dotcom",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ascensao-e-queda-de-uma-estrela-nvidia-tem-pior-ano-desde-crise-das-dotcom"
   },
   {
-   "date": "2026-12-26T14:17:50Z",
-   "source": "Observador",
+   "date": "2026-12-26T14:39:11Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Ryanair. Sitava denuncia ilegalidades nos serviços mínimos",
-   "url": "https://observador.pt/2026/12/26/sitava-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos/"
+   "title": "Sindicato acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/sindicato-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos"
+  },
+  {
+   "date": "2026-12-26T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Rheinmetall perde mais de quatro milhões de euros com ações da própria empresa",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/ceo-da-rheinmetall-perde-mais-de-quatro-milhoes-de-euros-com-acoes-da-propria-empresa"
   },
   {
    "date": "2026-12-26T09:31:58Z",
@@ -55,14 +119,6 @@
    "lang": "pt",
    "title": "Remodelação do Governo e risco de eleições marcam 2027",
    "url": "https://eco.sapo.pt/especiais/montenegro-entra-em-2027-sob-pressao-para-remodelar-o-governo-e-com-eleicoes-antecipadas-a-espreita/"
-  },
-  {
-   "date": "2026-12-26T09:30:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto na Economia – 26 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/26/o-dia-em-direto-na-economia-26-de-dezembro/"
   },
   {
    "date": "2026-12-26T08:35:32Z",
@@ -87,22 +143,6 @@
    "lang": "pt",
    "title": "A designer brasileira que encontrou na imigração a matéria-prima para criar joias",
    "url": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/designer-brasileira-encontrou-imigracao-materiaprima-criar-joias-2199461"
-  },
-  {
-   "date": "2026-12-25T17:51:37Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Suíça quer proibir importação de foie gras",
-   "url": "https://eco.sapo.pt/2026/12/25/suica-quer-proibir-importacao-de-foie-gras-franca-arrisca-perder-8-das-exportacoes-do-aperitivo-de-luxo/"
-  },
-  {
-   "date": "2026-12-25T14:00:19Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "'Boom' da IA segura economia mundial a várias velocidades",
-   "url": "https://eco.sapo.pt/especiais/boom-da-ia-segura-economia-mundial-a-varias-velocidades-em-2027/"
   },
   {
    "date": "2026-12-25T12:19:08Z",
@@ -137,70 +177,6 @@
    "url": "https://expresso.pt/economia/2026-12-24-grupo-mcaetano-compra-20-da-dona-do-jornal-de-noticias-o-jogo-e-tsf-594d0d9d"
   },
   {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -215,38 +191,6 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -379,10 +323,16 @@
  ],
  "errors": [
   {
-   "source": "Jornal de Negócios",
+   "source": "INE",
    "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
   }
  ]
 }
