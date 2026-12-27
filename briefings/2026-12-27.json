@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T12:12:03+00:00",
+ "lead": {
+  "pt": {
+   "head": "Preço das casas sobe 15,2% num ano, com menos vendas",
+   "dek": "A subida abrandou no terceiro trimestre, segundo o INE, mas continua muito acima da dos salários. Dados do BIS dão a Portugal a maior subida real entre os mercados acompanhados."
+  },
+  "en": {
+   "head": "House prices rise 15.2% in a year as sales slip",
+   "dek": "The increase slowed in the third quarter, according to INE, but still far outpaces earnings. BIS data give Portugal the largest real rise among the markets it tracks."
+  },
+  "series": [
+   "hpi",
+   "dwellings_sold",
+   "hpi_vs_earnings"
+  ]
+ },
+ "topics": [
+  {
+   "id": "house-prices-real-terms",
+   "title": {
+    "pt": "Preço das casas abranda, mas lidera em termos reais",
+    "en": "House prices slow, but still lead in real terms"
+   },
+   "body": {
+    "pt": "Os preços da habitação subiram 15,2% no terceiro trimestre face a um ano antes, segundo o INE, depois de 16,5% no segundo. As casas existentes encareceram 16,5% e as novas 11,6%. Venderam-se 41 575 habitações, menos 2,1% do que um ano antes. Em relação aos salários médios, os preços subiram 9,8%.\n\nO ECO calculou ontem, com dados do Banco de Pagamentos Internacionais (BIS), que o preço real das casas em Portugal aumentou 41,5% entre o segundo trimestre de 2022 e o de 2026, a maior subida entre os mercados acompanhados. No último ano desse período, segundo o BIS, a subida real foi de 13%, contra 1,0% na área do euro. O INE publica na terça-feira a avaliação bancária de Novembro.",
+    "en": "House prices rose 15.2% in the third quarter from a year earlier, according to INE, after 16.5% in the second. Existing dwellings rose 16.5% and new ones 11.6%. Sales came to 41,575 dwellings, down 2.1% on the year. Relative to average earnings, prices rose 9.8%.\n\nECO calculated yesterday, from Bank for International Settlements (BIS) data, that real house prices in Portugal rose 41.5% between the second quarters of 2022 and 2026, the largest increase among the markets tracked. In the last year of that period, the BIS puts the real rise at 13%, against 1.0% in the euro area. INE publishes bank appraisals for November on Tuesday."
+   },
+   "series": [
+    "hpi",
+    "hpi_existing",
+    "hpi_new",
+    "dwellings_sold",
+    "hpi_vs_earnings"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Preço real das casas sobe 41,5% em Portugal em quatro anos",
+     "url": "https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/"
+    },
+    {
+     "publisher": "BIS",
+     "title": "BIS residential property price statistics, Q2 2026",
+     "url": "https://www.bis.org/publications/bis-residential-property-price-statistics-q2-2026"
+    }
+   ]
+  },
+  {
+   "id": "ryanair-handling-strike",
+   "title": {
+    "pt": "Greve no handling da Ryanair no regresso do Natal",
+    "en": "Ryanair ground staff strike as Christmas travellers return"
+   },
+   "body": {
+    "pt": "Os trabalhadores da assistência em terra da Ryanair começaram hoje uma greve total de 48 horas, convocada pelo Sitava. O sindicato diz que a empresa recusa aumentos salariais acima de 2%, abaixo da inflação de 3,2% estimada para 2026. O Governo fixou serviços mínimos para 86 voos. A Ryanair confirmou o cancelamento de alguns voos, sem indicar quantos, segundo o portal SAPO.\n\nA greve afecta um sector que ainda cresce. Em Outubro, as dormidas turísticas aumentaram 3,3% face a um ano antes e as de não residentes 1,3%. Estes hóspedes representaram 69,2% do total. A inflação foi de 3,37% em Novembro. Na quarta-feira, o INE divulga as estimativas rápidas do turismo em Novembro e da inflação em Dezembro.",
+    "en": "Ryanair's ground-handling workers began a 48-hour full strike today, called by the Sitava union. The union says the company refuses pay rises above 2%, less than the 3.2% inflation estimated for 2026. The Government set minimum services covering 86 flights. Ryanair confirmed that some flights were cancelled, without saying how many, according to the SAPO portal.\n\nThe strike affects a sector that is still growing. In October, tourist overnight stays rose 3.3% from a year earlier and those by non-residents 1.3%. These guests made up 69.2% of the total. Inflation was 3.37% in November. On Wednesday INE releases flash estimates of tourism in November and inflation in December."
+   },
+   "series": [
+    "tourism_stays",
+    "tourism_nonres",
+    "tourism_nonres_share",
+    "cpi"
+   ],
+   "sources": [
+    {
+     "publisher": "TSF",
+     "title": "Trabalhadores do handling da Ryanair iniciam dois dias de greve total",
+     "url": "https://www.tsf.pt/economia/artigo/trabalhadores-do-handling-da-ryanair-iniciam-dois-dias-de-greve-total/18163019"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Sindicato acusa Ryanair de \"conviver mal com lei\" e denuncia ilegalidades nos serviços mínimos",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/sindicato-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servicos-minimos"
+    },
+    {
+     "publisher": "SAPO",
+     "title": "Greve na Ryanair cancela voos e arruína regressos de Natal!",
+     "url": "https://sapo.pt/artigo/greve-na-ryanair-cancela-voos-e-arruina-regressos-de-natal-6b30f38c425707e5abe0b94b"
+    }
+   ]
+  },
+  {
+   "id": "bdp-2027-slowdown",
+   "title": {
+    "pt": "Banco de Portugal espera crescimento mais lento em 2027",
+    "en": "Banco de Portugal expects slower growth in 2027"
+   },
+   "body": {
+    "pt": "A economia portuguesa deverá crescer 2,4% este ano e 1,9% em 2027, segundo o Boletim Económico que o Banco de Portugal divulgou na segunda-feira. O Governo prevê 2,1% para 2027. O banco central atribui o abrandamento ao menor impulso do PRR e das medidas orçamentais, a condições financeiras mais restritivas e a uma população em idade activa que cresce menos. O investimento passaria de um aumento de 6,2% em 2026 para 1,7% em 2027.\n\nOs dados recentes já mostram menos ritmo. O PIB cresceu 2,5% no terceiro trimestre, depois de 2,6% no segundo, e o investimento 4,5%, depois de 7,0%. O indicador coincidente da actividade desceu para 1,7% em Novembro. A 4 de Janeiro, o INE publica os inquéritos de conjuntura de Dezembro.",
+    "en": "The Portuguese economy should grow 2.4% this year and 1.9% in 2027, according to the Economic Bulletin Banco de Portugal released on Monday. The Government forecasts 2.1% for 2027. The central bank attributes the slowdown to a fading boost from the EU recovery plan and budget measures, tighter financial conditions and slower growth in the working-age population. Investment growth would go from 6.2% in 2026 to 1.7% in 2027.\n\nRecent data already show a slower pace. GDP grew 2.5% in the third quarter, after 2.6% in the second, and investment 4.5%, after 7.0%. The coincident indicator of activity fell to 1.7% in November. INE publishes its December business and consumer surveys on 4 January."
+   },
+   "series": [
+    "gdp_yoy",
+    "investment_yoy",
+    "coinc_activity"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Banco de Portugal revê em alta crescimento da economia neste e no próximo ano",
+     "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Banco de Portugal melhora previsões para o crescimento e contas do Estado, mas alerta para aumento da despesa pública",
+     "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
+    }
+   ]
+  },
+  {
+   "id": "ai-and-jobs",
+   "title": {
+    "pt": "Inteligência artificial e emprego jovem em debate",
+    "en": "Artificial intelligence and young people's jobs in debate"
+   },
+   "body": {
+    "pt": "O Público escreve que a inteligência artificial já se sente no emprego em Portugal, sobretudo na contratação mais lenta de jovens e recém-licenciados, sem provas de destruição de postos de trabalho em grande escala. Num inquérito do ManpowerGroup, 18% dos empregadores portugueses que reduziram a contratação em início de carreira apontaram a automação por IA. Um estudo do BCE, citado pelo Jornal Económico, conclui que ainda não se pode atribuir à IA generativa a deterioração do emprego jovem na área do euro.\n\nSegundo o INE, 19,6% das empresas usam IA em 2026, contra 11,5% em 2025. Na área do euro são 34,3%. O desemprego jovem foi de 19,3% em Outubro e o total de 5,7%. Os dados de Novembro saem a 6 de Janeiro.",
+    "en": "Público reports that artificial intelligence is already being felt in Portuguese employment, mainly through slower hiring of young people and recent graduates, with no evidence of large-scale job losses. In a ManpowerGroup survey, 18% of Portuguese employers that cut early-career hiring pointed to AI automation. An ECB study cited by Jornal Económico concludes that weaker youth employment in the euro area cannot yet be attributed to generative AI.\n\nAccording to INE, 19.6% of firms use AI in 2026, against 11.5% in 2025. The euro area figure is 34.3%. Youth unemployment was 19.3% in October and the overall rate 5.7%. The November figures are due on 6 January."
+   },
+   "series": [
+    "ai_firms",
+    "unemployment_youth",
+    "unemployment"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "A IA já se sente no emprego, mudanças podem acelerar em 2027",
+     "url": "https://www.publico.pt/2026/12/26/economia/noticia/ia-ja-sente-emprego-mudancas-podem-acelerar-2027-2199298"
+    },
+    {
+     "publisher": "INE",
+     "title": "Utilização de Inteligência Artificial pelas empresas aumenta para 19,6%",
+     "url": "https://cse.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770294191&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "IT Insight",
+     "title": "IA leva empresas portuguesas a contratar menos jovens",
+     "url": "https://www.itinsight.pt/news/social-biz/ia-reduz-oportunidades-de-emprego-para-jovens"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "BCE alerta para deterioração do emprego jovem na zona euro apesar da descida do desemprego",
+     "url": "https://jornaleconomico.sapo.pt/noticias/bce-alerta-para-deterioracao-do-emprego-jovem-na-zona-euro-apesar-da-descida-do-desemprego/"
+    }
+   ]
+  }
+ ]
+}
