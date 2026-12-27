@@ -434,9 +434,9 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-12-26T10:21:05Z",
-  "last_period": "2026-12-25",
-  "due": "2027-01-03",
+  "changed_at": "2026-12-27T10:10:21Z",
+  "last_period": "2026-12-26",
+  "due": "2027-01-04",
   "state": "ok"
  },
  "gdp_growth": {
