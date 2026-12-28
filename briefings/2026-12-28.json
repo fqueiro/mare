@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T12:07:34+00:00",
+ "lead": {
+  "pt": {
+   "head": "Vendas a retalho caem 0,1% em Novembro",
+   "dek": "É a primeira descida homóloga desde Outubro de 2023, segundo a Trading Economics, com dados do INE. Os pagamentos com cartão cresceram 7,1% no mesmo mês."
+  },
+  "en": {
+   "head": "Retail sales fall 0.1% in November",
+   "dek": "It is the first year-on-year decline since October 2023, according to Trading Economics, citing INE data. Card payments grew 7.1% in the same month."
+  },
+  "series": [
+   "retail",
+   "card_purchases"
+  ]
+ },
+ "topics": [
+  {
+   "id": "retail-sales-november",
+   "title": {
+    "pt": "Vendas a retalho recuam pela primeira vez desde 2023",
+    "en": "Retail sales fall for the first time since 2023"
+   },
+   "body": {
+    "pt": "As vendas a retalho caíram 0,1% em Novembro face ao mesmo mês do ano anterior, nos dados do INE divulgados hoje. Segundo a Trading Economics, é a primeira descida homóloga desde Outubro de 2023 e segue-se a uma subida de 1,7% em Outubro. As vendas de bens alimentares abrandaram para 0,2% e as de bens não alimentares recuaram 0,3%.\n\nOutros indicadores do consumo são menos fracos. Os pagamentos com cartão aumentaram 7,1% em termos homólogos, em valor. O indicador coincidente do consumo privado desceu de 2,4% para 2,1%. A confiança dos consumidores melhorou em Novembro, mas continua abaixo do nível de há um ano. O INE publica os inquéritos de Dezembro a 4 de Janeiro.",
+    "en": "Retail sales fell 0.1% in November from the same month a year earlier, in INE data released today. According to Trading Economics, it is the first year-on-year decline since October 2023 and follows a rise of 1.7% in October. Growth in food sales slowed to 0.2%, while non-food sales fell 0.3%.\n\nOther consumption indicators are less weak. Card payments rose 7.1% on a year earlier, in value. The coincident indicator of private consumption eased from 2.4% to 2.1%. Consumer confidence improved in November but is still below its level of a year ago. INE publishes the December surveys on 4 January."
+   },
+   "series": [
+    "retail",
+    "card_purchases",
+    "coinc_consumption",
+    "consumer_conf"
+   ],
+   "sources": [
+    {
+     "publisher": "Trading Economics",
+     "title": "Portugal Retail Sales YoY",
+     "url": "https://tradingeconomics.com/portugal/retail-sales-annual"
+    },
+    {
+     "publisher": "Trading Economics",
+     "title": "Portugal: vendas a retalho, variação homóloga",
+     "url": "https://pt.tradingeconomics.com/portugal/retail-sales-annual"
+    }
+   ]
+  },
+  {
+   "id": "prr-end-investment",
+   "title": {
+    "pt": "PRR chega ao fim com pagamentos ainda por fazer",
+    "en": "Recovery plan ends with payments still to be made"
+   },
+   "body": {
+    "pt": "A Comissão Nacional de Acompanhamento do PRR apresenta hoje o seu último relatório, noticia o Observador. Na semana passada, a Comissão Europeia pagou a última tranche, de 4,7 mil milhões de euros, e completou a dotação de 21,9 mil milhões. Os beneficiários finais tinham recebido 74% da dotação, segundo o Jornal de Negócios, e os últimos pagamentos serão feitos a partir do início de 2027.\n\nO investimento cresceu 4,5% no terceiro trimestre, depois de 7% no segundo, e equivale a 21,9% do PIB. O Banco de Portugal prevê que a formação bruta de capital fixo abrande de 6,2% em 2026 para 1,7% em 2027, em parte pelo fim do impulso do PRR.",
+    "en": "The national commission monitoring the Recovery and Resilience Plan (PRR) presents its last report today, Observador reports. Last week the European Commission paid the final instalment, of €4.7 billion, completing the €21.9 billion allocation. Final beneficiaries had received 74% of the allocation, according to Jornal de Negócios, and the last payments will be made from early 2027.\n\nInvestment grew 4.5% in the third quarter, after 7% in the second, and is equivalent to 21.9% of GDP. Banco de Portugal expects growth in gross fixed capital formation to slow from 6.2% in 2026 to 1.7% in 2027, partly because the boost from the PRR fades."
+   },
+   "series": [
+    "investment_yoy",
+    "investment_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "5h. CNA apresenta hoje o último relatório sobre o PRR",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1596/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Portugal recebe última tranche e completa execução do PRR",
+     "url": "https://observador.pt/2026/12/22/portugal-recebe-ultima-tranche-de-4-700-milhoes-de-euros-de-euros-e-completa-execucao-do-prr/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Bruxelas já pagou décimo e último \"cheque\" do PRR a Portugal",
+     "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/bruxelas-ja-pagou-decimo-e-ultimo-cheque-do-prr-a-portugal"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Banco de Portugal revê em alta crescimento da economia neste e no próximo ano",
+     "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/"
+    }
+   ]
+  },
+  {
+   "id": "rental-law",
+   "title": {
+    "pt": "Senhorios aplicam regras do arrendamento ainda por aprovar",
+    "en": "Landlords apply rental rules not yet approved"
+   },
+   "body": {
+    "pt": "O Público noticia hoje casos de senhorios que aplicam normas da proposta do Governo para o arrendamento como se já estivessem em vigor. O diploma foi aprovado na generalidade, com a abstenção do Chega, e a discussão na especialidade está prevista para o início de Janeiro.\n\nA proposta permite o despejo após dois meses de rendas em atraso, em vez de três. Segundo a DECO PROteste, acaba também com o limite de 2% ao aumento das rendas em novos contratos. O texto ainda pode mudar.\n\nA renda mediana era de 9,76 €/m² no segundo trimestre, mais 9,4% do que um ano antes. O INE publica os dados do terceiro trimestre a 8 de Janeiro.",
+    "en": "Público reports today on landlords applying rules from the Government's rental bill as if they were already in force. Parliament has approved the bill in principle, with Chega abstaining, and detailed discussion in committee is due in early January.\n\nThe bill would allow eviction after two months of unpaid rent, instead of three. According to the consumer group DECO PROteste, it would also end the 2% limit on rent increases in new contracts. The text may still change.\n\nThe median rent was €9.76 per square metre in the second quarter, 9.4% more than a year earlier. INE publishes third-quarter data on 8 January."
+   },
+   "series": [
+    "rent"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Há senhorios a impor novas regras do arrendamento que ainda estão a ser votadas",
+     "url": "https://www.publico.pt/2026/12/28/economia/noticia/ha-senhorios-impor-novas-regras-arrendamento-estao-votadas-2199048"
+    },
+    {
+     "publisher": "Observador",
+     "title": "\"A lei das rendas não é para cair\": Pinto Luz rejeita \"despejos selvagens\"",
+     "url": "https://observador.pt/2026/12/16/a-lei-das-rendas-nao-e-para-cair-pinto-luz-rejeita-despejos-selvagens-e-defende-proposta-como-equilibrada/"
+    },
+    {
+     "publisher": "DECO PROteste",
+     "title": "Arrendamento: o que pode mudar nas rendas e nos despejos",
+     "url": "https://www.deco.proteste.pt/dinheiro/arrendamento/noticias/que-pode-mudar-com-revisao-lei-arrendamento"
+    }
+   ]
+  }
+ ]
+}
