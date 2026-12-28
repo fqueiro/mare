@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-28T01:00:27Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump recua e anuncia que não vai promulgar lei sobre exportações de semicondutores",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/trump-recua-e-anuncia-que-nao-vai-promulgar-lei-sobre-exportacoes-de-semicondutores"
-  },
-  {
-   "date": "2026-12-27T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Agora é que é?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/20261227-171500-agora-e-que-e"
-  },
-  {
-   "date": "2026-12-27T22:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo faz conta a 100 milhões com taxa sobre a Galp",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/governo-faz-conta-a-100-milhoes-com-taxa-sobre-a-galp"
-  },
-  {
-   "date": "2026-12-27T21:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Espanha vai descolar. E nós?",
-   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/espanha-vai-descolar-e-nos"
-  },
-  {
-   "date": "2026-12-27T21:03:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Montenegro assinala mil dias de governação \"sem promessas desgarradas\" ou ilusões",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/montenegro-assinala-mil-dias-de-governacao-sem-promessas-desgarradas-ou-ilusoes"
-  },
-  {
-   "date": "2026-12-27T21:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Catalã Nextil fecha acordo para ficar com 51% da têxtil portuguesa CBI por 2,8 milhões",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/catala-nextil-fecha-acordo-para-ficar-com-51-da-textil-portuguesa-cbi-por-2-8-milhoes"
-  },
-  {
    "date": "2026-12-27T19:09:44Z",
    "source": "Observador",
    "kind": "press",
@@ -73,30 +25,6 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2373/"
   },
   {
-   "date": "2026-12-27T16:44:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "El Niño causa \"imensa ansiedade\" no mundo do café",
-   "url": "https://observador.pt/2026/12/27/el-nino-esta-a-projetar-imensa-ansiedade-sobre-o-que-vai-acontecer-no-mundo-do-cafe/"
-  },
-  {
-   "date": "2026-12-27T16:39:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vodafone alvo de ataque informático no Reino Unido",
-   "url": "https://observador.pt/2026/12/27/vodafone-alvo-de-ataque-informatico-no-reino-unido-dados-de-25-mil-clientes-britanicos-terao-sido-expostos/"
-  },
-  {
-   "date": "2026-12-27T16:12:00Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "16h. Israel realiza ataques aéreos no Líbano",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2456/"
-  },
-  {
    "date": "2026-12-27T15:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -111,14 +39,6 @@
    "lang": "pt",
    "title": "Frente a frente: qual será o papel do Ártico nas disputas globais?",
    "url": "https://expresso.pt/economia/2026-12-27-frente-a-frente-qual-sera-o-papel-do-artico-nas-disputas-globais--30589e8d"
-  },
-  {
-   "date": "2026-12-27T15:51:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Linha do Minho cortada entre Carreço e Viana do Castelo",
-   "url": "https://observador.pt/2026/12/27/linha-do-minho-cortada-entre-carreco-e-viana-do-castelo-apos-veiculo-cair-na-via/"
   },
   {
    "date": "2026-12-27T15:28:49Z",
@@ -217,70 +137,6 @@
    "url": "https://www.publico.pt/2026/12/25/economia/noticia/gasoleo-subir-2-centimos-gasolina-15-centimos-proxima-semana-2199441"
   },
   {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -295,38 +151,6 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de juro no crédito à habitação subiu para 3,278%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Turnover in Distributive Trade rose by 5.0% and GVA grew by 6.3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770583368&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -457,5 +281,24 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
