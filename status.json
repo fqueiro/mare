@@ -272,9 +272,9 @@
   "state": "ok"
  },
  "ecb_dfr": {
-  "changed_at": "2026-12-17T18:29:17Z",
-  "last_period": "2026-12-17",
-  "due": "2026-12-28",
+  "changed_at": "2026-12-28T20:10:39Z",
+  "last_period": "2026-12-24",
+  "due": "2027-01-04",
   "state": "ok"
  },
  "edu_low_2534": {

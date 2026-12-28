@@ -1,36 +1,124 @@
 {
  "items": [
   {
-   "date": "2026-12-28T16:03:00Z",
+   "date": "2026-12-28T20:11:06Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Wall Street em baixa após ataque dos EUA a Cuba. Petróleo segue em queda",
+   "title": "IHRU tem cinco dias para analisar caso de idosa em risco de despejo em Lisboa",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ihru-tem-cinco-dias-para-analisar-caso-de-idosa-em-risco-de-despejo-em-lisboa"
+  },
+  {
+   "date": "2026-12-28T20:06:41Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Singapura acusa formalmente Megaspeed de desviar chips de IA",
+   "url": "https://observador.pt/2026/12/28/singapura-acusa-formalmente-megaspeed-de-desvio-de-chips-da-nvidia-para-a-china/"
+  },
+  {
+   "date": "2026-12-28T19:24:23Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataque não trouxe “perdas financeiras” directas à Caixa Geral de Depósitos",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/ciberataque-nao-trouxe-perdas-financeiras-caixa-geral-depositos-2199646"
+  },
+  {
+   "date": "2026-12-28T19:18:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump admite \"ir até ao fim\" em Cuba. Havana corta relações e Europa pede contenção",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-admite-ir-ate-ao-fim-em-cuba-havana-corta-relacoes-e-europa-pede-contencao"
+  },
+  {
+   "date": "2026-12-28T19:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A desforra das empresas de valor",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/a-desforra-das-empresas-de-valor"
+  },
+  {
+   "date": "2026-12-28T18:54:59Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PRR. Investimento de 22 mil milhões exige \"continuidade\"",
+   "url": "https://observador.pt/programas/reportagem-observador/prr-investimento-de-22-mil-milhoes-exige-continuidade/"
+  },
+  {
+   "date": "2026-12-28T18:40:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Embaixada em Cuba desaconselha deslocações não essenciais. Agências sem conhecimento de turistas portugueses",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/estados-unidos-anunciam-um-ataque-de-precisao-contra-cuba"
+  },
+  {
+   "date": "2026-12-28T18:27:22Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo fala de 12 mil casas novas no PRR, mas os números não batem certo para a CNA",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/governo-fala-12-mil-casas-novas-prr-numeros-nao-batem-certo-cna-2199597"
+  },
+  {
+   "date": "2026-12-28T18:23:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PRR: Comissão lamenta extinção antecipada e alerta para falha no acompanhamento final",
+   "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/comissao-lamenta-extincao-antecipada-e-alerta-para-falha-no-acompanhamento-final-do-prr"
+  },
+  {
+   "date": "2026-12-28T17:47:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Europa contraria queda de Wall Street com impulso da defesa e energia",
    "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/receios-com-restricoes-aos-chips-arrastam-bolsas-asiaticas-para-o-vermelho"
   },
   {
-   "date": "2026-12-28T15:45:25Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-28T16:53:43Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "ISP em 2027 não poderá superar 47,156 cêntimos por litro na gasolina e 30,568 no gasóleo",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/isp-em-2027-nao-podera-superar-47-156-centimos-por-litro-na-gasolina-e-30-568-no-gasoleo"
+   "title": "Portugal ainda não transpôs directiva sobre relato de sustentabilidade das empresas",
+   "url": "https://www.publico.pt/2026/12/28/azul/noticia/portugal-nao-transpos-directiva-relato-sustentabilidade-empresas-2199625"
   },
   {
-   "date": "2026-12-28T15:40:09Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-28T16:36:00Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Proteção de Dados alerta para óculos inteligentes da Meta por problemas de privacidade",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/protecao-de-dados-alerta-para-oculos-inteligentes-da-meta-por-problemas-de-privacidade"
+   "title": "Estudo para ligar Portalegre à autoestrada custa 1,7 milhões",
+   "url": "https://observador.pt/2026/12/28/estudo-para-ligar-portalegre-a-autoestrada-adjudicado-por-17-milhoes-de-euros-revela-o-governo/"
   },
   {
-   "date": "2026-12-28T15:31:31Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-28T16:32:11Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Ciagest paga dividendo intercalar de 8,8 cêntimos por ação a 15 de janeiro",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/dividendos/detalhe/ciagest-paga-dividendo-intercalar-de-8-8-centimos-por-acao-a-15-de-janeiro"
+   "title": "Projetos do PRR precisam de \"garantia de continuidade\"",
+   "url": "https://observador.pt/2026/12/28/prr-temos-muitas-casas-e-equipamentos-mas-nao-ha-garantia-de-continuidade-alerta-comissao-de-acompanhamento/"
+  },
+  {
+   "date": "2026-12-28T16:32:05Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Avaliadores acusam Governo de comprometer escrutínio do PRR na fase final",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/avaliadores-acusam-governo-comprometer-escrutinio-prr-fase-final-2199301"
+  },
+  {
+   "date": "2026-12-28T15:31:59Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD fecha aumentos de 2,5% com sindicatos, STEC afasta-se e quer 4%",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/cgd-fecha-aumentos-25-sindicatos-stec-afastase-quer-4-2199599"
   },
   {
    "date": "2026-12-28T15:15:44Z",
@@ -41,52 +129,12 @@
    "url": "https://observador.pt/2026/12/28/bens-exportados-para-cuba-recuam-47-para-98-me-ate-agosto-mas-importados-sobem-16/"
   },
   {
-   "date": "2026-12-28T15:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump avisa Cuba que retaliar seria \"o mais insensato\" e ameaça com ataque \"devastador\"",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-avisa-cuba-que-retaliar-seria-o-mais-insensato-e-ameaca-com-ataque-devastador"
-  },
-  {
    "date": "2026-12-28T15:14:35Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "Concursos de obras públicas caem 25% até novembro",
    "url": "https://observador.pt/2026/12/28/concursos-de-obras-publicas-promovidos-caem-25-para-7-312-me-ate-novembro/"
-  },
-  {
-   "date": "2026-12-28T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que muda em 2027: Mais salário e pensão e poucas mexidas no IRS no novo ano",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-mais-salario-e-pensao-e-poucas-mexidas-no-irs-no-novo-ano"
-  },
-  {
-   "date": "2026-12-28T14:22:10Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas encerra PRR após distribuir 567 mil milhões",
-   "url": "https://observador.pt/2026/12/28/uniao-europeia-encerra-prr-europeu-apos-distribuir-mais-de-567-mil-milhoes-de-euros/"
-  },
-  {
-   "date": "2026-12-28T14:04:47Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Transcunha. Viana do Castelo não tem de integrar motoristas",
-   "url": "https://observador.pt/2026/12/28/camara-de-viana-do-castelo-nao-tem-de-integrar-motoristas-da-transcunha-decide-tribunal/"
-  },
-  {
-   "date": "2026-12-28T13:57:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Viana do Castelo abre concurso para vigilância balnear",
-   "url": "https://observador.pt/2026/12/28/viana-do-castelo-abre-concurso-para-vigilancia-e-assistencia-balnear-em-2027/"
   },
   {
    "date": "2026-12-28T13:33:53Z",
@@ -103,14 +151,6 @@
    "lang": "pt",
    "title": "Bruxelas fecha PRR após distribuir mais de 567 mil milhões",
    "url": "https://eco.sapo.pt/2026/12/28/uniao-europeia-encerra-prr-apos-distribuir-mais-de-567-mil-milhoes/"
-  },
-  {
-   "date": "2026-12-28T13:01:36Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "RUMO, nova plataforma do IEFP para procurar emprego",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/rumo-nova-plataforma-do-iefp-para-procurar-emprego/"
   },
   {
    "date": "2026-12-28T12:21:00Z",
@@ -169,14 +209,6 @@
    "url": "https://eco.sapo.pt/especiais/estado-social-chegou-ao-limite-demasiado-pesado-para-quem-o-financia-e-insuficiente-para-quem-dele-precisa/"
   },
   {
-   "date": "2026-12-28T06:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Há senhorios a impor novas regras do arrendamento que ainda estão a ser votadas",
-   "url": "https://www.publico.pt/2026/12/28/economia/noticia/ha-senhorios-impor-novas-regras-arrendamento-estao-votadas-2199048"
-  },
-  {
    "date": "2026-12-27T15:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -191,46 +223,6 @@
    "lang": "pt",
    "title": "Frente a frente: qual será o papel do Ártico nas disputas globais?",
    "url": "https://expresso.pt/economia/2026-12-27-frente-a-frente-qual-sera-o-papel-do-artico-nas-disputas-globais--30589e8d"
-  },
-  {
-   "date": "2026-12-27T15:28:49Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governador do banco central de Israel abandona cargo ao fim de oito anos",
-   "url": "https://www.publico.pt/2026/12/27/economia/noticia/governador-banco-central-israel-abandona-cargo-fim-oito-anos-2199541"
-  },
-  {
-   "date": "2026-12-27T12:25:26Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve na Ryanair com adesão acima dos 90%",
-   "url": "https://www.publico.pt/2026/12/27/economia/noticia/greve-ryanair-adesao-acima-90-2199528"
-  },
-  {
-   "date": "2026-12-26T15:39:35Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "A IA já se sente no emprego, mudanças podem acelerar em 2027",
-   "url": "https://www.publico.pt/2026/12/26/economia/noticia/ia-ja-sente-emprego-mudancas-podem-acelerar-2027-2199298"
-  },
-  {
-   "date": "2026-12-26T08:35:32Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-   "url": "https://expresso.pt/economia/2026-12-26-china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores-6fab0fe1"
-  },
-  {
-   "date": "2026-12-26T08:30:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Depósitos com juros de 3% e 4% só para novos clientes e subscrições online",
-   "url": "https://www.publico.pt/2026/12/26/economia/noticia/depositos-juros-3-4-so-novos-clientes-subscricoes-online-2199282"
   },
   {
    "date": "2026-12-23T11:00:00Z",
