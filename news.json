@@ -1,6 +1,118 @@
 {
  "items": [
   {
+   "date": "2026-12-28T16:03:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street em baixa após ataque dos EUA a Cuba. Petróleo segue em queda",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/receios-com-restricoes-aos-chips-arrastam-bolsas-asiaticas-para-o-vermelho"
+  },
+  {
+   "date": "2026-12-28T15:45:25Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "ISP em 2027 não poderá superar 47,156 cêntimos por litro na gasolina e 30,568 no gasóleo",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/isp-em-2027-nao-podera-superar-47-156-centimos-por-litro-na-gasolina-e-30-568-no-gasoleo"
+  },
+  {
+   "date": "2026-12-28T15:40:09Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Proteção de Dados alerta para óculos inteligentes da Meta por problemas de privacidade",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/protecao-de-dados-alerta-para-oculos-inteligentes-da-meta-por-problemas-de-privacidade"
+  },
+  {
+   "date": "2026-12-28T15:31:31Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciagest paga dividendo intercalar de 8,8 cêntimos por ação a 15 de janeiro",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/dividendos/detalhe/ciagest-paga-dividendo-intercalar-de-8-8-centimos-por-acao-a-15-de-janeiro"
+  },
+  {
+   "date": "2026-12-28T15:15:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Exportações para Cuba caem 47%, mas importações sobem 16%",
+   "url": "https://observador.pt/2026/12/28/bens-exportados-para-cuba-recuam-47-para-98-me-ate-agosto-mas-importados-sobem-16/"
+  },
+  {
+   "date": "2026-12-28T15:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump avisa Cuba que retaliar seria \"o mais insensato\" e ameaça com ataque \"devastador\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-avisa-cuba-que-retaliar-seria-o-mais-insensato-e-ameaca-com-ataque-devastador"
+  },
+  {
+   "date": "2026-12-28T15:14:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Concursos de obras públicas caem 25% até novembro",
+   "url": "https://observador.pt/2026/12/28/concursos-de-obras-publicas-promovidos-caem-25-para-7-312-me-ate-novembro/"
+  },
+  {
+   "date": "2026-12-28T15:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O que muda em 2027: Mais salário e pensão e poucas mexidas no IRS no novo ano",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-mais-salario-e-pensao-e-poucas-mexidas-no-irs-no-novo-ano"
+  },
+  {
+   "date": "2026-12-28T14:22:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas encerra PRR após distribuir 567 mil milhões",
+   "url": "https://observador.pt/2026/12/28/uniao-europeia-encerra-prr-europeu-apos-distribuir-mais-de-567-mil-milhoes-de-euros/"
+  },
+  {
+   "date": "2026-12-28T14:04:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Transcunha. Viana do Castelo não tem de integrar motoristas",
+   "url": "https://observador.pt/2026/12/28/camara-de-viana-do-castelo-nao-tem-de-integrar-motoristas-da-transcunha-decide-tribunal/"
+  },
+  {
+   "date": "2026-12-28T13:57:01Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Viana do Castelo abre concurso para vigilância balnear",
+   "url": "https://observador.pt/2026/12/28/viana-do-castelo-abre-concurso-para-vigilancia-e-assistencia-balnear-em-2027/"
+  },
+  {
+   "date": "2026-12-28T13:33:53Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nersant aposta na defesa e em fundo capital de risco",
+   "url": "https://eco.sapo.pt/2026/12/28/nersant-aposta-em-fundo-de-capital-de-risco-incubadoras-e-setor-da-defesa-em-2027/"
+  },
+  {
+   "date": "2026-12-28T13:15:07Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas fecha PRR após distribuir mais de 567 mil milhões",
+   "url": "https://eco.sapo.pt/2026/12/28/uniao-europeia-encerra-prr-apos-distribuir-mais-de-567-mil-milhoes/"
+  },
+  {
+   "date": "2026-12-28T13:01:36Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "RUMO, nova plataforma do IEFP para procurar emprego",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/rumo-nova-plataforma-do-iefp-para-procurar-emprego/"
+  },
+  {
    "date": "2026-12-28T12:21:00Z",
    "source": "ECO",
    "kind": "press",
@@ -9,52 +121,12 @@
    "url": "https://eco.sapo.pt/2026/12/28/seis-meses-depois-da-reforma-historica-cuba-continua-a-espera-de-resultados/"
   },
   {
-   "date": "2026-12-28T12:09:00Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-28T12:00:00Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Presidente de Cuba diz que soldados estão prontos para lutar, mas quer evitar escalada. Trump fala às 14:30",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/estados-unidos-anunciam-um-ataque-de-precisao-contra-cuba"
-  },
-  {
-   "date": "2026-12-28T12:00:39Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Oitante dá mais 10 milhões em dividendos ao Fundo de Resolução. São já 196 milhões devolvidos",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/oitante-da-mais-10-milhoes-em-dividendos-ao-fundo-de-resolucao-sao-ja-196-milhoes-devolvidos"
-  },
-  {
-   "date": "2026-12-28T11:52:47Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Regulador da aviação não aprova, para já, subida das taxas em Lisboa",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/regulador-da-aviacao-nao-aprova-para-ja-subida-das-taxas-em-lisboa"
-  },
-  {
-   "date": "2026-12-28T11:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euribor sobe a três, a seis e a 12 meses. Ataque dos EUA a Cuba dá força ao dólar",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/receios-com-restricoes-aos-chips-arrastam-bolsas-asiaticas-para-o-vermelho"
-  },
-  {
-   "date": "2026-12-28T11:42:34Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"A casa tremeu toda\": residente de Havana relata noite de explosões após ataque dos EUA",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-casa-tremeu-toda-residente-de-havana-relata-noite-de-explosoes-apos-ataque-dos-eua"
-  },
-  {
-   "date": "2026-12-28T11:41:53Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cubanos festejam em Miami ataque dos EUA contra instalações militares em Havana",
-   "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/cubanos-festejam-em-miami-ataque-dos-eua-contra-instalacoes-militares-em-havana"
+   "title": "Ataque à CGD: lei que trava fraudes só agora vai a discussão no Parlamento",
+   "url": "https://www.publico.pt/2026/12/28/economia/noticia/ataque-cgd-lei-trava-fraudes-so-vai-discussao-parlamento-2199324"
   },
   {
    "date": "2026-12-28T11:00:00Z",
@@ -71,22 +143,6 @@
    "lang": "en",
    "title": "Trade turnover decelerated to 0.5%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-28T10:56:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "China arrecada receita fiscal recorde com maior fiscalização",
-   "url": "https://observador.pt/2026/12/28/china-arrecada-receita-fiscal-recorde-apos-apertar-fiscalizacao-dos-mais-ricos/"
-  },
-  {
-   "date": "2026-12-28T08:47:09Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Higiene urbana de Lisboa em nova greve até quinta-feira",
-   "url": "https://observador.pt/2026/12/28/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/"
   },
   {
    "date": "2026-12-28T08:42:45Z",
@@ -113,52 +169,12 @@
    "url": "https://eco.sapo.pt/especiais/estado-social-chegou-ao-limite-demasiado-pesado-para-quem-o-financia-e-insuficiente-para-quem-dele-precisa/"
   },
   {
-   "date": "2026-12-28T06:48:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Investimento trava e economistas veem PIB a crescer menos",
-   "url": "https://eco.sapo.pt/especiais/fim-do-prr-trava-investimento-e-economistas-veem-pib-a-crescer-menos-em-2027/"
-  },
-  {
-   "date": "2026-12-28T06:47:11Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "“Se calhar sou uma mistura de esquizofrénico e otimista”",
-   "url": "https://eco.sapo.pt/entrevista/se-calhar-sou-uma-mistura-de-esquizofrenico-e-otimista/"
-  },
-  {
-   "date": "2026-12-28T06:45:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Despejo de idosa. Livre questiona Governo sobre apoios",
-   "url": "https://observador.pt/liveblogs/trabalhadores-da-higiene-urbana-em-lisboa-voltam-a-cumprir-nova-greve-ate-ao-final-do-ano/"
-  },
-  {
    "date": "2026-12-28T06:30:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Há senhorios a impor novas regras do arrendamento que ainda estão a ser votadas",
    "url": "https://www.publico.pt/2026/12/28/economia/noticia/ha-senhorios-impor-novas-regras-arrendamento-estao-votadas-2199048"
-  },
-  {
-   "date": "2026-12-28T05:13:20Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "5h. CNA apresenta hoje o último relatório sobre o PRR",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1596/"
-  },
-  {
-   "date": "2026-12-28T05:03:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Do PAN ao poder no Chega. A ascensão de Cristina Rodrigues",
-   "url": "https://observador.pt/programas/a-hist-ria-do-dia/do-pan-ao-poder-no-chega-a-ascensao-de-cristina-rodrigues/"
   },
   {
    "date": "2026-12-27T15:57:00Z",
@@ -217,12 +233,12 @@
    "url": "https://www.publico.pt/2026/12/26/economia/noticia/depositos-juros-3-4-so-novos-clientes-subscricoes-online-2199282"
   },
   {
-   "date": "2026-12-25T19:19:33Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "A designer brasileira que encontrou na imigração a matéria-prima para criar joias",
-   "url": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/designer-brasileira-encontrou-imigracao-materiaprima-criar-joias-2199461"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
@@ -231,14 +247,6 @@
    "lang": "pt",
    "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
