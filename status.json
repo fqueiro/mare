@@ -1190,7 +1190,9 @@
   "changed_at": "2026-12-16T10:12:54Z",
   "last_period": "2026-Q1",
   "due": "2026-12-27",
-  "state": "ok"
+  "state": "overdue",
+  "message": "next value was due by 2026-12-27, latest is 2026-Q1",
+  "since": "2026-12-28T00:08:15Z"
  },
  "vat_gap": {
   "changed_at": "2026-11-30T19:39:42Z",
