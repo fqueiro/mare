@@ -1,6 +1,110 @@
 {
  "items": [
   {
+   "date": "2026-12-29T10:57:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Calçado dá um chuto no desemprego e contrata 100 dos despedidos pela dinamarquesa Ecco na Feira",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/calcado-da-um-chuto-no-desemprego-e-contrata-100-dos-despedidos-pela-dinamarquesa-ecco-na-feira"
+  },
+  {
+   "date": "2026-12-29T10:54:12Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ataque a Cuba pressiona setor do turismo na Europa. Lufthansa, Iberia e Air France em queda",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/ataque-a-cuba-pressiona-setor-do-turismo-na-europa-lufthansa-iberia-e-air-france-em-queda"
+  },
+  {
+   "date": "2026-12-29T10:53:46Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Transtejo Soflusa reforça transporte fluvial na Passagem de Ano",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/transtejo-soflusa-reforca-transporte-fluvial-na-passagem-de-ano"
+  },
+  {
+   "date": "2026-12-29T10:52:36Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sobe para 16 número de mortos nas estradas na operação Natal",
+   "url": "https://observador.pt/2026/12/29/sobe-para-16-numero-de-mortos-nas-estradas-na-operacao-natal-e-ano-novo/"
+  },
+  {
+   "date": "2026-12-29T10:48:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor cai a três, a seis e a 12 meses. Europa negoceia com ganhos e aproxima-se de novo máximo",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-das-tecnologicas"
+  },
+  {
+   "date": "2026-12-29T10:30:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Desemprego na indústria do calçado recua 28% nos últimos dois anos",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/desemprego-na-industria-do-calcado-recua-28-nos-ultimos-dois-anos"
+  },
+  {
+   "date": "2026-12-29T10:15:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O Sistema em transição",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/alvaro-nascimento/detalhe/o-sistema-em-transicao"
+  },
+  {
+   "date": "2026-12-29T09:54:28Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metro. Greve com serviços mínimos na noite de 31 de dezembro",
+   "url": "https://observador.pt/2026/12/29/greve-do-metro-em-dia-singular-vai-ter-servicos-minimos-na-noite-da-passagem-do-ano-a-partir-das-19h00/"
+  },
+  {
+   "date": "2026-12-29T09:49:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Moedas faz papel de anjo, mas o agradecimento vai chegar?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/moedas-faz-papel-de-anjo-mas-o-agradecimento-vai-chegar/"
+  },
+  {
+   "date": "2026-12-29T09:15:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "9h. PSP e GNR. 16 mortos nas estradas no Natal e Ano Novo",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2576/"
+  },
+  {
+   "date": "2026-12-29T08:39:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Regras contra a desflorestação obrigam empresas a adaptarem-se em contra-relógio",
+   "url": "https://www.publico.pt/2026/12/29/azul/noticia/regras-desflorestacao-obrigam-empresas-adaptaremse-contrarelogio-2199581"
+  },
+  {
+   "date": "2026-12-29T08:15:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brasil vê Europa como parceiro preferencial na produção de terras raras",
+   "url": "https://www.publico.pt/2026/12/29/publico-brasil/noticia/brasil-ve-europa-parceiro-preferencial-producao-terras-raras-2199662"
+  },
+  {
+   "date": "2026-12-29T07:57:32Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Desastres climáticos causaram prejuízos de 127 mil milhões",
+   "url": "https://observador.pt/2026/12/29/desastres-climaticos-causaram-prejuizos-de-127-mil-milhoes-de-euros-em-2026/"
+  },
+  {
    "date": "2026-12-29T07:00:36Z",
    "source": "ECO",
    "kind": "press",
@@ -9,100 +113,12 @@
    "url": "https://eco.sapo.pt/2026/12/29/o-dia-em-direto-nos-mercados-e-na-economia-29-de-dezembro-3/"
   },
   {
-   "date": "2026-12-29T07:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Vida e destino na era da IA",
-   "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/vida-e-destino-na-era-da-ia"
-  },
-  {
-   "date": "2026-12-29T06:45:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avaliação bancária das casas e 4 outras coisas que precisa de saber para começar o dia",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/20261228-201555-avaliacao-bancaria-das-casas-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
-  },
-  {
    "date": "2026-12-29T03:15:24Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
    "title": "3h. Greve na higiene urbana em Lisboa teve adesão de 68%",
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2539/"
-  },
-  {
-   "date": "2026-12-29T00:51:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Galp vai retomar produção na plataforma Bacalhau, no Brasil",
-   "url": "https://observador.pt/2026/12/29/galp-anuncia-retoma-da-producao-na-plataforma-bacalhau-no-brasil-apos-incidente/"
-  },
-  {
-   "date": "2026-12-29T00:24:38Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EasyJet cancela 30 voos de e para Cabo Verde",
-   "url": "https://observador.pt/2026/12/29/easyjet-cancela-30-voos-de-e-para-cabo-verde-entre-30-de-dezembro-e-3-de-janeiro/"
-  },
-  {
-   "date": "2026-12-29T00:15:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Presidente cubano diz que Havana \"nunca atacará\" os EUA. UE pede \"máxima contenção\"",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/estados-unidos-anunciam-um-ataque-de-precisao-contra-cuba"
-  },
-  {
-   "date": "2026-12-29T00:06:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tecto do ISP nos valores de fim de 2026",
-   "url": "https://observador.pt/2026/12/29/isp-em-2027-nao-podera-superar-47156-centimos-por-litro-na-gasolina-e-30568-no-gasoleo/"
-  },
-  {
-   "date": "2026-12-29T00:02:45Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Para que servem as greves, senão para nos lixarem a vida?",
-   "url": "https://observador.pt/opiniao/para-que-servem-as-greves-senao-para-nos-lixarem-a-vida/"
-  },
-  {
-   "date": "2026-12-28T23:47:39Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Incidente de segurança terá exposto dados de clientes Repsol",
-   "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-tera-exposto-dados-de-clientes-da-repsol/"
-  },
-  {
-   "date": "2026-12-28T23:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Só 3% das metas do PRR permitem medir benefícios concretos das reformas e investimentos",
-   "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/so-3-das-metas-do-prr-permitem-medir-beneficios-concretos-das-reformas-e-investimentos"
-  },
-  {
-   "date": "2026-12-28T23:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "À espera da abundância",
-   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/a-espera-da-abundancia"
-  },
-  {
-   "date": "2026-12-28T22:36:50Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Francisco Pedro Balsemão herda mais de meio milhão de ações da Impresa. Passa a deter 0,2% do capital",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/francisco-pedro-balsemao-herda-mais-de-meio-milhao-de-acoes-da-impresa-passa-a-deter-0-2-do-capital"
   },
   {
    "date": "2026-12-28T20:32:04Z",
@@ -137,22 +153,6 @@
    "url": "https://www.publico.pt/2026/12/28/azul/noticia/portugal-nao-transpos-directiva-relato-sustentabilidade-empresas-2199625"
   },
   {
-   "date": "2026-12-28T16:32:05Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avaliadores acusam Governo de comprometer escrutínio do PRR na fase final",
-   "url": "https://www.publico.pt/2026/12/28/economia/noticia/avaliadores-acusam-governo-comprometer-escrutinio-prr-fase-final-2199301"
-  },
-  {
-   "date": "2026-12-28T15:31:59Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CGD fecha aumentos de 2,5% com sindicatos, STEC afasta-se e quer 4%",
-   "url": "https://www.publico.pt/2026/12/28/economia/noticia/cgd-fecha-aumentos-25-sindicatos-stec-afastase-quer-4-2199599"
-  },
-  {
    "date": "2026-12-28T13:33:53Z",
    "source": "ECO",
    "kind": "press",
@@ -175,22 +175,6 @@
    "lang": "pt",
    "title": "Reforma económica em Cuba esbarra na \"implementação\"",
    "url": "https://eco.sapo.pt/2026/12/28/seis-meses-depois-da-reforma-historica-cuba-continua-a-espera-de-resultados/"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no Comércio desaceleraram para 0,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover decelerated to 0.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-28T08:42:45Z",
@@ -225,70 +209,6 @@
    "url": "https://expresso.pt/economia/2026-12-27-frente-a-frente-qual-sera-o-papel-do-artico-nas-disputas-globais--30589e8d"
   },
   {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-22T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -303,22 +223,6 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-21T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -449,5 +353,18 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: HTTP 403 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
+  }
+ ]
 }
