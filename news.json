@@ -1,36 +1,100 @@
 {
  "items": [
   {
-   "date": "2026-12-28T22:36:42Z",
+   "date": "2026-12-29T00:51:04Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Preço eficiente da gasolina e do gasóleo sobem",
-   "url": "https://observador.pt/2026/12/28/preco-eficiente-sobe-para-1874-euros-na-gasolina-e-1952-euros-no-gasoleo/"
+   "title": "Galp vai retomar produção na plataforma Bacalhau, no Brasil",
+   "url": "https://observador.pt/2026/12/29/galp-anuncia-retoma-da-producao-na-plataforma-bacalhau-no-brasil-apos-incidente/"
   },
   {
-   "date": "2026-12-28T22:17:26Z",
+   "date": "2026-12-29T00:24:38Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Quando todos usam IA, quem consegue destacar-se?",
-   "url": "https://observador.pt/programas/brainstorming/quando-todos-usam-ia-quem-consegue-destacar-se/"
+   "title": "EasyJet cancela 30 voos de e para Cabo Verde",
+   "url": "https://observador.pt/2026/12/29/easyjet-cancela-30-voos-de-e-para-cabo-verde-entre-30-de-dezembro-e-3-de-janeiro/"
   },
   {
-   "date": "2026-12-28T21:32:18Z",
-   "source": "Observador",
+   "date": "2026-12-29T00:15:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Francisco Pedro Balsemão fica com mais 504.000 ações",
-   "url": "https://observador.pt/2026/12/28/francisco-pedro-balsemao-fica-com-mais-504-000-acoes-da-impresa-e-passa-a-deter-02-do-capital/"
+   "title": "Presidente cubano diz que Havana \"nunca atacará\" os EUA. UE pede \"máxima contenção\"",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/estados-unidos-anunciam-um-ataque-de-precisao-contra-cuba"
   },
   {
-   "date": "2026-12-28T21:14:35Z",
+   "date": "2026-12-29T00:06:41Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Como os EUA se tornaram no único \"oxigénio\" de Cuba",
-   "url": "https://observador.pt/especiais/como-os-eua-se-tornaram-no-unico-oxigenio-de-cuba/"
+   "title": "Tecto do ISP nos valores de fim de 2026",
+   "url": "https://observador.pt/2026/12/29/isp-em-2027-nao-podera-superar-47156-centimos-por-litro-na-gasolina-e-30568-no-gasoleo/"
+  },
+  {
+   "date": "2026-12-29T00:02:45Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Para que servem as greves, senão para nos lixarem a vida?",
+   "url": "https://observador.pt/opiniao/para-que-servem-as-greves-senao-para-nos-lixarem-a-vida/"
+  },
+  {
+   "date": "2026-12-28T23:47:39Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Incidente de segurança terá exposto dados de clientes Repsol",
+   "url": "https://observador.pt/2026/12/28/incidente-de-seguranca-tera-exposto-dados-de-clientes-da-repsol/"
+  },
+  {
+   "date": "2026-12-28T23:36:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Cibersegurança é um risco para distribuição, diz associação",
+   "url": "https://observador.pt/2026/12/28/ciberseguranca-e-risco-para-distribuicao-que-esta-a-correr-contra-o-tempo-segundo-a-associacao-portuguesa-de-empresas-de-distribuicao/"
+  },
+  {
+   "date": "2026-12-28T23:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Só 3% das metas do PRR permitem medir benefícios concretos das reformas e investimentos",
+   "url": "https://www.jornaldenegocios.pt/economia/fundos-comunitarios/detalhe/so-3-das-metas-do-prr-permitem-medir-beneficios-concretos-das-reformas-e-investimentos"
+  },
+  {
+   "date": "2026-12-28T23:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "À espera da abundância",
+   "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/a-espera-da-abundancia"
+  },
+  {
+   "date": "2026-12-28T22:36:50Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Francisco Pedro Balsemão herda mais de meio milhão de ações da Impresa. Passa a deter 0,2% do capital",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/francisco-pedro-balsemao-herda-mais-de-meio-milhao-de-acoes-da-impresa-passa-a-deter-0-2-do-capital"
+  },
+  {
+   "date": "2026-12-28T22:33:04Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Idosa em risco de despejo em Lisboa vai poder continuar na mesma casa",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/idosa-em-risco-de-despejo-em-lisboa-vai-poder-continuar-na-mesma-casa"
+  },
+  {
+   "date": "2026-12-28T21:53:33Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Plataforma Automóvel Online alvo de \"incidente de segurança\" com acesso a certidões de registo",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/plataforma-automovel-online-alvo-de-incidente-de-seguranca-com-acesso-a-certidoes-de-registo"
   },
   {
    "date": "2026-12-28T20:32:04Z",
@@ -39,22 +103,6 @@
    "lang": "pt",
    "title": "Caminho para mulheres na tecnologia começa antes da universidade, dizem especialistas",
    "url": "https://www.publico.pt/2026/12/28/publico-brasil/noticia/caminho-mulheres-tecnologia-comeca-universidade-especialistas-2199639"
-  },
-  {
-   "date": "2026-12-28T20:21:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "20h. Presidente cubano acusa EUA de mentirem sobre Cuba",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2121/"
-  },
-  {
-   "date": "2026-12-28T20:06:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Singapura acusa formalmente Megaspeed de desviar chips de IA",
-   "url": "https://observador.pt/2026/12/28/singapura-acusa-formalmente-megaspeed-de-desvio-de-chips-da-nvidia-para-a-china/"
   },
   {
    "date": "2026-12-28T19:24:23Z",
@@ -121,6 +169,22 @@
    "url": "https://eco.sapo.pt/2026/12/28/seis-meses-depois-da-reforma-historica-cuba-continua-a-espera-de-resultados/"
   },
   {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas no Comércio desaceleraram para 0,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-28T08:42:45Z",
    "source": "ECO",
    "kind": "press",
@@ -161,6 +225,70 @@
    "url": "https://expresso.pt/economia/2026-12-27-frente-a-frente-qual-sera-o-papel-do-artico-nas-disputas-globais--30589e8d"
   },
   {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-22T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -175,6 +303,22 @@
    "lang": "en",
    "title": "Non-financial sector indebtedness: statistical press release – October 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3238"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Volume de negócios no Comércio aumentou 5,0% e VAB cresceu 6,3%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770285966&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-21T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Map on Facilities and Services of General Interest (CE-SIG): update on the museum universe for the year 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772058904&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-21T10:55:00Z",
@@ -305,24 +449,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
