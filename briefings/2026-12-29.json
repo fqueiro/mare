@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T12:09:23+00:00",
+ "lead": {
+  "pt": {
+   "head": "Avaliação bancária das casas desce pela primeira vez em três anos",
+   "dek": "O valor mediano recuou para 2257 euros por metro quadrado em Novembro, segundo o INE. Continua 9,6% acima do de há um ano, uma subida mais lenta do que os 12,7% de Outubro."
+  },
+  "en": {
+   "head": "Bank appraisals of homes fall for the first time in three years",
+   "dek": "The median value slipped to €2,257 per square metre in November, according to INE. It is still 9.6% higher than a year earlier, a slower rise than October's 12.7%."
+  },
+  "series": [
+   "appraisal"
+  ]
+ },
+ "topics": [
+  {
+   "id": "bank-appraisal-november",
+   "title": {
+    "pt": "Avaliação bancária da habitação recua em Novembro",
+    "en": "Bank appraisals of homes slip in November"
+   },
+   "body": {
+    "pt": "O valor mediano a que os bancos avaliam as casas desceu para 2257 euros por metro quadrado em Novembro, menos 25 euros do que em Outubro. Segundo o INE, é a primeira descida desde Novembro de 2023. Os apartamentos recuaram 0,3% no mês e as moradias subiram 0,9%. Face a um ano antes, o valor mediano aumentou 9,6%, depois de 12,7% em Outubro. O número de avaliações caiu 14,1%.\n\nOs preços de venda também abrandam, mas a partir de um ritmo mais alto: subiram 15,2% no terceiro trimestre, contra 16,5% no segundo. Venderam-se 41 575 casas, menos 2,1% do que um ano antes. O INE publica a avaliação de Dezembro a 27 de Janeiro.",
+    "en": "The median value at which banks appraise homes fell to €2,257 per square metre in November, €25 less than in October. It is the first fall since November 2023, according to INE. Flats slipped 0.3% on the month and houses rose 0.9%. Compared with a year earlier the median was up 9.6%, after 12.7% in October. The number of appraisals fell 14.1%.\n\nSale prices are slowing too, though from a faster pace: they rose 15.2% in the third quarter, against 16.5% in the second. Sales came to 41,575 homes, 2.1% fewer than a year earlier. INE publishes the December appraisals on 27 January."
+   },
+   "series": [
+    "appraisal",
+    "hpi",
+    "dwellings_sold"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Avaliação da habitação aumentou 9,6% (Novembro de 2026)",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Avaliação bancária das casas desce pela primeira vez em três anos",
+     "url": "https://eco.sapo.pt/2026/12/29/avaliacao-bancaria-das-casas-desce-pela-primeira-vez-em-tres-anos/"
+    }
+   ]
+  },
+  {
+   "id": "euribor-mortgages",
+   "title": {
+    "pt": "Euribor desce hoje, mas acima da média de Novembro",
+    "en": "Euribor falls today but stays above its November average"
+   },
+   "body": {
+    "pt": "As taxas Euribor desceram hoje nos três prazos: para 2,952% a três meses, 3,162% a seis e 3,373% a 12. Ficam, ainda assim, acima das médias de Novembro, que foram de 2,79%, 3,03% e 3,31%. A 17 de Dezembro, o BCE subiu as taxas pela terceira vez este ano, e a taxa da facilidade de depósito está em 2,75%.\n\nA subida já chega às famílias. Segundo o INE, a taxa de juro implícita no conjunto dos créditos à habitação passou de 3,231% em Outubro para 3,278% em Novembro. A prestação média aumentou 5 euros, para 432 euros. O Banco de Portugal publica novos dados sobre taxas de juro a 6 de Janeiro, e o BCE reúne-se a 3 e 4 de Fevereiro.",
+    "en": "Euribor rates fell today at all three maturities: to 2.952% at three months, 3.162% at six and 3.373% at 12. They are still above their November averages of 2.79%, 3.03% and 3.31%. On 17 December the ECB raised rates for the third time this year, and its deposit facility rate stands at 2.75%.\n\nThe rise is already reaching households. According to INE, the implicit interest rate on all housing loans went from 3.231% in October to 3.278% in November. The average repayment rose by 5 euros to 432 euros. Banco de Portugal publishes new interest rate data on 6 January, and the ECB meets on 3 and 4 February."
+   },
+   "series": [
+    "euribor_3m",
+    "euribor_6m",
+    "euribor_12m",
+    "ecb_dfr"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Euribor cai a três, a seis e a 12 meses",
+     "url": "https://eco.sapo.pt/2026/12/29/euribor-cai-a-tres-a-seis-e-a-12-meses-2/"
+    },
+    {
+     "publisher": "INE",
+     "title": "Taxa de juro no crédito à habitação subiu para 3,278% (Novembro de 2026)",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770292567&DESTAQUESmodo=2"
+    }
+   ]
+  },
+  {
+   "id": "prr-new-homes",
+   "title": {
+    "pt": "Comissão não consegue confirmar 12 mil casas novas do PRR",
+    "en": "Monitoring body cannot confirm 12 thousand new recovery-plan homes"
+   },
+   "body": {
+    "pt": "A Comissão Nacional de Acompanhamento do PRR diz que a informação pública não permite concluir que o plano financiou 12 mil casas novas, o número indicado pelo Governo. Segundo o Público, até Agosto só havia evidência de cerca de 6 mil casas novas e de 4365 em obra. O jornal refere que a Comissão Europeia validou as contas do Governo e pagou a verba.\n\nO relatório final, divulgado ontem, analisou 138 investimentos e considerou que 33 têm informação insuficiente. A dotação da habitação ficou 528 milhões de euros abaixo da versão de Novembro de 2023. O investimento público foi de 2,9% do PIB em 2025, contra 3,7% na área do euro. Falta saber quantas casas estão concluídas.",
+    "en": "The national commission that monitors the recovery plan says public information does not show that it paid for 12 thousand new homes, the number given by the Government. According to Público, up to August there was evidence of only about 6 thousand new homes and 4365 under construction. The newspaper reports that the European Commission validated the Government's accounts and paid the money.\n\nThe final report, released yesterday, examined 138 investments and found that information was insufficient for 33. The housing allocation ended €528 million below the November 2023 version. Public investment was 2.9% of GDP in 2025, against 3.7% in the euro area. The number of homes completed is still to be established."
+   },
+   "series": [
+    "public_investment"
+   ],
+   "sources": [
+    {
+     "publisher": "Público",
+     "title": "Governo fala de 12 mil casas novas no PRR, mas os números não batem certo para a CNA",
+     "url": "https://www.publico.pt/2026/12/28/economia/noticia/governo-fala-12-mil-casas-novas-prr-numeros-nao-batem-certo-cna-2199597"
+    },
+    {
+     "publisher": "Observador",
+     "title": "PRR. \"Temos muitas casas e equipamentos\" mas não há \"garantia de continuidade\", alerta comissão de acompanhamento",
+     "url": "https://observador.pt/2026/12/28/prr-temos-muitas-casas-e-equipamentos-mas-nao-ha-garantia-de-continuidade-alerta-comissao-de-acompanhamento/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Mobilidade e habitação com as maiores revisões em baixa",
+     "url": "https://eco.sapo.pt/2026/12/28/mobilidade-e-habitacao-com-as-maiores-revisao-em-baixa/"
+    }
+   ]
+  },
+  {
+   "id": "footwear-jobs",
+   "title": {
+    "pt": "Calçado tem menos desempregados, mas exporta menos",
+    "en": "Footwear has fewer unemployed but exports less"
+   },
+   "body": {
+    "pt": "O desemprego na indústria do calçado caiu 28% em dois anos, segundo a associação do sector, a APICCAPS. No fim de Novembro havia 3249 desempregados inscritos, menos 12% do que um ano antes. No conjunto da economia, o desemprego registado recuou 7,7% em Outubro, em termos homólogos.\n\nAs exportações de calçado desceram 5,1% até Outubro, para 1391 milhões de euros, enquanto as de componentes subiram 123%, para 135 milhões. Os números ainda não reflectem o fecho da fábrica da Ecco em Santa Maria da Feira, que deixa 632 pessoas sem trabalho. Os contratos terminam a 24 de Março. Mesmo contando com elas, a descida do desemprego no sector seria de cerca de 15%, segundo o Jornal de Negócios.",
+    "en": "Unemployment in the footwear industry fell 28% in two years, according to the sector's association, APICCAPS. At the end of November 3,249 people were registered as unemployed, 12% fewer than a year earlier. Across the economy, registered unemployment was down 7.7% year on year in October.\n\nFootwear exports fell 5.1% in the year to October, to €1,391 million, while exports of components rose 123%, to €135 million. The figures do not yet reflect the closure of Ecco's factory in Santa Maria da Feira, which puts 632 people out of work. Their contracts end on 24 March. Even counting them, the fall in the sector's unemployment would be about 15%, according to Jornal de Negócios."
+   },
+   "series": [
+    "registered_unemployment"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Desemprego na indústria do calçado recua 28% nos últimos dois anos",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/desemprego-na-industria-do-calcado-recua-28-nos-ultimos-dois-anos"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Calçado dá um chuto no desemprego e contrata 100 dos despedidos pela dinamarquesa Ecco na Feira",
+     "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/calcado-da-um-chuto-no-desemprego-e-contrata-100-dos-despedidos-pela-dinamarquesa-ecco-na-feira"
+    }
+   ]
+  }
+ ]
+}
