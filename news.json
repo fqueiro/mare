@@ -1,12 +1,124 @@
 {
  "items": [
   {
-   "date": "2026-12-29T17:26:53Z",
+   "date": "2026-12-29T22:12:18Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Touradas na RTP. \"Vamos recorrer aos tribunais comuns\"",
-   "url": "https://observador.pt/programas/o-sof-do-parlamento/touradas-na-rtp-vamos-recorrer-aos-tribunais-comuns/"
+   "title": "Excedente de oferta faz cair Brent para 89 dólares",
+   "url": "https://observador.pt/2026/12/29/cotacao-do-brent-cai-086-para-8937-dolares-face-as-previsoes-de-excesso-de-oferta/"
+  },
+  {
+   "date": "2026-12-29T22:02:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O seguro \"cyber\" não pode esperar",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/carlos-robalo-freire/detalhe/o-seguro-cyber-nao-pode-esperar"
+  },
+  {
+   "date": "2026-12-29T21:37:16Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bruxelas harmoniza regras para vender plástico reciclado",
+   "url": "https://eco.sapo.pt/2026/12/29/bruxelas-harmoniza-regras-para-vender-plastico-reciclado/"
+  },
+  {
+   "date": "2026-12-29T21:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Maricarmens em Portugal? Não, obrigado",
+   "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/maricarmens-em-portugal-nao-obrigado"
+  },
+  {
+   "date": "2026-12-29T21:20:16Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Perspetiva de maior regulação da IA assusta Wall Street",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/perspetiva-de-maior-regulacao-da-ia-assusta-wall-street"
+  },
+  {
+   "date": "2026-12-29T21:06:40Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "DST constrói maior auditório das Testemunhas de Jeová em Portugal",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/dst-constroi-maior-auditorio-das-testemunhas-de-jeova-em-portugal"
+  },
+  {
+   "date": "2026-12-29T20:47:53Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "2027: não prescindas do pensamento",
+   "url": "https://www.jornaldenegocios.pt/opiniao/deans-corner/jose-crespo-de-carvalho/detalhe/2027-nao-prescindas-do-pensamento"
+  },
+  {
+   "date": "2026-12-29T20:13:47Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Fabricante português de papel na Lousã compra duas empresas espanholas",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/fabricante-portugues-de-papel-na-lousa-compra-duas-empresas-espanholas"
+  },
+  {
+   "date": "2026-12-29T19:53:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Brisa reforça cibersegurança nos seus sistemas",
+   "url": "https://observador.pt/2026/12/29/brisa-reforca-medidas-de-ciberseguranca-na-operacao-rodoviaria-e-nas-portagens/"
+  },
+  {
+   "date": "2026-12-29T19:49:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve do lixo em Lisboa com impacto quase nulo",
+   "url": "https://observador.pt/2026/12/29/servicos-maximos-causam-reduzidissimos-efeitos-da-greve-na-higiene-urbana-em-lisboa-diz-sindicato/"
+  },
+  {
+   "date": "2026-12-29T19:11:47Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Metro vai fechar mais tarde na passagem de ano e St. António",
+   "url": "https://observador.pt/2026/12/29/novo-acordo-permite-ao-metro-fechar-mais-tarde-na-passagem-de-ano-e-no-santo-antonio-horario-pode-esticar-ate-as-4-horas-da-manha-de-dia-1/"
+  },
+  {
+   "date": "2026-12-29T18:55:58Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Açores: Saída da Ryanair não tem a ver com rota da Terceira",
+   "url": "https://eco.sapo.pt/2026/12/29/saida-da-ryanair-dos-acores-nao-tem-a-ver-com-rota-da-terceira-diz-camara-comercio/"
+  },
+  {
+   "date": "2026-12-29T18:34:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Transportadores e SIS juntos contra ciberameaças em 2027",
+   "url": "https://observador.pt/2026/12/29/transportadores-de-mercadorias-tem-prevista-iniciativa-com-sis-sobre-ciberameacas-no-transporte-de-mercadorias/"
+  },
+  {
+   "date": "2026-12-29T18:17:10Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "18h. PR promulga diplomas dos combustíveis e tarefeiros",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-18h-2226/"
+  },
+  {
+   "date": "2026-12-29T17:43:20Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE alivia regras para empresas e alarga benefícios das PME",
+   "url": "https://eco.sapo.pt/2026/12/29/ue-alivia-regras-para-empresas-e-alarga-beneficios-das-pme-a-sociedades-maiores/"
   },
   {
    "date": "2026-12-29T17:17:53Z",
@@ -17,14 +129,6 @@
    "url": "https://eco.sapo.pt/descodificador/bonus-no-abono-de-familia-quem-tem-direito-quanto-vai-receber-e-quando/"
   },
   {
-   "date": "2026-12-29T17:13:44Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "17h. Chega abre amanhã processo de revisão constitucional",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2375/"
-  },
-  {
    "date": "2026-12-29T17:01:42Z",
    "source": "ECO",
    "kind": "press",
@@ -33,100 +137,12 @@
    "url": "https://eco.sapo.pt/2026/12/29/suplemento-extraordinario-do-abono-de-familia-e-pago-na-quarta-feira/"
   },
   {
-   "date": "2026-12-29T17:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O perigoso mito da “África em ascensão”",
-   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-perigoso-mito-da-africa-em-ascensao"
-  },
-  {
-   "date": "2026-12-29T16:57:56Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Energia: segurança física e digital em foco para 2027",
-   "url": "https://observador.pt/2026/12/29/associacao-portuguesa-da-energia-quer-alargar-cooperacao-na-ciberseguranca-do-setor-energetico-em-2027/"
-  },
-  {
-   "date": "2026-12-29T16:57:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Lisboa segue ganhos moderados da Europa. Galp e EDPR impulsionam índice",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-ganhos-moderados-da-europa-galp-e-edpr-impulsionam"
-  },
-  {
    "date": "2026-12-29T16:56:40Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "APE quer mais cooperação na cibersegurança da energia",
    "url": "https://eco.sapo.pt/2026/12/29/ape-quer-alargar-cooperacao-na-ciberseguranca-do-setor-energetico-em-2027/"
-  },
-  {
-   "date": "2026-12-29T16:55:01Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Autoridade poupou até mil milhões por ano aos consumidores",
-   "url": "https://observador.pt/2026/12/29/intervencao-da-adc-gerou-poupancas-anuais-entre-490-me-e-1-016-me-em-cinco-anos/"
-  },
-  {
-   "date": "2026-12-29T16:42:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street morna com juros da dívida a subir e tensão com a China. Petróleo segue abaixo dos 90 dólares",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-das-tecnologicas"
-  },
-  {
-   "date": "2026-12-29T16:27:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro promulga diploma que cria taxa extraordinária sobre o setor petrolífero",
-   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/seguro-promulga-diploma-que-cria-taxa-extraordinaria-sobre-o-setor-petrolifero"
-  },
-  {
-   "date": "2026-12-29T16:18:24Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Autoridade da Concorrência faz mira ao setor dos seguros de saúde em 2027",
-   "url": "https://www.jornaldenegocios.pt/empresas/concorrencia---regulacao/detalhe/autoridade-da-concorrencia-faz-mira-ao-setor-dos-seguros-de-saude-em-2027"
-  },
-  {
-   "date": "2026-12-29T16:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O ano do populismo",
-   "url": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-ano-do-populismo"
-  },
-  {
-   "date": "2026-12-29T15:10:40Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Acidente com três pesados corta trânsito no IC2 em Rio Maior",
-   "url": "https://observador.pt/2026/12/29/colisao-entre-tres-pesados-de-mercadorias-corta-transito-no-ic2-em-rio-maior/"
-  },
-  {
-   "date": "2026-12-29T15:08:27Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "10 centros de dados receberam rótulo de estratégicos no país",
-   "url": "https://eco.sapo.pt/2026/12/29/dez-centros-de-dados-receberam-rotulo-de-estrategicos-para-portugal/"
-  },
-  {
-   "date": "2026-12-29T13:19:39Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Custo de vida na mira da Autoridade da Concorrência em 2027",
-   "url": "https://eco.sapo.pt/2026/12/29/custo-de-vida-na-mira-da-autoridade-da-concorrencia-no-proximo-ano/"
   },
   {
    "date": "2026-12-29T13:04:01Z",
@@ -183,14 +199,6 @@
    "lang": "pt",
    "title": "Brasil vê Europa como parceiro preferencial na produção de terras raras",
    "url": "https://www.publico.pt/2026/12/29/publico-brasil/noticia/brasil-ve-europa-parceiro-preferencial-producao-terras-raras-2199662"
-  },
-  {
-   "date": "2026-12-29T07:00:36Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 29 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/29/o-dia-em-direto-nos-mercados-e-na-economia-29-de-dezembro-3/"
   },
   {
    "date": "2026-12-28T20:32:04Z",
