@@ -1,52 +1,108 @@
 {
  "items": [
   {
+   "date": "2026-12-29T17:26:53Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Touradas na RTP. \"Vamos recorrer aos tribunais comuns\"",
+   "url": "https://observador.pt/programas/o-sof-do-parlamento/touradas-na-rtp-vamos-recorrer-aos-tribunais-comuns/"
+  },
+  {
+   "date": "2026-12-29T17:17:53Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bónus no abono de família. Quem tem direito?",
+   "url": "https://eco.sapo.pt/descodificador/bonus-no-abono-de-familia-quem-tem-direito-quanto-vai-receber-e-quando/"
+  },
+  {
+   "date": "2026-12-29T17:13:44Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "17h. Chega abre amanhã processo de revisão constitucional",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-17h-2375/"
+  },
+  {
+   "date": "2026-12-29T17:01:42Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Suplemento extraordinário do abono de família é pago 4ª",
+   "url": "https://eco.sapo.pt/2026/12/29/suplemento-extraordinario-do-abono-de-familia-e-pago-na-quarta-feira/"
+  },
+  {
+   "date": "2026-12-29T17:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O perigoso mito da “África em ascensão”",
+   "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-perigoso-mito-da-africa-em-ascensao"
+  },
+  {
+   "date": "2026-12-29T16:57:56Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Energia: segurança física e digital em foco para 2027",
+   "url": "https://observador.pt/2026/12/29/associacao-portuguesa-da-energia-quer-alargar-cooperacao-na-ciberseguranca-do-setor-energetico-em-2027/"
+  },
+  {
+   "date": "2026-12-29T16:57:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Lisboa segue ganhos moderados da Europa. Galp e EDPR impulsionam índice",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-segue-ganhos-moderados-da-europa-galp-e-edpr-impulsionam"
+  },
+  {
+   "date": "2026-12-29T16:56:40Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "APE quer mais cooperação na cibersegurança da energia",
+   "url": "https://eco.sapo.pt/2026/12/29/ape-quer-alargar-cooperacao-na-ciberseguranca-do-setor-energetico-em-2027/"
+  },
+  {
+   "date": "2026-12-29T16:55:01Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Autoridade poupou até mil milhões por ano aos consumidores",
+   "url": "https://observador.pt/2026/12/29/intervencao-da-adc-gerou-poupancas-anuais-entre-490-me-e-1-016-me-em-cinco-anos/"
+  },
+  {
+   "date": "2026-12-29T16:42:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street morna com juros da dívida a subir e tensão com a China. Petróleo segue abaixo dos 90 dólares",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-das-tecnologicas"
+  },
+  {
+   "date": "2026-12-29T16:27:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promulga diploma que cria taxa extraordinária sobre o setor petrolífero",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/seguro-promulga-diploma-que-cria-taxa-extraordinaria-sobre-o-setor-petrolifero"
+  },
+  {
+   "date": "2026-12-29T16:18:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Autoridade da Concorrência faz mira ao setor dos seguros de saúde em 2027",
+   "url": "https://www.jornaldenegocios.pt/empresas/concorrencia---regulacao/detalhe/autoridade-da-concorrencia-faz-mira-ao-setor-dos-seguros-de-saude-em-2027"
+  },
+  {
    "date": "2026-12-29T16:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
    "title": "O ano do populismo",
    "url": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-ano-do-populismo"
-  },
-  {
-   "date": "2026-12-29T15:55:32Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Repsol confirma acesso não autorizado a dados pessoais de clientes de eletricidade e gás",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/repsol-confirma-acesso-nao-autorizado-a-dados-pessoais-de-clientes-de-eletricidade-e-gas"
-  },
-  {
-   "date": "2026-12-29T15:51:22Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Itália aprova orçamento com mais 26 mil milhões para medidas fiscais e apoios sociais",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/italia-aprova-orcamento-com-mais-26-mil-milhoes-para-medidas-fiscais-e-apoios-sociais"
-  },
-  {
-   "date": "2026-12-29T15:39:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "\"Bónus\" do abono de família será pago amanhã",
-   "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/bonus-do-abono-de-familia-sera-pago-amanha"
-  },
-  {
-   "date": "2026-12-29T15:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que muda em 2027: Isenção nas comissões por amortização e nova descida do IRC",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-isencao-nas-comissoes-por-amortizacao-e-nova-descida-do-irc"
-  },
-  {
-   "date": "2026-12-29T15:25:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Hotelaria com ocupação de 70% na passagem de ano. Preços aumentam 5%, diz estudo",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/hotelaria-com-ocupacao-de-70-na-passagem-de-ano-precos-aumentam-5-diz-estudo"
   },
   {
    "date": "2026-12-29T15:10:40Z",
@@ -73,30 +129,6 @@
    "url": "https://eco.sapo.pt/2026/12/29/custo-de-vida-na-mira-da-autoridade-da-concorrencia-no-proximo-ano/"
   },
   {
-   "date": "2026-12-29T13:14:36Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Madeira entrega bolsas de mérito a 17 estudantes da região",
-   "url": "https://observador.pt/2026/12/29/governo-da-madeira-entrega-bolsas-de-merito-a-17-estudantes-da-regiao/"
-  },
-  {
-   "date": "2026-12-29T13:10:07Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chega quer respostas sobre adjudicação para a Évora_27",
-   "url": "https://observador.pt/2026/12/29/chega-questiona-contratacao-de-empresa-para-producao-das-atividades-de-evora_27/"
-  },
-  {
-   "date": "2026-12-29T13:07:03Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avaliação bancária das casas cai pela 1ª vez em dois anos",
-   "url": "https://observador.pt/2026/12/29/avaliacao-bancaria-das-casas-desce-pela-1-a-vez-em-3-anos-de-outubro-para-novembro/"
-  },
-  {
    "date": "2026-12-29T13:04:01Z",
    "source": "Público",
    "kind": "press",
@@ -105,28 +137,28 @@
    "url": "https://www.publico.pt/2026/12/29/economia/noticia/ilarina-querub-aceita-acordo-continuar-casa-novo-contrato-assinar-2199707"
   },
   {
-   "date": "2026-12-29T13:00:37Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Transtejo com 43 partidas extra na passagem de ano",
-   "url": "https://observador.pt/2026/12/29/transtejo-soflusa-reforca-transporte-fluvial-com-43-partidas-adicionais-na-passagem-de-ano/"
-  },
-  {
-   "date": "2026-12-29T12:46:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Barragem do Pisão força nova suspensão do PDM do Crato",
-   "url": "https://observador.pt/2026/12/29/governo-prorroga-por-um-ano-suspensao-parcial-do-pdm-do-crato-devido-a-barragem-do-pisao/"
-  },
-  {
    "date": "2026-12-29T11:42:14Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Avaliação bancária das casas quebra ciclo de três anos e recua em Novembro",
    "url": "https://www.publico.pt/2026/12/29/economia/noticia/avaliacao-bancaria-casas-quebra-ciclo-tres-anos-recua-novembro-2199690"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Avaliação da habitação aumentou 9,6%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 9.6% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-29T10:33:41Z",
@@ -169,28 +201,84 @@
    "url": "https://www.publico.pt/2026/12/28/publico-brasil/noticia/caminho-mulheres-tecnologia-comeca-universidade-especialistas-2199639"
   },
   {
-   "date": "2026-12-28T13:33:53Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Nersant aposta na defesa e em fundo capital de risco",
-   "url": "https://eco.sapo.pt/2026/12/28/nersant-aposta-em-fundo-de-capital-de-risco-incubadoras-e-setor-da-defesa-em-2027/"
+   "title": "Vendas no Comércio desaceleraram para 0,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-28T13:15:07Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas fecha PRR após distribuir mais de 567 mil milhões",
-   "url": "https://eco.sapo.pt/2026/12/28/uniao-europeia-encerra-prr-apos-distribuir-mais-de-567-mil-milhoes/"
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-28T12:21:00Z",
-   "source": "ECO",
-   "kind": "press",
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Reforma económica em Cuba esbarra na \"implementação\"",
-   "url": "https://eco.sapo.pt/2026/12/28/seis-meses-depois-da-reforma-historica-cuba-continua-a-espera-de-resultados/"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "House prices increased 15.2% and the number of transactions diminished 2.1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770629726&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Anuários Estatísticos Regionais - Informação estatística à escala regional e municipal",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770291814&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Produtividade dos recursos aumenta 3,0% em 2025 e atinge novo máximo da série",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956259&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Regional Statistical Yearbooks - Regional and municipal statistical data",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771957360&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-22T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Resource productivity increases by 3.0% in 2025 and reaches a new series high",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=771956434&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -337,18 +425,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  }
- ]
+ "errors": []
 }
