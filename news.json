@@ -1,6 +1,94 @@
 {
  "items": [
   {
+   "date": "2026-12-30T12:10:06Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carris reforça transporte na passagem de ano em Lisboa",
+   "url": "https://observador.pt/2026/12/30/carris-reforca-transporte-para-facilitar-deslocacoes-na-passagem-de-ano-em-lisboa/"
+  },
+  {
+   "date": "2026-12-30T12:07:23Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Air Europa cancela voos para Cuba até 4 de janeiro",
+   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/air-europa-cancela-voos-para-cuba-ate-4-de-janeiro"
+  },
+  {
+   "date": "2026-12-30T12:01:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inspeção automóvel aumenta em janeiro. Ligeiros passam a pagar 38,54 euros",
+   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/inspecao-automovel-aumenta-em-janeiro-ligeiros-passam-a-pagar-38-54-euros"
+  },
+  {
+   "date": "2026-12-30T12:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Philip Morris: Carga fiscal? \"Comércio ilícito de tabaco na UE é a maior dor de cabeça\"",
+   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/philip-morris-carga-fiscal-comercio-ilicito-de-tabaco-na-ue-e-a-maior-dor-de-cabeca"
+  },
+  {
+   "date": "2026-12-30T11:57:33Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Suspeita de infiltração chinesa no Ministério dos Negócios Estrangeiros fez cair secretário de Estado",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/suspeita-de-infiltracao-chinesa-no-ministerio-dos-negocios-estrangeiros-fez-cair-secretario-de-estado"
+  },
+  {
+   "date": "2026-12-30T11:56:03Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Despiste de carro provoca um morto em São Brás de Alportel",
+   "url": "https://observador.pt/2026/12/30/despiste-de-carro-provoca-um-morto-em-sao-bras-de-alportel/"
+  },
+  {
+   "date": "2026-12-30T11:48:52Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Crédito à habitação com \"ligeiro abrandamento\" em novembro",
+   "url": "https://www.jornaldenegocios.pt/mercados/credito/detalhe/credito-a-habitacao-com-ligeiro-abrandamento-em-novembro"
+  },
+  {
+   "date": "2026-12-30T11:46:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE aplica novas regras contra a desflorestação",
+   "url": "https://observador.pt/2026/12/30/ue-aplica-a-partir-desta-quarta-feira-as-regras-simplificadas-contra-a-desflorestacao/"
+  },
+  {
+   "date": "2026-12-30T11:29:51Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos motoristas da higiene urbana com 34% de adesão",
+   "url": "https://observador.pt/2026/12/30/camara-de-lisboa-adesao-a-greve-dos-motoristas-da-higiene-urbana-foi-de-34-de-manha/"
+  },
+  {
+   "date": "2026-12-30T11:27:35Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataque à CGD deixa site da Caixa Geral de Aposentações inoperacional há dez dias",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-cgd-deixa-site-caixa-geral-aposentacoes-inoperacional-ha-dez-dias-2199785"
+  },
+  {
+   "date": "2026-12-30T11:24:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Famílias põem quase 2,9 mil milhões em depósitos em novembro",
+   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/familias-poem-quase-2-9-mil-milhoes-em-depositos-em-novembro"
+  },
+  {
    "date": "2026-12-30T11:13:31Z",
    "source": "Observador",
    "kind": "press",
@@ -9,28 +97,20 @@
    "url": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/"
   },
   {
-   "date": "2026-12-30T11:11:39Z",
-   "source": "Jornal de Negócios",
+   "date": "2026-12-30T11:12:26Z",
+   "source": "ECO",
    "kind": "press",
    "lang": "pt",
-   "title": "Botija de Gás Solidária mantém apoio de 25 euros até março",
-   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/botija-de-gas-solidaria-mantem-apoio-de-25-euros-ate-marco"
+   "title": "Dormidas registam maior queda desde abril de 2024",
+   "url": "https://eco.sapo.pt/2026/12/30/dormidas-registam-em-novembro-a-maior-queda-desde-abril-de-2024/"
   },
   {
    "date": "2026-12-30T11:10:04Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Inflação em 2026 ficou nos 3,1%",
+   "title": "Inflação em 2026 atingiu 3,1%",
    "url": "https://observador.pt/2026/12/30/inflacao-em-2026-ficou-nos-31-em-dezembro-precos-desaceleraram/"
-  },
-  {
-   "date": "2026-12-30T11:06:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação volta a abrandar e termina o ano nos 3%. Média anual foi de 3,1%",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-volta-a-abrandar-e-termina-o-ano-nos-3-media-anual-foi-de-3-1"
   },
   {
    "date": "2026-12-30T11:04:07Z",
@@ -89,44 +169,20 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-30T10:49:51Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
+   "date": "2026-12-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
    "lang": "pt",
-   "title": "Carris aumenta oferta na noite de Ano Novo para facilitar deslocações em Lisboa",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/carris-aumenta-oferta-na-noite-de-ano-novo-para-facilitar-deslocacoes-em-lisboa"
+   "title": "Empréstimos e depósitos bancários: nota de informação estatística de novembro de 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
   },
   {
-   "date": "2026-12-30T10:44:42Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Euro circula há 25 anos e vai passar do bolso para o digital",
-   "url": "https://observador.pt/2026/12/30/euro-circula-ha-25-anos-e-quer-passar-do-bolso-para-o-digital/"
-  },
-  {
-   "date": "2026-12-30T10:31:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Guerra afunda fusões e aquisições no golfo Pérsico para mínimos de oito anos",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/guerra-afunda-fusoes-e-aquisicoes-no-golfo-persico-para-minimos-de-oito-anos"
-  },
-  {
-   "date": "2026-12-30T10:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Temas quentes para 2027 | Mais décima, menos décima, instituições esperam saldo equilibrado. Mas com alertas",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-mais-decima-menos-decima-instituicoes-esperam-saldo-equilibrado-mas-com-alertas"
-  },
-  {
-   "date": "2026-12-30T10:22:29Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Autoeuropa investe 224,5 milhões para preparar produção do novo elétrico",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/autoeuropa-investe-224-5-milhoes-para-preparar-producao-do-novo-eletrico"
+   "date": "2026-12-30T10:55:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank loans and deposits: statistical press release – November 2026",
+   "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
   },
   {
    "date": "2026-12-30T10:10:14Z",
@@ -135,30 +191,6 @@
    "lang": "pt",
    "title": "Dinheiro na Zona Euro cresce ao ritmo mais baixo desde abril",
    "url": "https://eco.sapo.pt/2026/12/30/dinheiro-em-circulacao-na-zona-euro-cresce-ao-ritmo-mais-baixo-desde-abril/"
-  },
-  {
-   "date": "2026-12-30T09:49:24Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sobe para 18 número de mortos na operação Natal e Ano Novo",
-   "url": "https://observador.pt/2026/12/30/sobe-para-18-numero-de-mortos-nas-estradas-na-operacao-natal-e-ano-novo/"
-  },
-  {
-   "date": "2026-12-30T09:16:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "9h. Subiu para 18 o número de mortos nas estradas",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2577/"
-  },
-  {
-   "date": "2026-12-30T09:08:02Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CGD. Apagão digital visou proteger “dados e património\"",
-   "url": "https://observador.pt/2026/12/30/ciberataque-a-cgd-paulo-macedo-lamenta-incomodos-aos-clientes-e-justifica-apagao-digital-com-protecao-de-dados-e-patrimonio/"
   },
   {
    "date": "2026-12-30T08:40:00Z",
@@ -217,14 +249,6 @@
    "url": "https://eco.sapo.pt/2026/12/30/cadastro-predial-vai-mudar-vem-ai-novas-regras-para-medir-e-delimitar-terreno/"
   },
   {
-   "date": "2026-12-30T06:46:28Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2027, um ano com salários transparentes e robôs a trabalhar",
-   "url": "https://eco.sapo.pt/especiais/2027-um-ano-com-salarios-mais-transparentes-e-robos-a-transformar-o-trabalho/"
-  },
-  {
    "date": "2026-12-30T06:08:00Z",
    "source": "Público",
    "kind": "press",
@@ -239,14 +263,6 @@
    "lang": "pt",
    "title": "Ilarina Querub aceita acordo para continuar na casa, novo contrato ainda por assinar",
    "url": "https://www.publico.pt/2026/12/29/economia/noticia/ilarina-querub-aceita-acordo-continuar-casa-novo-contrato-assinar-2199707"
-  },
-  {
-   "date": "2026-12-29T11:42:14Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Avaliação bancária das casas quebra ciclo de três anos e recua em Novembro",
-   "url": "https://www.publico.pt/2026/12/29/economia/noticia/avaliacao-bancaria-casas-quebra-ciclo-tres-anos-recua-novembro-2199690"
   },
   {
    "date": "2026-12-29T11:00:00Z",
@@ -423,22 +439,6 @@
    "lang": "en",
    "title": "Industrial production up by 0.2% in the euro area and stable in the EU",
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
-  },
-  {
-   "date": "2026-12-03T16:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Consulte o PIB na ótica da despesa para o terceiro trimestre de 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
-  },
-  {
-   "date": "2026-12-03T16:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "en",
-   "title": "See the GDP (expenditure approach) for the third quarter of 2026",
-   "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
  "errors": []
