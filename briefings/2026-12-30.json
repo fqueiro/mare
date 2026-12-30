@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T12:04:59+00:00",
+ "lead": {
+  "pt": {
+   "head": "Inflação abranda para 3,0% em Dezembro e fecha 2026 em 3,1%",
+   "dek": "A estimativa rápida do INE atribui o abrandamento sobretudo aos combustíveis e aos alimentos não transformados. A média anual é a mais alta desde 2023."
+  },
+  "en": {
+   "head": "Inflation slows to 3.0% in December and averages 3.1% in 2026",
+   "dek": "Statistics Portugal's flash estimate puts the slowdown down mainly to fuel and unprocessed food. The annual average is the highest since 2023."
+  },
+  "series": [
+   "cpi",
+   "cpi_energy",
+   "cpi_food_unprocessed"
+  ]
+ },
+ "topics": [
+  {
+   "id": "inflation-december-2026",
+   "title": {
+    "pt": "Inflação abranda em Dezembro, mas a média do ano sobe",
+    "en": "Inflation slows in December, but the yearly average rises"
+   },
+   "body": {
+    "pt": "A inflação homóloga terá descido para 3,0% em Dezembro, segundo a estimativa rápida do INE, depois de 3,4% em Novembro. O INE atribui o abrandamento sobretudo aos combustíveis e aos alimentos não transformados. A variação dos preços da energia passou de 14,3% para 11,8% e a dos alimentos não transformados de 4,4% para 3,2%. A inflação subjacente desceu para 2,3%.\n\nNo conjunto de 2026, os preços subiram em média 3,1%, acima dos 2,3% de 2025. O Banco de Portugal projecta 2,6% para 2027, no índice harmonizado. A estimativa rápida para a área do euro sai a 6 de Janeiro e os dados definitivos do INE a 13 de Janeiro.",
+    "en": "Annual inflation is estimated to have fallen to 3.0% in December, from 3.4% in November, according to Statistics Portugal (INE). It attributes the slowdown mainly to fuel and unprocessed food. The annual rise in energy prices eased from 14.3% to 11.8%, and that of unprocessed food from 4.4% to 3.2%. Core inflation fell to 2.3%.\n\nOver 2026 as a whole, prices rose by 3.1% on average, up from 2.3% in 2025. Banco de Portugal projects 2.6% for 2027, on the harmonised index. The euro area flash estimate is due on 6 January and INE's final figures on 13 January."
+   },
+   "series": [
+    "cpi",
+    "cpi_core",
+    "cpi_energy",
+    "cpi_food_unprocessed",
+    "hicp"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Inflação acelera para 3,1% em 2026",
+     "url": "https://eco.sapo.pt/2026/12/30/inflacao-acelera-para-31-em-2026-dezembro-foi-de-abrandamento/"
+    },
+    {
+     "publisher": "24 Notícias",
+     "title": "BdP revê crescimento para 2,4% e antecipa excedente. Alerta para pressão na despesa",
+     "url": "https://24noticias.sapo.pt/economia/artigos/bdp-reve-crescimento-para-2-4-e-antecipa-excedente-alerta-para-pressao-na-despesa"
+    }
+   ]
+  },
+  {
+   "id": "housing-credit-slows",
+   "title": {
+    "pt": "Crédito à habitação abranda pela primeira vez desde 2023",
+    "en": "Housing credit slows for the first time since 2023"
+   },
+   "body": {
+    "pt": "O crédito à habitação cresceu 11,1% em termos homólogos em Novembro, depois de 11,2% em Outubro. Segundo o Banco de Portugal, foi a primeira descida desta taxa desde Dezembro de 2023. O montante em dívida continuou a aumentar e chegou a 121,9 mil milhões de euros.\n\nO Jornal de Negócios liga o abrandamento às regras mais apertadas do Banco de Portugal, em vigor desde Agosto. Os empréstimos já pré-aprovados podiam ainda ser fechados nos três meses seguintes. No painel, o crédito total às famílias manteve o crescimento de 10,5% e o crédito às empresas o de 5,8%. A taxa de juro do crédito à habitação estava em 3,14% em Outubro. Os dados de Novembro saem a 6 de Janeiro.",
+    "en": "Housing loans grew by 11.1% year on year in November, after 11.2% in October. Banco de Portugal says this was the first fall in the rate since December 2023. The amount outstanding kept rising and reached €121.9 billion.\n\nJornal de Negócios links the slowdown to Banco de Portugal's tighter lending rules, in force since August. Loans already pre-approved could still be closed in the following three months. On the dashboard, growth in total lending to households held at 10.5%, and in lending to firms at 5.8%. The mortgage interest rate stood at 3.14% in October. The November figure is due on 6 January."
+   },
+   "series": [
+    "loans_households",
+    "loans_nfc",
+    "mortgage_rate"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Crédito à habitação desacelera pela primeira vez em três anos",
+     "url": "https://eco.sapo.pt/2026/12/30/credito-a-habitacao-desacelera-pela-primeira-vez-em-tres-anos/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Crédito à habitação com \"ligeiro abrandamento\" em novembro",
+     "url": "https://www.jornaldenegocios.pt/mercados/credito/detalhe/credito-a-habitacao-com-ligeiro-abrandamento-em-novembro"
+    }
+   ]
+  },
+  {
+   "id": "tourism-november-fall",
+   "title": {
+    "pt": "Dormidas têm a maior quebra desde Abril de 2024",
+    "en": "Overnight stays fall the most since April 2024"
+   },
+   "body": {
+    "pt": "O alojamento turístico registou 4,9 milhões de dormidas em Novembro, menos 3,2% do que um ano antes. É a maior quebra desde Abril de 2024, segundo o INE. A descida foi de 3,3% entre os não residentes e de 3,0% entre os residentes. As dormidas de britânicos recuaram 9,2%, enquanto as de italianos subiram 5,6%.\n\nOs proveitos totais ficaram quase estáveis, com uma subida de 0,1%. O rendimento por quarto disponível caiu 2,7%, a primeira descida em 12 meses. Entre Janeiro e Novembro, as dormidas ainda cresceram 1,4%. O Banco de Portugal divulga amanhã o indicador preliminar das viagens e turismo na balança de pagamentos.",
+    "en": "Tourist accommodation recorded 4.9 million overnight stays in November, 3.2% fewer than a year earlier. This is the largest fall since April 2024, according to Statistics Portugal (INE). Stays fell by 3.3% among non-residents and by 3.0% among residents. Stays by British visitors dropped 9.2%, while those by Italians rose 5.6%.\n\nTotal revenue was almost flat, up 0.1%. Revenue per available room fell 2.7%, its first decline in 12 months. From January to November, overnight stays were still up 1.4%. Banco de Portugal publishes its preliminary indicator for travel in the balance of payments tomorrow."
+   },
+   "series": [
+    "tourism_stays",
+    "tourism_nonres"
+   ],
+   "sources": [
+    {
+     "publisher": "INE",
+     "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Dormidas registam em novembro a maior queda desde abril de 2024",
+     "url": "https://eco.sapo.pt/2026/12/30/dormidas-registam-em-novembro-a-maior-queda-desde-abril-de-2024/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "Hóspedes em alojamento turístico sobem 1,7% até novembro para 31,05 milhões",
+     "url": "https://jornaleconomico.sapo.pt/noticias/hospedes-em-alojamento-turistico-sobem-17-ate-novembro-para-3105-milhoes/"
+    }
+   ]
+  },
+  {
+   "id": "electricity-water-prices-2027",
+   "title": {
+    "pt": "Electricidade e água sobem a 1 de Janeiro",
+    "en": "Electricity and water prices rise on 1 January"
+   },
+   "body": {
+    "pt": "A imprensa faz hoje contas aos preços de 2027. A electricidade no mercado regulado sobe em média 1,9% a 1 de Janeiro, por decisão da ERSE, o regulador da energia. São mais 0,73 a 1,50 euros por mês nos exemplos do regulador. As tarifas de acesso às redes, pagas por todos os consumidores, descem 18,6% na baixa tensão normal. Em Lisboa, a água aumenta 46 cêntimos por mês para a maioria dos clientes domésticos da EPAL.\n\nA ERSE aponta o custo da energia nos mercados grossistas, que reflecte indirectamente o conflito no Médio Oriente. No painel, o preço grossista é hoje de 161,58 €/MWh, acima dos 134,82 €/MWh de ontem e do valor de há um ano.",
+    "en": "The press is taking stock today of prices in 2027. Electricity in the regulated market rises by 1.9% on average on 1 January, as decided by ERSE, the energy regulator. That adds €0.73 to €1.50 a month in the regulator's examples. Network access tariffs, paid by all consumers, fall by 18.6% in normal low voltage. In Lisbon, water goes up by 46 cents a month for most household customers of EPAL, the water company.\n\nERSE points to the cost of energy in wholesale markets, which indirectly reflects the conflict in the Middle East. On the dashboard, the wholesale price is €161.58/MWh today, above yesterday's €134.82/MWh and its level a year ago."
+   },
+   "series": [
+    "power_price"
+   ],
+   "sources": [
+    {
+     "publisher": "24 Notícias",
+     "title": "Eletricidade no mercado regulado sobe 1,9% em 2027. Tarifas de acesso às redes descem 18,6%",
+     "url": "https://24noticias.sapo.pt/economia/artigos/eletricidade-no-mercado-regulado-sobe-1-9-em-2027-tarifas-de-acesso-as-redes-descem-18-6"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Água em Lisboa sobe 46 cêntimos por mês em 2027",
+     "url": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Viver numa casa, andar de carro e acender a luz: 2027 vai ficar mais caro",
+     "url": "https://www.publico.pt/2026/12/30/economia/noticia/viver-casa-andar-carro-acender-luz-2027-vai-ficar-caro-2198331"
+    }
+   ]
+  }
+ ]
+}
