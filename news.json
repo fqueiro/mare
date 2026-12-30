@@ -1,6 +1,206 @@
 {
  "items": [
   {
+   "date": "2026-12-30T11:13:31Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Água em Lisboa sobe 46 cêntimos por mês em 2027",
+   "url": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/"
+  },
+  {
+   "date": "2026-12-30T11:11:39Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Botija de Gás Solidária mantém apoio de 25 euros até março",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/botija-de-gas-solidaria-mantem-apoio-de-25-euros-ate-marco"
+  },
+  {
+   "date": "2026-12-30T11:10:04Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação em 2026 ficou nos 3,1%",
+   "url": "https://observador.pt/2026/12/30/inflacao-em-2026-ficou-nos-31-em-dezembro-precos-desaceleraram/"
+  },
+  {
+   "date": "2026-12-30T11:06:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação volta a abrandar e termina o ano nos 3%. Média anual foi de 3,1%",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-volta-a-abrandar-e-termina-o-ano-nos-3-media-anual-foi-de-3-1"
+  },
+  {
+   "date": "2026-12-30T11:04:07Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação acelera para 3,1% em 2026",
+   "url": "https://eco.sapo.pt/2026/12/30/inflacao-acelera-para-31-em-2026-dezembro-foi-de-abrandamento/"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Um primeiro retrato do Território e do Mar",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "A first look at Portugal's Land and Sea",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T10:49:51Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Carris aumenta oferta na noite de Ano Novo para facilitar deslocações em Lisboa",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/carris-aumenta-oferta-na-noite-de-ano-novo-para-facilitar-deslocacoes-em-lisboa"
+  },
+  {
+   "date": "2026-12-30T10:44:42Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euro circula há 25 anos e vai passar do bolso para o digital",
+   "url": "https://observador.pt/2026/12/30/euro-circula-ha-25-anos-e-quer-passar-do-bolso-para-o-digital/"
+  },
+  {
+   "date": "2026-12-30T10:31:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Guerra afunda fusões e aquisições no golfo Pérsico para mínimos de oito anos",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/guerra-afunda-fusoes-e-aquisicoes-no-golfo-persico-para-minimos-de-oito-anos"
+  },
+  {
+   "date": "2026-12-30T10:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Temas quentes para 2027 | Mais décima, menos décima, instituições esperam saldo equilibrado. Mas com alertas",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-mais-decima-menos-decima-instituicoes-esperam-saldo-equilibrado-mas-com-alertas"
+  },
+  {
+   "date": "2026-12-30T10:22:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Autoeuropa investe 224,5 milhões para preparar produção do novo elétrico",
+   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/autoeuropa-investe-224-5-milhoes-para-preparar-producao-do-novo-eletrico"
+  },
+  {
+   "date": "2026-12-30T10:10:14Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Dinheiro na Zona Euro cresce ao ritmo mais baixo desde abril",
+   "url": "https://eco.sapo.pt/2026/12/30/dinheiro-em-circulacao-na-zona-euro-cresce-ao-ritmo-mais-baixo-desde-abril/"
+  },
+  {
+   "date": "2026-12-30T09:49:24Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sobe para 18 número de mortos na operação Natal e Ano Novo",
+   "url": "https://observador.pt/2026/12/30/sobe-para-18-numero-de-mortos-nas-estradas-na-operacao-natal-e-ano-novo/"
+  },
+  {
+   "date": "2026-12-30T09:16:52Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "9h. Subiu para 18 o número de mortos nas estradas",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2577/"
+  },
+  {
+   "date": "2026-12-30T09:08:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CGD. Apagão digital visou proteger “dados e património\"",
+   "url": "https://observador.pt/2026/12/30/ciberataque-a-cgd-paulo-macedo-lamenta-incomodos-aos-clientes-e-justifica-apagao-digital-com-protecao-de-dados-e-patrimonio/"
+  },
+  {
+   "date": "2026-12-30T08:40:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Aumento do preço da água em Lisboa: EPAL anuncia novo tarifário para 2027",
+   "url": "https://expresso.pt/economia/2026-12-30-aumento-do-preco-da-agua-em-lisboa-epal-anuncia-novo-tarifario-para-2027-e12d8ecd"
+  },
+  {
+   "date": "2026-12-30T07:42:36Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
+   "url": "https://www.publico.pt/2026/12/30/publico-brasil/noticia/governo-aciona-lei-reciprocidade-uniao-europeia-restricoes-agro-brasileiro-2199774"
+  },
+  {
+   "date": "2026-12-30T07:34:35Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Tripulantes de cabine da Easyjet iniciam greve de cinco dias com serviços mínimos",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/tripulantes-cabine-easyjet-iniciam-greve-cinco-dias-servicos-minimos-2199775"
+  },
+  {
+   "date": "2026-12-30T07:03:30Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 30 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/30/o-dia-em-direto-nos-mercados-e-na-economia-30-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-30T06:53:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Supremo Tribunal já deu razão a inquilino num caso semelhante ao de Ilarina Querub",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/supremo-tribunal-ja-deu-razao-inquilino-caso-semelhante-ilarina-querub-2199746"
+  },
+  {
    "date": "2026-12-30T06:50:48Z",
    "source": "ECO",
    "kind": "press",
@@ -25,60 +225,12 @@
    "url": "https://eco.sapo.pt/especiais/2027-um-ano-com-salarios-mais-transparentes-e-robos-a-transformar-o-trabalho/"
   },
   {
-   "date": "2026-12-30T06:44:24Z",
-   "source": "ECO",
+   "date": "2026-12-30T06:08:00Z",
+   "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Dos dados à aeronáutica, as cidades que constroem o futuro",
-   "url": "https://eco.sapo.pt/especiais/dados-e-aeronautica-portos-e-guerra-cidades-fervilham-rumo-a-proxima-decada/"
-  },
-  {
-   "date": "2026-12-30T06:37:15Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Casas usadas estão a perder ritmo de venda",
-   "url": "https://observador.pt/programas/conferencia-de-imprensa/casas-usadas-estao-a-perder-ritmo-de-venda/"
-  },
-  {
-   "date": "2026-12-30T06:02:54Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O balanço e as polémicas da moda em 2026",
-   "url": "https://observador.pt/programas/do-avesso/o-balanco-e-as-polemicas-da-moda-em-2026/"
-  },
-  {
-   "date": "2026-12-30T00:15:41Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Quinze anos de tertúlia, e o Estado ainda não mudou de lugar",
-   "url": "https://observador.pt/opiniao/quinze-anos-de-tertulia-e-o-estado-ainda-nao-mudou-de-lugar/"
-  },
-  {
-   "date": "2026-12-29T22:12:18Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Excedente de oferta faz cair Brent para 89 dólares",
-   "url": "https://observador.pt/2026/12/29/cotacao-do-brent-cai-086-para-8937-dolares-face-as-previsoes-de-excesso-de-oferta/"
-  },
-  {
-   "date": "2026-12-29T21:37:16Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bruxelas harmoniza regras para vender plástico reciclado",
-   "url": "https://eco.sapo.pt/2026/12/29/bruxelas-harmoniza-regras-para-vender-plastico-reciclado/"
-  },
-  {
-   "date": "2026-12-29T18:55:58Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Açores: Saída da Ryanair não tem a ver com rota da Terceira",
-   "url": "https://eco.sapo.pt/2026/12/29/saida-da-ryanair-dos-acores-nao-tem-a-ver-com-rota-da-terceira-diz-camara-comercio/"
+   "title": "Viver numa casa, andar de carro e acender a luz: 2027 vai ficar mais caro",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/viver-casa-andar-carro-acender-luz-2027-vai-ficar-caro-2198331"
   },
   {
    "date": "2026-12-29T13:04:01Z",
@@ -97,36 +249,52 @@
    "url": "https://www.publico.pt/2026/12/29/economia/noticia/avaliacao-bancaria-casas-quebra-ciclo-tres-anos-recua-novembro-2199690"
   },
   {
-   "date": "2026-12-29T10:33:41Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Banco português de capital chinês foi alvo de ciberataque em Dezembro",
-   "url": "https://www.publico.pt/2026/12/29/economia/noticia/banco-portugues-capital-chines-alvo-ciberataque-mes-2199619"
+   "title": "Avaliação da habitação aumentou 9,6%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-29T08:39:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Regras contra a desflorestação obrigam empresas a adaptarem-se em contra-relógio",
-   "url": "https://www.publico.pt/2026/12/29/azul/noticia/regras-desflorestacao-obrigam-empresas-adaptaremse-contrarelogio-2199581"
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 9.6% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
   },
   {
-   "date": "2026-12-29T08:15:00Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Brasil vê Europa como parceiro preferencial na produção de terras raras",
-   "url": "https://www.publico.pt/2026/12/29/publico-brasil/noticia/brasil-ve-europa-parceiro-preferencial-producao-terras-raras-2199662"
+   "title": "Vendas no Comércio desaceleraram para 0,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
   },
   {
-   "date": "2026-12-28T20:32:04Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Caminho para mulheres na tecnologia começa antes da universidade, dizem especialistas",
-   "url": "https://www.publico.pt/2026/12/28/publico-brasil/noticia/caminho-mulheres-tecnologia-comeca-universidade-especialistas-2199639"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -273,24 +441,5 @@
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/1300"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
