@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-29T12:06:46+00:00",
+ "checked_at": "2026-12-30T12:03:20+00:00",
  "items": [
+  {
+   "date": "2026-12-29T12:00:00Z",
+   "source": "Banco de Portugal",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Reciprocidade da medida macroprudencial aplicada pela autoridade da Dinamarca (Skatteministeriet)",
+   "url": "https://www.bportugal.pt/comunicado/reciprocidade-da-medida-macroprudencial-aplicada-pela-autoridade-da-dinamarca"
+  },
   {
    "date": "2026-12-22T12:00:00Z",
    "source": "Banco de Portugal",
@@ -40,22 +48,6 @@
    "lang": "pt",
    "title": "Banco de Portugal e Banco de Espanha lançam portal para facilitar a transição do setor financeiro para a criptografia pós-quântica",
    "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-e-banco-de-espanha-lancam-portal-para-facilitar-transicao-do-setor"
-  },
-  {
-   "date": "2026-12-16T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal publica o Relatório Anual sobre a Exposição do Setor Bancário ao Risco Climático de 2026",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-publica-o-relatorio-anual-sobre-exposicao-do-setor-bancario-ao-risco"
-  },
-  {
-   "date": "2026-12-15T12:00:00Z",
-   "source": "Banco de Portugal",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Banco de Portugal notifica instituições financeiras sobre novos requisitos de governação e monitorização de produtos bancários",
-   "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-notifica-instituicoes-financeiras-sobre-novos-requisitos-de-governacao"
   },
   {
    "date": "2026-12-14T12:00:00Z",
