@@ -1,12 +1,140 @@
 {
  "items": [
   {
-   "date": "2026-12-30T16:33:58Z",
+   "date": "2026-12-30T20:55:38Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump notifica formalmente Congresso sobre ataque a Cuba",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-notifica-formalmente-congresso-sobre-ataque-a-cuba"
+  },
+  {
+   "date": "2026-12-30T20:31:43Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Apoio extraordinário ao gasóleo agrícola acaba quinta-feira",
-   "url": "https://observador.pt/2026/12/30/apoio-extraordinario-ao-gasoleo-agricola-termina-quinta-feira/"
+   "title": "Famílias e empresas detêm mais dívida pública do que bancos",
+   "url": "https://observador.pt/2026/12/30/familias-e-empresas-detem-mais-divida-publica-do-que-bancos-diz-relatorio-do-banco-de-portugal/"
+  },
+  {
+   "date": "2026-12-30T20:23:26Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Comboios e metros condicionados ou parados na passagem do ano devido a greves",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves"
+  },
+  {
+   "date": "2026-12-30T19:51:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Borralha. Academia da Água denuncia silêncio dos ministérios",
+   "url": "https://observador.pt/2026/12/30/mina-da-borralha-academia-portuguesa-da-agua-acusa-ministerios-da-saude-e-ambiente-de-silencio-sobre-riscos-hidricos/"
+  },
+  {
+   "date": "2026-12-30T19:42:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "CEO da Gucci chama \"malucos\" aos clientes que gastam fortunas na marca. Ações em mínimos de 2016",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ceo-da-gucci-chama-malucos-aos-clientes-que-gastam-fortunas-na-marca-acoes-em-minimos-de-2016"
+  },
+  {
+   "date": "2026-12-30T19:41:31Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Maioria dos membros da Fed defende novas subidas dos juros",
+   "url": "https://eco.sapo.pt/2026/12/30/minutas-da-fed-mostram-que-maioria-dos-membros-apoia-novas-subidas-de-juros-em-2027/"
+  },
+  {
+   "date": "2026-12-30T19:31:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Quase todos os responsáveis da Fed defendem mais subidas de taxas para conter inflação",
+   "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/quase-todos-os-responsaveis-da-fed-defendem-mais-subidas-de-taxas-para-conter-inflacao"
+  },
+  {
+   "date": "2026-12-30T18:55:29Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação em 2026 ficou acima das previsões do Governo",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-em-2026-ficou-acima-das-previsoes-do-governo"
+  },
+  {
+   "date": "2026-12-30T18:42:36Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Apoio de 25 euros por botija de gás prolongado por 3 meses",
+   "url": "https://observador.pt/2026/12/30/governo-prolonga-apoio-de-25-euros-por-botija-de-gas-ate-31-de-marco-de-2027/"
+  },
+  {
+   "date": "2026-12-30T18:42:22Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promulga aumento do salário mínimo para 970 euros",
+   "url": "https://observador.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/"
+  },
+  {
+   "date": "2026-12-30T18:42:12Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo defende produção de combustível no Baixo Alentejo",
+   "url": "https://observador.pt/2026/12/30/governo-admite-projeto-de-producao-de-combustivel-para-aviacao-no-baixo-alentejo/"
+  },
+  {
+   "date": "2026-12-30T18:14:08Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promulga aumento do salário mínimo para 970 euros em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027"
+  },
+  {
+   "date": "2026-12-30T18:05:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greves. O que funciona nos transportes na passagem de ano",
+   "url": "https://observador.pt/2026/12/30/greves-na-cp-metro-de-lisboa-e-metro-do-porto-vao-condicionar-transportes-na-passagem-de-ano/"
+  },
+  {
+   "date": "2026-12-30T17:52:42Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro promulga aumento do salário mínimo para 970 euros",
+   "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/"
+  },
+  {
+   "date": "2026-12-30T17:48:13Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Excedente orçamental cai para 2.836 milhões até novembro",
+   "url": "https://eco.sapo.pt/2026/12/30/excedente-orcamental-cai-para-2-836-milhoes-ate-novembro-receita-fiscal-sobe-8/"
+  },
+  {
+   "date": "2026-12-30T17:32:18Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Euribor agrava prestação dos créditos a rever em Janeiro e “força” renegociações",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/euribor-agrava-prestacao-creditos-rever-janeiro-forca-renegociacoes-2199853"
+  },
+  {
+   "date": "2026-12-30T16:32:01Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ninguém está preparado para um ciberataque ao banco",
+   "url": "https://www.publico.pt/2026/12/30/economia/opiniao/ninguem-preparado-ciberataque-banco-2199834"
   },
   {
    "date": "2026-12-30T16:21:09Z",
@@ -17,46 +145,6 @@
    "url": "https://eco.sapo.pt/2026/12/30/kristin-governo-garante-emprestimo-de-250-milhoes-do-bei-para-reconstruir-infraestruturas/"
   },
   {
-   "date": "2026-12-30T16:13:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street negoceia tímida à espera das atas da Fed. Petróleo recua com subida das reservas dos EUA",
-   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-com-maioria-de-ganhos-petroleo-cede-mais-de-1"
-  },
-  {
-   "date": "2026-12-30T16:11:38Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gucci. Clientes \"loucos\" e \"ordenhados como vacas\", diz CEO",
-   "url": "https://observador.pt/2026/12/30/ceo-de-grupo-que-detem-a-gucci-afirma-em-videos-que-clientes-sao-loucos-e-ordenhados-como-vacas-pela-marca/"
-  },
-  {
-   "date": "2026-12-30T16:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Temas quentes para 2027 | Executivo abre reformas na Justiça e na Educação, Seguro pressiona na Saúde",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-executivo-abre-reformas-na-justica-e-na-educacao-seguro-pressiona-na-saude"
-  },
-  {
-   "date": "2026-12-30T15:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O que muda em 2027: OE vê ritmo salarial aguentar, mas subidas acima de 4% já recuam",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-oe-ve-ritmo-salarial-aguentar-mas-subidas-acima-de-4-ja-recuam"
-  },
-  {
-   "date": "2026-12-30T15:17:05Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS: substituir Linha do Vouga por metrobus é \"traição\"",
-   "url": "https://observador.pt/2026/12/30/deputado-do-ps-diz-que-substituir-linha-do-vouga-por-metrobus-e-traicao-as-populacoes/"
-  },
-  {
    "date": "2026-12-30T15:00:55Z",
    "source": "ECO",
    "kind": "press",
@@ -65,60 +153,12 @@
    "url": "https://eco.sapo.pt/2026/12/30/portugal-entrega-candidatura-a-bruxelas-para-gigafabrica-de-ia/"
   },
   {
-   "date": "2026-12-30T14:43:12Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PJ bloqueia cinco contas bancárias em operação da Interpol",
-   "url": "https://observador.pt/2026/12/30/pj-identifica-e-bloqueia-cinco-contas-bancarias-em-operacao-da-interpol/"
-  },
-  {
    "date": "2026-12-30T14:41:34Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Estudo coordenado por Passos Coelho apresentado a 25 de Janeiro no Porto",
    "url": "https://www.publico.pt/2026/12/30/politica/noticia/estudo-coordenado-passos-coelho-apresentado-25-janeiro-porto-2199821"
-  },
-  {
-   "date": "2026-12-30T14:31:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal apresenta candidatura a gigafábrica europeia de IA. Espanha avançou sozinha",
-   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-apresenta-candidatura-a-gigafabrica-europeia-de-ia-no-ultimo-dia"
-  },
-  {
-   "date": "2026-12-30T14:30:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Receita dos impostos ambientais recua para 2% do PIB",
-   "url": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/receita-dos-impostos-ambientais-recua-para-2-do-pib"
-  },
-  {
-   "date": "2026-12-30T14:24:53Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve leva easyJet a cancelar 60% dos voos, diz sindicato",
-   "url": "https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/"
-  },
-  {
-   "date": "2026-12-30T14:14:52Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "14h. Greve cancela 60% dos voos da EasyJet nos próximos dias",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2579/"
-  },
-  {
-   "date": "2026-12-30T14:09:48Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inspeção às prescrições da \"caneta\" Mounjaro só no primeiro trimestre de 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/inspecao-as-prescricoes-da-caneta-mounjaro-so-no-primeiro-trimestre-de-2027"
   },
   {
    "date": "2026-12-30T13:50:03Z",
@@ -137,14 +177,6 @@
    "url": "https://eco.sapo.pt/2026/12/30/exportacoes-de-gas-russo-aumentam-125-em-2026-portugal-foi-o-quinto-maior-comprador-na-ue/"
   },
   {
-   "date": "2026-12-30T13:10:04Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inspeção fica mais cara em 2027. Saiba os novos preços",
-   "url": "https://eco.sapo.pt/2026/12/30/inspecao-fica-mais-cara-em-2027-veiculos-ligeiros-vao-pagar-3854-euros/"
-  },
-  {
    "date": "2026-12-30T12:33:28Z",
    "source": "Público",
    "kind": "press",
@@ -159,86 +191,6 @@
    "lang": "pt",
    "title": "Ciberataque à Caixa: Paulo Macedo escreve aos clientes sem alertar para riscos de fraudes",
    "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-caixa-paulo-macedo-escreve-clientes-alertar-riscos-fraudes-2199793"
-  },
-  {
-   "date": "2026-12-30T11:34:42Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação cai para 3,0% em Dezembro com baixa dos combustíveis e alimentos",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/inflacao-cai-30-dezembro-baixa-combustiveis-alimentos-2199797"
-  },
-  {
-   "date": "2026-12-30T11:27:35Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ciberataque à CGD deixa site da Caixa Geral de Aposentações inoperacional há dez dias",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-cgd-deixa-site-caixa-geral-aposentacoes-inoperacional-ha-dez-dias-2199785"
-  },
-  {
-   "date": "2026-12-30T11:12:26Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dormidas registam maior queda desde abril de 2024",
-   "url": "https://eco.sapo.pt/2026/12/30/dormidas-registam-em-novembro-a-maior-queda-desde-abril-de-2024/"
-  },
-  {
-   "date": "2026-12-30T11:04:07Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação acelera para 3,1% em 2026",
-   "url": "https://eco.sapo.pt/2026/12/30/inflacao-acelera-para-31-em-2026-dezembro-foi-de-abrandamento/"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-30T10:55:00Z",
@@ -263,54 +215,6 @@
    "lang": "pt",
    "title": "Aumento do preço da água em Lisboa: EPAL anuncia novo tarifário para 2027",
    "url": "https://expresso.pt/economia/2026-12-30-aumento-do-preco-da-agua-em-lisboa-epal-anuncia-novo-tarifario-para-2027-e12d8ecd"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Avaliação da habitação aumentou 9,6%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank appraisals on housing increased 9.6% year-on-year",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no Comércio desaceleraram para 0,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover decelerated to 0.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -441,5 +345,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  }
+ ]
 }
