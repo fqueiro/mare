@@ -130,9 +130,9 @@
   "state": "ok"
  },
  "consults_on_time": {
-  "changed_at": "2026-12-17T17:13:06Z",
-  "last_period": "2026-09",
-  "due": "2027-01-19",
+  "changed_at": "2026-12-30T16:11:48Z",
+  "last_period": "2026-10",
+  "due": "2027-02-18",
   "state": "ok"
  },
  "consumer_conf": {
@@ -805,20 +805,16 @@
   "state": "ok"
  },
  "no_family_doctor": {
-  "changed_at": "2026-12-02T11:27:56Z",
-  "last_period": "2026-10",
-  "due": "2027-02-03",
-  "state": "error",
-  "message": "ValueError: no_family_doctor: latest period went back from 2026-10 to 2026-09",
-  "since": "2026-12-17T17:13:04Z"
+  "changed_at": "2026-12-30T16:11:46Z",
+  "last_period": "2026-11",
+  "due": "2027-03-06",
+  "state": "ok"
  },
  "no_family_doctor_n": {
-  "changed_at": "2026-12-02T11:27:56Z",
-  "last_period": "2026-10",
-  "due": "2027-02-03",
-  "state": "error",
-  "message": "ValueError: no_family_doctor_n: latest period went back from 2026-10 to 2026-09",
-  "since": "2026-12-17T17:13:04Z"
+  "changed_at": "2026-12-30T16:11:47Z",
+  "last_period": "2026-11",
+  "due": "2027-03-06",
+  "state": "ok"
  },
  "npl_ratio": {
   "last_period": "2026-Q2",
@@ -886,9 +882,9 @@
   "state": "ok"
  },
  "power_price": {
-  "changed_at": "2026-12-29T16:10:01Z",
-  "last_period": "2026-12-30",
-  "due": "2027-01-07",
+  "changed_at": "2026-12-30T16:10:04Z",
+  "last_period": "2026-12-31",
+  "due": "2027-01-08",
   "state": "ok"
  },
  "ppi_domestic": {
@@ -1064,9 +1060,9 @@
   "state": "ok"
  },
  "sns_arrears": {
-  "changed_at": "2026-12-17T18:30:07Z",
-  "last_period": "2026-09",
-  "due": "2027-02-08",
+  "changed_at": "2026-12-30T16:11:49Z",
+  "last_period": "2026-10",
+  "due": "2027-03-10",
   "state": "ok"
  },
  "sns_doctors": {
@@ -1100,15 +1096,15 @@
   "state": "ok"
  },
  "surgery_list": {
-  "changed_at": "2026-12-17T17:13:05Z",
-  "last_period": "2026-09",
-  "due": "2027-01-19",
+  "changed_at": "2026-12-30T16:11:48Z",
+  "last_period": "2026-10",
+  "due": "2027-02-18",
   "state": "ok"
  },
  "surgery_on_time": {
-  "changed_at": "2026-12-17T17:13:05Z",
-  "last_period": "2026-09",
-  "due": "2027-01-19",
+  "changed_at": "2026-12-30T16:11:47Z",
+  "last_period": "2026-10",
+  "due": "2027-02-18",
   "state": "ok"
  },
  "tax_burden": {

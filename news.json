@@ -1,76 +1,164 @@
 {
  "items": [
   {
-   "date": "2026-12-30T12:10:06Z",
+   "date": "2026-12-30T16:13:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Wall Street negoceia tímida à espera das atas da Fed. Petróleo recua com subida das reservas dos EUA",
+   "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-com-maioria-de-ganhos-petroleo-cede-mais-de-1"
+  },
+  {
+   "date": "2026-12-30T16:11:38Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Carris reforça transporte na passagem de ano em Lisboa",
-   "url": "https://observador.pt/2026/12/30/carris-reforca-transporte-para-facilitar-deslocacoes-na-passagem-de-ano-em-lisboa/"
+   "title": "Gucci. Clientes \"loucos\" e \"ordenhados como vacas\", diz CEO",
+   "url": "https://observador.pt/2026/12/30/ceo-de-grupo-que-detem-a-gucci-afirma-em-videos-que-clientes-sao-loucos-e-ordenhados-como-vacas-pela-marca/"
   },
   {
-   "date": "2026-12-30T12:07:23Z",
+   "date": "2026-12-30T16:00:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Air Europa cancela voos para Cuba até 4 de janeiro",
-   "url": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/air-europa-cancela-voos-para-cuba-ate-4-de-janeiro"
+   "title": "Temas quentes para 2027 | Executivo abre reformas na Justiça e na Educação, Seguro pressiona na Saúde",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-executivo-abre-reformas-na-justica-e-na-educacao-seguro-pressiona-na-saude"
   },
   {
-   "date": "2026-12-30T12:01:00Z",
+   "date": "2026-12-30T15:30:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Inspeção automóvel aumenta em janeiro. Ligeiros passam a pagar 38,54 euros",
-   "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/inspecao-automovel-aumenta-em-janeiro-ligeiros-passam-a-pagar-38-54-euros"
+   "title": "O que muda em 2027: OE vê ritmo salarial aguentar, mas subidas acima de 4% já recuam",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/o-que-muda-em-2027-oe-ve-ritmo-salarial-aguentar-mas-subidas-acima-de-4-ja-recuam"
   },
   {
-   "date": "2026-12-30T12:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Philip Morris: Carga fiscal? \"Comércio ilícito de tabaco na UE é a maior dor de cabeça\"",
-   "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/philip-morris-carga-fiscal-comercio-ilicito-de-tabaco-na-ue-e-a-maior-dor-de-cabeca"
-  },
-  {
-   "date": "2026-12-30T11:57:33Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Suspeita de infiltração chinesa no Ministério dos Negócios Estrangeiros fez cair secretário de Estado",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/suspeita-de-infiltracao-chinesa-no-ministerio-dos-negocios-estrangeiros-fez-cair-secretario-de-estado"
-  },
-  {
-   "date": "2026-12-30T11:56:03Z",
+   "date": "2026-12-30T15:17:05Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Despiste de carro provoca um morto em São Brás de Alportel",
-   "url": "https://observador.pt/2026/12/30/despiste-de-carro-provoca-um-morto-em-sao-bras-de-alportel/"
+   "title": "PS: substituir Linha do Vouga por metrobus é \"traição\"",
+   "url": "https://observador.pt/2026/12/30/deputado-do-ps-diz-que-substituir-linha-do-vouga-por-metrobus-e-traicao-as-populacoes/"
   },
   {
-   "date": "2026-12-30T11:48:52Z",
+   "date": "2026-12-30T15:00:55Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal entrega candidatura para gigafábrica de IA",
+   "url": "https://eco.sapo.pt/2026/12/30/portugal-entrega-candidatura-a-bruxelas-para-gigafabrica-de-ia/"
+  },
+  {
+   "date": "2026-12-30T14:43:12Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PJ bloqueia cinco contas bancárias em operação da Interpol",
+   "url": "https://observador.pt/2026/12/30/pj-identifica-e-bloqueia-cinco-contas-bancarias-em-operacao-da-interpol/"
+  },
+  {
+   "date": "2026-12-30T14:41:34Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Estudo coordenado por Passos Coelho apresentado a 25 de Janeiro no Porto",
+   "url": "https://www.publico.pt/2026/12/30/politica/noticia/estudo-coordenado-passos-coelho-apresentado-25-janeiro-porto-2199821"
+  },
+  {
+   "date": "2026-12-30T14:31:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Crédito à habitação com \"ligeiro abrandamento\" em novembro",
-   "url": "https://www.jornaldenegocios.pt/mercados/credito/detalhe/credito-a-habitacao-com-ligeiro-abrandamento-em-novembro"
+   "title": "Portugal apresenta candidatura a gigafábrica europeia de IA. Espanha avançou sozinha",
+   "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/portugal-apresenta-candidatura-a-gigafabrica-europeia-de-ia-no-ultimo-dia"
   },
   {
-   "date": "2026-12-30T11:46:24Z",
+   "date": "2026-12-30T14:30:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Receita dos impostos ambientais recua para 2% do PIB",
+   "url": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/receita-dos-impostos-ambientais-recua-para-2-do-pib"
+  },
+  {
+   "date": "2026-12-30T14:24:53Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "UE aplica novas regras contra a desflorestação",
-   "url": "https://observador.pt/2026/12/30/ue-aplica-a-partir-desta-quarta-feira-as-regras-simplificadas-contra-a-desflorestacao/"
+   "title": "Greve leva easyJet a cancelar 60% dos voos, diz sindicato",
+   "url": "https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/"
   },
   {
-   "date": "2026-12-30T11:29:51Z",
+   "date": "2026-12-30T14:14:52Z",
    "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos motoristas da higiene urbana com 34% de adesão",
-   "url": "https://observador.pt/2026/12/30/camara-de-lisboa-adesao-a-greve-dos-motoristas-da-higiene-urbana-foi-de-34-de-manha/"
+   "title": "14h. Greve cancela 60% dos voos da EasyJet nos próximos dias",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2579/"
+  },
+  {
+   "date": "2026-12-30T14:09:48Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inspeção às prescrições da \"caneta\" Mounjaro só no primeiro trimestre de 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/inspecao-as-prescricoes-da-caneta-mounjaro-so-no-primeiro-trimestre-de-2027"
+  },
+  {
+   "date": "2026-12-30T14:05:17Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Centro de dados em Vila Franca recorre a gás para emergência",
+   "url": "https://observador.pt/2026/12/30/centro-de-dados-para-vila-franca-de-xira-aposta-em-100-de-energia-renovavel-mas-com-gasoduto-para-geradores-de-emergencia/"
+  },
+  {
+   "date": "2026-12-30T13:50:03Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Apoio da Botija de Gás Solidária prolongado até 31 de Março de 2027",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/apoio-botija-gas-solidaria-prolongado-ate-31-marco-2027-2199807"
+  },
+  {
+   "date": "2026-12-30T13:12:45Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal foi o 5º maior comprador na UE de gás russo em 2026",
+   "url": "https://eco.sapo.pt/2026/12/30/exportacoes-de-gas-russo-aumentam-125-em-2026-portugal-foi-o-quinto-maior-comprador-na-ue/"
+  },
+  {
+   "date": "2026-12-30T13:10:04Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inspeção fica mais cara em 2027. Saiba os novos preços",
+   "url": "https://eco.sapo.pt/2026/12/30/inspecao-fica-mais-cara-em-2027-veiculos-ligeiros-vao-pagar-3854-euros/"
+  },
+  {
+   "date": "2026-12-30T12:33:28Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Só Norte e Lisboa contrariaram queda de dormidas de turistas em Novembro",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/so-norte-lisboa-contrariaram-queda-dormidas-turistas-novembro-2199801"
+  },
+  {
+   "date": "2026-12-30T12:31:57Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ciberataque à Caixa: Paulo Macedo escreve aos clientes sem alertar para riscos de fraudes",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-caixa-paulo-macedo-escreve-clientes-alertar-riscos-fraudes-2199793"
+  },
+  {
+   "date": "2026-12-30T11:34:42Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Inflação cai para 3,0% em Dezembro com baixa dos combustíveis e alimentos",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/inflacao-cai-30-dezembro-baixa-combustiveis-alimentos-2199797"
   },
   {
    "date": "2026-12-30T11:27:35Z",
@@ -81,36 +169,12 @@
    "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-cgd-deixa-site-caixa-geral-aposentacoes-inoperacional-ha-dez-dias-2199785"
   },
   {
-   "date": "2026-12-30T11:24:10Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Famílias põem quase 2,9 mil milhões em depósitos em novembro",
-   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/familias-poem-quase-2-9-mil-milhoes-em-depositos-em-novembro"
-  },
-  {
-   "date": "2026-12-30T11:13:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Água em Lisboa sobe 46 cêntimos por mês em 2027",
-   "url": "https://observador.pt/2026/12/30/agua-em-lisboa-mais-cara-46-centimos-por-mes-para-maioria-dos-clientes-em-2027/"
-  },
-  {
    "date": "2026-12-30T11:12:26Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Dormidas registam maior queda desde abril de 2024",
    "url": "https://eco.sapo.pt/2026/12/30/dormidas-registam-em-novembro-a-maior-queda-desde-abril-de-2024/"
-  },
-  {
-   "date": "2026-12-30T11:10:04Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Inflação em 2026 atingiu 3,1%",
-   "url": "https://observador.pt/2026/12/30/inflacao-em-2026-ficou-nos-31-em-dezembro-precos-desaceleraram/"
   },
   {
    "date": "2026-12-30T11:04:07Z",
@@ -133,7 +197,7 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Um primeiro retrato do Território e do Mar",
+   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
   },
   {
@@ -165,7 +229,7 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "A first look at Portugal's Land and Sea",
+   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
   },
   {
@@ -199,70 +263,6 @@
    "lang": "pt",
    "title": "Aumento do preço da água em Lisboa: EPAL anuncia novo tarifário para 2027",
    "url": "https://expresso.pt/economia/2026-12-30-aumento-do-preco-da-agua-em-lisboa-epal-anuncia-novo-tarifario-para-2027-e12d8ecd"
-  },
-  {
-   "date": "2026-12-30T07:42:36Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
-   "url": "https://www.publico.pt/2026/12/30/publico-brasil/noticia/governo-aciona-lei-reciprocidade-uniao-europeia-restricoes-agro-brasileiro-2199774"
-  },
-  {
-   "date": "2026-12-30T07:34:35Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Tripulantes de cabine da Easyjet iniciam greve de cinco dias com serviços mínimos",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/tripulantes-cabine-easyjet-iniciam-greve-cinco-dias-servicos-minimos-2199775"
-  },
-  {
-   "date": "2026-12-30T07:03:30Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "O dia em direto nos mercados e na economia – 30 de dezembro",
-   "url": "https://eco.sapo.pt/2026/12/30/o-dia-em-direto-nos-mercados-e-na-economia-30-de-dezembro-3/"
-  },
-  {
-   "date": "2026-12-30T06:53:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Supremo Tribunal já deu razão a inquilino num caso semelhante ao de Ilarina Querub",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/supremo-tribunal-ja-deu-razao-inquilino-caso-semelhante-ilarina-querub-2199746"
-  },
-  {
-   "date": "2026-12-30T06:50:48Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Gripe das aves. Subida de preços dos ovos é “inevitável”",
-   "url": "https://eco.sapo.pt/2026/12/30/prejuizos-provocados-pela-gripe-das-aves-ascendem-a-10-milhoes-subida-de-precos-dos-ovos-e-inevitavel/"
-  },
-  {
-   "date": "2026-12-30T06:49:16Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Cadastro predial vai mudar. Novas regras para medir terrenos",
-   "url": "https://eco.sapo.pt/2026/12/30/cadastro-predial-vai-mudar-vem-ai-novas-regras-para-medir-e-delimitar-terreno/"
-  },
-  {
-   "date": "2026-12-30T06:08:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Viver numa casa, andar de carro e acender a luz: 2027 vai ficar mais caro",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/viver-casa-andar-carro-acender-luz-2027-vai-ficar-caro-2198331"
-  },
-  {
-   "date": "2026-12-29T13:04:01Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ilarina Querub aceita acordo para continuar na casa, novo contrato ainda por assinar",
-   "url": "https://www.publico.pt/2026/12/29/economia/noticia/ilarina-querub-aceita-acordo-continuar-casa-novo-contrato-assinar-2199707"
   },
   {
    "date": "2026-12-29T11:00:00Z",
