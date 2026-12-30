@@ -817,8 +817,9 @@
   "state": "ok"
  },
  "npl_ratio": {
-  "last_period": "2026-Q2",
-  "due": "2027-01-03",
+  "last_period": "2026-Q3",
+  "due": "2027-04-05",
+  "changed_at": "2026-12-30T17:10:56Z",
   "state": "ok"
  },
  "old_age_dependency": {

@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-30T16:33:58Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Apoio extraordinário ao gasóleo agrícola acaba quinta-feira",
+   "url": "https://observador.pt/2026/12/30/apoio-extraordinario-ao-gasoleo-agricola-termina-quinta-feira/"
+  },
+  {
+   "date": "2026-12-30T16:21:09Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Mau tempo. BEI financia obras públicas em 250 milhões",
+   "url": "https://eco.sapo.pt/2026/12/30/kristin-governo-garante-emprestimo-de-250-milhoes-do-bei-para-reconstruir-infraestruturas/"
+  },
+  {
    "date": "2026-12-30T16:13:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -103,14 +119,6 @@
    "lang": "pt",
    "title": "Inspeção às prescrições da \"caneta\" Mounjaro só no primeiro trimestre de 2027",
    "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/inspecao-as-prescricoes-da-caneta-mounjaro-so-no-primeiro-trimestre-de-2027"
-  },
-  {
-   "date": "2026-12-30T14:05:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Centro de dados em Vila Franca recorre a gás para emergência",
-   "url": "https://observador.pt/2026/12/30/centro-de-dados-para-vila-franca-de-xira-aposta-em-100-de-energia-renovavel-mas-com-gasoduto-para-geradores-de-emergencia/"
   },
   {
    "date": "2026-12-30T13:50:03Z",
@@ -247,14 +255,6 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – November 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
-  },
-  {
-   "date": "2026-12-30T10:10:14Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dinheiro na Zona Euro cresce ao ritmo mais baixo desde abril",
-   "url": "https://eco.sapo.pt/2026/12/30/dinheiro-em-circulacao-na-zona-euro-cresce-ao-ritmo-mais-baixo-desde-abril/"
   },
   {
    "date": "2026-12-30T08:40:00Z",
