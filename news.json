@@ -1,52 +1,156 @@
 {
  "items": [
   {
+   "date": "2026-12-31T11:01:33Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ministério da Economia diz que foram superadas metas do Portugal 2030 este ano",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/ministerio-da-economia-diz-que-foram-superadas-metas-do-portugal-2030-este-ano"
+  },
+  {
+   "date": "2026-12-31T10:30:22Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portagens vão subir 95 cêntimos entre Lisboa e Porto",
+   "url": "https://eco.sapo.pt/2026/12/31/portagens-vao-subir-95-centimos-entre-lisboa-e-porto-e-85-centimos-para-algarve/"
+  },
+  {
+   "date": "2026-12-31T10:22:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump pondera nova vaga de ataques de larga escala no Irão. Petróleo dispara quase 6%",
+   "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/trump-pondera-nova-vaga-de-ataques-de-larga-escala-no-irao-petroleo-dispara-quase-6"
+  },
+  {
+   "date": "2026-12-31T10:21:00Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10h. PS acusa Governo de querer aumentar o valor do ISP",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2572/"
+  },
+  {
+   "date": "2026-12-31T10:11:29Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Combustíveis. \"Patranha do Governo\", alerta Mendonça Mendes",
+   "url": "https://observador.pt/programas/resposta-pronta/combustiveis-patranha-do-governo-alerta-mendonca-mendes/"
+  },
+  {
+   "date": "2026-12-31T10:07:57Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Bolsas mistas numa sessão mais curta. Lisboa acima da linha de água",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsas-mistas-numa-sessao-mais-curta-lisboa-acima-da-linha-de-agua"
+  },
+  {
+   "date": "2026-12-31T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Temas quentes para 2027 | Fim do PRR desafia capacidade do Estado para investir e mobilizar privados",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-fim-do-prr-desafia-capacidade-do-estado-para-investir-e-mobilizar-privados"
+  },
+  {
+   "date": "2026-12-31T09:52:10Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Venezuela regulariza dívida a banco de desenvolvimento e espera ter financiamento em 2027",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/venezuela-regulariza-divida-a-banco-de-desenvolvimento-e-espera-ter-financiamento-em-2027"
+  },
+  {
+   "date": "2026-12-31T09:49:16Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros"
+  },
+  {
+   "date": "2026-12-31T09:48:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo virou especialista em fintar impostos?",
+   "url": "https://observador.pt/programas/e-o-vencedor-e/governo-virou-especialista-em-fintas-aos-impostos/"
+  },
+  {
+   "date": "2026-12-31T09:31:34Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "PS critica \"enorme aumento de impostos\" nos combustíveis",
+   "url": "https://observador.pt/liveblogs/ps-critica-enorme-aumento-de-impostos-do-governo-nos-combustiveis/"
+  },
+  {
+   "date": "2026-12-31T09:26:29Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A economia à boleia de ventos favoráveis",
+   "url": "https://eco.sapo.pt/especiais/a-economia-a-boleia-de-ventos-favoraveis-sem-o-prr-o-crescimento-seria-mediano/"
+  },
+  {
+   "date": "2026-12-31T08:56:51Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo sobe ISP por um dia para evitar Parlamento",
+   "url": "https://eco.sapo.pt/2026/12/31/governo-sobe-isp-por-um-dia-e-ganha-margem-para-agravar-imposto-em-2027-sem-ir-ao-parlamento/"
+  },
+  {
+   "date": "2026-12-31T08:17:35Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greves nos transportes condicionam comboios e metros",
+   "url": "https://observador.pt/2026/12/31/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros/"
+  },
+  {
+   "date": "2026-12-31T08:16:53Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal supera meta e evita perder fundos do PT2030",
+   "url": "https://eco.sapo.pt/2026/12/31/portugal-supera-meta-e-evita-perder-fundos-do-pt2030/"
+  },
+  {
+   "date": "2026-12-31T08:12:15Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve dos maquinistas perturba circulação na passagem de ano",
+   "url": "https://observador.pt/2026/12/31/greve-dos-maquinistas-traz-perturbacoes-a-circulacao-de-comboios-na-passagem-de-ano/"
+  },
+  {
+   "date": "2026-12-31T07:00:03Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "O dia em direto nos mercados e na economia – 31 de dezembro",
+   "url": "https://eco.sapo.pt/2026/12/31/o-dia-em-direto-nos-mercados-e-na-economia-31-de-dezembro-3/"
+  },
+  {
+   "date": "2026-12-31T06:53:12Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "A economia portuguesa em 2026 em gráficos",
+   "url": "https://eco.sapo.pt/2026/12/31/a-evolucao-da-economia-portuguesa-em-2026-em-seis-graficos/"
+  },
+  {
    "date": "2026-12-31T06:08:00Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "Huawei põe presidência do Conselho de Ministros em tribunal",
    "url": "https://www.publico.pt/2026/12/31/economia/noticia/huawei-poe-presidencia-conselho-ministros-tribunal-2199736"
-  },
-  {
-   "date": "2026-12-31T02:15:16Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "2h. Economia entra em 2027 sem perspectiva de recessão",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2514/"
-  },
-  {
-   "date": "2026-12-31T00:17:49Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "00h. Governo aprova aumento de ISP por um dia",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2507/"
-  },
-  {
-   "date": "2026-12-31T00:14:26Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Ano Novo Vida Nova",
-   "url": "https://observador.pt/opiniao/ano-novo-vida-nova/"
-  },
-  {
-   "date": "2026-12-31T00:01:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
-   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/economia-a-caminho-do-terceiro-ciclo-de-expansao-mais-longo-desde-o-25-de-abril"
-  },
-  {
-   "date": "2026-12-30T23:54:11Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "E-REDES propõe aumento do investimento na rede elétrica",
-   "url": "https://observador.pt/2026/12/30/e-redes-propoe-aumentar-em-106-milhoes-de-euros-o-investimento-na-rede-eletrica/"
   },
   {
    "date": "2026-12-30T23:31:59Z",
@@ -61,16 +165,16 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
-   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
+   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
+   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
   },
   {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
-   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
+   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
+   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
   },
   {
    "date": "2026-12-30T22:57:00Z",
@@ -97,86 +201,6 @@
    "url": "https://expresso.pt/economia/2026-12-30-redes-eletricas-crescem-em-altura-para-levar-mais-energia-eb312742"
   },
   {
-   "date": "2026-12-30T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Herói ou vilão? Euro tilinta nas carteiras da Europa há 25 anos",
-   "url": "https://expresso.pt/economia/2026-12-30-heroi-ou-vilao--euro-tilinta-nas-carteiras-da-europa-ha-25-anos-758ee049"
-  },
-  {
-   "date": "2026-12-30T22:23:17Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Famílias e empresas detêm mais dívida pública nacional do que bancos",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/familias-e-empresas-detem-mais-divida-publica-nacional-do-que-bancos"
-  },
-  {
-   "date": "2026-12-30T21:49:46Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PR promulga taxa de 33% sobre petrolíferas",
-   "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-taxa-de-33-sobre-lucros-extraordinarios-das-petroliferas/"
-  },
-  {
-   "date": "2026-12-30T21:42:07Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Rússia e Ucrânia trocam ataques antes da segunda trégua do período natalício",
-   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-trocam-ataques-antes-da-segunda-tregua-do-periodo-natalicio"
-  },
-  {
-   "date": "2026-12-30T21:14:30Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street cai pela terceira sessão com atas da Fed a arrefecer o fim de ano",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-cai-pela-terceira-sessao-com-atas-da-fed-a-arrefecer-o-fim-de-ano"
-  },
-  {
-   "date": "2026-12-30T20:55:38Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump notifica formalmente Congresso sobre ataque a Cuba",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-notifica-formalmente-congresso-sobre-ataque-a-cuba"
-  },
-  {
-   "date": "2026-12-30T20:23:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Comboios e metros condicionados ou parados na passagem do ano devido a greves",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves"
-  },
-  {
-   "date": "2026-12-30T19:41:31Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Maioria dos membros da Fed defende novas subidas dos juros",
-   "url": "https://eco.sapo.pt/2026/12/30/minutas-da-fed-mostram-que-maioria-dos-membros-apoia-novas-subidas-de-juros-em-2027/"
-  },
-  {
-   "date": "2026-12-30T17:52:42Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro promulga aumento do salário mínimo para 970 euros",
-   "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/"
-  },
-  {
-   "date": "2026-12-30T17:48:13Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Excedente orçamental cai para 2.836 milhões até novembro",
-   "url": "https://eco.sapo.pt/2026/12/30/excedente-orcamental-cai-para-2-836-milhoes-ate-novembro-receita-fiscal-sobe-8/"
-  },
-  {
    "date": "2026-12-30T17:32:18Z",
    "source": "Público",
    "kind": "press",
@@ -191,22 +215,6 @@
    "lang": "pt",
    "title": "Ninguém está preparado para um ciberataque ao banco",
    "url": "https://www.publico.pt/2026/12/30/economia/opiniao/ninguem-preparado-ciberataque-banco-2199834"
-  },
-  {
-   "date": "2026-12-30T16:21:09Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Mau tempo. BEI financia obras públicas em 250 milhões",
-   "url": "https://eco.sapo.pt/2026/12/30/kristin-governo-garante-emprestimo-de-250-milhoes-do-bei-para-reconstruir-infraestruturas/"
-  },
-  {
-   "date": "2026-12-30T15:00:55Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Portugal entrega candidatura para gigafábrica de IA",
-   "url": "https://eco.sapo.pt/2026/12/30/portugal-entrega-candidatura-a-bruxelas-para-gigafabrica-de-ia/"
   },
   {
    "date": "2026-12-30T14:41:34Z",
