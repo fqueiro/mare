@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-31T06:08:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Huawei põe presidência do Conselho de Ministros em tribunal",
+   "url": "https://www.publico.pt/2026/12/31/economia/noticia/huawei-poe-presidencia-conselho-ministros-tribunal-2199736"
+  },
+  {
    "date": "2026-12-31T02:15:16Z",
    "source": "Observador",
    "kind": "press",
@@ -95,14 +103,6 @@
    "lang": "pt",
    "title": "Herói ou vilão? Euro tilinta nas carteiras da Europa há 25 anos",
    "url": "https://expresso.pt/economia/2026-12-30-heroi-ou-vilao--euro-tilinta-nas-carteiras-da-europa-ha-25-anos-758ee049"
-  },
-  {
-   "date": "2026-12-30T22:39:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Imposto sobre combustíveis com forte aumento por um dia",
-   "url": "https://observador.pt/2026/12/30/governo-aprova-enorme-aumento-de-impostos-sobre-combustiveis-por-um-dia-para-fintar-parlamento-volta-a-baixar-a-1-de-janeiro/"
   },
   {
    "date": "2026-12-30T22:23:17Z",
@@ -223,14 +223,6 @@
    "lang": "pt",
    "title": "Apoio da Botija de Gás Solidária prolongado até 31 de Março de 2027",
    "url": "https://www.publico.pt/2026/12/30/economia/noticia/apoio-botija-gas-solidaria-prolongado-ate-31-marco-2027-2199807"
-  },
-  {
-   "date": "2026-12-30T12:33:28Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Só Norte e Lisboa contrariaram queda de dormidas de turistas em Novembro",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/so-norte-lisboa-contrariaram-queda-dormidas-turistas-novembro-2199801"
   },
   {
    "date": "2026-12-30T11:00:00Z",
