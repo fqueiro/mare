@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "date": "2026-12-31T19:57:53Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BPI detecta acesso não autorizado ao seu serviço de empresas",
+   "url": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928"
+  },
+  {
+   "date": "2026-12-31T19:13:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Higiene urbana. Sindicatos fazem balanço positivo da greve",
+   "url": "https://observador.pt/2026/12/31/sindicatos-fazem-balanco-positivo-da-greve-da-higiene-urbana-em-lisboa/"
+  },
+  {
+   "date": "2026-12-31T19:09:50Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Demis Hassabis, o Nobel que move peças no xadrez da IA",
+   "url": "https://observador.pt/especiais/demis-hassabis-o-estratega-do-xadrez-vencedor-de-um-nobel-que-ensina-a-ia-da-google-a-pensar/"
+  },
+  {
+   "date": "2026-12-31T19:06:21Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Especial. 3 indicadores económicos para 2027",
+   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/especial-3-indicadores-economicos-para-2027/"
+  },
+  {
+   "date": "2026-12-31T18:45:29Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump promulga proibição de carros chineses nos EUA",
+   "url": "https://eco.sapo.pt/2026/12/31/trump-promulga-proibicao-de-carros-chineses-nos-eua-por-pelo-menos-15-anos/"
+  },
+  {
+   "date": "2026-12-31T18:07:46Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "BPI terá conseguido bloquear tentativa de ataque cibernético",
+   "url": "https://observador.pt/2026/12/31/banco-bpi-tera-conseguido-bloquear-tentativa-de-ataque-cibernetico/"
+  },
+  {
+   "date": "2026-12-31T18:01:33Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Chega exige ao Governo que explique decisão de aumentar ISP",
+   "url": "https://observador.pt/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/"
+  },
+  {
+   "date": "2026-12-31T17:41:20Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Sobe e desce do ISP foi para manter \"flexibilidade\" em 2027",
+   "url": "https://observador.pt/2026/12/31/sobe-e-desce-do-imposto-petrolifero-foi-para-manter-flexibilidade-em-2027-governo-diz-que-sem-introducao-ao-consumo-precos-nao-sobem/"
+  },
+  {
+   "date": "2026-12-31T17:33:10Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Nova tarifa de Trump sobre o cobre faz subir preços deste metal",
+   "url": "https://www.publico.pt/2026/12/31/economia/noticia/nova-tarifa-trump-cobre-faz-subir-precos-metal-2199926"
+  },
+  {
    "date": "2026-12-31T17:04:38Z",
    "source": "ECO",
    "kind": "press",
@@ -9,108 +81,12 @@
    "url": "https://eco.sapo.pt/2026/12/31/pao-e-bolos-ficam-mais-caros-em-2027-farinha-energia-e-salarios-pressionam-os-precos/"
   },
   {
-   "date": "2026-12-31T17:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Temas quentes para 2027 | Guerras no Médio Oriente e na Ucrânia sem fim à vista",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-guerras-no-medio-oriente-e-na-ucrania-sem-fim-a-vista"
-  },
-  {
-   "date": "2026-12-31T16:45:14Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "CP. Quase 200 comboios suprimidos até às 16h00",
-   "url": "https://observador.pt/2026/12/31/cp-quase-200-comboios-suprimidos-ate-as-16h00-devido-a-greve-de-maquinistas/"
-  },
-  {
-   "date": "2026-12-31T16:44:06Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Porto. Retirada de 25 autocarros leva a supressões na 2ª",
-   "url": "https://observador.pt/2026/12/31/porto-retirada-de-25-autocarros-leva-a-supressoes-na-segunda-feira/"
-  },
-  {
-   "date": "2026-12-31T16:17:17Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "16h. Quase dois terços das portagens da Brisa aumentam",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-16h-2460/"
-  },
-  {
-   "date": "2026-12-31T16:07:15Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Prestação da casa sobe até 90 euros no início de 2026",
-   "url": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/prestacao-da-casa-sobe-ate-90-euros-no-inicio-de-2026"
-  },
-  {
-   "date": "2026-12-31T15:20:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "15h. ISP. Revendedores perdem milhões com manobra do Governo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2560/"
-  },
-  {
-   "date": "2026-12-31T15:19:56Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Filhos de Balsemão dispensados de lançar OPA sobre a Impresa após transferência de ações",
-   "url": "https://www.jornaldenegocios.pt/empresas/media/detalhe/filhos-de-balsemao-dispensados-de-lancar-opa-sobre-a-impresa-apos-transferencia-de-acoes"
-  },
-  {
-   "date": "2026-12-31T15:13:58Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Revendedores de combustíveis alertam para prejuízos de milhões de euros com subida do ISP",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/revendedores-de-combustiveis-alertam-para-prejuizos-de-milhoes-de-euros-com-subida-do-isp"
-  },
-  {
    "date": "2026-12-31T15:04:52Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Revendedores alertam para prejuízos de milhões de euros",
    "url": "https://eco.sapo.pt/2026/12/31/revendedores-de-combustiveis-alertam-para-prejuizos-de-milhoes-de-euros-com-subida-do-isp/"
-  },
-  {
-   "date": "2026-12-31T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Temas quentes para 2027 | Elétricos aceleram e apontam a mais de 100 mil vendas em 2027",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-eletricos-aceleram-e-apontam-a-mais-de-100-mil-vendas-em-2027"
-  },
-  {
-   "date": "2026-12-31T14:59:48Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PSD rejeita aumento de combustíveis e acusa PS de alarmismo",
-   "url": "https://observador.pt/2026/12/31/psd-rejeita-aumento-de-impostos-nos-combustiveis-em-2027-e-acusa-socialistas-de-alarmismo-a-credibilidade-do-ps-sofrera-outra-machadada/"
-  },
-  {
-   "date": "2026-12-31T14:54:13Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "PS critica \"enorme aumento de impostos\" nos combustíveis",
-   "url": "https://observador.pt/2026/12/31/mendonca-mendes-fala-em-patranha-do-governo-e-denuncia-enorme-aumento-de-impostos/"
-  },
-  {
-   "date": "2026-12-31T14:51:55Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Wall Street pressionada pela subida do petróleo. Preço do cobre escala 18%",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-pressionada-pela-subida-do-petroleo-preco-do-cobre-escala-18"
   },
   {
    "date": "2026-12-31T14:50:56Z",
@@ -141,16 +117,8 @@
    "source": "Público",
    "kind": "press",
    "lang": "pt",
-   "title": "Greve dos maquinistas: suprimidos 60 comboios até às 12h",
+   "title": "Greve dos maquinistas: suprimidos quase 200 comboios até às 16h",
    "url": "https://www.publico.pt/2026/12/31/economia/noticia/greve-maquinistas-suprimidos-60-comboios-ate-12h-2199919"
-  },
-  {
-   "date": "2026-12-31T13:06:45Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Trump assina lei que proíbe carros chineses nos EUA até 2042, prorrogável por tempo indeterminado",
-   "url": "https://www.publico.pt/2026/12/31/economia/noticia/trump-assina-lei-proibe-carros-chineses-eua-ate-2042-prorrogavel-tempo-indeterminado-2199903"
   },
   {
    "date": "2026-12-31T11:13:22Z",
@@ -177,22 +145,6 @@
    "url": "https://eco.sapo.pt/especiais/a-economia-a-boleia-de-ventos-favoraveis-sem-o-prr-o-crescimento-seria-mediano/"
   },
   {
-   "date": "2026-12-31T08:56:51Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo sobe ISP por um dia para evitar Parlamento",
-   "url": "https://eco.sapo.pt/2026/12/31/governo-sobe-isp-por-um-dia-e-ganha-margem-para-agravar-imposto-em-2027-sem-ir-ao-parlamento/"
-  },
-  {
-   "date": "2026-12-31T06:08:00Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Huawei põe presidência do Conselho de Ministros em tribunal",
-   "url": "https://www.publico.pt/2026/12/31/economia/noticia/huawei-poe-presidencia-conselho-ministros-tribunal-2199736"
-  },
-  {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -217,62 +169,6 @@
    "url": "https://expresso.pt/economia/2026-12-30-27-perguntas-para-2027-o-que-nos-reserva-a-economia-nacional-e-global-no-novo-ano--22136cb6"
   },
   {
-   "date": "2026-12-30T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Dividendos da Bolsa nacional batem recorde em 2027",
-   "url": "https://expresso.pt/economia/2026-12-30-dividendos-da-bolsa-nacional-batem-recorde-em-2027-08314c18"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -287,54 +183,6 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – November 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Avaliação da habitação aumentou 9,6%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank appraisals on housing increased 9.6% year-on-year",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no Comércio desaceleraram para 0,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover decelerated to 0.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -465,5 +313,24 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  },
+  {
+   "source": "Jornal de Negócios",
+   "lang": "pt",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
+  }
+ ]
 }
