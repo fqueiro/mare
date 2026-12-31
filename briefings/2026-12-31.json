@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T12:06:08+00:00",
+ "lead": {
+  "pt": {
+   "head": "Imposto sobre o gasóleo sobe por um dia e volta a descer amanhã",
+   "dek": "A taxa em vigor a 31 de Dezembro serve de tecto em 2027. Acima dela, o Governo precisa do Parlamento. Na segunda-feira, o litro de gasóleo custava 1,92 €."
+  },
+  "en": {
+   "head": "Diesel tax rises for a single day and falls back tomorrow",
+   "dek": "The rate in force on 31 December is the ceiling for 2027. Above it, the Government needs Parliament. On Monday, a litre of diesel cost €1.92."
+  },
+  "series": [
+   "diesel"
+  ]
+ },
+ "topics": [
+  {
+   "id": "isp-um-dia",
+   "title": {
+    "pt": "Governo sobe o imposto sobre os combustíveis por um dia",
+    "en": "Government raises fuel tax for one day"
+   },
+   "body": {
+    "pt": "O imposto sobre os combustíveis (ISP) está hoje mais alto, só por um dia. No gasóleo, passa de 30,568 para 40 cêntimos por litro, o máximo legal, e desce amanhã para 29,226 cêntimos. O Orçamento para 2027 toma como referência a taxa em vigor a 31 de Dezembro: subidas acima dela têm de ir ao Parlamento. A regra partiu do PS, que acusa o Governo de um «enorme aumento de impostos».\n\nNa segunda-feira, o gasóleo custava 1,92 € por litro, mais 0,39 € do que um ano antes e perto da média da área do euro. Segundo o Observador, não é certo que a subida de hoje chegue às bombas. O petróleo Brent subia hoje 5,9%, o que pode pesar nos preços das próximas semanas.",
+    "en": "Fuel tax (ISP) is higher today, for one day only. On diesel it goes from 30.568 to 40 cents a litre, the legal maximum, and falls tomorrow to 29.226 cents. The 2027 budget takes the rate in force on 31 December as its reference: increases above it must go to Parliament. The rule came from the Socialist Party (PS), which accuses the Government of an \"enormous tax increase\".\n\nOn Monday diesel cost €1.92 a litre, €0.39 more than a year earlier and close to the euro area average. According to Observador, it is not certain that today's rise will reach the pumps. Brent crude was up 5.9% today, which may weigh on prices in the coming weeks."
+   },
+   "series": [
+    "diesel"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Governo sobe ISP por um dia para evitar Parlamento",
+     "url": "https://eco.sapo.pt/2026/12/31/governo-sobe-isp-por-um-dia-e-ganha-margem-para-agravar-imposto-em-2027-sem-ir-ao-parlamento/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Governo aprova enorme aumento de impostos sobre combustíveis por um dia para fintar Parlamento",
+     "url": "https://observador.pt/2026/12/30/governo-aprova-enorme-aumento-de-impostos-sobre-combustiveis-por-um-dia-para-fintar-parlamento-volta-a-baixar-a-1-de-janeiro/"
+    },
+    {
+     "publisher": "Observador",
+     "title": "PS critica \"enorme aumento de impostos\" nos combustíveis",
+     "url": "https://observador.pt/liveblogs/ps-critica-enorme-aumento-de-impostos-do-governo-nos-combustiveis/"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Trump pondera nova vaga de ataques de larga escala no Irão. Petróleo dispara quase 6%",
+     "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/trump-pondera-nova-vaga-de-ataques-de-larga-escala-no-irao-petroleo-dispara-quase-6"
+    }
+   ]
+  },
+  {
+   "id": "portugal-2030-meta",
+   "title": {
+    "pt": "Portugal 2030 cumpre a meta do ano e não perde fundos",
+    "en": "Portugal 2030 meets its yearly target and loses no funds"
+   },
+   "body": {
+    "pt": "Portugal pediu à Comissão Europeia pagamentos de mais de 6,7 mil milhões de euros até 30 de Dezembro, 11,9% acima da meta para 2026. Segundo o Ministério da Economia, fica assim cumprida a regra que obriga a devolver fundos não executados a tempo.\n\nA execução do programa ia em 26,7% no fim de Novembro. Na medida do painel, Portugal tinha recebido 29,4% dos fundos de coesão, contra 12,3% em 2025. Está abaixo da média da área do euro (32,6%) e acima de Espanha (23,3%). Faltam executar cerca de 16,8 mil milhões de euros. O Governo prevê abrir mais 173 concursos até Agosto de 2027.",
+    "en": "Portugal had asked the European Commission for payments of more than €6.7 billion by 30 December, 11.9% above the 2026 target. According to the Ministry of Economy, this satisfies the rule under which funds not used in time are lost.\n\nExecution of the programme stood at 26.7% at the end of November. On the dashboard's measure, Portugal had received 29.4% of its cohesion funds, against 12.3% in 2025. That is below the euro area average (32.6%) and above Spain (23.3%). About €16.8 billion is still to be spent. The Government plans to open another 173 calls by August 2027."
+   },
+   "series": [
+    "cohesion_paid"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Ministério da Economia diz que foram superadas metas do Portugal 2030 este ano",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/ministerio-da-economia-diz-que-foram-superadas-metas-do-portugal-2030-este-ano"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Portugal supera meta e evita perder fundos do PT2030",
+     "url": "https://eco.sapo.pt/2026/12/31/portugal-supera-meta-e-evita-perder-fundos-do-pt2030/"
+    }
+   ]
+  },
+  {
+   "id": "balanco-2026",
+   "title": {
+    "pt": "O ano fecha com excedente e um abrandamento à vista",
+    "en": "The year closes with a surplus and a slowdown ahead"
+   },
+   "body": {
+    "pt": "A imprensa faz hoje o balanço de 2026. O PIB cresceu 2,5% no terceiro trimestre, em termos homólogos, depois de 2,6% no segundo. As contas públicas tiveram um excedente de 0,8% do PIB nos quatro trimestres até Setembro, segundo o INE, e a dívida desceu para 88,4% do PIB.\n\nO Banco de Portugal espera um crescimento de 2,4% em 2026 e de 1,9% em 2027. Atribui o abrandamento ao fim do Plano de Recuperação e Resiliência, a condições financeiras menos favoráveis e a um menor aumento da população em idade activa. Para o saldo orçamental, projecta um excedente de 0,1% este ano e um défice de 0,1% no próximo. O indicador coincidente da actividade já recuou de 1,9% em Outubro para 1,7% em Novembro. Na segunda-feira, o INE publica os inquéritos de conjuntura de Dezembro.",
+    "en": "The press is taking stock of 2026 today. GDP grew 2.5% year on year in the third quarter, after 2.6% in the second. The public accounts showed a surplus of 0.8% of GDP in the four quarters to September, according to INE, and debt fell to 88.4% of GDP.\n\nBanco de Portugal expects growth of 2.4% in 2026 and 1.9% in 2027. It attributes the slowdown to the end of the Recovery and Resilience Plan, less favourable financial conditions and slower growth in the working-age population. For the budget, it projects a surplus of 0.1% this year and a deficit of 0.1% next year. The coincident indicator of activity already eased from 1.9% in October to 1.7% in November. On Monday INE publishes its December business and consumer surveys."
+   },
+   "series": [
+    "gdp_yoy",
+    "gg_balance",
+    "gg_debt_gdp",
+    "coinc_activity"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "A economia portuguesa em 2026 em gráficos",
+     "url": "https://eco.sapo.pt/2026/12/31/a-evolucao-da-economia-portuguesa-em-2026-em-seis-graficos/"
+    },
+    {
+     "publisher": "INE",
+     "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+    },
+    {
+     "publisher": "24 Notícias",
+     "title": "BdP revê crescimento para 2,4% e antecipa excedente. Alerta para pressão na despesa",
+     "url": "https://24noticias.sapo.pt/economia/artigos/bdp-reve-crescimento-para-2-4-e-antecipa-excedente-alerta-para-pressao-na-despesa"
+    },
+    {
+     "publisher": "Executive Digest",
+     "title": "BdP revê em alta crescimento para 2,4% este ano e 1,9% em 2027",
+     "url": "https://executivedigest.sapo.pt/bdp-reve-em-alta-crescimento-para-24-este-ano-e-19-em-2027/"
+    }
+   ]
+  },
+  {
+   "id": "greves-transportes",
+   "title": {
+    "pt": "Greves param comboios e metros na passagem de ano",
+    "en": "Strikes halt trains and metros on New Year's Eve"
+   },
+   "body": {
+    "pt": "Os maquinistas da CP param entre as 20h de hoje e as 6h de amanhã, sem serviços mínimos. A empresa admite suprimir até 74% dos comboios de longo curso. Há também greves no Metro de Lisboa, no Metro do Porto e no Metro Sul do Tejo. O sindicato dos maquinistas (SMAQ), que convocou a da CP, pede aumentos salariais, melhor organização dos horários e garantias de segurança ferroviária.\n\nOs avisos de greve têm aumentado no conjunto da economia. Foram 1124 nos doze meses até Novembro, contra 1097 nos doze meses até Outubro. No Metro do Porto, segue-se uma greve parcial até 9 de Janeiro.",
+    "en": "CP train drivers stop work from 8pm today to 6am tomorrow, with no minimum services. The company says up to 74% of long-distance trains may be cancelled. There are also strikes on the Lisbon Metro, the Porto Metro and the Metro Sul do Tejo. The drivers' union (SMAQ), which called the CP strike, wants higher pay, better organised working hours and guarantees on rail safety.\n\nStrike notices have been rising across the economy. There were 1,124 in the twelve months to November, against 1,097 in the twelve months to October. On the Porto Metro, a partial strike follows until 9 January."
+   },
+   "series": [
+    "strikes_12m"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Greves nos transportes condicionam comboios e metros",
+     "url": "https://observador.pt/2026/12/31/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Greve na CP e nos metros de Lisboa, Porto e Sul do Tejo: horários e serviços mínimos na passagem de ano",
+     "url": "https://www.publico.pt/2026/12/30/economia/noticia/greve-cp-metros-lisboa-porto-sul-tejo-horarios-servicos-minimos-passagem-ano-2199898"
+    },
+    {
+     "publisher": "Observador",
+     "title": "Greves na CP, Metro de Lisboa e Metro do Porto vão condicionar transportes na passagem de ano",
+     "url": "https://observador.pt/2026/12/30/greves-na-cp-metro-de-lisboa-e-metro-do-porto-vao-condicionar-transportes-na-passagem-de-ano/"
+    }
+   ]
+  }
+ ]
+}
