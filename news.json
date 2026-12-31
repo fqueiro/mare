@@ -1,12 +1,52 @@
 {
  "items": [
   {
-   "date": "2026-12-30T22:57:00Z",
-   "source": "Expresso",
+   "date": "2026-12-31T02:15:16Z",
+   "source": "Observador",
    "kind": "press",
    "lang": "pt",
-   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
-   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
+   "title": "2h. Economia entra em 2027 sem perspectiva de recessão",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2514/"
+  },
+  {
+   "date": "2026-12-31T00:17:49Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "00h. Governo aprova aumento de ISP por um dia",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2507/"
+  },
+  {
+   "date": "2026-12-31T00:14:26Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Ano Novo Vida Nova",
+   "url": "https://observador.pt/opiniao/ano-novo-vida-nova/"
+  },
+  {
+   "date": "2026-12-31T00:01:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
+   "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/economia-a-caminho-do-terceiro-ciclo-de-expansao-mais-longo-desde-o-25-de-abril"
+  },
+  {
+   "date": "2026-12-30T23:54:11Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "E-REDES propõe aumento do investimento na rede elétrica",
+   "url": "https://observador.pt/2026/12/30/e-redes-propoe-aumentar-em-106-milhoes-de-euros-o-investimento-na-rede-eletrica/"
+  },
+  {
+   "date": "2026-12-30T23:31:59Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve na CP e nos metros de Lisboa, Porto e Sul do Tejo: horários e serviços mínimos na passagem de ano",
+   "url": "https://www.publico.pt/2026/12/30/economia/noticia/greve-cp-metros-lisboa-porto-sul-tejo-horarios-servicos-minimos-passagem-ano-2199898"
   },
   {
    "date": "2026-12-30T22:57:00Z",
@@ -15,6 +55,14 @@
    "lang": "pt",
    "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
    "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
+  },
+  {
+   "date": "2026-12-30T22:57:00Z",
+   "source": "Expresso",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
+   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
   },
   {
    "date": "2026-12-30T22:57:00Z",
@@ -57,6 +105,14 @@
    "url": "https://observador.pt/2026/12/30/governo-aprova-enorme-aumento-de-impostos-sobre-combustiveis-por-um-dia-para-fintar-parlamento-volta-a-baixar-a-1-de-janeiro/"
   },
   {
+   "date": "2026-12-30T22:23:17Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Famílias e empresas detêm mais dívida pública nacional do que bancos",
+   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/familias-e-empresas-detem-mais-divida-publica-nacional-do-que-bancos"
+  },
+  {
    "date": "2026-12-30T21:49:46Z",
    "source": "ECO",
    "kind": "press",
@@ -65,36 +121,36 @@
    "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-taxa-de-33-sobre-lucros-extraordinarios-das-petroliferas/"
   },
   {
-   "date": "2026-12-30T21:27:23Z",
-   "source": "Observador",
+   "date": "2026-12-30T21:42:07Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Avaria de comboio interrompeu circulação na Linha Azul",
-   "url": "https://observador.pt/2026/12/30/circulacao-na-linha-azul-do-metro-de-lisboa-interrompida-por-avaria-em-comboio/"
+   "title": "Rússia e Ucrânia trocam ataques antes da segunda trégua do período natalício",
+   "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-trocam-ataques-antes-da-segunda-tregua-do-periodo-natalicio"
   },
   {
-   "date": "2026-12-30T20:31:43Z",
-   "source": "Observador",
+   "date": "2026-12-30T21:14:30Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Famílias e empresas detêm mais dívida pública do que bancos",
-   "url": "https://observador.pt/2026/12/30/familias-e-empresas-detem-mais-divida-publica-do-que-bancos-diz-relatorio-do-banco-de-portugal/"
+   "title": "Wall Street cai pela terceira sessão com atas da Fed a arrefecer o fim de ano",
+   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-cai-pela-terceira-sessao-com-atas-da-fed-a-arrefecer-o-fim-de-ano"
   },
   {
-   "date": "2026-12-30T20:13:40Z",
-   "source": "Observador",
+   "date": "2026-12-30T20:55:38Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "20h. Ano Novo. Metro de Lisboa funciona até às 3 da manhã",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2123/"
+   "title": "Trump notifica formalmente Congresso sobre ataque a Cuba",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-notifica-formalmente-congresso-sobre-ataque-a-cuba"
   },
   {
-   "date": "2026-12-30T19:51:46Z",
-   "source": "Observador",
+   "date": "2026-12-30T20:23:00Z",
+   "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Borralha. Academia da Água denuncia silêncio dos ministérios",
-   "url": "https://observador.pt/2026/12/30/mina-da-borralha-academia-portuguesa-da-agua-acusa-ministerios-da-saude-e-ambiente-de-silencio-sobre-riscos-hidricos/"
+   "title": "Comboios e metros condicionados ou parados na passagem do ano devido a greves",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/comboios-e-metros-condicionados-ou-parados-na-passagem-do-ano-devido-a-greves"
   },
   {
    "date": "2026-12-30T19:41:31Z",
@@ -103,14 +159,6 @@
    "lang": "pt",
    "title": "Maioria dos membros da Fed defende novas subidas dos juros",
    "url": "https://eco.sapo.pt/2026/12/30/minutas-da-fed-mostram-que-maioria-dos-membros-apoia-novas-subidas-de-juros-em-2027/"
-  },
-  {
-   "date": "2026-12-30T18:42:36Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Apoio de 25 euros por botija de gás prolongado por 3 meses",
-   "url": "https://observador.pt/2026/12/30/governo-prolonga-apoio-de-25-euros-por-botija-de-gas-ate-31-de-marco-de-2027/"
   },
   {
    "date": "2026-12-30T17:52:42Z",
@@ -185,12 +233,52 @@
    "url": "https://www.publico.pt/2026/12/30/economia/noticia/so-norte-lisboa-contrariaram-queda-dormidas-turistas-novembro-2199801"
   },
   {
-   "date": "2026-12-30T12:31:57Z",
-   "source": "Público",
-   "kind": "press",
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
    "lang": "pt",
-   "title": "Ciberataque à Caixa: Paulo Macedo escreve aos clientes sem alertar para riscos de fraudes",
-   "url": "https://www.publico.pt/2026/12/30/economia/noticia/ciberataque-caixa-paulo-macedo-escreve-clientes-alertar-riscos-fraudes-2199793"
+   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-30T10:55:00Z",
@@ -207,6 +295,54 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – November 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Avaliação da habitação aumentou 9,6%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 9.6% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas no Comércio desaceleraram para 0,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -337,24 +473,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
