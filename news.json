@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2027-01-01T11:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Petróleo fecha 2026 a subir mais de 40%. Guerra no Irão foi o principal motor",
+   "url": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/petroleo-fecha-2026-a-subir-mais-de-40-guerra-no-irao-foi-o-principal-motor"
+  },
+  {
+   "date": "2027-01-01T10:55:47Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve de maquinistas suprimiu 96 comboios até às 8h",
+   "url": "https://www.publico.pt/2027/01/01/economia/noticia/greve-maquinistas-suprimiu-96-comboios-ate-8h-2199936"
+  },
+  {
    "date": "2027-01-01T10:50:41Z",
    "source": "ECO",
    "kind": "press",
@@ -9,12 +25,44 @@
    "url": "https://eco.sapo.pt/2027/01/01/novo-regulamento-da-nacionalidade-entra-hoje-em-vigor/"
   },
   {
+   "date": "2027-01-01T10:49:45Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve de maquinistas suprimiu 96 comboios da CP entre 00:00 e 08:00",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-de-maquinistas-suprimiu-96-comboios-da-cp-entre-00-00-e-08-00"
+  },
+  {
+   "date": "2027-01-01T10:24:57Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "UE inicia proibição de importações de gás natural liquefeito da Rússia",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia"
+  },
+  {
+   "date": "2027-01-01T10:15:41Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Taxa de carbono sobre combustíveis sobe 12% a partir de hoje",
+   "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/taxa-de-carbono-sobre-combustiveis-sobe-12-a-partir-de-hoje"
+  },
+  {
    "date": "2027-01-01T10:13:31Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Lituânia assume presidência do Conselho da UE",
    "url": "https://eco.sapo.pt/2027/01/01/lituania-assume-hoje-presidencia-do-conselho-da-ue-com-desafios-sem-precedentes/"
+  },
+  {
+   "date": "2027-01-01T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Temas quentes para 2027 | Formalização da venda e discussão para alienar 100% do capital da TAP",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-formalizacao-da-venda-e-discussao-para-alienar-100-do-capital-da-tap"
   },
   {
    "date": "2027-01-01T09:35:37Z",
@@ -73,36 +121,20 @@
    "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2542/"
   },
   {
+   "date": "2026-12-31T23:49:05Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Damásio deixou uma melhor compreensão do cérebro",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/antonio-damasio-deixou-uma-melhor-compreensao-do-cerebro"
+  },
+  {
    "date": "2026-12-31T19:57:53Z",
    "source": "Público",
    "kind": "press",
    "lang": "pt",
    "title": "BPI detecta acesso não autorizado ao seu serviço de empresas",
    "url": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928"
-  },
-  {
-   "date": "2026-12-31T19:13:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Higiene urbana. Sindicatos fazem balanço positivo da greve",
-   "url": "https://observador.pt/2026/12/31/sindicatos-fazem-balanco-positivo-da-greve-da-higiene-urbana-em-lisboa/"
-  },
-  {
-   "date": "2026-12-31T19:09:50Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Demis Hassabis, o Nobel que move peças no xadrez da IA",
-   "url": "https://observador.pt/especiais/demis-hassabis-o-estratega-do-xadrez-vencedor-de-um-nobel-que-ensina-a-ia-da-google-a-pensar/"
-  },
-  {
-   "date": "2026-12-31T19:06:21Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Especial. 3 indicadores económicos para 2027",
-   "url": "https://observador.pt/programas/boa-moeda-ma-moeda/especial-3-indicadores-economicos-para-2027/"
   },
   {
    "date": "2026-12-31T18:45:29Z",
@@ -137,14 +169,6 @@
    "url": "https://www.publico.pt/2026/12/31/economia/noticia/fundo-resolucao-reembolsa-antecipadamente-1900-milhoes-euros-2199922"
   },
   {
-   "date": "2026-12-31T14:45:50Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Principal índice da bolsa portuguesa teve uma valorização anual de 19%",
-   "url": "https://www.publico.pt/2026/12/31/economia/noticia/principal-indice-bolsa-portuguesa-valorizacao-anual-19-2199921"
-  },
-  {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -169,6 +193,54 @@
    "url": "https://expresso.pt/economia/2026-12-30-27-perguntas-para-2027-o-que-nos-reserva-a-economia-nacional-e-global-no-novo-ano--22136cb6"
   },
   {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -183,6 +255,54 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – November 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Avaliação da habitação aumentou 9,6%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 9.6% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "Vendas no Comércio desaceleraram para 0,5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "pt",
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -313,24 +433,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "pt",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
-  },
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
-  },
-  {
-   "source": "Jornal de Negócios",
-   "lang": "pt",
-   "url": "https://www.jornaldenegocios.pt/rss",
-   "error": "RuntimeError: no answer from https://www.jornaldenegocios.pt/rss: <urlopen error timed out>"
-  }
- ]
+ "errors": []
 }
