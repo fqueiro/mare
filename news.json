@@ -1,12 +1,76 @@
 {
  "items": [
   {
-   "date": "2027-01-01T17:00:00Z",
+   "date": "2027-01-01T21:49:04Z",
+   "source": "ECO",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro dedica Presidência Aberta à criação de riqueza",
+   "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/"
+  },
+  {
+   "date": "2027-01-01T21:38:17Z",
    "source": "Jornal de Negócios",
    "kind": "press",
    "lang": "pt",
-   "title": "Temas quentes para 2027 | Do Irão a Epstein, Trump terá de lidar com a força da onda azul no Congresso",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-do-irao-a-epstein-trump-tera-de-lidar-com-a-forca-da-onda-azul-no-congresso"
+   "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs"
+  },
+  {
+   "date": "2027-01-01T21:09:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
+   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se"
+  },
+  {
+   "date": "2027-01-01T20:33:50Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Governo autoriza promoção de dois mil militares da GNR",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-autoriza-promocao-de-dois-mil-militares-da-gnr"
+  },
+  {
+   "date": "2027-01-01T20:13:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Michelin vítima de ciberataque. Serviços poderão ser afetados",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/michelin-vitima-de-ciberataque-servicos-poderao-ser-afetados"
+  },
+  {
+   "date": "2027-01-01T19:42:19Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Michelin vítima de ciberataque que pode afetar serviços",
+   "url": "https://observador.pt/2027/01/01/michelin-vitima-de-ciberataque-que-pode-afetar-servicos/"
+  },
+  {
+   "date": "2027-01-01T19:13:51Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "19h. Donald Trump falou com Eisenkot sobre o Irão",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2265/"
+  },
+  {
+   "date": "2027-01-01T18:28:21Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/havana-reconhece-fabrico-de-drones-defensivos-em-instalacoes-bombardeadas-pelos-eua"
+  },
+  {
+   "date": "2027-01-01T17:30:24Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Portugal bateu recorde de consumo de eletricidade em 2026",
+   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugal-bateu-recorde-de-consumo-de-eletricidade-em-2026"
   },
   {
    "date": "2027-01-01T16:43:46Z",
@@ -25,38 +89,6 @@
    "url": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951"
   },
   {
-   "date": "2027-01-01T16:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Bolsa da Coreia do Sul chegou a duplicar de valor. Depois, o medo tomou conta dos investidores",
-   "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-da-coreia-do-sul-chegou-a-duplicar-de-valor-depois-o-medo-tomou-conta-dos-investidores"
-  },
-  {
-   "date": "2027-01-01T15:34:58Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BMW, Toyota e mais 3 marcas chamam para revisão 900 mil carros na China",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-toyota-e-mais-3-marcas-chamam-para-revisao-900-mil-carros-na-china"
-  },
-  {
-   "date": "2027-01-01T15:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Temas quentes para 2027 | Mercado da IA continua a “encher”. Pode a bolha rebentar em 2027?",
-   "url": "https://www.jornaldenegocios.pt/mercados/detalhe/mercado-da-ia-continua-a-encher-pode-a-bolha-rebentar-em-2027"
-  },
-  {
-   "date": "2027-01-01T14:25:45Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Banco Português de Fomento mobilizou 8,2 mil milhões para a economia em 2026",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-portugues-de-fomento-mobilizou-8-2-mil-milhoes-para-a-economia-em-2026"
-  },
-  {
    "date": "2027-01-01T14:11:15Z",
    "source": "Observador",
    "kind": "press",
@@ -71,14 +103,6 @@
    "lang": "pt",
    "title": "Greve em janeiro e fevereiro de funcionários judiciais",
    "url": "https://observador.pt/2027/01/01/sindicato-dos-oficiais-de-justica-anuncia-greve-nacional-para-29-janeiro-e-1-de-fevereiro-e-parciais-a-partir-de-2-de-fevereiro/"
-  },
-  {
-   "date": "2027-01-01T13:40:22Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Acidentes nas estradas portuguesas causaram 21 mortes na quadra das festas",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/acidentes-nas-estradas-portuguesas-causaram-21-mortes-na-quadra-das-festas"
   },
   {
    "date": "2027-01-01T13:39:23Z",
@@ -103,14 +127,6 @@
    "lang": "pt",
    "title": "Até 2029 \"não conto ter eleições\", diz Montenegro",
    "url": "https://eco.sapo.pt/2027/01/01/ate-2029-nao-conto-ter-eleicoes-diz-montenegro/"
-  },
-  {
-   "date": "2027-01-01T12:13:31Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "12h. António Damásio. Ordem dos Médicos elogia brilhantismo",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2543/"
   },
   {
    "date": "2027-01-01T10:55:47Z",
@@ -153,22 +169,6 @@
    "url": "https://www.publico.pt/2027/01/01/economia/noticia/producao-azeite-sera-excepcional-ano-armado-problema-grave-2199816"
   },
   {
-   "date": "2027-01-01T09:29:27Z",
-   "source": "ECO",
-   "kind": "press",
-   "lang": "pt",
-   "title": "IA, democracia e crescimento nos livros do ano",
-   "url": "https://eco.sapo.pt/2027/01/01/inteligencia-artificial-democracia-e-crescimento-nos-livros-do-ano/"
-  },
-  {
-   "date": "2027-01-01T09:14:55Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "9h. Preço dos combustíveis deve voltar hoje a baixar",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2579/"
-  },
-  {
    "date": "2027-01-01T08:42:17Z",
    "source": "Público",
    "kind": "press",
@@ -197,16 +197,16 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
-   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
+   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
+   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
   },
   {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
-   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
+   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
+   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
   },
   {
    "date": "2026-12-30T22:57:00Z",
@@ -317,8 +317,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
