@@ -1,13 +1,6 @@
 {
  "items": [
   {
-   "date": "2026-12-31",
-   "time": "10:30",
-   "source": "Banco de Portugal",
-   "title_pt": "Indicador preliminar das viagens e turismo da balança de pagamentos - mensal",
-   "title_en": "Preliminary indicator for the travel item of balance of payments - monthly"
-  },
-  {
    "date": "2027-01-04",
    "time": null,
    "source": "INE",
@@ -38,6 +31,13 @@
    "lang": "pt",
    "title_pt": "Índices de Produção Industrial (Novembro de 2026)",
    "title_en": "Índices de Produção Industrial (Novembro de 2026)"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "10:30",
+   "source": "Banco de Portugal",
+   "title_pt": "Dívida das administrações públicas - mensal",
+   "title_en": "General government debt - monthly"
   },
   {
    "date": "2027-01-06",
@@ -355,6 +355,22 @@
    "title_pt": "Production in construction (November 2026)",
    "title_en": "Production in construction (November 2026)",
    "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-21",
+   "time": null,
+   "source": "INE",
+   "lang": "en",
+   "title_pt": "Interest rates implied in housing loans (December 2026)",
+   "title_en": "Interest rates implied in housing loans (December 2026)"
+  },
+  {
+   "date": "2027-01-21",
+   "time": null,
+   "source": "INE",
+   "lang": "pt",
+   "title_pt": "Taxas de Juro Implícitas no Crédito à Habitação (Dezembro de 2026)",
+   "title_en": "Taxas de Juro Implícitas no Crédito à Habitação (Dezembro de 2026)"
   }
  ],
  "errors": []

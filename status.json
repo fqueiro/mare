@@ -329,13 +329,17 @@
   "changed_at": "2026-12-31T06:43:28Z",
   "last_period": "2026-12-30",
   "due": "2027-01-08",
-  "state": "ok"
+  "state": "error",
+  "message": "ValueError: REN electricity 2026-12-31: no ['CORRIGIDO_TEMPERATURA'] in ['EXPORTACAO', 'GAS_NATURAL_COGERACAO', 'IMPORTACAO', 'OUTRA_TERMICA', 'OUTRA_TERMICA_OUTROS']",
+  "since": "2027-01-01T04:10:30Z"
  },
  "elec_renewables": {
   "changed_at": "2026-12-31T06:47:17Z",
   "last_period": "2026-12-30",
   "due": "2027-01-08",
-  "state": "ok"
+  "state": "error",
+  "message": "ValueError: REN electricity 2026-12-31: no ['PRODUCAO_RENOVAVEL'] in ['EXPORTACAO', 'GAS_NATURAL_COGERACAO', 'IMPORTACAO', 'OUTRA_TERMICA', 'OUTRA_TERMICA_OUTROS']",
+  "since": "2027-01-01T04:15:04Z"
  },
  "emigration": {
   "changed_at": "2026-11-29T16:39:33Z",
@@ -924,9 +928,9 @@
   "state": "ok"
  },
  "psi_daily": {
-  "changed_at": "2026-12-31T04:16:22Z",
-  "last_period": "2026-12-30",
-  "due": "2027-01-08",
+  "changed_at": "2027-01-01T04:16:07Z",
+  "last_period": "2026-12-31",
+  "due": "2027-01-09",
   "state": "ok"
  },
  "pt10y": {

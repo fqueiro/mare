@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2027-01-01T03:13:02Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "3h. Greve dos maquinistas da MTS regista adesão de 100%",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2542/"
+  },
+  {
+   "date": "2026-12-31T23:49:05Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "António Damásio deixou uma melhor compreensão do cérebro",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/antonio-damasio-deixou-uma-melhor-compreensao-do-cerebro"
+  },
+  {
    "date": "2026-12-31T23:34:00Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -97,22 +113,6 @@
    "url": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/juros-altos-medo-de-franca-e-concorrencia-da-ia-divida-custou-mais-em-2026"
   },
   {
-   "date": "2026-12-31T17:42:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BPI deteta \"tentativas de acesso não autorizado\" e bloqueia contas de empresas",
-   "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bpi-deteta-tentativas-de-acesso-nao-autorizado-e-bloqueia-contas-de-empresas"
-  },
-  {
-   "date": "2026-12-31T17:41:20Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Sobe e desce do ISP foi para manter \"flexibilidade\" em 2027",
-   "url": "https://observador.pt/2026/12/31/sobe-e-desce-do-imposto-petrolifero-foi-para-manter-flexibilidade-em-2027-governo-diz-que-sem-introducao-ao-consumo-precos-nao-sobem/"
-  },
-  {
    "date": "2026-12-31T17:33:10Z",
    "source": "Público",
    "kind": "press",
@@ -197,16 +197,16 @@
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
-   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
+   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
+   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
   },
   {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
    "lang": "pt",
-   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
-   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
+   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
+   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
   },
   {
    "date": "2026-12-30T22:57:00Z",
@@ -317,8 +317,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",
