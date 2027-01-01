@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2027-01-01T04:11:54Z",
+   "source": "Observador",
+   "kind": "press",
+   "lang": "pt",
+   "title": "4h. BPI diz que tentativas de ataque cibernético falharam",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2505/"
+  },
+  {
    "date": "2027-01-01T03:13:02Z",
    "source": "Observador",
    "kind": "press",
@@ -95,14 +103,6 @@
    "lang": "pt",
    "title": "BPI terá conseguido bloquear tentativa de ataque cibernético",
    "url": "https://observador.pt/2026/12/31/banco-bpi-tera-conseguido-bloquear-tentativa-de-ataque-cibernetico/"
-  },
-  {
-   "date": "2026-12-31T18:01:33Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Chega exige ao Governo que explique decisão de aumentar ISP",
-   "url": "https://observador.pt/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/"
   },
   {
    "date": "2026-12-31T18:00:00Z",

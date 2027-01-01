@@ -100,9 +100,9 @@
   "state": "ok"
  },
  "cohesion_paid": {
-  "changed_at": "2026-12-24T10:12:03Z",
-  "last_period": "2026",
-  "due": "2028-01-30",
+  "changed_at": "2027-01-01T07:21:38Z",
+  "last_period": "2027",
+  "due": "2029-01-30",
   "state": "ok"
  },
  "coinc_activity": {
@@ -330,7 +330,7 @@
   "last_period": "2026-12-30",
   "due": "2027-01-08",
   "state": "error",
-  "message": "ValueError: REN electricity 2026-12-31: no ['CORRIGIDO_TEMPERATURA'] in ['EXPORTACAO', 'GAS_NATURAL_COGERACAO', 'IMPORTACAO', 'OUTRA_TERMICA', 'OUTRA_TERMICA_OUTROS']",
+  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: <urlopen error timed out>",
   "since": "2027-01-01T04:10:30Z"
  },
  "elec_renewables": {
@@ -338,7 +338,7 @@
   "last_period": "2026-12-30",
   "due": "2027-01-08",
   "state": "error",
-  "message": "ValueError: REN electricity 2026-12-31: no ['PRODUCAO_RENOVAVEL'] in ['EXPORTACAO', 'GAS_NATURAL_COGERACAO', 'IMPORTACAO', 'OUTRA_TERMICA', 'OUTRA_TERMICA_OUTROS']",
+  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: servicebus.ren.pt gave no answer earlier in this run",
   "since": "2027-01-01T04:15:04Z"
  },
  "emigration": {
@@ -441,7 +441,9 @@
   "changed_at": "2026-12-31T11:10:30Z",
   "last_period": "2026-12-30",
   "due": "2027-01-08",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/gas/GasConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: servicebus.ren.pt gave no answer earlier in this run",
+  "since": "2027-01-01T07:20:12Z"
  },
  "gdp_growth": {
   "changed_at": "2026-12-18T12:09:54Z",
