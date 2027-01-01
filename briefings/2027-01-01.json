@@ -1,0 +1,157 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T12:21:08+00:00",
+ "lead": {
+  "pt": {
+   "head": "Salário mínimo sobe hoje para 970 euros",
+   "dek": "São mais 50 euros por mês do que em 2026. No ano passado, o salário mínimo equivalia já a 71,2% do salário mediano, segundo os dados do painel."
+  },
+  "en": {
+   "head": "Minimum wage rises to €970 today",
+   "dek": "That is €50 a month more than in 2026. Last year the minimum wage already stood at 71.2% of the median wage, on the dashboard's figures."
+  },
+  "series": [
+   "min_wage_median"
+  ]
+ },
+ "topics": [
+  {
+   "id": "minimum-wage-2027",
+   "title": {
+    "pt": "Salário mínimo passa a 970 euros",
+    "en": "Minimum wage moves to €970"
+   },
+   "body": {
+    "pt": "O salário mínimo no Continente passa hoje de 920 para 970 euros brutos por mês. O aumento de 50 euros está previsto no acordo de 2024 entre o Governo, quatro confederações empresariais e a UGT. Segundo o ECO, a UGT pedia pelo menos 1.000 euros e a CGTP 1.100 euros. A remuneração base do Estado sobe para 995,51 euros.\n\nEm 2026, o salário mínimo equivalia a 71,2% do salário mediano, acima dos 70,3% de 2025. A remuneração média cresceu 4,9% em termos homólogos em Setembro e 1,5% em termos reais. O Eurostat publica a 7 de Janeiro o desemprego de Novembro; em Outubro, a taxa foi de 5,7%.",
+    "en": "The minimum wage in mainland Portugal rises today from €920 to €970 a month before tax. The €50 increase is set out in the 2024 agreement between the Government, four business confederations and the UGT union. According to ECO, UGT had asked for at least €1,000 and the CGTP union for €1,100. The base pay of the State rises to €995.51.\n\nIn 2026 the minimum wage stood at 71.2% of the median wage, up from 70.3% in 2025. Average earnings grew 4.9% on a year earlier in September, and 1.5% in real terms. Eurostat publishes November unemployment on 7 January; the rate was 5.7% in October."
+   },
+   "series": [
+    "min_wage_median",
+    "earnings",
+    "real_earnings",
+    "unemployment_eu"
+   ],
+   "sources": [
+    {
+     "publisher": "Governo de Portugal",
+     "title": "Comunicado do Conselho de Ministros de 16 de dezembro de 2026",
+     "url": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Governo dá ‘luz verde’ a aumentos da Função Pública e do salário mínimo para 970 euros",
+     "url": "https://eco.sapo.pt/2026/12/16/governo-da-luz-verde-a-aumentos-da-funcao-publica-e-do-salario-minimo-para-970-euros/"
+    },
+    {
+     "publisher": "Diário de Notícias",
+     "title": "Seguro promulga aumento do salário mínimo para 970 euros em 2027",
+     "url": "https://www.dn.pt/pol%C3%ADtica/seguro-promulga-aumento-do-salrio-mnimo-para-970-euros-em-2027"
+    },
+    {
+     "publisher": "Impala",
+     "title": "O que muda em 2027 na sua carteira do salário mínimo às rendas e às portagens",
+     "url": "https://www.impala.pt/noticias/economia/o-que-muda-em-2027-salarios-contas/"
+    }
+   ]
+  },
+  {
+   "id": "zero-vat-food",
+   "title": {
+    "pt": "IVA zero nos alimentos começa o ano sem lista de produtos",
+    "en": "Zero VAT on food starts the year without a product list"
+   },
+   "body": {
+    "pt": "O Orçamento do Estado prevê IVA de 0% num cabaz de alimentos essenciais entre 1 de Janeiro e 31 de Março, mas deixa ao Governo a definição dos produtos. A lista não estava definida na véspera da data de início, e até lá mantém-se o IVA actual. O primeiro-ministro disse em Dezembro que o Governo não a fará, por entender que não é obrigado a legislar. O Presidente promulgou o Orçamento e anunciou que pedirá ao Tribunal Constitucional a fiscalização da norma.\n\nOs alimentos não transformados subiram 4,4% em Novembro, em termos homólogos. A estimativa rápida do INE aponta para 3,2% em Dezembro. Os dados definitivos saem a 13 de Janeiro.",
+    "en": "The State Budget provides for 0% VAT on a basket of essential foods from 1 January to 31 March, but leaves the Government to define the products. The list had not been set on the eve of the start date, and current VAT applies until it is. The Prime Minister said in December that the Government would not draw one up, arguing that it is not obliged to legislate. The President signed the Budget and announced a request for the Constitutional Court to review the rule.\n\nUnprocessed food prices rose 4.4% on a year earlier in November. The flash estimate from Statistics Portugal (INE) points to 3.2% in December. Final data are due on 13 January."
+   },
+   "series": [
+    "cpi_food_unprocessed"
+   ],
+   "sources": [
+    {
+     "publisher": "RTP",
+     "title": "Seguro promulga OE2027 mas requer fiscalização sucessiva de algumas normas no TC",
+     "url": "https://www.rtp.pt/noticias/economia/seguro-promulga-oe2027-mas-requer-fiscalizacao-sucessiva-de-algumas-normas-no-tc_n1787472"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Montenegro insiste na recusa do IVA zero, garante que executa todo o Orçamento e admite duodécimos",
+     "url": "https://eco.sapo.pt/2026/12/10/montenegro-insiste-na-recusa-do-iva-zero-garante-que-executa-todo-o-orcamento-e-admite-duodecimos/"
+    },
+    {
+     "publisher": "Impala",
+     "title": "O que muda em 2027 na sua carteira do salário mínimo às rendas e às portagens",
+     "url": "https://www.impala.pt/noticias/economia/o-que-muda-em-2027-salarios-contas/"
+    },
+    {
+     "publisher": "Forbes Portugal",
+     "title": "Taxa de inflação cai para 3% em dezembro com baixa dos combustíveis e alimentos",
+     "url": "https://www.forbespt.com/taxa-de-inflacao-cai-para-3-em-dezembro-com-baixa-dos-combustiveis-e-alimentos/"
+    }
+   ]
+  },
+  {
+   "id": "resolution-fund-repayment",
+   "title": {
+    "pt": "Fundo de Resolução paga antecipadamente 1.900 milhões de euros",
+    "en": "Resolution Fund repays €1,900 million early"
+   },
+   "body": {
+    "pt": "O Fundo de Resolução reembolsou a 30 de Dezembro 1.900 milhões de euros de empréstimos do Estado e de bancos nacionais. É o seu primeiro reembolso antecipado. A dívida do Fundo desce de cerca de 7.510 milhões para 5.610 milhões de euros. Os empréstimos financiaram as resoluções do BES e do Banif e o mecanismo de capital do Novo Banco. O dinheiro veio sobretudo das contribuições dos bancos e das participações no Novo Banco e na Oitante.\n\nSegundo o ECO, os juros destes empréstimos são revistos no início de 2027. A dívida pública estava em 88,4% do PIB no terceiro trimestre, antes desta operação. O Banco de Portugal publica novos dados mensais da dívida na segunda-feira, 4 de Janeiro.",
+    "en": "On 30 December the Resolution Fund repaid €1,900 million of loans from the State and domestic banks. It is the fund's first early repayment. Its debt falls from about €7,510 million to €5,610 million. The loans paid for the resolutions of the banks BES and Banif and for Novo Banco's capital mechanism. The money came mainly from bank contributions and from the fund's stakes in Novo Banco and Oitante.\n\nAccording to ECO, the interest rates on these loans are to be revised in early 2027. Government debt stood at 88.4% of GDP in the third quarter, before this operation. Banco de Portugal publishes new monthly debt data on Monday 4 January."
+   },
+   "series": [
+    "gg_debt_gdp"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal Económico",
+     "title": "Fundo de Resolução antecipa reembolso de 1.900 milhões e baixa dívida para 5.610 milhões",
+     "url": "https://jornaleconomico.sapo.pt/noticias/fundo-de-resolucao-antecipa-reembolso-de-1-900-milhoes-e-baixa-divida-para-5-610-milhoes/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Fundo de Resolução reembolsa antecipadamente 1900 milhões de euros",
+     "url": "https://www.publico.pt/2026/12/31/economia/noticia/fundo-resolucao-reembolsa-antecipadamente-1900-milhoes-euros-2199922"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Fundo de Resolução devolve 1,9 mil milhões ao Estado e bancos ainda este ano",
+     "url": "https://eco.sapo.pt/2026/12/24/fundo-de-resolucao-devolve-19-mil-milhoes-ao-estado-e-bancos-ainda-este-ano/"
+    }
+   ]
+  },
+  {
+   "id": "psi-2026",
+   "title": {
+    "pt": "Bolsa de Lisboa ganhou 19% em 2026",
+    "en": "Lisbon's stock market gained 19% in 2026"
+   },
+   "body": {
+    "pt": "O PSI fechou 2026 nos 9.834,9 pontos, com uma valorização anual de 19%. Entre os principais mercados, só o Nikkei japonês subiu mais, 21,3%, segundo o Dinheiro Vivo. O IBEX espanhol ganhou 12,8% e o DAX alemão 8,55%. O Jornal de Negócios atribui o resultado ao peso da energia, num ano marcado pela guerra no Médio Oriente, e à pouca exposição à tecnologia.\n\nA NOS subiu cerca de 63%, a Sonae 49% e a Galp 35%. A Teixeira Duarte e os CTT tiveram as maiores quedas. A taxa de depósito do BCE fechou o ano em 2,75%. O próximo dado a acompanhar é a estimativa rápida da inflação na área do euro, a 6 de Janeiro.",
+    "en": "The PSI closed 2026 at 9,834.9 points, up 19% over the year. Among the main markets only Japan's Nikkei rose more, by 21.3%, according to Dinheiro Vivo. Spain's IBEX gained 12.8% and Germany's DAX 8.55%. Jornal de Negócios attributes the result to the weight of energy companies, in a year marked by war in the Middle East, and to little exposure to technology.\n\nNOS rose about 63%, Sonae 49% and Galp 35%. Teixeira Duarte and the postal company CTT had the largest falls. The ECB deposit rate ended the year at 2.75%. The next figure to watch is the flash estimate of euro area inflation, on 6 January."
+   },
+   "series": [
+    "psi_daily",
+    "ecb_dfr"
+   ],
+   "sources": [
+    {
+     "publisher": "Dinheiro Vivo",
+     "title": "Bolsa de Lisboa sobe 19% em 2026 e regista uma das maiores valorizações entre os principais mercados mundiais",
+     "url": "https://dinheirovivo.dn.pt/economia/bolsa-de-lisboa-sobe-19-em-2026-e-regista-uma-das-maiores-valorizaes-entre-os-principais-mercados-mundiais"
+    },
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "Muita energia e pouca tecnologia levou Lisboa a bater Europa e EUA. PSI ganha 19% em 2026",
+     "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/muita-energia-e-pouca-tecnologia-levou-lisboa-a-bater-europa-e-eua-psi-ganha-19-em-2026"
+    },
+    {
+     "publisher": "Público",
+     "title": "Principal índice da bolsa portuguesa teve uma valorização anual de 19%",
+     "url": "https://www.publico.pt/2026/12/31/economia/noticia/principal-indice-bolsa-portuguesa-valorizacao-anual-19-2199921"
+    }
+   ]
+  }
+ ]
+}
