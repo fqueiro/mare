@@ -9,7 +9,9 @@
   "changed_at": "2026-12-29T12:14:38Z",
   "last_period": "2026-11",
   "due": "2027-02-14",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "bankruptcies": {
   "changed_at": "2026-12-11T10:16:16Z",
@@ -27,7 +29,9 @@
   "changed_at": "2026-12-18T12:24:00Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:13:58Z"
  },
  "births_12m": {
   "changed_at": "2026-12-18T12:25:00Z",
@@ -91,7 +95,9 @@
  "climate": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:01Z"
  },
  "cloud_firms": {
   "changed_at": "2026-12-18T19:38:43Z",
@@ -138,7 +144,9 @@
  "consumer_conf": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:01Z"
  },
  "core_hicp": {
   "changed_at": "2026-12-17T10:09:29Z",
@@ -186,31 +194,41 @@
   "changed_at": "2026-12-14T11:13:17Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:06Z"
  },
  "cpi_core": {
   "changed_at": "2026-12-14T11:13:17Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:06Z"
  },
  "cpi_energy": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:07Z"
  },
  "cpi_food_unprocessed": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:07Z"
  },
  "cpi_services": {
   "changed_at": "2026-12-14T11:13:18Z",
   "last_period": "2026-11",
   "due": "2027-01-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:07Z"
  },
  "crimes_registered": {
   "changed_at": "2026-11-30T11:49:59Z",
@@ -252,13 +270,17 @@
   "changed_at": "2026-12-10T09:52:43Z",
   "last_period": "2026-10",
   "due": "2027-03-18",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "dwellings_sold": {
   "changed_at": "2026-12-23T12:13:58Z",
   "last_period": "2026-Q3",
   "due": "2027-04-01",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "early_leavers": {
   "changed_at": "2026-11-29T16:39:17Z",
@@ -269,7 +291,9 @@
  "earnings": {
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:05Z"
  },
  "ecb_dfr": {
   "changed_at": "2026-12-31T21:08:30Z",
@@ -326,20 +350,16 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2026-12-31T06:43:28Z",
-  "last_period": "2026-12-30",
-  "due": "2027-01-08",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: <urlopen error timed out>",
-  "since": "2027-01-01T04:10:30Z"
+  "changed_at": "2027-01-01T11:08:24Z",
+  "last_period": "2026-12-31",
+  "due": "2027-01-09",
+  "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2026-12-31T06:47:17Z",
-  "last_period": "2026-12-30",
-  "due": "2027-01-08",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/electricity/ElectricityConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: servicebus.ren.pt gave no answer earlier in this run",
-  "since": "2027-01-01T04:15:04Z"
+  "changed_at": "2027-01-01T11:11:54Z",
+  "last_period": "2026-12-31",
+  "due": "2027-01-09",
+  "state": "ok"
  },
  "emigration": {
   "changed_at": "2026-11-29T16:39:33Z",
@@ -375,7 +395,9 @@
   "changed_at": "2026-11-30T11:44:38Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:04Z"
  },
  "employment_expectations": {
   "changed_at": "2026-11-30T00:09:24Z",
@@ -438,12 +460,10 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2026-12-31T11:10:30Z",
-  "last_period": "2026-12-30",
-  "due": "2027-01-08",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://servicebus.ren.pt/datahubapi/gas/GasConsumptionSupplyDaily?culture=pt-PT&date=2026-12-31: servicebus.ren.pt gave no answer earlier in this run",
-  "since": "2027-01-01T07:20:12Z"
+  "changed_at": "2027-01-01T11:12:14Z",
+  "last_period": "2026-12-31",
+  "due": "2027-01-09",
+  "state": "ok"
  },
  "gdp_growth": {
   "changed_at": "2026-12-18T12:09:54Z",
@@ -455,7 +475,9 @@
   "changed_at": "2026-12-23T12:08:36Z",
   "last_period": "2026-Q3",
   "due": "2027-02-21",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run",
+  "since": "2027-01-01T11:07:56Z"
  },
  "gdp_nominal_q": {
   "changed_at": "2026-12-02T21:07:05Z",
@@ -503,7 +525,9 @@
   "changed_at": "2026-12-23T12:08:26Z",
   "last_period": "2026-Q3",
   "due": "2027-02-06",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013431&Dim1=T&Dim2=PT&lang=PT: <urlopen error timed out>",
+  "since": "2027-01-01T11:07:56Z"
  },
  "genai_use": {
   "changed_at": "2026-12-18T19:38:38Z",
@@ -515,7 +539,9 @@
   "changed_at": "2026-12-31T04:16:43Z",
   "last_period": "2026-Q3",
   "due": "2027-04-02",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:35Z"
  },
  "gg_budget_balance": {
   "changed_at": "2026-12-03T11:18:31Z",
@@ -545,7 +571,9 @@
   "changed_at": "2026-12-03T13:17:01Z",
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:38Z"
  },
  "gini": {
   "changed_at": "2026-11-29T16:39:29Z",
@@ -635,19 +663,25 @@
   "changed_at": "2026-12-23T12:13:33Z",
   "last_period": "2026-Q3",
   "due": "2027-04-01",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "hpi_existing": {
   "changed_at": "2026-12-23T12:13:34Z",
   "last_period": "2026-Q3",
   "due": "2027-04-01",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "hpi_new": {
   "changed_at": "2026-12-23T12:13:34Z",
   "last_period": "2026-Q3",
   "due": "2027-04-01",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "hpi_vs_earnings": {
   "changed_at": "2026-12-23T12:24:51Z",
@@ -695,7 +729,9 @@
   "changed_at": "2026-12-02T11:19:12Z",
   "last_period": "2026-10",
   "due": "2027-01-09",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:01Z"
  },
  "it_births": {
   "changed_at": "2026-12-18T19:38:46Z",
@@ -898,12 +934,16 @@
   "changed_at": "2026-12-16T12:13:21Z",
   "last_period": "2026-11",
   "due": "2027-01-25",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:07Z"
  },
  "price_expectations": {
   "last_period": "2026-11",
   "due": "2027-01-11",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:07Z"
  },
  "productivity_ea": {
   "changed_at": "2026-11-29T19:03:26Z",
@@ -980,7 +1020,9 @@
  "rent": {
   "last_period": "2026-Q2",
   "due": "2027-01-15",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:12:15Z"
  },
  "research_chemistry": {
   "changed_at": "2026-12-18T22:11:00Z",
@@ -1040,7 +1082,9 @@
   "changed_at": "2026-12-28T11:45:36Z",
   "last_period": "2026-11",
   "due": "2027-02-04",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:01Z"
  },
  "road_deaths": {
   "changed_at": "2026-11-30T12:34:32Z",
@@ -1148,7 +1192,9 @@
   "changed_at": "2026-12-30T11:07:23Z",
   "last_period": "2026-11",
   "due": "2027-02-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:03Z"
  },
  "tourism_nonres_share": {
   "changed_at": "2026-12-30T11:14:29Z",
@@ -1160,7 +1206,9 @@
   "changed_at": "2026-12-30T11:07:23Z",
   "last_period": "2026-11",
   "due": "2027-02-07",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:03Z"
  },
  "trademarks": {
   "changed_at": "2026-12-18T20:04:41Z",
@@ -1172,7 +1220,9 @@
   "changed_at": "2026-11-30T11:44:06Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:03Z"
  },
  "unemployment_eu": {
   "changed_at": "2026-12-22T10:26:12Z",
@@ -1184,7 +1234,9 @@
   "changed_at": "2026-11-30T11:44:07Z",
   "last_period": "2026-10",
   "due": "2027-01-13",
-  "state": "ok"
+  "state": "error",
+  "message": "RuntimeError: not fetched: INE's API failed for 2 indicators in a row (no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013430&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run)",
+  "since": "2027-01-01T11:08:04Z"
  },
  "unmet_medical": {
   "changed_at": "2026-12-16T22:07:53Z",
