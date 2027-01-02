@@ -27,9 +27,7 @@
   "changed_at": "2026-12-18T12:24:00Z",
   "last_period": "2026-10",
   "due": "2027-02-03",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008086&Dim1=T&Dim2=PT&lang=PT: www.ine.pt gave no answer earlier in this run",
-  "since": "2027-01-01T23:52:07Z"
+  "state": "ok"
  },
  "births_12m": {
   "changed_at": "2026-12-18T12:25:00Z",
@@ -541,9 +539,7 @@
   "changed_at": "2026-12-03T13:17:01Z",
   "last_period": "2026-09",
   "due": "2027-02-26",
-  "state": "error",
-  "message": "RuntimeError: no answer from https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014749&Dim1=T&Dim2=PT&lang=PT: The read operation timed out",
-  "since": "2027-01-01T23:50:39Z"
+  "state": "ok"
  },
  "gini": {
   "changed_at": "2026-11-29T16:39:29Z",

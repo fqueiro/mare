@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2027-01-02T05:58:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Robôs de IA já atacam banca em Portugal, sector prepara-se para nova era",
+   "url": "https://www.publico.pt/2027/01/02/economia/noticia/robos-ia-ja-atacam-banca-portugal-sector-preparase-nova-2199876"
+  },
+  {
    "date": "2027-01-02T00:07:07Z",
    "source": "ECO",
    "kind": "press",
@@ -161,14 +169,6 @@
    "url": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928"
   },
   {
-   "date": "2026-12-31T17:33:10Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Nova tarifa de Trump sobre o cobre faz subir preços deste metal",
-   "url": "https://www.publico.pt/2026/12/31/economia/noticia/nova-tarifa-trump-cobre-faz-subir-precos-metal-2199926"
-  },
-  {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -209,6 +209,30 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
   },
   {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+  },
+  {
+   "date": "2026-12-30T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -233,6 +257,14 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
   },
   {
+   "date": "2026-12-29T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Bank appraisals on housing increased 9.6% year-on-year",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-28T11:00:00Z",
    "source": "INE",
    "kind": "official",
@@ -241,12 +273,28 @@
    "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
   },
   {
+   "date": "2026-12-28T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "Trade turnover decelerated to 0.5%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
+  },
+  {
    "date": "2026-12-23T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
+   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+  },
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "source": "INE",
+   "kind": "official",
+   "lang": "en",
+   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -377,12 +425,5 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": [
-  {
-   "source": "INE",
-   "lang": "en",
-   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
-   "error": "RuntimeError: HTTP 503 from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN"
-  }
- ]
+ "errors": []
 }
