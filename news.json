@@ -1,6 +1,62 @@
 {
  "items": [
   {
+   "date": "2027-01-02T11:10:20Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Irão: Portugueses estão bem e nenhum pediu ajuda",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/irao-portugueses-estao-bem-e-nenhum-pediu-ajuda"
+  },
+  {
+   "date": "2027-01-02T10:21:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Trump admite “50-50” de hipóteses de o líder supremo do Irão ter morrido, Teerão garante que “está vivo”",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/trump-admite-50-50-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-teerao-garante-que-esta-vivo"
+  },
+  {
+   "date": "2027-01-02T10:00:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Temas quentes para 2027 | Governo avança com megaplano para estimular a poupança",
+   "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-governo-avanca-com-megaplano-para-estimular-a-poupanca"
+  },
+  {
+   "date": "2027-01-02T09:46:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "IDS investe 20 milhões na conversão das Galerias Lumière num Motel One no Porto",
+   "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/ids-investe-20-milhoes-na-conversao-das-galerias-lumiere-num-motel-one"
+  },
+  {
+   "date": "2027-01-02T09:40:40Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "10 principais mudanças fiscais em 2027: IRS baixa com atualizações automáticas e IRC recua para 18% em 2027",
+   "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/10-principais-mudancas-fiscais-em-2027-irs-baixa-com-atualizacoes-automaticas-e-irc-recua-para-18-em-2027"
+  },
+  {
+   "date": "2027-01-02T09:21:00Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Embaixada dos EUA em Riade atingida por drones",
+   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/embaixada-dos-eua-em-riade-atingida-por-drones"
+  },
+  {
+   "date": "2027-01-02T06:00:00Z",
+   "source": "Público",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Valor das gorjetas sobe, declarações ao fisco crescem ainda mais",
+   "url": "https://www.publico.pt/2027/01/02/economia/noticia/valor-gorjetas-sobe-declaracoes-fisco-crescem-2199956"
+  },
+  {
    "date": "2027-01-02T05:58:00Z",
    "source": "Público",
    "kind": "press",
@@ -17,84 +73,12 @@
    "url": "https://eco.sapo.pt/2027/01/02/o-dia-em-direto-na-economia-2-de-janeiro/"
   },
   {
-   "date": "2027-01-02T00:00:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Renault Megane E-Tech: Nova bateria e mais autonomia",
-   "url": "https://www.jornaldenegocios.pt/multimedia/fotogalerias/detalhe/renault-megane-e-tech-nova-bateria-e-mais-autonomia"
-  },
-  {
-   "date": "2027-01-01T23:34:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "EUA e Israel lançam novo ataque contra o Irão",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eua-e-israel-lancam-novo-ataque-contra-o-irao"
-  },
-  {
    "date": "2027-01-01T21:49:04Z",
    "source": "ECO",
    "kind": "press",
    "lang": "pt",
    "title": "Seguro dedica Presidência Aberta à criação de riqueza",
    "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/"
-  },
-  {
-   "date": "2027-01-01T21:38:17Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs"
-  },
-  {
-   "date": "2027-01-01T21:09:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
-   "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se"
-  },
-  {
-   "date": "2027-01-01T20:33:50Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Governo autoriza promoção de dois mil militares da GNR",
-   "url": "https://www.jornaldenegocios.pt/economia/detalhe/governo-autoriza-promocao-de-dois-mil-militares-da-gnr"
-  },
-  {
-   "date": "2027-01-01T20:13:21Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Michelin vítima de ciberataque. Serviços poderão ser afetados",
-   "url": "https://www.jornaldenegocios.pt/empresas/detalhe/michelin-vitima-de-ciberataque-servicos-poderao-ser-afetados"
-  },
-  {
-   "date": "2027-01-01T19:42:19Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Michelin vítima de ciberataque que pode afetar serviços",
-   "url": "https://observador.pt/2027/01/01/michelin-vitima-de-ciberataque-que-pode-afetar-servicos/"
-  },
-  {
-   "date": "2027-01-01T19:13:51Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "19h. Donald Trump falou com Eisenkot sobre o Irão",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-19h-2265/"
-  },
-  {
-   "date": "2027-01-01T16:43:46Z",
-   "source": "Observador",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Greve no Metro do Porto volta a ter 100% de adesão",
-   "url": "https://observador.pt/2027/01/01/ao-segundo-dia-consecutivo-100-dos-trabalhadores-da-metro-do-porto-aderiram-a-greve/"
   },
   {
    "date": "2027-01-01T16:00:13Z",
@@ -161,22 +145,6 @@
    "url": "https://www.publico.pt/2027/01/01/economia/noticia/pequim-ameaca-retaliar-eua-restricoes-veiculos-ligados-china-2199932"
   },
   {
-   "date": "2026-12-31T19:57:53Z",
-   "source": "Público",
-   "kind": "press",
-   "lang": "pt",
-   "title": "BPI detecta acesso não autorizado ao seu serviço de empresas",
-   "url": "https://www.publico.pt/2026/12/31/economia/noticia/bpi-detecta-acesso-nao-autorizado-servico-empresas-2199928"
-  },
-  {
-   "date": "2026-12-30T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Peso do turismo atinge em média 40% do negócio nas quintas do Douro",
-   "url": "https://expresso.pt/economia/2026-12-30-peso-do-turismo-atinge-em-media-40-do-negocio-nas-quintas-do-douro-f0a54659"
-  },
-  {
    "date": "2026-12-30T22:57:00Z",
    "source": "Expresso",
    "kind": "press",
@@ -213,16 +181,16 @@
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
+   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-30T11:00:00Z",
    "source": "INE",
    "kind": "official",
    "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
+   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-30T11:00:00Z",
@@ -285,8 +253,8 @@
    "source": "INE",
    "kind": "official",
    "lang": "pt",
-   "title": "O saldo da economia portuguesa fixou-se em 2,1% do PIB",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297496&DESTAQUESmodo=2&xlang=pt"
+   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
+   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
   },
   {
    "date": "2026-12-23T11:00:00Z",

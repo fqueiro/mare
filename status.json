@@ -326,15 +326,15 @@
   "state": "ok"
  },
  "elec_consumption": {
-  "changed_at": "2027-01-01T11:08:24Z",
-  "last_period": "2026-12-31",
-  "due": "2027-01-09",
+  "changed_at": "2027-01-02T11:10:32Z",
+  "last_period": "2027-01-01",
+  "due": "2027-01-10",
   "state": "ok"
  },
  "elec_renewables": {
-  "changed_at": "2027-01-01T11:11:54Z",
-  "last_period": "2026-12-31",
-  "due": "2027-01-09",
+  "changed_at": "2027-01-02T11:15:12Z",
+  "last_period": "2027-01-01",
+  "due": "2027-01-10",
   "state": "ok"
  },
  "emigration": {
@@ -434,9 +434,9 @@
   "state": "ok"
  },
  "gas_industry": {
-  "changed_at": "2027-01-01T11:12:14Z",
-  "last_period": "2026-12-31",
-  "due": "2027-01-09",
+  "changed_at": "2027-01-02T11:15:38Z",
+  "last_period": "2027-01-01",
+  "due": "2027-01-10",
   "state": "ok"
  },
  "gdp_growth": {
