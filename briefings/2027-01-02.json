@@ -1,0 +1,149 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T12:14:15+00:00",
+ "lead": {
+  "pt": {
+   "head": "Consumo de electricidade bate recorde e renováveis perdem peso",
+   "dek": "A rede pública forneceu 54,5 TWh em 2026, segundo a REN. As renováveis cobriram 62% do consumo, menos do que em 2025, e o saldo importador foi o mais alto de sempre."
+  },
+  "en": {
+   "head": "Electricity use hits a record as renewables lose ground",
+   "dek": "The public grid supplied 54.5 TWh in 2026, according to REN. Renewables met 62% of consumption, less than in 2025, and net imports were the highest on record."
+  },
+  "series": [
+   "elec_consumption",
+   "elec_renewables"
+  ]
+ },
+ "topics": [
+  {
+   "id": "electricity-record-2026",
+   "title": {
+    "pt": "Consumo de electricidade atinge máximo, com mais importações",
+    "en": "Electricity use reaches a record, with more imports"
+   },
+   "body": {
+    "pt": "O consumo de electricidade da rede pública atingiu 54,5 TWh em 2026, o valor mais alto de sempre, segundo a REN. O máximo anterior era de 53,03 TWh. A produção renovável desceu para 34,7 TWh e abasteceu 62% do consumo, face a 68% em 2025, com condições menos favoráveis para a água e o vento. O saldo importador subiu para 23,9% do consumo, também um recorde.\n\nOs dados do painel apontam no mesmo sentido: a quota renovável estava em 62,1% a 1 de Janeiro. No mercado grossista, o preço para 2 de Janeiro é de 24,22 €/MWh, bem abaixo do de há um ano. A evolução da energia nos preços no consumidor de Dezembro será conhecida a 13 de Janeiro.",
+    "en": "Electricity consumption from the public grid reached 54.5 TWh in 2026, the highest ever, according to the grid operator REN. The previous record was 53.03 TWh. Renewable output fell to 34.7 TWh and met 62% of consumption, against 68% in 2025, as conditions for hydro and wind were less favourable. Net imports rose to 23.9% of consumption, also a record.\n\nThe dashboard's data point the same way: the renewable share stood at 62.1% on 1 January. On the wholesale market, the price for 2 January is €24.22/MWh, well below that of a year ago. Energy's part in December consumer prices will be known on 13 January."
+   },
+   "series": [
+    "elec_consumption",
+    "elec_renewables",
+    "power_price"
+   ],
+   "sources": [
+    {
+     "publisher": "Observador",
+     "title": "Consumo de eletricidade bate recorde em 2026 com renováveis a diminuírem peso",
+     "url": "https://observador.pt/2027/01/01/consumo-de-eletricidade-bate-recorde-em-2026-com-renovaveis-a-diminuirem-peso-russia-ainda-fornece-gas-natural-a-portugal/"
+    },
+    {
+     "publisher": "ECO",
+     "title": "País bate recorde de consumo de eletricidade em 2026",
+     "url": "https://eco.sapo.pt/2027/01/01/pais-bate-recorde-de-consumo-de-eletricidade-em-2026/"
+    },
+    {
+     "publisher": "Público",
+     "title": "Portugal bateu recorde de consumo de electricidade em 2026",
+     "url": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951"
+    }
+   ]
+  },
+  {
+   "id": "tax-changes-2027",
+   "title": {
+    "pt": "IRC desce para 18% e escalões do IRS sobem",
+    "en": "Corporate tax falls to 18% and income tax brackets rise"
+   },
+   "body": {
+    "pt": "A taxa geral de IRC passa de 19% para 18% em 2027 e deverá descer para 17% em 2028. No IRS, as taxas mantêm-se e os limites dos escalões sobem 3,88%. Segundo o ECO, o efeito do novo corte do IRC nas contas públicas surge sobretudo em 2028, quando o imposto for liquidado.\n\nAs mudanças chegam com as contas em terreno positivo: o saldo orçamental dos últimos quatro trimestres foi de 0,8% do PIB no terceiro trimestre de 2026. Para 2027, o Governo prevê um excedente de 0,1%. Em Outubro, o Conselho das Finanças Públicas projectava um défice de 0,1%, sem contar com medidas que considerou insuficientemente especificadas. O Banco de Portugal actualiza a dívida pública na segunda-feira.",
+    "en": "The general corporate tax rate goes from 19% to 18% in 2027 and is due to fall to 17% in 2028. For personal income tax, rates are unchanged and bracket limits rise by 3.88%. According to ECO, the new corporate tax cut will affect the public accounts mainly in 2028, when the tax is settled.\n\nThe changes arrive with the accounts in positive territory: the budget balance over the last four quarters was 0.8% of GDP in the third quarter of 2026. For 2027, the Government expects a surplus of 0.1%. In October the Public Finance Council projected a deficit of 0.1%, leaving out measures it considered insufficiently specified. Banco de Portugal updates public debt on Monday."
+   },
+   "series": [
+    "gg_balance"
+   ],
+   "sources": [
+    {
+     "publisher": "Jornal de Negócios",
+     "title": "10 principais mudanças fiscais em 2027: IRS baixa com atualizações automáticas e IRC recua para 18% em 2027",
+     "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/10-principais-mudancas-fiscais-em-2027-irs-baixa-com-atualizacoes-automaticas-e-irc-recua-para-18-em-2027"
+    },
+    {
+     "publisher": "ECO",
+     "title": "Taxa de IRC baixa um ponto para 18%. Medida custa 300 milhões de euros",
+     "url": "https://eco.sapo.pt/2026/10/08/taxa-de-irc-baixa-um-ponto-para-18-medida-custa-300-milhoes-de-euros/"
+    },
+    {
+     "publisher": "Diário de Notícias da Madeira",
+     "title": "Conselho das Finanças Públicas considera excedente plausível mas apela a gestão mais eficiente",
+     "url": "https://www.dnoticias.pt/2026/10/26/510478-conselho-das-financas-publicas-considera-excedente-plausivel-mas-apela-a-gestao-mais-eficiente/"
+    }
+   ]
+  },
+  {
+   "id": "fuel-carbon-tax",
+   "title": {
+    "pt": "Taxa de carbono sobe, mas o gasóleo deverá descer",
+    "en": "Carbon tax rises, but diesel is expected to fall"
+   },
+   "body": {
+    "pt": "A taxa de carbono sobre os combustíveis subiu 11,8% a 1 de Janeiro, para 78,29 euros por tonelada de CO2. Para compensar, o Governo baixou o ISP no mesmo dia, depois de o ter aumentado apenas a 31 de Dezembro.\n\nAs previsões para a semana que começa na segunda-feira apontam para gasóleo mais barato, com valores diferentes: a Razão Automóvel espera menos 4,1 cêntimos por litro e o Blog 200 cerca de 2,5 cêntimos. Na gasolina, as estimativas divergem até no sentido. No painel, o gasóleo custava 1,92 €/l a 28 de Dezembro, próximo dos 1,93 €/l da área do euro. Os preços da energia subiam 14,28% em Novembro, em termos homólogos.",
+    "en": "The carbon tax on fuels rose by 11.8% on 1 January, to €78.29 per tonne of CO2. To offset it, the Government cut fuel duty (ISP) the same day, having raised it for 31 December only.\n\nForecasts for the week starting on Monday point to cheaper diesel, by differing amounts: Razão Automóvel expects a fall of 4.1 cents a litre and Blog 200 one of about 2.5 cents. For petrol, the estimates disagree even on the direction. On the dashboard, diesel cost €1.92 a litre on 28 December, close to the euro area's €1.93. Energy prices were up 14.28% on a year earlier in November."
+   },
+   "series": [
+    "diesel",
+    "cpi_energy"
+   ],
+   "sources": [
+    {
+     "publisher": "Razão Automóvel",
+     "title": "Combustíveis podem voltar a subir já a 1 de janeiro de 2027",
+     "url": "https://www.razaoautomovel.com/noticias/preco-dos-combustiveis-voltam-subir-1-janeiro-2027/"
+    },
+    {
+     "publisher": "Razão Automóvel",
+     "title": "Ano novo arranca com descida do preço da gasolina e do gasóleo",
+     "url": "https://www.razaoautomovel.com/noticias/previsao-preco-combustiveis-semana-1-2027/"
+    },
+    {
+     "publisher": "MotorMais",
+     "title": "Governo volta a baixar o imposto sobre os combustíveis no primeiro dia de 2027",
+     "url": "https://motormais.pt/2027/01/governo-volta-a-baixar-o-imposto-sobre-os-combustiveis-no-primeiro-dia-de-2027-o-que-muda-para-quem-tem-carros-a-gasolina-e-a-gasoleo/"
+    },
+    {
+     "publisher": "Blog 200",
+     "title": "Combustíveis - 4 a 10 janeiro: gasóleo poderá descer 2,5 cêntimos e gasolina subir 1,3 cêntimos",
+     "url": "https://blog200porcento.com/combustiveis-4-a-10-janeiro-gasoleo-podera-descer-2-5-centimos-e-gasolina-subir-1-3-centimos-319455"
+    }
+   ]
+  },
+  {
+   "id": "president-wealth-creation",
+   "title": {
+    "pt": "Presidente põe a criação de riqueza na agenda",
+    "en": "President puts wealth creation on the agenda"
+   },
+   "body": {
+    "pt": "O Presidente da República, António José Seguro, anunciou na mensagem de Ano Novo que dedicará a próxima Presidência Aberta, no primeiro trimestre, à criação de riqueza. Pediu empresas que cresçam e ganhem escala e disse que a criação de riqueza é essencial para melhorar salários e pensões.\n\nOs dados do painel mostram o ponto de partida. O PIB por habitante em paridades de poder de compra foi de 81,4% da média europeia em 2025, abaixo dos 82,3% de 2024. A produtividade por hora ficou em 66,7% da média. As empresas com 50 ou mais trabalhadores tinham 38,7% do emprego empresarial em 2024, face a 52,3% na área do euro. O programa da iniciativa ainda não foi divulgado.",
+    "en": "In his New Year message the President, António José Seguro, said his next Open Presidency, in the first quarter, will be devoted to wealth creation. He called for firms that grow and gain scale, and said creating wealth is essential to better wages and pensions.\n\nThe dashboard's data show the starting point. GDP per head in purchasing power standards was 81.4% of the European average in 2025, down from 82.3% in 2024. Productivity per hour worked stood at 66.7% of the average. Firms with 50 or more workers accounted for 38.7% of jobs in firms in 2024, against 52.3% in the euro area. The programme for the initiative has not yet been released."
+   },
+   "series": [
+    "gdp_pps",
+    "productivity_hour",
+    "firms_50"
+   ],
+   "sources": [
+    {
+     "publisher": "ECO",
+     "title": "Seguro dedica Presidência Aberta à criação de riqueza",
+     "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/"
+    },
+    {
+     "publisher": "Jornal Económico",
+     "title": "Seguro coloca criação de riqueza no centro da agenda presidencial e exige compromissos duradouros",
+     "url": "https://jornaleconomico.sapo.pt/noticias/seguro-coloca-criacao-de-riqueza-no-centro-da-agenda-presidencial-e-exige-compromissos-duradouros/"
+    }
+   ]
+  }
+ ]
+}
