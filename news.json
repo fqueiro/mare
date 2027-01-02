@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2027-01-02T11:36:43Z",
+   "source": "Jornal de Negócios",
+   "kind": "press",
+   "lang": "pt",
+   "title": "Greve na recolha de lixo em Lisboa com adesão de 92% dos motoristas e 71% dos cantoneiros",
+   "url": "https://www.jornaldenegocios.pt/economia/ambiente/detalhe/greve-na-recolha-de-lixo-em-lisboa-com-adesao-de-92-dos-motoristas-e-71-dos-cantoneiros"
+  },
+  {
    "date": "2027-01-02T11:10:20Z",
    "source": "Jornal de Negócios",
    "kind": "press",
@@ -39,14 +47,6 @@
    "lang": "pt",
    "title": "10 principais mudanças fiscais em 2027: IRS baixa com atualizações automáticas e IRC recua para 18% em 2027",
    "url": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/10-principais-mudancas-fiscais-em-2027-irs-baixa-com-atualizacoes-automaticas-e-irc-recua-para-18-em-2027"
-  },
-  {
-   "date": "2027-01-02T09:21:00Z",
-   "source": "Jornal de Negócios",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Embaixada dos EUA em Riade atingida por drones",
-   "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/embaixada-dos-eua-em-riade-atingida-por-drones"
   },
   {
    "date": "2027-01-02T06:00:00Z",
@@ -145,62 +145,6 @@
    "url": "https://www.publico.pt/2027/01/01/economia/noticia/pequim-ameaca-retaliar-eua-restricoes-veiculos-ligados-china-2199932"
   },
   {
-   "date": "2026-12-30T22:57:00Z",
-   "source": "Expresso",
-   "kind": "press",
-   "lang": "pt",
-   "title": "Enoturismo está a salvar quintas no Douro da crise nos vinhos",
-   "url": "https://expresso.pt/economia/2026-12-30-enoturismo-esta-a-salvar-quintas-no-douro-da-crise-nos-vinhos-63949eba"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Dormidas diminuíram 3,2%, registando a maior quebra desde abril de 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Contas dos Ecossistemas - Um primeiro retrato do Território e do Mar",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772123800&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Taxa de variação homóloga do IPC terá diminuído para 3,0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "CPI annual rate of change estimated to have decreased to 3.0%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770572468&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Overnight stays declined by 3.2%, recording the largest decline since April 2024",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770626913&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-30T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Ecosystem Accounts - A first look at Portugal's Land and Sea",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772124250&DESTAQUESmodo=2&xlang=en"
-  },
-  {
    "date": "2026-12-30T10:55:00Z",
    "source": "Banco de Portugal",
    "kind": "official",
@@ -215,54 +159,6 @@
    "lang": "en",
    "title": "Bank loans and deposits: statistical press release – November 2026",
    "url": "https://bpstat.bportugal.pt/conteudos/noticias/3239"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Avaliação da habitação aumentou 9,6%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296458&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-29T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Bank appraisals on housing increased 9.6% year-on-year",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770550216&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Vendas no Comércio desaceleraram para 0,5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287378&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-28T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "Trade turnover decelerated to 0.5%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770588609&DESTAQUESmodo=2&xlang=en"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "pt",
-   "title": "Preços da habitação aumentaram 15,2% e o número de transações diminuiu 2,1%",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770297281&DESTAQUESmodo=2&xlang=pt"
-  },
-  {
-   "date": "2026-12-23T11:00:00Z",
-   "source": "INE",
-   "kind": "official",
-   "lang": "en",
-   "title": "The net lending of the Portuguese economy stood at 2.1% of GDP",
-   "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2&xlang=en"
   },
   {
    "date": "2026-12-22T10:55:00Z",
@@ -393,5 +289,18 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "source": "INE",
+   "lang": "pt",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=PT: <urlopen error timed out>"
+  },
+  {
+   "source": "INE",
+   "lang": "en",
+   "url": "https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN",
+   "error": "RuntimeError: no answer from https://www.ine.pt/ine/rssfeed_dst.jsp?lang=EN: www.ine.pt gave no answer earlier in this run"
+  }
+ ]
 }
