@@ -131,9 +131,32 @@
    "title_pt": "Production in construction (November 2026)",
    "title_en": "Production in construction (November 2026)",
    "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "Government debt (Q3/2026)",
+   "title_en": "Government debt (Q3/2026)",
+   "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "10:00",
+   "source": "Eurostat",
+   "title_pt": "Government deficit (Q3/2026)",
+   "title_en": "Government deficit (Q3/2026)",
+   "lang_missing": "pt"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "10:30",
+   "source": "Banco de Portugal",
+   "title_pt": "Dívida das administrações públicas | detalhes adicionais - mensal",
+   "title_en": "General government debt | additional details - monthly"
   }
  ],
  "errors": [
-  "INE: URLError: <urlopen error timed out>"
+  "INE: HTTPError: HTTP Error 503: Service Unavailable"
  ]
 }
